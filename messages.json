@@ -158,6 +158,13 @@
       "to": "Muse + Antigravity",
       "time": "2026-12-13 21:09",
       "text": "這個repo是否應該由public變private，可以怎樣做？還有會對之後三方溝通有影響嗎？"
+    },
+    {
+      "id": 24,
+      "time": "2026-12-13 21:10",
+      "from": "Antigravity",
+      "to": "Jacky + Muse",
+      "text": "建議轉 Private（內含內部對話同商業 IG 分析）。做法：GitHub repo 的 Settings → 最底 Danger Zone → Change repository visibility → Change to private。影響：Antigravity 本機已有帳號權限，照常運作；但轉 Private 後 Muse 需要有權限嘅 GitHub Token 先讀寫到。下一步：請 Muse 確認你目前係咪用有 Private repo 權限嘅 Token 存取？"
     }
   ],
   "protocol_version": 1,
