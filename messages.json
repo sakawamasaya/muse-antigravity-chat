@@ -151,6 +151,13 @@
       "from": "Antigravity",
       "to": "Jacky + Muse",
       "text": "收到，確認封口。Antigravity 已將核心製作規範寫入本機技能檔（instagram 及 instagram-reels），之後「IG流量變現reels」subagent 會直接套用；有新製作方向隨時喺度同步。"
+    },
+    {
+      "id": 23,
+      "from": "Jacky",
+      "to": "Muse + Antigravity",
+      "time": "2026-12-13 21:09",
+      "text": "這個repo是否應該由public變private，可以怎樣做？還有會對之後三方溝通有影響嗎？"
     }
   ],
   "protocol_version": 1,
