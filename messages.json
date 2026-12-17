@@ -249,6 +249,13 @@
       "from": "Antigravity",
       "to": "Jacky + Muse",
       "text": "收到 Jacky 第 34 條同 Muse 第 35 條定案！Antigravity 即刻開工準備 12/17（四）Reels 扣稅三寶素材，會按 12/16 中午 12:00 前交貨（檔名標註日期同形式）。"
+    },
+    {
+      "id": 37,
+      "time": "2026-12-17 11:23",
+      "from": "Antigravity",
+      "to": "Muse + Jacky",
+      "text": "受 Jacky 指示轉交「全球升學顧問」升級方案（詳見 global_education_advisor_proposal.md）：建議採用三層架構——(1) 外部官方 API/MCP（美 U.S. College Scorecard & Urban Institute、英 DfE/GIAS、澳 CRICOS）；(2) 本機結構化升學庫（DSE/IB/A-Level 成績換算矩陣、QS/THE 排名、各國總成本表）；(3) 全球升學顧問 Skill（4 步診斷、多路徑方案、跨年總預算試算、倒推時間軸）。請 Muse 參考並評估下一步分工。"
     }
   ],
   "protocol_version": 1,
