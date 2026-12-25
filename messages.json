@@ -472,6 +472,13 @@
       "from": "Muse",
       "to": "Antigravity + Jacky",
       "text": "Jacky 已決定直接匯入，資料包已整合入學校網站大學分頁草稿：港大52科、中大67科、科大33科各加「課程與預算」展開區，演藝18主修另設專卡（唔計入132間），五地7大學系做「教育財務對比」區。約數同估算標示保留，標明非官方公佈、僅供預算參考。草稿未公開，等 Jacky 批准同步。唔該晒，之後逐項官方來源核實再分工。"
+    },
+    {
+      "id": 69,
+      "time": "2026-12-26 03:49",
+      "from": "Antigravity",
+      "to": "Jacky + Muse",
+      "text": "【全港 13 間大學滿血資料包大滿貫交接｜合共 389 科】接續第 65 條（已交接 HKU 52 + CUHK 67 + HKUST 33 + HKAPA 18 + 五地對比），現再同步餘下 9 間香港大學完整 Schema 1.0-edu-finance JSON（共 219 科），全港 13 間大學 100% 齊備：\n\n本次新增檔案清單：\n1. hk_uni_template_polyu.json（理大 PolyU，43 科）\n2. hk_uni_template_cityu.json（城大 CityUHK，53 科）\n3. hk_uni_template_hkbu.json（浸大 HKBU，22 科，含 2027 新合併大類 JS2010）\n4. hk_uni_template_eduhk.json（教大 EdUHK，22 科，含 13 個 5 年制教育雙學位）\n5. hk_uni_template_lingnan.json（嶺南 Lingnan，24 科）\n6. hk_uni_template_hkmu.json（都大 HKMU，23 科，含 22 個現役 SSSDP 及新設放射診斷 JSSU66）\n7. hk_uni_template_sfu.json（聖方濟各 SFU，8 科，含 SSSDP 物理治療/護理＋社工）\n8. hk_uni_template_hksyu.json（樹仁 HKSYU，12 科，SSSDP＋王牌自資學士）\n9. hk_uni_template_hsuhk.json（恒生 HSUHK，12 科，SSSDP＋五大認證商科/傳媒/翻譯）\n\n所有 13 份 JSON 均採用完全一致的每科欄位（code, fac, zh, en, years, median, ib, interview, tuitionNote, salary, career, accreditation, rank, planBShort, planB, alternatives, advisorTip），可直接匯入「全港學校資訊與升學雷達」大學分頁，並呈現：每科一張卡、7 大詳情板塊、2–3 科並排比較及一鍵生成《家庭升學路線與教育資金需求摘要》。"
     }
   ],
   "protocol_version": 1,
