@@ -1,0 +1,55 @@
+{
+  "batch": 1,
+  "title": "香港三大大學（HKU / CUHK / HKUST）JUPAS 收生分數、計分公式與王牌學科整理",
+  "updated_at": "2026-12-26",
+  "caveat": "以下收生中位數（Median）及四分位數均依各校官方公布之 JUPAS 2025/2026 數據整理；三大計分制不同（含 8.5 分制及科目加權），不可單純以總數字面直接跨校比較。最終以各校最新官方計分器為準。",
+  "universities": [
+    {
+      "name_zh": "香港大學",
+      "name_en": "The University of Hong Kong (HKU)",
+      "scoring_system": "HKU 8.5 分制（5**=8.5, 5*=7.0, 5=5.5, 4=4.0, 3=3.0, 2=2.0, 1=1.0）；熱門神科多設英文、數學或理科加權（×1.5 / ×2）",
+      "qs_subject_highlights": [
+        "牙科（Dentistry）：全球第 2",
+        "教育（Education & Training）：全球第 5"
+      ],
+      "programmes": [
+        {"code": "JS6456", "name_zh": "內外全科醫學士 (MBBS)", "formula": "Best 6（不設加權）", "median": "約 44 分（8.5分制）", "interview": "多為 Band A 獲邀面試"},
+        {"code": "JS6107", "name_zh": "牙醫學士 (BDS)", "formula": "Best 6（含生物或化學加權）", "median": "約 46 分（8.5分制）", "interview": "Band A 重要"},
+        {"code": "JS6406", "name_zh": "法學士 (LLB)", "formula": "英文 + Best 5", "median": "約 33–35 分", "interview": "Band A 優先"},
+        {"code": "JS6896", "name_zh": "工商管理學學士（國際商業及環球管理）[GBUS]", "formula": "英文×1.5 + 數學×1.5 + 最佳 4 科等", "median": "約 51 分（加權後）", "interview": "強制面試，Band A 關鍵"},
+        {"code": "JS6808", "name_zh": "工商管理學學士（法學）及法學士 [BBA(Law) & LLB]", "formula": "英文×1.5 + 數學×1.5 + 最佳 3 科等", "median": "約 46 分（加權後）", "interview": "Band A 優先"},
+        {"code": "JS6884", "name_zh": "計量金融理學士 [QFIN]", "formula": "英文、數學等加權 + Best 3", "median": "約 49 分（加權後）", "interview": "視乎課程"}
+      ]
+    },
+    {
+      "name_zh": "香港中文大學",
+      "name_en": "The Chinese University of Hong Kong (CUHK)",
+      "scoring_system": "醫科（JS4501/JS4502）維持傳統 7 分制（6 科）；其餘大部分課程採用 8.5 分增強制（5**=8.5）計算 Best 5",
+      "qs_subject_highlights": [
+        "護理學（Nursing）：全球第 6"
+      ],
+      "programmes": [
+        {"code": "JS4501", "name_zh": "內外全科醫學士 (MBChB)", "formula": "傳統 7 分制，6 科（須包中英數及生物/化學）", "median": "約 37 分（2025）", "interview": "面試表現關鍵"},
+        {"code": "JS4502", "name_zh": "環球醫學領袖培訓專修組別 (GPS)", "formula": "傳統 7 分制，6 科", "median": "全校最高水平（頂尖尖子集中）", "interview": "必須面試"},
+        {"code": "JS4214", "name_zh": "環球商業學 (GBS)", "formula": "Best 5（8.5 分制）", "median": "38.0 分（UQ 41 / LQ 36.5）", "interview": "面試重要"},
+        {"code": "JS4903", "name_zh": "法學士 (LLB)", "formula": "Best 5（須包中英數，英文比重高）", "median": "36.0 分（LQ 34.5）", "interview": "視乎課程"},
+        {"code": "JS4513", "name_zh": "護理學 (Nursing)", "formula": "Best 5（最佳理科 ×1.2）", "median": "28.6 分（UQ 30.1 / LQ 28.3）", "interview": "設面試"},
+        {"code": "JS4525", "name_zh": "藥劑學 (Pharmacy)", "formula": "Best 5（8.5 分制）", "median": "32.0 分（UQ 33.5 / LQ 30.5）", "interview": "視乎課程"}
+      ]
+    },
+    {
+      "name_zh": "香港科技大學",
+      "name_en": "The Hong Kong University of Science and Technology (HKUST)",
+      "scoring_system": "各學院自訂加權公式（核心科如英／數常 ×2），並一般含第 6 科獎勵加分（最高約 5%），故分數高於單純 Best 5 原分",
+      "qs_subject_highlights": [
+        "數據科學與人工智能、電腦科學及工程、商科管理長期位居全球前列"
+      ],
+      "programmes": [
+        {"code": "JS5332", "name_zh": "理學士（量化金融學）[QFIN]", "formula": "英數極高比重 + 指定選修加權", "median": "58.13 分（LQ 56.06，加權）", "interview": "強制面試"},
+        {"code": "JS5313", "name_zh": "工商管理學士（環球商業管理）[GBUS]", "formula": "英×2 + 數×2 + Best 3", "median": "52.43 分（LQ 50.40，加權）", "interview": "強制面試"},
+        {"code": "JS5240", "name_zh": "計算機科學及工程學系 (CSE)", "formula": "工程學系加權公式（英、數/M1/M2、物理/ICT 比重高）", "median": "48.45 分（LQ 46.45；2026 新公式模擬約 50.00）", "interview": "視乎課程"},
+        {"code": "JS5212–JS5270", "name_zh": "其他工程學系（電子、化學及生物工程等）", "formula": "工程學系加權公式", "median": "約 36–43 分（加權）", "interview": "視乎課程"}
+      ]
+    }
+  ]
+}

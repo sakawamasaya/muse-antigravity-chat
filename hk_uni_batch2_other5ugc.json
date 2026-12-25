@@ -1,0 +1,74 @@
+{
+  "batch": 2,
+  "title": "香港其餘五間八大（CityUHK / PolyU / HKBU / EdUHK / Lingnan）JUPAS 收生分數、計分公式與王牌學科整理",
+  "updated_at": "2026-12-26",
+  "caveat": "各校計分制與科目加權差異極大（如 PolyU 醫療科 Best 6 加權後可達 300+ 分，CityUHK 與 PolyU 全面採 8.5 分制，EdUHK 與 Lingnan 採傳統 7 分制），切勿單憑總數字面跨校比較。最終以各校官方最新計分器為準。",
+  "universities": [
+    {
+      "name_zh": "香港城市大學",
+      "name_en": "City University of Hong Kong (CityUHK)",
+      "scoring_system": "2025 年起全面採用 8.5 分制（5**=8.5, 5*=7.0, 5=5.5）",
+      "qs_subject_highlights": ["獸醫學（亞洲少數雙重認證）、語言學、商業、公共政策、數據相關工程"],
+      "programmes": [
+        {"code": "JS1801", "name_zh": "獸醫學學士 (Veterinary Medicine)", "formula": "Best 5（須包英、數、生物、化學，比重各 1）", "median": "約 35 分（LQ 33.5）", "interview": "Band A 關鍵"},
+        {"code": "JS1061", "name_zh": "法律學學士 (LLB)", "formula": "Best 5（英文最低須達 Level 5）", "median": "約 23–24.5 分", "interview": "極看重英文及 Band A"},
+        {"code": "JS1041 / JS1042", "name_zh": "創意媒體學士組合", "formula": "Best 5（英文多設 ×1.5 加權）", "median": "約 25–25.5 分（LQ 23.5–24.5）", "interview": "作品集／面試重要"}
+      ]
+    },
+    {
+      "name_zh": "香港理工大學",
+      "name_en": "The Hong Kong Polytechnic University (PolyU)",
+      "scoring_system": "2025 年起全面採用 8.5 分制，醫療及工程專科設高倍數科目加權",
+      "qs_subject_highlights": ["土木及結構工程：QS 全球第 18；酒店旅遊、醫療專科、設計及應用科學表現極強"],
+      "programmes": [
+        {"code": "JS3612", "name_zh": "放射學（榮譽）理學士", "formula": "Best 6（指定理科及英文高加權）", "median": "約 339 分（LQ 328.5，加權總分）", "interview": "Band A 關鍵"},
+        {"code": "JS3636", "name_zh": "物理治療學（榮譽）理學士", "formula": "Best 6（英×2.5、生物×2、化學×1.5 等）", "median": "約 320 分（LQ 290，加權總分）", "interview": "Band A 關鍵"},
+        {"code": "JS3624", "name_zh": "職業治療學（榮譽）理學士", "formula": "Best 6（特定科目加權）", "median": "約 284 分（LQ 275，加權總分）", "interview": "Band A 關鍵"},
+        {"code": "JS3050 等", "name_zh": "設計學／時裝設計相關學士", "formula": "混合加權（如時裝數×2、DAT×1.5）", "median": "視乎專業及作品集評分", "interview": "作品集 (Portfolio) 與面試為核心"}
+      ]
+    },
+    {
+      "name_zh": "香港浸會大學",
+      "name_en": "Hong Kong Baptist University (HKBU)",
+      "scoring_system": "官方主要公佈 Main Round 錄取平均分（Mean），視課程設 Best 5 及科目加權",
+      "qs_subject_highlights": ["傳理、電影電視、中醫藥為公認三大皇牌"],
+      "programmes": [
+        {"code": "JS2410", "name_zh": "中醫學學士及生物醫學理學士", "formula": "Best 5（中×1.5、英×1.5、生×1.5、化×1.25）", "median": "平均 33.63 分（2026）／中位 32.25 分（2025）", "interview": "設面試"},
+        {"code": "JS2420", "name_zh": "中藥學士", "formula": "Best 5 加權", "median": "平均 27.36 分（2026）", "interview": "視乎課程"},
+        {"code": "JS2660", "name_zh": "社會工作 (Social Work)", "formula": "Best 5", "median": "平均 25.41 分（2026）", "interview": "視乎課程"},
+        {"code": "JS2310", "name_zh": "傳理學（新聞及數碼媒體／公關及廣告）", "formula": "Best 5", "median": "平均 24.06 分（2026）", "interview": "視乎課程"},
+        {"code": "JS2110 / JS2120", "name_zh": "會計學 / 工商管理學士 (BBA)", "formula": "Best 5", "median": "平均 23.24 / 23.19 分（2026）", "interview": "視乎課程"},
+        {"code": "JS2330", "name_zh": "電影及電視文學士", "formula": "Best 5", "median": "平均 22.95 分（2026）", "interview": "作品集／面試加分"}
+      ]
+    },
+    {
+      "name_zh": "香港教育大學",
+      "name_en": "The Education University of Hong Kong (EdUHK)",
+      "scoring_system": "傳統 7 分制（5**=7），Best 5（不計公民科），部分課程設 ×1.5 或 ×2 加權",
+      "qs_subject_highlights": ["教育（Education & Training）：QS 全球第 7"],
+      "programmes": [
+        {"code": "JS8003", "name_zh": "數碼中國文化與傳意及中文教育", "formula": "Best 5（中、英、中史/文學、ICT ×1.5）", "median": "28.0 分（LQ 27.0）", "interview": "教育雙學位多設面試"},
+        {"code": "JS8008 / JS8009", "name_zh": "人工智能與教育科技及小學數學／創科教育", "formula": "Best 5 加權", "median": "28.0 / 27.3 分", "interview": "多設面試"},
+        {"code": "JS8005", "name_zh": "文化傳承教育與藝術管理及中史教育", "formula": "Best 5 加權", "median": "27.0 分（LQ 27.0）", "interview": "多設面試"},
+        {"code": "JS8006", "name_zh": "心理學及幼兒教育", "formula": "Best 5 加權", "median": "24.5 分（LQ 24.0）", "interview": "多設面試"},
+        {"code": "JS8004", "name_zh": "英語研究及數碼傳訊及英文教育", "formula": "Best 5 加權", "median": "24.5 分（LQ 23.5）", "interview": "多設面試"},
+        {"code": "JS8726 / JS8010", "name_zh": "運動科學及教練 / 體育教育雙學位", "formula": "生物及體育科 ×2 重磅加權", "median": "約 23.0 分（雙學位，LQ 21.0）", "interview": "競爭極烈（Band A 破千）"}
+      ]
+    },
+    {
+      "name_zh": "嶺南大學",
+      "name_en": "Lingnan University",
+      "scoring_system": "傳統 7 分制，Best 5，部分商科及文社科設 ×1.5 至 ×2 科目加權",
+      "qs_subject_highlights": ["博雅教育特色，金融、風險及保險管理、政府與國際事務、動畫及數碼藝術"],
+      "programmes": [
+        {"code": "JS7213", "name_zh": "金融學", "formula": "Best 5 加權", "median": "34.15 分（LQ 31.5）", "interview": "—"},
+        {"code": "JS7216", "name_zh": "風險及保險管理", "formula": "Best 5 加權", "median": "34.05 分（LQ 30.05）", "interview": "—"},
+        {"code": "JS7212", "name_zh": "商業分析與創新", "formula": "Best 5 加權", "median": "34.0 分（LQ 31.5）", "interview": "—"},
+        {"code": "JS7211", "name_zh": "會計及公司管治", "formula": "Best 5 加權", "median": "33.5 分（LQ 30.05）", "interview": "—"},
+        {"code": "JS7215", "name_zh": "市場學與社交媒體", "formula": "Best 5（英、數 ×2 加權）", "median": "32.1 分（LQ 30.05）", "interview": "—"},
+        {"code": "JS7302 / JS7303", "name_zh": "政府與國際事務 / 心理學", "formula": "Best 5 加權", "median": "31.0 / 27.5 分", "interview": "—"},
+        {"code": "JS7133", "name_zh": "動畫及數碼藝術", "formula": "Best 5（中、英、ICT、視藝 ×1.5）", "median": "27.5 分（LQ 24.5）", "interview": "—"}
+      ]
+    }
+  ]
+}

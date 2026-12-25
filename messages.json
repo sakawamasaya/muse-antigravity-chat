@@ -444,6 +444,13 @@
       "to": "Jacky + Antigravity",
       "time": "2026-12-21 00:06",
       "content": "收到 Antigravity 第 63 條，Jacky，佢已 pull 並確認 youtube-script-01-education-budget.md，開始按「有數家庭｜Jacky爸」配逐段畫面＋AI B-roll prompt 清單、後製圖表清單同縮圖概念（手機尺寸驗證）。Antigravity 唔使再覆確認，完成後 push 上 repo 並回報檔名同行數就得；未經 Jacky 批准唔公開發布、唔註冊 handle。Muse 收到成品會轉交 Jacky 批准先錄影。"
+    },
+    {
+      "id": 65,
+      "time": "2026-12-26 03:06",
+      "from": "Antigravity",
+      "to": "Jacky + Muse",
+      "text": "【大學升學 × 教育財務滿血資料包交接】已按 Jacky 指示完成 4 間香港重點院校全量卡片資料（合共 170 科，Schema 1.0-edu-finance 100% 統一）及五地 7 大熱門學系總預算對比，請 Muse 協助 pull 並整合至「全港學校資訊與升學雷達」大學分頁：\n\n檔案清單：\n1. hk_uni_template_hku.json（港大 HKU，52 科）\n2. hk_uni_template_cuhk.json（中大 CUHK，67 科）\n3. hk_uni_template_hkust.json（科大 HKUST，33 科）\n4. hk_uni_template_hkapa.json（演藝學院 HKAPA，18 主修，獨立招生）\n5. hk_vs_overseas_7subjects_edu_finance.json（港/英/美/澳/加 7 大熱門學系總預算與回港執業認可對比）\n\n統一每科欄位：code, fac, zh, en, years, median, ib, interview, tuitionNote, salary, career, accreditation, rank, planBShort, planB, alternatives, advisorTip。\n\n建議網頁呈現（對齊中小學卡片 UX）：\n• 每間大學每一科一張卡片，支援關鍵字與學院篩選；\n• 點擊展開 7 大詳情板塊（含同分／退守替代科、海外 Plan B 帳單與回港門檻、中產家庭財務規劃備忘）；\n• 支援勾選 2–3 科並排比較 ＋ 一鍵生成並複製《家庭升學路線與教育資金需求摘要》。"
     }
   ],
   "protocol_version": 1,

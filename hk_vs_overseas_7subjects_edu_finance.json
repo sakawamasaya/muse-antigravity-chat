@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0-edu-finance-global",
+  "title": "港／英／美／澳／加 7 大熱門學系總預算、入學門檻與回港執業認可對比（2025/26–2026/27）",
+  "updated_at": "2026-12-26",
+  "fx_assumptions": {"GBP": 10.0, "AUD": 5.1, "USD": 7.78, "CAD": 5.55},
+  "hk_ugc_tuition_per_year_hkd": {"2025_26": 44500, "2026_27": 47000, "2027_28": 49500},
+  "subjects": [
+    {
+      "subject_zh": "醫科 (Medicine)",
+      "hk_ugc_total_hkd": "6 年淨學費約 29.7 萬",
+      "uk_total_hkd": "5–6 年約 244–563 萬+",
+      "au_total_hkd": "5–6 年約 280–443 萬+",
+      "us_total_hkd": "本科4+MD4 共8年約 443–608 萬+",
+      "ca_total_hkd": "常規 MD 基本僅收公民/PR（國際生極受限）",
+      "hk_recognition": "MCHK 特別註冊名單涵蓋牛劍、Imperial、UCL、愛丁堡、墨爾本、Monash、Harvard、Stanford、Johns Hopkins、UofT、UBC、McGill 等，符合條件免考執業試於公營機構工作。"
+    },
+    {
+      "subject_zh": "牙科 (Dentistry)",
+      "hk_ugc_total_hkd": "6 年淨學費約 29.7 萬",
+      "uk_total_hkd": "5 年約 244–469 萬+",
+      "au_total_hkd": "4–5 年約 224–369 萬+",
+      "us_total_hkd": "本科4+DDS/DMD4 共8年約 607–780 萬+",
+      "ca_total_hkd": "本科4+DDS/DMD4 共8年約 393–520 萬+",
+      "hk_recognition": "DCHK 不設預先大學認可名單；非本地培訓牙醫須透過特別/有限度註冊（公營機構服務滿一定年期通常 5 年）或執業試。"
+    },
+    {
+      "subject_zh": "法律 (Law)",
+      "hk_ugc_total_hkd": "4 年淨學費約 19.8 萬",
+      "uk_total_hkd": "3 年約 92–170 萬（另加 PCLL 轉讀）",
+      "au_total_hkd": "3–4 年約 110–175 萬",
+      "us_total_hkd": "本科4+JD3 共7年約 513–594 萬+",
+      "ca_total_hkd": "本科4+JD3 共7年約 268–337 萬+",
+      "hk_recognition": "英澳普通法 LLB 報讀香港 PCLL 前須完成 PCEA 轉制評估及 3 科香港必考科目 + IELTS 總分 ≥ 7.0；美加 JD 須經 PCLL 轉制或 OLQE。"
+    },
+    {
+      "subject_zh": "商業與金融 (Business / Finance)",
+      "hk_ugc_total_hkd": "4 年淨學費約 19.8 萬",
+      "uk_total_hkd": "3 年約 98–191 萬",
+      "au_total_hkd": "3 年約 107–130 萬",
+      "us_total_hkd": "4 年約 243–290 萬+",
+      "ca_total_hkd": "4 年約 171–220 萬+",
+      "hk_recognition": "非法定牌照限制，主要看院校品牌、實習及專業考試（CFA / HKICPA）。"
+    },
+    {
+      "subject_zh": "電腦科學／AI (CS / AI)",
+      "hk_ugc_total_hkd": "4 年淨學費約 19.8 萬",
+      "uk_total_hkd": "3 年約 107–200 萬",
+      "au_total_hkd": "3 年約 110–136 萬",
+      "us_total_hkd": "4 年約 243–290 萬+（STEM OPT 可達 36 個月）",
+      "ca_total_hkd": "4 年約 160–224 萬+",
+      "hk_recognition": "全球通用，無牌照限制；香港創科及金融科技認可度高。"
+    },
+    {
+      "subject_zh": "建築／土木工程",
+      "hk_ugc_total_hkd": "4 年淨學費約 19.8 萬",
+      "uk_total_hkd": "建築5年 154–254 萬｜土木4年 131–215 萬",
+      "au_total_hkd": "建築5年 178–203 萬｜土木4年 146–167 萬",
+      "us_total_hkd": "工程4年 243–290 萬+",
+      "ca_total_hkd": "工程4年 151–226 萬+",
+      "hk_recognition": "英澳建築 (ARB/AACA) 與 HKIA 簽有互認協議；英澳受認證工程課程均屬《華盛頓協議》，回港獲 HKIE 認可。"
+    },
+    {
+      "subject_zh": "物理治療／護理",
+      "hk_ugc_total_hkd": "4–5 年淨學費約 19.8–24.8 萬",
+      "uk_total_hkd": "物治3年 110–170 萬｜護理3年 98–146 萬",
+      "au_total_hkd": "物治4年 132–195 萬｜護理3年 107–140 萬",
+      "us_total_hkd": "護理4年一般名校約 243–290 萬+（獨立學費待核）",
+      "ca_total_hkd": "護理4年約 138–186 萬+",
+      "hk_recognition": "物理治療須受英國 HCPC／澳洲 AHPRA 認可及 ≥800 小時臨床實習；非本地護士 (NCHK) 一般須通過香港執業試。"
+    }
+  ]
+}

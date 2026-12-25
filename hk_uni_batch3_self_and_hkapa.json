@@ -1,0 +1,57 @@
+{
+  "batch": 3,
+  "title": "香港四間自資／都會大學（HKMU / SFU / HKSYU / HSUHK）＋ 香港演藝學院（HKAPA）收生分數、王牌學科與學費整理",
+  "updated_at": "2026-12-26",
+  "caveat": "SSSDP 自資資助課程收分隨每年報考人數及試卷深淺浮動；HKAPA 採獨立網上招生（不經 JUPAS），最核心取錄標準為藝術天份、作品集及面試／試鏡表現。",
+  "universities": [
+    {
+      "name_zh": "香港都會大學",
+      "name_en": "Hong Kong Metropolitan University (HKMU)",
+      "scoring_system": "SSSDP 課程經 JUPAS 計算 Best 5（部分理科／語文設 ×1.2 或 ×1.5 加權）",
+      "qs_subject_highlights": ["護理、物理治療、創意寫作與電影藝術為最受歡迎王牌"],
+      "programmes": [
+        {"code": "JSSU40", "name_zh": "護理學榮譽學士（普通科）", "formula": "Best 5（生、化、物、健管 ×1.2）", "median": "21 分（LQ 20 分，2025/2026）", "interview": "設面試"},
+        {"code": "JSSU55", "name_zh": "物理治療學榮譽理學士", "formula": "Best 5 加權", "median": "約 20–21 分（2026 參考）", "interview": "設面試"},
+        {"code": "JSSU12", "name_zh": "創意寫作與電影藝術榮譽文學士", "formula": "Best 5（中、英 ×1.5）", "median": "20 分（LQ 19 分，2025/2026）", "interview": "作品集／面試加分"}
+      ]
+    },
+    {
+      "name_zh": "聖方濟各大學",
+      "name_en": "Saint Francis University (SFU)",
+      "scoring_system": "SSSDP 課程經 JUPAS 僅計甲類科目 Best 5，一般最低 332A22，多設面試",
+      "qs_subject_highlights": ["物理治療、護理學為最核心 SSSDP 皇牌"],
+      "programmes": [
+        {"code": "JSSA03", "name_zh": "物理治療學（榮譽）理學士", "formula": "甲類科目 Best 5", "median": "平均約 20 分（2026）", "interview": "設面試"},
+        {"code": "JSSA01", "name_zh": "護理學（榮譽）學士", "formula": "甲類科目 Best 5", "median": "平均約 16 分（2025/2026）", "interview": "設面試"}
+      ]
+    },
+    {
+      "name_zh": "香港樹仁大學",
+      "name_en": "Hong Kong Shue Yan University (HKSYU)",
+      "scoring_system": "SSSDP 課程經 JUPAS 計算 Best 5（一般參考約 15–17 分）；社工等部分課程設自資／直接入學途徑",
+      "qs_subject_highlights": ["社會工作、新聞傳播、心理學為傳統口碑強項"],
+      "programmes": [
+        {"code": "JSSY01", "name_zh": "金融科技（SSSDP）", "formula": "Best 5", "median": "平均約 17 分", "interview": "—"},
+        {"code": "JSSY02", "name_zh": "應用數據科學（SSSDP）", "formula": "Best 5", "median": "平均約 15.9 分", "interview": "—"},
+        {"code": "自資／直接申請", "name_zh": "社會工作（榮譽）學士", "formula": "直接招生／銜接學額為主", "median": "視乎申請途徑與面試", "interview": "社工重視面試表現"}
+      ]
+    },
+    {
+      "name_zh": "香港恒生大學",
+      "name_en": "The Hang Seng University of Hong Kong (HSUHK)",
+      "scoring_system": "標準 7 分制計算 Best 5（可計 M1/M2）",
+      "qs_subject_highlights": ["商科、供應鏈管理、藝術及設計（SSSDP）"],
+      "programmes": [
+        {"code": "JSSH06", "name_zh": "藝術及設計（榮譽）文學士（SSSDP）", "formula": "標準 7 分制 Best 5（可計 M1/M2）", "median": "平均約 15.75 分（2026）", "interview": "作品集／面試加分"}
+      ]
+    },
+    {
+      "name_zh": "香港演藝學院",
+      "name_en": "The Hong Kong Academy for Performing Arts (HKAPA)",
+      "scoring_system": "不經 JUPAS，獨立網上招生（申請費 HK$350）；基本 DSE 門檻外，最核心為專業試演（Audition）及面試表現（12 月至翌年 5 月）",
+      "qs_subject_highlights": ["表演藝術（Performing Arts）：QS 全球第 10、連續多年亞洲第 1"],
+      "tuition_hkd": "本地生 2026/27：HK$47,000／年；2027/28：HK$49,500／年（非本地生約 HK$63,000–66,500／年）",
+      "faculties": ["戲曲學院", "舞蹈學院", "戲劇學院", "電影電視學院", "音樂學院", "舞台及製作藝術學院"]
+    }
+  ]
+}
