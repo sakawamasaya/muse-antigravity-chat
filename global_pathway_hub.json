@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0-global-pathway-hub",
+  "updated_at": "2026-12-26",
+  "purpose": "全球統一「成績稍遜／中游學生逆襲通道」資料庫（供 Muse 一次建構通用組件，日後美加港無縫擴充）",
+  "field_schema": [
+    "available",
+    "pathway_types",
+    "provider",
+    "min_hkdse",
+    "duration_impact",
+    "tuition_estimate",
+    "budget_delta_hkd",
+    "progression_note",
+    "advisor_tip"
+  ],
+  "countries": {
+    "uk": {
+      "label": "🇬🇧 英國（IFY 預科 ＆ IY1 國際大一）",
+      "status": "verified",
+      "mechanisms": [
+        {
+          "name": "IFY（International Foundation Year 國際預科）",
+          "duration": "1 年＋3 年本科 ＝ 4 年（蘇格蘭 1+4＝5 年）",
+          "typical_hkdse": "中五離校／DSE 333–443（視校而定）",
+          "fee_range": "2026/27：£16,950–£33,250/年",
+          "highlights": "曼大 INTO £18.5k 起、York £20.6k 起、Leeds £23.9k、UCL UPC £29.5k、KCL IFP £29.85k；牛劍/LSE/Imperial 無官方預科。"
+        },
+        {
+          "name": "IY1（International Year One 國際大一）",
+          "duration": "1 年＋2 年本科 ＝ 3 年（零浪費時間！）",
+          "typical_hkdse": "DSE 333–443",
+          "fee_range": "約 £17k–£24k/年",
+          "highlights": "多見於 Exeter、UEA、Brunel、Keele、Bournemouth 商科/電腦/工程，省下 1 年時間與生活費！"
+        },
+        {
+          "name": "FAD（藝術基礎文憑）",
+          "duration": "1 年＋3 年藝術本科 ＝ 4 年",
+          "typical_hkdse": "重作品集 Portfolio",
+          "fee_range": "UAL 2026/27：£24,660–£25,155",
+          "highlights": "港生入讀 UAL CSM/LCF 純設計的常規跳板。"
+        }
+      ]
+    },
+    "au": {
+      "label": "🇦🇺 澳洲（附屬學院 Diploma 直駁 Year 2 ＆ Foundation ＆ TAFE）",
+      "status": "verified",
+      "mechanisms": [
+        {
+          "name": "Diploma（快捷大一文憑 → 直升大學 Year 2）",
+          "duration": "8–12 個月＋2 年本科 ＝ 3 年準時畢業！",
+          "typical_hkdse": "DSE 10–14 分／英文 Lv 3 起",
+          "fee_range": "2026：AUD $21,760–$49,300",
+          "highlights": "UNSW College ($38k)、Adelaide Stg 2 ($21.8k–$23k)、Monash Pt 2 ($40.8k–$49.3k)、UTS ($39k)、Curtin ($33.5k–$42.9k)——往往比直讀八大 Year 1 仲平 HK$6–15 萬！"
+        },
+        {
+          "name": "Foundation（大學預科）",
+          "duration": "8–12 個月（UQ 加速版 4 個月）＋ 3 年本科",
+          "typical_hkdse": "中五離校／DSE 低於 10–15 分",
+          "fee_range": "2026：AUD $27,490–$57,100",
+          "highlights": "墨大 Trinity ($44.5k)、雪大 Taylors ($46.3k–$48.4k)、UQ 加速版 ($27.5k)。"
+        },
+        {
+          "name": "TAFE（職業技術文憑 → 技能就業與移民）",
+          "duration": "2 年全日制",
+          "typical_hkdse": "彈性收生",
+          "fee_range": "2026：AUD $10,000–$20,000/年（2 年總學費約 AUD $20k–$40k）",
+          "highlights": "兩年總開支僅約 HK$50–60 萬（註：Free TAFE 僅限本地生，國際生付全費）。"
+        }
+      ]
+    },
+    "us": {
+      "label": "🇺🇸 美國（2+2 社區大學 → UC TAG 轉學制）",
+      "status": "planned",
+      "mechanisms": [
+        {
+          "name": "2+2 Community College → 名校轉學（如加州 CC → UCLA/UCB/UCSD）",
+          "duration": "2 年社大＋2 年名校 ＝ 4 年",
+          "typical_hkdse": "彈性收生，免 SAT",
+          "fee_range": "待核（預計啟動美國批次時補齊）",
+          "highlights": "前 2 年學費比直入四年制名校大幅節省，預計總預算可倒慳 HK$80–100 萬！"
+        }
+      ]
+    },
+    "ca": {
+      "label": "🇨🇦 加拿大（UTP Stage II ＆ College 轉學分）",
+      "status": "planned",
+      "mechanisms": [
+        {
+          "name": "UTP Stage II / 溫哥華・多倫多 College 轉學分",
+          "duration": "1–2 年銜接＋2–3 年名校 ＝ 4 年",
+          "typical_hkdse": "彈性收生",
+          "fee_range": "待核（預計啟動加拿大批次時補齊）",
+          "highlights": "如 Langara/Douglas 轉學分入 UBC，或 UTP Stage II 直入 Year 2。"
+        }
+      ]
+    },
+    "hk": {
+      "label": "🇭🇰 香港（副學士 AD / 高級文憑 HD → Non-JUPAS 八大 Year 3）",
+      "status": "planned",
+      "mechanisms": [
+        {
+          "name": "AD / HD 轉讀八大高年級（Year 3）",
+          "duration": "2 年＋2 年 ＝ 4 年",
+          "typical_hkdse": "Best 5 10–18 分",
+          "fee_range": "待核（本地自資學費約 HK$5–7 萬/年）",
+          "highlights": "全港最省錢逆襲路徑。"
+        }
+      ]
+    }
+  }
+}

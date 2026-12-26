@@ -8,7 +8,20 @@
     "qs_world_2026": 86,
     "tuition_policy": "全期固定學費保證 (Fixed Fee Guarantee)：文社科 ~£22k–£24k+、臨床 >£35k+；利茲生活費 £10.5k–£14.5k/年（均值 £12,480/39週）",
     "admissions_update_2026_27": "醫科 A100 獲香港 MCHK 特別註冊認可、牙醫 5 年拿 MChD 碩士、法律免 LNAT；DSE 555–554=AAA / 554–544=AAB",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Leeds International Study Centre (Study Group)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£23,900（商法文）；£24,500（工理醫療）",
+      "budget_delta_hkd": "+約 HK$35–37 萬",
+      "progression_note": "IY1 開設情況待核；銜接 Leeds 全期鎖價本科。",
+      "advisor_tip": "預科升讀後即享「全期固定學費保證」，長線預算最安心。"
+    }
   },
   "count": 6,
   "programmes": [

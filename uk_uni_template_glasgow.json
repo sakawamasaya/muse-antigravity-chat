@@ -8,7 +8,20 @@
     "qs_world_2026": 79,
     "tuition_policy": "2026/27 非鎖價：課室 £27,720、實驗/工科 £33,210、獸醫 £37,350、牙醫 £58,500、醫科 £62,730；生活費 £1,100–£1,700/月（22歲以下全蘇格蘭免費巴士）",
     "admissions_update_2026_27": "醫科 MCHK 認可、獸醫 RCVS+AVMA+VSBHK 三認可；⚠️ Common Law 代碼為 M100（非 M114 Scots Law）須考 LNAT 且嚴禁互轉",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Glasgow International College (Kaplan)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（蘇格蘭 4 年制：1+4 ＝ 5 年）",
+      "tuition_estimate": "2026/27：£23,870 起（文商社標準）",
+      "budget_delta_hkd": "+約 HK$35–39 萬（22 歲以下全蘇格蘭免費搭巴士）",
+      "progression_note": "IY1 開設情況待核；格拉斯哥生活費親民。",
+      "advisor_tip": "注意總計 5 年現金流，或同時配搭英格蘭 1+3 預科比較總價。"
+    }
   },
   "count": 8,
   "programmes": [

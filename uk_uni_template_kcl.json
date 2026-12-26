@@ -8,7 +8,20 @@
     "qs_world_2026": "31-37",
     "tuition_policy": "非鎖價制，但設國際生續讀學費年增上限 ≤ 7%；倫敦生活費 £1,300–£1,800/月（宿舍 avg £300–£350+/週）",
     "admissions_update_2026_27": "5年制醫科獲香港 MCHK 特別註冊認可、牙醫 QS 全球 Top 5、3年制物理治療 B160 列香港可引用資格名單；CS 及 E&M 免入學試",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (校內預科)"
+      ],
+      "provider": "KCL International Foundation Programme (IFP)",
+      "min_hkdse": "待核（視分流）",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£29,850",
+      "budget_delta_hkd": "+約 HK$42–46 萬（1 年學費＋倫敦生活費）",
+      "progression_note": "僅設 IFY，不設 IY1；達標銜接 KCL Year 1。",
+      "advisor_tip": "規劃 KCL 預科記得將 4 年總預算拉高約 45 萬港元。"
+    }
   },
   "count": 9,
   "programmes": [

@@ -7,7 +7,20 @@
     "city": "諾維奇 (Norwich)",
     "tuition_policy": "2026/27 非實驗 £23,100 / 醫療實驗 £29,300 / 醫科 £47,500（年增上限 4% 或 RPI-X）",
     "admissions_update_2026_27": "Physio/OT/藥劑口碑極佳；⚠️ UEA 醫科不在香港 MCHK 名單內；設 INTO UEA IFY/IY1",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY / IY1"
+      ],
+      "provider": "INTO UEA (校園內)",
+      "min_hkdse": "一般中五/DSE 333–443（單科待核）",
+      "duration_impact": "IFY +1 年；IY1 免多讀 1 年（維持 3 年！）",
+      "tuition_estimate": "2026/27：待核（一般約 £20k–£25k/年）",
+      "budget_delta_hkd": "IFY +約 HK$32–37 萬；IY1 總開支相若",
+      "progression_note": "商科/經濟/電腦可走 IY1；臨床 Physio/OT 名額有限。",
+      "advisor_tip": "善用 IY1 省 1 年時間與生活費！"
+    }
   },
   "count": 5,
   "programmes": [

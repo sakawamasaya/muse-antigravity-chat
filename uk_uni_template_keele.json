@@ -7,7 +7,20 @@
     "city": "斯塔福德郡 (Staffordshire)",
     "tuition_policy": "2026/27 Band 1 £18,200、Band 5 (藥劑/Physio) £25,600、醫科 £46,700（年增上限 5%）；鄉村校園超低生活費",
     "admissions_update_2026_27": "DSE 544+ 直入（英文 Lv 4+ 代 IELTS）；⚠️ Keele 醫科不在香港 MCHK 名單；設 KUIC 預科/IY1",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY / IY1"
+      ],
+      "provider": "Keele University Int'l College (KUIC)",
+      "min_hkdse": "一般中五/DSE 333+（單科待核）",
+      "duration_impact": "IFY +1 年；IY1 維持 3 年！",
+      "tuition_estimate": "2026/27：待核（校園低生活費）",
+      "budget_delta_hkd": "IFY +約 HK$27–32 萬",
+      "progression_note": "法律/法證/商科銜接順暢。",
+      "advisor_tip": "鄉村校園超低生活費，預科＋本科總成本極低。"
+    }
   },
   "count": 5,
   "programmes": [

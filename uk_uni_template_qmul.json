@@ -8,7 +8,20 @@
     "qs_world_2026": "103-110",
     "tuition_policy": "2026/27 非醫科 £30,950–£34,750、醫科 ~£56,650、牙科 ~£63,000（年增上限 10%）；東倫敦宿舍 £176.75–£329/週，生活費 ~£1,000–£1,300/月",
     "admissions_update_2026_27": "Barts 5年制 MBBS 獲香港 MCHK 特別註冊認可；HKDSE 官方對標 A*AA=5*55 / AAA=555 / AAB=554；精算 N323 豁免 IFoA 6 科核心試",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (校內預科)"
+      ],
+      "provider": "QMUL International Foundation Programmes",
+      "min_hkdse": "官方確認標準分流 DSE 4,3,3 起",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£25,000",
+      "budget_delta_hkd": "+約 HK$35–38 萬（含東倫敦較平住宿）",
+      "progression_note": "法律 IFY 須近直入要求；醫牙另有專屬規定。",
+      "advisor_tip": "倫敦羅素集團中最親民校內預科，總預算易控。"
+    }
   },
   "count": 9,
   "programmes": [

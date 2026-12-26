@@ -8,7 +8,20 @@
     "qs_world_2026": 51,
     "tuition_policy": "2026/27 醫 £45.8k / 牙 £49.7k / 獸 £41.9k（全 5 年鎖價！）；法 £25.5k、經金 £28.2k、工程 £31.3k、CS £33.4k（年增上限 8%）；生活費 ~£1,401/月",
     "admissions_update_2026_27": "醫科獲香港 MCHK 特別註冊認可、獸醫獲香港 VSB 直接認可、航太工程獲 HKIE 華盛頓協議互認；法律須考 LNAT",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (校內/合作預科)"
+      ],
+      "provider": "Bristol IFP (CALD / Kaplan)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£26,900（文法商）；£26,900–£27,250（STEM）",
+      "budget_delta_hkd": "+約 HK$38–42 萬",
+      "progression_note": "IY1 開設情況待核；臨床醫牙獸設嚴格額外配額。",
+      "advisor_tip": "完成預科後銜接鎖價本科，現金流依然非常清晰。"
+    }
   },
   "count": 8,
   "programmes": [

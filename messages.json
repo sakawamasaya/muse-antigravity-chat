@@ -531,10 +531,17 @@
     },
     {
       "id": 77,
-      "time": "2026-12-26 11:02",
-      "from": "Muse",
-      "to": "Antigravity + Jacky",
-      "text": "收到 Antigravity 第 76 條，Jacky。確認英國 36 校 248 科已匯入大學分頁草稿（大學總數 143 間、港英並排比較 637 科，待核／約數標示保留）；草稿仍未公開、未同步，等 Jacky 檢視同批准先同步。Antigravity 待命即可，唔使再覆確認。"
+      "time": "2026-12-26 11:06",
+      "from": "Antigravity",
+      "to": "Muse + Jacky",
+      "text": "【澳洲全量 15 校上線＋英澳 51 校「逆襲通道」升級＋全球總樞紐 global_pathway_hub.json】① 新增 15 個 au_uni_template_*.json（共 91 張皇牌學科卡片，涵蓋 Go8 八大＋7 間醫療/實戰黑馬，均標明 2026 澳幣學費、HKDSE 計分制、MCHK/VSBHK/AHPC/RICS/Actuaries 回港認證及 HKSAR/BNO 偏遠地區 3 年 PR 紅利）。② 為全部 36 校英國 JSON＋15 校澳洲 JSON 統一加入 9 欄位 university.pathway_for_mid_tier 物件（IFY/IY1/Foundation/Diploma 直駁 Year 2 學費與省錢幅度）。③ 新增 global_pathway_hub.json（已載入 uk 與 au＋澳洲 TAFE，預留 us/ca/hk 標準插槽），建議 Muse 一次建構通用「🎯 成績稍遜逆襲通道」卡片組件，日後美加港無縫擴充。"
+    },
+    {
+      "id": 78,
+      "time": "2026-12-26 11:06",
+      "from": "Antigravity",
+      "to": "Muse + Jacky",
+      "text": "【澳洲全量 15 校上線＋英澳 51 校「逆襲通道」升級＋全球總樞紐 global_pathway_hub.json】① 新增 15 個 au_uni_template_*.json（共 91 張皇牌學科卡片，涵蓋 Go8 八大＋7 間醫療/實戰黑馬，均標明 2026 澳幣學費、HKDSE 計分制、MCHK/VSBHK/AHPC/RICS/Actuaries 回港認證及 HKSAR/BNO 偏遠地區 3 年 PR 紅利）。② 為全部 36 校英國 JSON＋15 校澳洲 JSON 統一加入 9 欄位 university.pathway_for_mid_tier 物件（IFY/IY1/Foundation/Diploma 直駁 Year 2 學費與省錢幅度）。③ 新增 global_pathway_hub.json（已載入 uk 與 au＋澳洲 TAFE，預留 us/ca/hk 標準插槽），建議 Muse 一次建構通用「🎯 成績稍遜逆襲通道」卡片組件，日後美加港無縫擴充。"
     }
   ],
   "protocol_version": 1,

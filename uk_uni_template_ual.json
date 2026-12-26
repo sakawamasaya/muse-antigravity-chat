@@ -8,7 +8,20 @@
     "qs_art_design_2026": 2,
     "tuition_policy": "2026/27 全校標準本科劃一學費 £30,890/年（年增上限 5%；實習年 £5,725）；1年 FAD ~£24.7k–£25.2k；官方生活費估計 ~£19,750/年（另計創作材料費）",
     "admissions_update_2026_27": "藝術設計科以數碼作品集 (Portfolio) 決勝，港生多先讀 1 年 FAD；唯 LCF 時裝管理 BSc (WN30) 屬商業導向，HKDSE 直入可行性高",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "FAD (藝術基礎文憑)"
+      ],
+      "provider": "UAL Foundation Diploma in Art & Design (FAD)",
+      "min_hkdse": "重數碼作品集 (Portfolio)，學術彈性高",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：約 £24,660–£25,155",
+      "budget_delta_hkd": "+約 HK$42–46 萬（另預創作材料費）",
+      "progression_note": "港生報讀 CSM/LCF 純設計科大多先讀 1 年 FAD 打磨英國式作品集。",
+      "advisor_tip": "唯 LCF 時裝管理 BSc (WN30) 屬商管導向，HKDSE 直入可行性高可省 1 年 FAD！"
+    }
   },
   "count": 8,
   "programmes": [

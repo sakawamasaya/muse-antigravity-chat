@@ -8,7 +8,20 @@
     "qs_world_2026": 74,
     "tuition_policy": "2026/27 Band 1 £27,870 / Band 2 £35,530（續讀按通脹調整）；生活費 £1,140–£1,805/月（UKVI 基線 £1,203/月）",
     "admissions_update_2026_27": "經濟/CS/數學強制考 TMUA、MORSE 選考 TMUA、法律免考 LNAT；DSE 3 科選修 5*5*5=A*A*A / 5*55=A*AA / 555=AAA（數學需 M1/M2）",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (校內預科)"
+      ],
+      "provider": "Warwick IFP (incl. 4-yr Integrated IFP)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：約 £25,620–£28,510",
+      "budget_delta_hkd": "+約 HK$37–42 萬",
+      "progression_note": "僅設 IFY，不設 IY1；達標銜接華威商經、法、數理等本科。",
+      "advisor_tip": "非倫敦生活費較省，適合穩步衝刺華威商學院與經濟系。"
+    }
   },
   "count": 8,
   "programmes": [

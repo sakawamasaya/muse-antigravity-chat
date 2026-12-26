@@ -7,7 +7,20 @@
     "city": "布拉德福德 (West Yorkshire)",
     "tuition_policy": "2026/27 醫療實驗本科僅 £16,890–£17,312/年 ＋ 全英最平生活費地區之一（3 年總預算低至 HK$78–88 萬！）",
     "admissions_update_2026_27": "🏆 視光學 MOptom 列入香港視光師委員會認可名單；放射診斷/物理治療獲 HCPC 認可符香港 s.12(1)(b) 路徑",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Bradford Int'l College / UBBIC",
+      "min_hkdse": "一般中五/DSE 333+（單科待核）",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：待核（全英最低學費地區之一）",
+      "budget_delta_hkd": "+約 HK$25–30 萬",
+      "progression_note": "IY1 覆蓋科數待核；臨床視光/放射/Physio 配額緊俏。",
+      "advisor_tip": "即使多讀 1 年預科，總預算仍比不少名校 3 年直入更平！"
+    }
   },
   "count": 5,
   "programmes": [

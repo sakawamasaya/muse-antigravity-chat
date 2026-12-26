@@ -7,7 +7,20 @@
     "city": "Guildford (距倫敦 35 分鐘)",
     "tuition_policy": "2026/27 酒店/法律 £23.8k–£24.6k、航太 £28.1k、獸醫 £44.9k；PTY 實習年僅約 £2,010；生活費 ~£1,350/月",
     "admissions_update_2026_27": "🏆 酒店管理 QS #18 (全英 #1) 僅收 DSE 332–333；獸醫 D100 直接獲香港 VSBHK 認可；法律免 LNAT；設 Surrey ISC",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Surrey ISC (Study Group)",
+      "min_hkdse": "一般中五/DSE 332–443（核實酒店 332 可直入！）",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27 官方確認：商法 £20,250、酒店 £20,750、工理 £21,250",
+      "budget_delta_hkd": "+約 HK$34–36 萬",
+      "progression_note": "升讀後可加選 £2,010 PTY 有薪實習年。",
+      "advisor_tip": "先檢查 DSE 是否已達 332–444 直入，免花多 1 年預科錢！"
+    }
   },
   "count": 5,
   "programmes": [

@@ -8,7 +8,20 @@
     "qs_world_2026": 9,
     "tuition_policy": "國際生入學鎖價保證（Cohort Fee Guarantee），但醫科 MBBS 除外（每年可按 RPI-X 調升）；倫敦生活費 £1,300–£1,800/月（£12k–£16k/39週）",
     "admissions_update_2026_27": "CS 及機械工程改考 TARA（已停用 STAT）、經濟必考 TMUA、醫科 UCAT、法律 LNAT；Bartlett 建築及 IOE 教育均為 QS 世界第 1",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (校內預科)"
+      ],
+      "provider": "UCL Undergraduate Preparatory Certificates (UPC)",
+      "min_hkdse": "待核（高競爭選拔，須中五/DSE 優秀）",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£29,500（理工/人文）；£31,000（建築）",
+      "budget_delta_hkd": "+約 HK$42–47 萬（1 年學費＋倫敦生活費）",
+      "progression_note": "僅設 IFY，不設 IY1；達標可升讀 UCL 大部分本科（醫科競爭極高）。",
+      "advisor_tip": "G5 罕有官方校內預科，是衝刺 QS #9 的黃金備案。"
+    }
   },
   "count": 10,
   "programmes": [

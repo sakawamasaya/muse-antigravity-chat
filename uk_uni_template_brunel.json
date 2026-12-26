@@ -7,7 +7,20 @@
     "city": "西倫敦 Uxbridge (Zone 6)",
     "tuition_policy": "2026/27 Law £17,920、OT £19,895、Physio/工程/設計 £22,445（年增上限 5%）；留意 Physio/OT 或有額外臨床實習費",
     "admissions_update_2026_27": "ABB–BBB 親民直入＋DSE 英文 Lv 4 代 IELTS；設校園 BPC 預科與 IY1",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY / IY1"
+      ],
+      "provider": "Brunel Pathway College (BPC)",
+      "min_hkdse": "一般 DSE 英文 Lv 3–4 / 中五起（單科待核）",
+      "duration_impact": "IFY +1 年；IY1 維持 3 年！",
+      "tuition_estimate": "2026/27：待核（西倫敦親民預科檔次）",
+      "budget_delta_hkd": "IFY +約 HK$30–35 萬；IY1 可省 1 年",
+      "progression_note": "涵蓋法律、工程、商科、設計等高就業科目。",
+      "advisor_tip": "西倫敦最易負擔預科跳板之一。"
+    }
   },
   "count": 5,
   "programmes": [

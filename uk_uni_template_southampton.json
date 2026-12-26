@@ -7,7 +7,20 @@
     "city": "南安普頓",
     "tuition_policy": "2026/27 學費區間 ~£21,000–£35,000+（2026 年 8 月起續讀遞增）；生活費 £11,000–£13,000/年（宿舍 £180–£220+/週）",
     "admissions_update_2026_27": "物理治療 B160 (AAB) 及職業治療 B920 (BBB) 極受港生追捧；精算 G1N3/L1N3 獲 IFoA 6 科豁免；DSE 英文 4 即達基本門檻",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "ONCAMPUS Southampton",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£24,585（商文）；£28,995（工理）；£30,000（醫科）",
+      "budget_delta_hkd": "+約 HK$36–43 萬（另 £450 註冊費）",
+      "progression_note": "IY1 開設情況待核；醫療專科如 Physio/OT 名額須早報名。",
+      "advisor_tip": "南安普頓生活費約 £11k–£13k/年，整體負擔可控。"
+    }
   },
   "count": 7,
   "programmes": [

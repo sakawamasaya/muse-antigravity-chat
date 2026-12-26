@@ -7,7 +7,18 @@
     "city": "倫敦 (Zone 1)",
     "tuition_policy": "2026/27 國際生學費：醫科 £58,600、工科/CS/生科 £45,500、EFDS £44,800、數學 £42,700；倫敦生活費 £16.4k–£22.7k／年（UKVI 門檻 £1,570/月）",
     "admissions_update_2026_27": "醫科考 UCAT、Computing/EFDS/Maths 考 TMUA、工科考 ESAT；4 年 MEng 獲 HKIE 華盛頓協議認可",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [],
+      "provider": "無官方國際預科",
+      "min_hkdse": "不適用",
+      "duration_impact": "須達直入標準（A*A*A–A*AA / IB 40+）",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "—",
+      "progression_note": "Imperial 不設標準國際預科。",
+      "advisor_tip": "理工未達標可轉報 UCL UPC (Science & Eng) 或 Bath / Bristol IFP。"
+    }
   },
   "total_programmes": 10,
   "programmes": [

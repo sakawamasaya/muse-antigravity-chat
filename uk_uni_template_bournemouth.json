@@ -7,7 +7,20 @@
     "city": "伯恩茅斯 (南岸海濱)",
     "tuition_policy": "2026/27 £19,635–£24,150/年（NCCA 動畫 ~£20,685、酒店 £19,635；實習年大幅折減）；海濱生活費 £9k–£12k/年",
     "admissions_update_2026_27": "NCCA 動畫一般收 DSE 443＋作品集；設 BUIC 預科與 IY1",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY / IY1"
+      ],
+      "provider": "Bournemouth Univ. Int'l College (BUIC - Study Group)",
+      "min_hkdse": "一般 DSE 333–443（單科待核）",
+      "duration_impact": "IFY +1 年；IY1 維持 3 年！",
+      "tuition_estimate": "2026/27：待核（海濱低生活費）",
+      "budget_delta_hkd": "IFY +約 HK$28–34 萬",
+      "progression_note": "動畫/影視/旅遊/商科/IT 均可無縫過渡。",
+      "advisor_tip": "NCCA 動畫重視作品集，預科亦可協助建立英國式 Portfolio！"
+    }
   },
   "count": 5,
   "programmes": [

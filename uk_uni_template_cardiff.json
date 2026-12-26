@@ -7,7 +7,20 @@
     "city": "卡迪夫 (威爾斯)",
     "tuition_policy": "文社商 ~£22k–£25k+、理/工/醫護 ~£27k–£31.7k、醫 ~£48.95k；官方生活費僅 £10,809/學年",
     "admissions_update_2026_27": "⚠️ 醫科 MBBCh 目前不在香港 MCHK 名單內；物理治療 B162 (AAB–BBB) 與職業治療 B921 (ABB–BBC) 門檻全英最親民；法律免 LNAT",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Cardiff University ISC (Study Group)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£22,250（法社）；£23,250（商）；£24,500（工理）；£25,250（醫護生科）",
+      "budget_delta_hkd": "+約 HK$33–36 萬（威爾斯首府生活費僅 £10.8k/年）",
+      "progression_note": "IY1 開設情況待核；醫療專科如 Physio/OT 銜接名額須早搶位。",
+      "advisor_tip": "威爾斯首府羅素名校最抵預科之一，適合 DSE 中游衝刺醫療或法律。"
+    }
   },
   "count": 7,
   "programmes": [

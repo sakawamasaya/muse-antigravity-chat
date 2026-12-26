@@ -7,7 +7,18 @@
     "city": "劍橋",
     "tuition_policy": "雙重學費：大學學費（5組 £29k–£70.5k，入學鎖定不加價）＋ 額外學院費 £12,990–£13,860+／年；生活費 ~£11,745／9個月",
     "admissions_update_2026_27": "HKDSE 要求核心全 5（2科 5*）+ 選修 5*–5**；數理明確要求 M2；UCAS 10/15 截止",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [],
+      "provider": "無官方國際預科",
+      "min_hkdse": "不適用",
+      "duration_impact": "須達直入標準（A*AA–A*A*A / IB 40–42）",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "—",
+      "progression_note": "劍橋不設國際預科；建議以直入他校本科後攻讀碩士作替代。",
+      "advisor_tip": "可同時評估 Durham / Warwick / Edinburgh 等名校預科路徑。"
+    }
   },
   "total_programmes": 9,
   "programmes": [

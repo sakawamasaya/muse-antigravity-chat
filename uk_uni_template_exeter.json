@@ -7,7 +7,20 @@
     "city": "埃克塞特",
     "tuition_policy": "續讀學費按 CPI 通脹調整；實際生活費 £1,300–£2,000/月（高於 UKVI £1,171/月基線，預算切勿低估）",
     "admissions_update_2026_27": "⚠️ 醫科 BMBS 目前不在香港 MCHK 特別註冊認可名單內；法律免考 LNAT；運動科學 QS 全球 Top 20",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY / IY1"
+      ],
+      "provider": "Exeter International Study Centre (INTO / ISC)",
+      "min_hkdse": "一般中五/DSE 333–443（單科待核）",
+      "duration_impact": "IFY +1 年；IY1 免多讀 1 年（維持 3 年！）",
+      "tuition_estimate": "2026/27：£16,950–£21,250（核實 ISC 預科）",
+      "budget_delta_hkd": "IFY +約 HK$30–36 萬；IY1 淨增極少",
+      "progression_note": "商業/管理/心理等熱門科門檻友善。",
+      "advisor_tip": "Exeter ISC 學費親民，但記得預留較高的實際租屋生活費。"
+    }
   },
   "count": 7,
   "programmes": [

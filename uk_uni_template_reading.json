@@ -7,7 +7,20 @@
     "city": "雷丁 (距倫敦 25 分鐘)",
     "tuition_policy": "2026/27 非實驗 £25,850 / 實驗室 £30,650（每年按 CPI 上調上限僅 4%！）；生活費 ~£1,100–£1,500/月",
     "admissions_update_2026_27": "Real Estate N230 獲 RICS 認證（MRICS 可經 MRA 互認轉香港 MHKIS）；Henley 三重認證；法律免 LNAT",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Reading IFP / ISC",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：待核",
+      "budget_delta_hkd": "+約 HK$34–38 萬",
+      "progression_note": "IY1 開設情況待核；銜接 Henley 商學院／測量學。",
+      "advisor_tip": "近倫敦 25 分鐘，測量與金融預科銜接極受香港家長歡迎。"
+    }
   },
   "count": 5,
   "programmes": [

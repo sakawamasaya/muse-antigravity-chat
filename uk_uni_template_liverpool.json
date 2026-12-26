@@ -7,7 +7,20 @@
     "city": "利物浦",
     "tuition_policy": "標準本科 ~£23.8k–£33k/年、臨床 ~£46.2k–£55k+（設高達 £7,500 獎學金）；生活費僅 £8,500–£11,000/年（宿舍 £90–£160/週）",
     "admissions_update_2026_27": "醫科 A100 獲香港 MCHK 特別註冊認可、獸醫 D100 直接獲香港 VSBHK 認可（須 105 小時動物經驗）、法律免考 LNAT",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Liverpool International College (Kaplan / UVIC)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£22,640 起（商法社）；£24,250 起（工理）",
+      "budget_delta_hkd": "+約 HK$32–35 萬（利物浦生活費超低！）",
+      "progression_note": "IY1 開設情況待核；臨床醫牙獸一般不收預科。",
+      "advisor_tip": "利物浦生活費僅 £8.5k–£11k/年，連預科讀 4 年仍低於倫敦 3 年！"
+    }
   },
   "count": 6,
   "programmes": [

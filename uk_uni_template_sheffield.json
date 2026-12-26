@@ -8,7 +8,20 @@
     "qs_world_2026": 92,
     "tuition_policy": "全期固定學費保證：課室/實驗 £25k–£32.1k（工/CS £34.67k，放 Firm Choice 自動減 £2,500/年）；醫 £47,575、牙 £50,925；生活費 £10k–£13.5k/年",
     "admissions_update_2026_27": "醫科 A100 獲香港 MCHK 特別註冊認可（僅需 AAA / IB 36）；建築全英三甲；法律免 LNAT",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Sheffield Int'l College (Study Group)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：£21,250 起",
+      "budget_delta_hkd": "+約 HK$32–36 萬",
+      "progression_note": "IY1 開設情況待核；升讀非醫牙科可留意自動獎學金資格。",
+      "advisor_tip": "謝菲爾德生活費全英北部最平，預科＋鎖價本科性價比極高。"
+    }
   },
   "count": 6,
   "programmes": [

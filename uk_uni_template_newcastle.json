@@ -7,7 +7,20 @@
     "city": "紐卡素",
     "tuition_policy": "2026/27 官方確認：法 £26k、言語治療 £27.95k、建築 £30.9k、CS £31.5k、醫 £48.6k（9 月前全額付清享 2% 折扣）；生活費 ~£10.2k–£10.8k/年",
     "admissions_update_2026_27": "醫科 A100 獲香港 MCHK 認可且 A-Level 不限特定科目；言語治療 B621 獲 HCPC/RCSLT（回港經 HKIST 個案評審）；DSE 英文 5≈IELTS 6.5",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Newcastle University ISC (INTO / Study Group)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：約 £23,500–£24,950（標準）；擴展 £28.2k–£29k",
+      "budget_delta_hkd": "+約 HK$34–38 萬",
+      "progression_note": "IY1 開設情況待核；房租比倫敦平高達 65%。",
+      "advisor_tip": "低生活費令預科總開支極度可控。"
+    }
   },
   "count": 6,
   "programmes": [

@@ -7,7 +7,20 @@
     "city": "拉夫堡 (Loughborough)",
     "tuition_policy": "2026/27 £24.7k–£33k+（運動科學 £33,000、建築 £30,700；實習年約 20%）；生活費 ~£1,000–£1,200/月",
     "admissions_update_2026_27": "DSE 544–5*55（最佳 3 科不含中文/CSD，數學須 M1/M2）；建築獲 ARB/RIBA Part 1；設 ONCAMPUS 預科",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "ONCAMPUS Loughborough",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：待核",
+      "budget_delta_hkd": "+約 HK$34–38 萬",
+      "progression_note": "IY1 開設情況待核；運動科學/工程/商科銜接穩妥。",
+      "advisor_tip": "適合中五離校但目標全英綜合 Top 10 名校的學生。"
+    }
   },
   "count": 5,
   "programmes": [

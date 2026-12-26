@@ -8,7 +8,20 @@
     "qs_world_2026": 132,
     "tuition_policy": "2026/27 Band 3（理/工/藥/心/建築）£32,000（年增上限 8%）；工程實習年僅 £9,070；巴斯生活費 ~£13,300/38週",
     "admissions_update_2026_27": "招牌有薪實習年 (Placement Year) 實習人工可大幅抵銷開支；建築 RIBA Part 1 穩居全英前二；CS/經濟均免考 TMUA",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (合作預科)"
+      ],
+      "provider": "Bath International Study Centre (Study Group)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：約 £25,250（商金）；£27,250（工理）",
+      "budget_delta_hkd": "+約 HK$37–40 萬",
+      "progression_note": "IY1 開設情況待核；建築/商科配合實習年回報高。",
+      "advisor_tip": "巴斯治安極佳且校園集中，適合年紀較輕預科生適應。"
+    }
   },
   "count": 7,
   "programmes": [

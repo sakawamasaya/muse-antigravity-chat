@@ -7,7 +7,20 @@
     "city": "蘭卡斯特 (Lancaster)",
     "tuition_policy": "2026/27 Law £25,490、商經 £26,260、CS/心理 £30,770（實習年 20%、交流年 15%）；宿舍低至 £75–£150+/週",
     "admissions_update_2026_27": "DSE 544–5*55（最佳 3 科可計英文/M1/M2！英文 Lv 4+ 代 IELTS）；法律免 LNAT；設 Lancaster ISC",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Lancaster ISC (Study Group)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：待核（宿費全英最平大學城之一）",
+      "budget_delta_hkd": "+約 HK$32–36 萬",
+      "progression_note": "IY1 開設情況待核；銜接三重認證 LUMS 商學院。",
+      "advisor_tip": "書院制＋超低生活費，預科＋本科預算非常健康。"
+    }
   },
   "count": 5,
   "programmes": [

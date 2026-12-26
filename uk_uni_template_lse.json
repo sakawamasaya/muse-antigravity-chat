@@ -7,7 +7,18 @@
     "city": "倫敦 (Zone 1)",
     "tuition_policy": "固定學費制（入學鎖定不加價！）：2026/27 £30,700–£39,900／年；倫敦生活費最低 £1,550+／月（UKVI £1,570/月）",
     "admissions_update_2026_27": "HKDSE 官方對標 A*AA = 選修 5*55 + 英 5 + 數（必修及 M1/M2 均 5*）；LLB 必考 LNAT、經濟必考 TMUA",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [],
+      "provider": "無官方國際預科",
+      "min_hkdse": "不適用",
+      "duration_impact": "須達直入標準（A*AA / IB 38）",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "—",
+      "progression_note": "LSE 不設標準國際預科。",
+      "advisor_tip": "商科/經濟未達直入者可考慮 UCL UPC、Warwick IFP 或 Bath ISC。"
+    }
   },
   "total_programmes": 9,
   "programmes": [

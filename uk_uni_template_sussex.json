@@ -7,7 +7,20 @@
     "city": "布萊頓 Brighton (海濱)",
     "tuition_policy": "2026/27 課堂類 £24,200 / 科技實驗類 £28,100；布萊頓生活費 ~£1,100–£1,400/月",
     "admissions_update_2026_27": "DSE 直入基線 554、Sussex ISC 預科確認收 DSE 443；發展研究連續多年全球第 1；法律免 LNAT",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "Sussex ISC (Study Group)",
+      "min_hkdse": "官方確認收 DSE 4,4,3 起",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：待核",
+      "budget_delta_hkd": "+約 HK$34–38 萬",
+      "progression_note": "IY1 開設情況待核；達標銜接全球 #1 發展研究、商法及 AI。",
+      "advisor_tip": "DSE 443 學生可穩陣透過 Sussex ISC 進入 QS 全球第一專科！"
+    }
   },
   "count": 5,
   "programmes": [

@@ -7,7 +7,18 @@
     "city": "牛津",
     "tuition_policy": "單一綜合學費（已含大學＋學院費），但每年隨通脹調升；生活費 £12,645–£18,945／9個月",
     "admissions_update_2026_27": "全面停用 MAT/PAT/TSA/BMSAT，統一改考 UAT-UK（TMUA/ESAT/TARA）＋UCAT（醫）＋LNAT（法）；UCAS 10/15 截止",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [],
+      "provider": "無官方國際預科",
+      "min_hkdse": "不適用",
+      "duration_impact": "須達直入標準（A*AA–A*A*A / IB 39–40）",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "—",
+      "progression_note": "牛津不設國際預科；成績未達標可考慮先讀他校本科再申請牛津碩士。",
+      "advisor_tip": "可轉報設校內預科的 UCL UPC / KCL IFP / Warwick IFP 作為高階跳板。"
+    }
   },
   "total_programmes": 10,
   "programmes": [

@@ -8,7 +8,20 @@
     "qs_world_2026": 35,
     "tuition_policy": "非臨床 ~£29.8k–£33k+；醫/牙臨床前 £40.2k–£41.9k、臨床期 ~£63.9k（續讀年增上限 7%）；曼城生活費 £11k–£15k/年",
     "admissions_update_2026_27": "醫科 A106 獲香港 MCHK 特別註冊認可、MSA 建築 QS 2026 全球第 5、法律免考 LNAT、CS 免考 TMUA/TARA",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (預科)"
+      ],
+      "provider": "INTO Manchester",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+3 ＝ 4 年）",
+      "tuition_estimate": "2026/27：3 學期 £18,500–£20,500+；4 學期 £22,750–£27,500",
+      "budget_delta_hkd": "+約 HK$30–40 萬",
+      "progression_note": "IY1 開設情況待核；直通 QS #35 名校曼大。",
+      "advisor_tip": "3 學期 £18,500 屬羅素名校最抵預科之一！"
+    }
   },
   "count": 8,
   "programmes": [

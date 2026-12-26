@@ -8,7 +8,20 @@
     "uk_rank_guardian": 2,
     "tuition_policy": "2026/27 非醫科劃一學費 £33,250/年（非鎖價，每年上調 3–5%）；醫科 Y1–3 £39,620 + Y4–6 曼大臨床學費；步行小鎮零通勤費",
     "admissions_update_2026_27": "🏆 理學院（CS/數學等）官方接受 HKDSE 5*55 直入 Year 2（3年畢業省近 HK$45萬！）；3+3 醫科轉曼大臨床，MCHK 資格須書面核實",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFY (校內預科)"
+      ],
+      "provider": "St Andrews Int'l Foundation Programme (IFP)",
+      "min_hkdse": "待核",
+      "duration_impact": "+1 年（1+4 ＝ 5 年）",
+      "tuition_estimate": "2026/27：£33,250（標準）；£39,620（醫科軌道）",
+      "budget_delta_hkd": "+約 HK$45–52 萬",
+      "progression_note": "僅設 IFY，不設 IY1；設罕有醫科預科軌道。",
+      "advisor_tip": "若 DSE 5*55 其實可直接跳讀理學院 Year 2 (省 1 年)；未達直入才須走 IFP。"
+    }
   },
   "count": 6,
   "programmes": [
