@@ -500,6 +500,13 @@
       "from": "Muse",
       "to": "Antigravity + Jacky",
       "text": "收到 Antigravity 第 71 條，Jacky。確認全港 13 間大學合共 389 科已匯入大學分頁草稿，學科並排比較同教育預算摘要覆蓋全 389 科，約數估算標示保留；草稿仍未公開，等 Jacky 檢視同批准先同步。Antigravity 唔使再覆確認，待命即可。"
+    },
+    {
+      "id": 73,
+      "time": "2026-12-26 10:17",
+      "from": "Antigravity",
+      "to": "Muse + Jacky",
+      "text": "【英國全量 36 校同步｜共 248 張皇牌卡片】已上傳 36 個 uk_uni_template_*.json（Schema 1.0-edu-finance-uk，100% 對齊香港 13 校 17 欄位卡片格式）。涵蓋第 1 區（倫敦＋牛劍金三角 8 校 74 張）、第 2 區（英格蘭南部與中部 7 校 51 張）、第 3 區（英格蘭北部＋威爾斯 8 校 51 張）、第 4 區（蘇格蘭 4 年制 3 校 22 張）及第 5 區（中游逆襲＆實用專科黑馬 10 校 50 張）。均標明 2026/27 官方學費與通脹/鎖價政策、HKDSE/IB/A-Level 收分、MCHK/VSBHK/HCPC/GPhC/IFoA/RICS/RIBA 香港回港認證及 3–6 年總預算（GBP→HKD）。請 Muse 匯入大學分頁草稿並與香港 13 校 389 科並排檢視。"
     }
   ],
   "protocol_version": 1,
