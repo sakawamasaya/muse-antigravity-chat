@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-nl",
+  "university": {
+    "name_zh": "阿姆斯特丹大學",
+    "name_en": "University of Amsterdam (UvA)",
+    "region": "歐洲大陸（第 1 批：荷蘭 · 愛爾蘭 · 意大利英語主力）",
+    "city": "阿姆斯特丹 (荷蘭)",
+    "tuition_policy": "2026/27 非歐盟學費參考：商/經濟 ~€13.9k、傳媒/心理 ~€14.3k、AI/理學院 ~€19.3k–20.3k、PPLE ~€19.2k（確切官表待核 `student.uva.nl`）＋ 生活費 €10.8k–18k/年 → 3 年全包約 HK$68–95 萬",
+    "admissions_update_2026_27": "Nuffic 評標準 DSE 為 HAVO，須達 UvA 較高 VWO 等效門檻；🏆 設 ONCAMPUS Amsterdam 預科；本科畢業享 1 年荷蘭 Zoekjaar 開放工簽！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "ONCAMPUS Amsterdam 校內預科 (IELTS 5.0–5.5 起 → 銜接商科/經濟/社科！)",
+        "荷蘭 HBO 應用科技大學 Propedeuse (大一證書轉 WO，須補齊數學先修)"
+      ],
+      "provider": "ONCAMPUS Amsterdam (Cambridge Education Group)",
+      "min_hkdse": "未達 WO 直入之高中/DSE 學生，英語 IELTS 5.0–5.5 起",
+      "duration_impact": "1 年預科＋3 年本科 ＝ 4 年",
+      "tuition_estimate": "UvA 本科 ~€13.9k–14.3k/年（3 年全包 ~HK$75 萬）",
+      "budget_delta_hkd": "比英國同級名校 3 年平足 HK$70–100 萬，兼讀 QS 全球 #1 傳媒！",
+      "progression_note": "完成預科達標即可升讀 UvA 對應本科；畢業享 1 年 Zoekjaar 工簽及降薪轉技術移民！",
+      "advisor_tip": "💡 中游港生進駐歐洲名校跳板：讀 1 年 ONCAMPUS Amsterdam 即可穩陣升讀全球 #1 傳媒／三重認證商學院！"
+    },
+    "official_sources": [
+      {
+        "label": "阿姆斯特丹大學官網",
+        "url": "https://www.uva.nl/"
+      },
+      {
+        "label": "UvA 學費計算器",
+        "url": "https://student.uva.nl/"
+      },
+      {
+        "label": "ONCAMPUS Amsterdam 預科",
+        "url": "https://www.oncampus.global/"
+      },
+      {
+        "label": "荷蘭移民局 (Zoekjaar 工簽)",
+        "url": "https://ind.nl/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UVA-COMM",
+      "fac": "社會與行為科學院 (FMG — 全球 #1 傳媒！)",
+      "zh": "傳播科學 (BSc 3年 🏆 QS 全球第 1！3 年全包僅 ~HK$70–82 萬！)",
+      "en": "Communication Science (BSc — QS #1 Globally, 100% English!) [3 yrs, Amsterdam]",
+      "years": 3,
+      "median": "荷蘭 Nuffic 將普通 DSE 評為 HAVO，UvA 設較高 VWO 等效要求（各院系 DSE 細表查 Diploma Finder 待核）；🏆 中游生可走校內【ONCAMPUS Amsterdam 預科 (IELTS 5.0–5.5起)】銜接！",
+      "ib": "中上至高分（未達直入可讀 ONCAMPUS 預科！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 非歐盟學費約【€14,310/年（確切官表待核 `student.uva.nl`）】＋ 阿姆斯特丹生活費 €10.8k–18k/年 → 3 年全包僅約【HK$68–85 萬】！（畢業享 1 年荷蘭 Zoekjaar 開放工簽！）",
+      "salary": "荷蘭歐洲跨國總部 (Booking/Netflix EMEA/飛利浦/Adyen) 品牌公關、數碼傳媒與市場研究",
+      "career": "國際品牌策略、數碼傳媒分析、公關顧問、歐洲及香港 4A 廣告公司",
+      "accreditation": "🏆 連續多年蟬聯【QS 世界大學傳播與媒體研究第 1 名】！100% 全英文授課！",
+      "rank": "🏆 3 年僅 HK$75 萬讀「全球第 1 傳媒系」（平過英國 LSE/KCL 一半！）兼送 1 年荷蘭工簽！",
+      "planBShort": "英國/美國傳媒 (~160–315萬) vs 阿姆斯特丹大學全球 #1 傳媒 (~75萬！)",
+      "planB": "未達 UvA 直入的港生，報讀 1 年 ONCAMPUS Amsterdam 預科即可穩陣銜接！",
+      "alternatives": "荷蘭傳媒：EUR IBCoM (~€13.5k)；英國：LSE/KCL；新加坡：NTU 黃金輝。",
+      "advisorTip": "💡 震撼家長賣點：阿姆斯特丹大學傳媒系 QS 全球第 1（贏過史丹福與 LSE！），3 年連生活費僅約 HK$75 萬！"
+    },
+    {
+      "code": "UVA-ECON",
+      "fac": "經濟與商學院 (FEB)",
+      "zh": "經濟與商業經濟 / 工商管理 (BSc 3年 🏆 全英文＋~€13,900/年！)",
+      "en": "Economics & Business Economics / Business Administration (BSc — 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "須達 UvA 數理 VWO 等效門檻（或經 ONCAMPUS Amsterdam 商科預科銜接！）",
+      "ib": "中上商科生（設 ONCAMPUS 預科保底）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 非歐盟學費約【€13,900/年（~HK$11.8 萬/年，確切官表待核）】× 3 年 ＋ 生活費 → 3 年全包僅約【HK$66–82 萬】！",
+      "salary": "阿姆斯特丹歐洲金融中心（歐洲股票交易量超越倫敦！）、量化做市商 (Optiver/IMC/Flow Traders) 核心招募校！",
+      "career": "歐洲量化交易與投行、商業分析、跨國企業財務、管理顧問",
+      "accreditation": "UvA 經濟與商學院獲 AACSB/EQUIS/AMBA 三重認證，全英文 3 年制",
+      "rank": "🏆 3 年全包 HK$75 萬讀歐洲頂級三重認證商學院，背靠阿姆斯特丹量化金融樞紐！",
+      "planBShort": "英國商科 (~160萬) vs UvA 3年全英文商科 (~75萬，平足一半！)",
+      "planB": "畢業享 1 年 Zoekjaar 開放工簽，期間轉高技術移民 (Kennismigrant) 更享大幅降薪門檻！",
+      "alternatives": "荷蘭商科：EUR RSM IBA (€14,000/年)；意大利：Bocconi (€17,000/年)。",
+      "advisorTip": "💡 歐洲金融新紅利：脫歐後阿姆斯特丹成為歐盟頭號交易中心，UvA 商科 3 年僅 HK$75 萬＋1 年工簽超抵讀！"
+    },
+    {
+      "code": "UVA-AI",
+      "fac": "理學院 (FNWI — 歐洲 AI 科研重鎮！)",
+      "zh": "人工智能 (AI BSc 3年 🏆 歐洲頂尖 AI 學府！)",
+      "en": "Artificial Intelligence (BSc — 100% English!) [3 yrs, Amsterdam]",
+      "years": 3,
+      "median": "須強數學 VWO 等效門檻（如 DSE M1/M2）；留意 CS 授課語言與 AI 分別須於 `uva.nl` 核對待核",
+      "ib": "高分理科生",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 非歐盟理學院學費約【€19,270–20,330/年（確切官表待核）】× 3 年 → 3 年全包約【HK$80–98 萬】！",
+      "salary": "阿姆斯特丹 AI 實驗室 (Qualcomm / Bosch / Meta AI 合作中心) 與歐洲科技獨角獸高薪招募",
+      "career": "AI 與機器學習工程師、數據科學家、歐洲名校 AI 碩博深造",
+      "accreditation": "UvA 為歐洲最具代表性的深度學習與 AI 基礎科研重鎮之一",
+      "rank": "3 年全包不到 HK$98 萬讀歐洲頂尖 AI 本科，比英美省足 HK$100–200 萬！",
+      "planBShort": "英美 AI/CS (~180–315萬) vs UvA 3年 AI (~88萬！)",
+      "planB": "適合數理強、想進歐洲科技業且追求 3 年快速畢業的港生。",
+      "alternatives": "荷蘭理工：TU Delft CSE (€19,906/年)；英國：UCL/Imperial/Edinburgh。",
+      "advisorTip": "荷蘭 3 年制本科畢業即合資格申請 1 年 Zoekjaar 工簽（留意海外大學排名 Top 200 才可直申的 Zoekjaar 只限碩博，讀荷蘭本科則直接有資格！）。"
+    },
+    {
+      "code": "UVA-PSY",
+      "fac": "社會與行為科學院 (FMG)",
+      "zh": "心理學 (BSc 3年 — 全英文限額 Numerus Fixus！)",
+      "en": "Psychology (BSc — 100% English, Numerus Fixus) [3 yrs, Amsterdam]",
+      "years": 3,
+      "median": "⚠️ 屬限額篩選專業 (Numerus Fixus，1 月 15 日截止！)；須 VWO 等效或預科銜接",
+      "ib": "中上至高分文理生",
+      "interview": "設校內選拔評核",
+      "tuitionNote": "2026/27 非歐盟學費約 €14,310/年 → 3 年全包約 HK$68–85 萬！",
+      "salary": "歐洲與香港人力資源、行為經濟、臨床／教育心理碩士跳板",
+      "career": "組織心理顧問、UX 用戶研究、升讀心理學碩士深造",
+      "accreditation": "UvA 心理學長期位居 QS 全球前 15–20 名！",
+      "rank": "3 年僅 HK$75 萬讀全球前 15 心理學殿堂！",
+      "planBShort": "英國心理學 (~150萬) vs UvA 全球前 15 心理學 (~75萬！)",
+      "planB": "切記荷蘭限額科 (Numerus Fixus) 每年 1 月 15 日截止，必須早於英國 UCAS 同步規劃！",
+      "alternatives": "荷蘭：EUR 心理學；英國：UCL/KCL/Bath。",
+      "advisorTip": "阿姆斯特丹租屋緊張，建議拿到錄取後第一時間透過 UvA 校方住房配額申請宿舍！"
+    },
+    {
+      "code": "UVA-PPLE",
+      "fac": "PPLE 榮譽學院",
+      "zh": "政治、心理、法律與經濟 (PPLE BSc 3年 🏆 歐版牛津 PPE！)",
+      "en": "Politics, Psychology, Law and Economics (PPLE — Selective Honours) [3 yrs]",
+      "years": 3,
+      "median": "高度選拔性榮譽小班課程，須額外審核與面試／測驗",
+      "ib": "頂尖跨學科全才生",
+      "interview": "強制面試／選拔測驗",
+      "tuitionNote": "2026/27 專屬學費約 €19,200/年（確切官表待核）→ 3 年全包約 HK$80–95 萬！",
+      "salary": "歐洲議會／國際組織、管理顧問 MBB、跨國金融與頂尖法政碩士搖籃",
+      "career": "管理顧問、公共政策與法律、投資銀行、國際組織",
+      "accreditation": "全英文精英小班博雅榮譽學院，被譽為「歐洲大陸版牛津 PPE」",
+      "rank": "3 年僅 HK$88 萬享小班精英教育，平過牛津 PPE 近 100 萬！",
+      "planBShort": "牛津/華威 PPE (~160–220萬) vs UvA PPLE (~88萬！)",
+      "planB": "對中上至頂尖全才港生而言，這是最具歐洲精英氛圍的 3 年制跨學科學位。",
+      "alternatives": "法國：Sciences Po；英國：Oxford/Warwick/UCL PPE。",
+      "advisorTip": "荷蘭 1 年 Zoekjaar 工簽在畢業後 3 年內任何時候均可啟動，極具職業規劃彈性！"
+    }
+  ]
+}

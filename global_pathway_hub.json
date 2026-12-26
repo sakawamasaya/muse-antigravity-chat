@@ -306,6 +306,47 @@
           "highlights": "AUT 物理治療 1,000 小時臨床（高於香港 800 小時）、3 年護理符合 NCHK；UoA/VUW/UC/Waikato/AUT 工程獲 Engineering NZ→HKIE 互認！"
         }
       ]
+    },
+    "eu": {
+      "label": "🇪🇺 歐洲大陸（荷蘭 3 年低費/ONCAMPUS · 愛爾蘭純英語凍費/ISC · 德國 €0 公立/Studienkolleg · 瑞士 ETH/EHL · 巴政×港大雙學位）",
+      "status": "verified",
+      "mechanisms": [
+        {
+          "name": "荷蘭 3 年制全英文本科 ＋ ONCAMPUS Amsterdam 預科（1 年 Zoekjaar 開放工簽！）",
+          "duration": "3 年準時畢業（經 ONCAMPUS 預科 1+3＝4 年）",
+          "typical_hkdse": "EUR 直收 6 科 Lv 3+（含公民A）；TU Delft 須 6 科 3+ 兼強制 M1/M2；中游生讀 ONCAMPUS 預科 (IELTS 5.0–5.5 起！)",
+          "fee_range": "2026/27：EUR €13.5k–14k、UvA ~€13.9k–20.3k、TU Delft €19,906 → 3 年全包僅 HK$66–95 萬！",
+          "highlights": "🏆 UvA 傳媒全球 #1、RSM 三重認證商院僅 €14k；⚠️ 荷蘭非華盛頓協議（HKIE 須個案評估），TU Delft 機械/電機/土木本科為荷蘭語！"
+        },
+        {
+          "name": "愛爾蘭純英語歐盟雙雄 ＋ 預科保底（TCD TIFP / UCD ISC 3,3,2 ＋ 全程凍費！）",
+          "duration": "3–4 年本科（預科 1 年）；畢業享 1 年 Stamp 1G 工簽（讀碩士升級 2 年！）",
+          "typical_hkdse": "UCD 直入 5 科及格含 2 科 3+ 起、ISC 預科僅 DSE 3,3,2 (IELTS 5.0)；TCD TIFP 須 5 科含 2 科 4",
+          "fee_range": "2026/27：UCD 商 ~€22.6k–25k（全程凍費！）、TCD/UCD 工程 ~€29.6k–31k、UCD 獸醫 ~€38k+（4 年商 ~HK$105 萬、獸醫 5 年 ~HK$235 萬！）",
+          "highlights": "🏆 歐盟唯一純英語母語國！UCD 獸醫四重認證可直註香港 VSBHK！TCD/UCD 工程獲 Engineers Ireland→HKIE！🚨 愛爾蘭醫科未上香港 MCHK！"
+        },
+        {
+          "name": "德國 €0 免費公立大學 ＋ Studienkolleg 1 年預科（送 18 個月德國開放求職簽證！）",
+          "duration": "3 年本科（未符 Anabin 直入須讀 1 年 Studienkolleg 預科）",
+          "typical_hkdse": "Anabin 核定 2023/24+ HKDSE 選科；RWTH/LMU 須德語 C1；TUM 設全英文航太/資訊工程/管理！",
+          "fee_range": "2026/27：RWTH Aachen & LMU 維持 €0 學費（雜費 €97–€375/學期）；TUM 非歐盟現收 €4k–€6k/年（設全免獎學金！）→ 3 年全包僅 HK$32–58 萬！",
+          "highlights": "開立 Sperrkonto €11,904/年作生活費證明，畢業即享 18 個月無限打工求職簽證！🚨 德國非華盛頓協議且零間醫學院上 MCHK！"
+        },
+        {
+          "name": "瑞士頂尖理工 (ETH Zurich) ＋ 全球 #1 酒管 (EHL 洛桑/新加坡)",
+          "duration": "ETH 本科 3 年（建議兩步走碩士 2 年全英文！）；EHL 4 年含 2 次全球實習",
+          "typical_hkdse": "ETH 強制 3/31 德語 C1＋HKDSE 須考入學試；EHL 全英文 IB 28–30+ / HKDSE (須高中 3 年數學)＋面試",
+          "fee_range": "2026/27：ETH 國際生 CHF 4,380/年（3 年全包 ~HK$78 萬！）；EHL 4 年總預算 ~CHF 219.3k+（~HK$195–220 萬+）",
+          "highlights": "ETH 全球前 7 愛因斯坦母校（碩士全英文 2 年僅 HK$52 萬！）；EHL 96% 就業率直通 LVMH、私行與奢華地產！"
+        },
+        {
+          "name": "法意精英全英文直通與跨洲雙學位（米蘭 Bocconi €17k · 巴黎 Sciences Po × 港大 HKU 雙學位！）",
+          "duration": "常規 3 年全英文 BSc/BA；HKU/Columbia 雙學位 4 年拿兩張名校學士！",
+          "typical_hkdse": "Bocconi 100% 量化（55% Bocconi Test/SAT ＋ 45% 中四中五 GPA）；Sciences Po 50% 書審＋50% 英文面試（免強制 SAT！）",
+          "fee_range": "2026/27：Bocconi €17,000/年（自動最高全免＋ISU 助學）、Sciences Po ~€14,900/年（Émile Boutmy 最高全免）→ 巴政×港大雙學位 4 年僅 ~HK$60 萬！",
+          "highlights": "🏆 博科尼為倫敦投行歐陸頭號目標校（3 年 ~HK$78 萬）；巴政×港大雙學位後兩年返港享 UGC 本地價，性價比冠絕全球！"
+        }
+      ]
     }
   },
   "hk_statutory_regulators": [

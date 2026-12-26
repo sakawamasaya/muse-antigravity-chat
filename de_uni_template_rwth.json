@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-de",
+  "university": {
+    "name_zh": "亞琛工業大學",
+    "name_en": "RWTH Aachen University",
+    "region": "歐洲大陸（第 2 批：德瑞法頂尖強校）",
+    "city": "亞琛 (德國北威州)",
+    "tuition_policy": "🏆 北威州維持【€0 免學費】！2026/27 冬季僅交雜費 €375.19/學期（已包全德國 Deutschlandticket 交通月票！）＋ 亞琛低生活費 → 3 年全包僅約 HK$32–38 萬！",
+    "admissions_update_2026_27": "本科以德語授課（入學須德語 C1；CS 須德語 C1＋英語 B2）；Anabin HKDSE 未達直入讀 1 年 Studienkolleg；畢業享 18 個月求職簽證；🚨 德國非華盛頓協議！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "公立/私立 Studienkolleg 1 年預科 (T-Kurs / W-Kurs → 考過 FSP 免學費升讀 RWTH！)"
+      ],
+      "provider": "德國 Studienkolleg / uni-assist",
+      "min_hkdse": "HKDSE 達基本要求＋德語 B1/B2 進預科，結業達 C1 直入 €0 免學費德國第一機械工大！",
+      "duration_impact": "1 年預科＋3 年本科 ＝ 4 年",
+      "tuition_estimate": "€0 學費（雜費 €375.19/學期包全德國火車巴士！）",
+      "budget_delta_hkd": "🏆 4 年連預科與生活費僅 ~HK$45–52 萬，比英澳預科+本科省足 HK$150 萬！",
+      "progression_note": "亞琛位於德荷比交界，租金低於慕尼黑，惟工科「寬進嚴出」須極高自律性。",
+      "advisor_tip": "💡 歐洲最強免費工科：願意花 1 年學德語的理科中產學生，花 45 萬就能讀歐洲機械第一學府＋享 18 個月工簽！"
+    },
+    "official_sources": [
+      {
+        "label": "亞琛工大官網 (RWTH Aachen)",
+        "url": "https://www.rwth-aachen.de/"
+      },
+      {
+        "label": "Anabin 外國學歷數據庫",
+        "url": "https://anabin.kmk.org/"
+      },
+      {
+        "label": "德國官方簽證與 18 個月求職簽",
+        "url": "https://www.make-it-in-germany.com/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "RWTH-MECH",
+      "fac": "機械工程學院 (全德機械/汽車工程第 1 霸主！)",
+      "zh": "機械工程 / 汽車移動工程 (BSc 3年 🏆 €0 免學費！僅交 €375/學期包全國交通！)",
+      "en": "Mechanical Engineering / Automotive Specialization (B.Sc. — €0 Tuition, German C1) [3 yrs, Aachen]",
+      "years": 3,
+      "median": "⚠️ 本科以德語授課（入學須【德語 C1】：TestDaF 4×4 / DSH-2 / Goethe C1）！Anabin HKDSE 未達直入須讀 1 年 Studienkolleg T-Kurs！",
+      "ib": "須德語 C1＋高分理科生",
+      "interview": "無常規面試",
+      "tuitionNote": "🏆【北威州維持 €0 免費公立大學！】2026/27 冬季學期僅交雜費【€375.19/學期（約 €750/年 ≈ HK$6,400！）——且已包全德國通行 Deutschlandticket 月票＋荷蘭跨境巴士！】＋ 亞琛超親民生活費 (~€11.9k/年) → 3 年全包僅約【HK$32–38 萬】！",
+      "salary": "賓士 (Mercedes)、BMW、福士 (VW)、保時捷、Bosch 研發總工程師第一母校！",
+      "career": "汽車／電動車／機械人工程師（享 18 個月德國開放求職簽證；⚠️ 回港考 HKIE 須個案評估）",
+      "accreditation": "歐洲機械與製造業最高殿堂（⚠️ 德國非華盛頓協議成員，HKIE 須個案評核）",
+      "rank": "🏆 3 年連食宿＋全德國交通僅 HK$35 萬讀歐洲機械工程第 1 學府！",
+      "planBShort": "英美機械工程 (~180–300萬) vs 亞琛工大 €0 免學費 3年全包 (~35萬！)",
+      "planB": "對願意花 1 年讀德語預科 (Studienkolleg) 衝德語 C1 的香港理科中產學生，這是全歐洲性價比最誇張的工科之路！",
+      "alternatives": "德國收費但設全英文：TUM (~50萬)；荷蘭全英文：TU Delft (~88萬)。",
+      "advisorTip": "💡 €375 學期費彩蛋：亞琛工大 €0 學費之餘，€375 雜費竟然已經包埋全德國任搭火車巴士的 Deutschlandticket！"
+    },
+    {
+      "code": "RWTH-CS",
+      "fac": "計算機科學院 (Informatik)",
+      "zh": "計算機科學 (BSc 3年 🏆 €0 免學費！須德語 C1＋英語 B2！)",
+      "en": "Computer Science / Informatik (B.Sc. — €0 Tuition, German C1 + English B2) [3 yrs]",
+      "years": 3,
+      "median": "官方規定須同時具備【德語 C1 ＋ 英語 B2】；Anabin HKDSE 直入或 1 年 Studienkolleg！",
+      "ib": "德語 C1＋英語 B2＋數理佳",
+      "interview": "無常規面試",
+      "tuitionNote": "€0 學費 ＋ 學期費 €375.19/學期（包全國交通）＋ 亞琛低生活費 → 3 年全包僅約【HK$32–38 萬】！",
+      "salary": "德國工業 AI、SAP、西門子數碼工廠及歐洲科技企業高薪招募",
+      "career": "AI 與軟件工程師、工業自動化系統架構師（享 18 個月德國工簽）",
+      "accreditation": "德國前 3 頂尖計算機科學院，工業應用與科研實力極強",
+      "rank": "3 年全包僅 HK$35 萬讀歐洲頂級 CS，比留港讀大學仲抵！",
+      "planBShort": "英美 CS (~180–315萬) vs 亞琛工大 €0 免學費 CS (~35萬！)",
+      "planB": "亞琛位於德荷比三國交界，租金遠低於慕尼黑，極適合專心讀書。",
+      "alternatives": "零德語全英文低價 CS：TUM Heilbronn (~48萬)、KAIST (免費!)、TU Delft (~88萬)。",
+      "advisorTip": "若子女中學已學德語（或有決心花 1 年學德語），亞琛工大 3 年全包僅 HK$35 萬堪稱神級性價比！"
+    },
+    {
+      "code": "RWTH-EE",
+      "fac": "電機工程與資訊技術學院",
+      "zh": "電機工程與資訊技術 (BSc 3年 🏆 €0 免學費！)",
+      "en": "Electrical Engineering & Information Technology (B.Sc. — €0 Tuition) [3 yrs, Aachen]",
+      "years": 3,
+      "median": "須德語 C1 (TestDaF 4×4 / DSH-2 / Goethe C1)；Anabin HKDSE 直入或 Studienkolleg 1 年",
+      "ib": "德語 C1＋數理強",
+      "interview": "無常規面試",
+      "tuitionNote": "€0 學費 ＋ €375.19/學期（包全國交通）→ 3 年全包僅約 HK$32–38 萬！",
+      "salary": "歐洲電力網、新能源電池、半導體 (Infineon/ASML 就在荷蘭邊境旁！) 頭號招人校！",
+      "career": "電機／晶片／新能源工程師（享 18 個月德國工簽；回港 HKIE 須個案評估）",
+      "accreditation": "全德電機與能源工程排名前 2，距離荷蘭 ASML 總部僅約 1 小時車程！",
+      "rank": "🏆 坐擁德荷科技走廊核心＋€0 學費，新能源與晶片電機夢首選！",
+      "planBShort": "英美電機 (~180–300萬) vs 亞琛工大 €0 免學費電機 (~35萬！)",
+      "planB": "留意亞琛工大工程淘汰率與課業深度極高（寬進嚴出），須具極強自律性！",
+      "alternatives": "零德語歐洲電機：愛爾蘭 TCD/UCD (HKIE 互認！)。",
+      "advisorTip": "💡 實話提醒家長：德國頂尖工大出名「寬進嚴出」，數理基礎紮實兼自律的孩子才能順利 3–4 年畢業！"
+    },
+    {
+      "code": "RWTH-IE",
+      "fac": "工業工程與企業管理 (Wirtschaftsingenieurwesen)",
+      "zh": "工業工程與工商管理 (BSc 3年 🏆 德國 CEO 搖籃＋€0 免學費！)",
+      "en": "Industrial Engineering / Business Administration (Wirtschaftsingenieurwesen — €0 Tuition) [3 yrs]",
+      "years": 3,
+      "median": "須德語 C1；Anabin HKDSE 直入或 Studienkolleg 1 年",
+      "ib": "德語 C1＋數理商科綜合",
+      "interview": "無常規面試",
+      "tuitionNote": "€0 學費 ＋ €375.19/學期（包全國交通）→ 3 年全包約 HK$32–38 萬！",
+      "salary": "德國 DAX 上市工業巨頭高管、MBB 管理顧問及供應鏈總監最高密度校友科！",
+      "career": "工業管理顧問、跨國供應鏈與營運管理、企業戰略（享 18 個月德國工簽）",
+      "accreditation": "全德排名第 1 的「工程×商管」跨界王牌學位！",
+      "rank": "€0 學費讀德國工業界 CEO 最愛學位，3 年全包僅 HK$35 萬！",
+      "planBShort": "TUM 管理與科技 (~50萬，收學費) vs 亞琛工業工程 (~35萬，€0 學費！)",
+      "planB": "懂德語選亞琛省足 15 萬；零德語選 TUM 英語管理軌！",
+      "alternatives": "全英文同類：TUM Management & Tech、荷蘭 EUR RSM。",
+      "advisorTip": "亞琛工大「工業工程」在德國商界與工程界雙棲吃香，起薪極具競爭力！"
+    },
+    {
+      "code": "RWTH-STUK",
+      "fac": "德國大學預科銜接 (Studienkolleg T-Kurs / W-Kurs)",
+      "zh": "德國預科銜接路線 (1年 Studienkolleg → 免費升讀 RWTH/LMU！)",
+      "en": "1-Year Studienkolleg Foundation → €0 Tuition German Public Universities",
+      "years": 4,
+      "median": "HKDSE 未符合 Anabin 直接入學條件者，可先報讀 1 年公立（免費）或私立 Studienkolleg 預科並考過 FSP 結業試，即獲全德公立大學入場券！",
+      "ib": "中游至中上肯學德語的港生逆襲路！",
+      "interview": "預科入學試 (Aufnahmeprüfung)",
+      "tuitionNote": "公立預科幾乎 €0 學費（私立預科約 €5k–8k）；連同 3 年免費本科，4 年全包僅約 HK$45–55 萬！",
+      "salary": "畢業與直入生 100% 相同，享 18 個月德國開放求職簽證＋歐盟藍卡移民通道！",
+      "career": "留德高薪工程師／科技專才，工作滿 2 年（藍卡持有人）即具資格申請德國永居！",
+      "accreditation": "德國官方 KMK/Anabin 認證升學路徑",
+      "rank": "🏆 幫香港中游預算家庭（僅 HK$50 萬！）打通歐洲最強工業國免費大學＋移民通道！",
+      "planBShort": "英澳預科+本科 (~180–220萬) vs 德國預科+€0 公立本科 (~48萬！)",
+      "planB": "唯一代價是必須投入 1 年認真學德語（至 B1/B2 進預科、C1 進大學）。",
+      "alternatives": "零語言障礙低價留學：紐西蘭林肯 (~75萬)、荷蘭 EUR (~75萬)、台灣 (~20萬)。",
+      "advisorTip": "💡 歐洲低預算移民規劃：德國免費公立大學＋18 個月求職簽證，係中產家庭花 50 萬內撬動歐洲永居的最強槓桿！"
+    }
+  ]
+}

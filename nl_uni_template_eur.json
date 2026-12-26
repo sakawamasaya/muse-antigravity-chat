@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-nl",
+  "university": {
+    "name_zh": "鹿特丹伊拉斯姆斯大學",
+    "name_en": "Erasmus University Rotterdam (EUR / RSM)",
+    "region": "歐洲大陸（第 1 批：荷蘭 · 愛爾蘭 · 意大利英語主力）",
+    "city": "鹿特丹 (荷蘭)",
+    "tuition_policy": "2026/27 官方非歐盟學費：IBEB / 計量經濟 / IBCoM 僅 €13,500/年、RSM IBA 僅 €14,000/年 ＋ 鹿特丹生活費 €12k–21.6k/年 → 3 年全包約 HK$66–88 萬！",
+    "admissions_update_2026_27": "🏆 直收 HKDSE 6 科 Lv 3+（中、英、數＋≥2 甲類選修＋公民A）！IBA 限額 1/15 截止；⚠️ HBO Propedeuse 不保證直入 IBA；畢業享 1 年 Zoekjaar 工簽！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "直收 HKDSE 6 科 Lv 3+ 報讀非限額 IBEB / IBCoM (免面對 IBA 限額淘汰！)",
+        "荷蘭 HBO Propedeuse（僅適用部分非限額專業，不自動直入 IBA）"
+      ],
+      "provider": "EUR Central Admissions / Studielink",
+      "min_hkdse": "HKDSE 6 科 Lv 3+（中、英、數＋≥2 甲類選修）＋公民 A",
+      "duration_impact": "3 年準時畢業（省 1 年時間與學費！）",
+      "tuition_estimate": "€13,500–€14,000/年（~HK$11.5–11.9 萬/年！）",
+      "budget_delta_hkd": "🏆 3 年全包僅 HK$70–85 萬，比英國三重認證商院平足一半！",
+      "progression_note": "中上成績學生避開 IBA 限額改報 IBEB 或計量經濟，上岸率與含金量雙高。",
+      "advisor_tip": "💡 歐洲最抵三重認證商院：RSM IBA 僅 €14,000/年，IBEB/計量經濟更只需 €13,500/年！"
+    },
+    "official_sources": [
+      {
+        "label": "鹿特丹伊拉斯姆斯大學官網",
+        "url": "https://www.eur.nl/"
+      },
+      {
+        "label": "RSM 鹿特丹管理學院",
+        "url": "https://www.rsm.nl/"
+      },
+      {
+        "label": "荷蘭學歷認證 (Nuffic)",
+        "url": "https://www.nuffic.nl/"
+      },
+      {
+        "label": "荷蘭移民局 (Zoekjaar 工簽)",
+        "url": "https://ind.nl/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "EUR-IBA",
+      "fac": "鹿特丹管理學院 (RSM — 三重認證歐洲頂級商院！)",
+      "zh": "國際工商管理 (RSM IBA BSc 3年 🏆 學費僅 €14,000！直收 DSE 6科3！)",
+      "en": "International Business Administration (RSM IBA — Triple Crown, 100% English!) [3 yrs, Rotterdam]",
+      "years": 3,
+      "median": "🏆 官方核實直收 HKDSE：【6 科全達 Lv 3+（中、英、數＋≥2 科甲類選修如經濟/BAFS/理化史地）＋ 公民 A】！⚠️ 屬限額專業 (Numerus Fixus，1 月 15 日截止！)；HBO Propedeuse 不保證直入！",
+      "ib": "中上至高分商科生（直收 DSE 6科3起進選拔池！）",
+      "interview": "無面試（按成績＋動機＋國際視野評分篩選）",
+      "tuitionNote": "🏆 2026/27 官方非歐盟學費僅【€14,000/年（~HK$11.9 萬/年！）】＋ 鹿特丹生活費 €12k–21.6k/年 → 3 年連食宿全包僅約【HK$68–88 萬】！（比英國同等三重認證商院平足一半！）",
+      "salary": "歐洲商界與鹿特丹跨國物流／金融／諮詢巨頭 (Unilever/Shell/MBB/投行) 頭號招人商學院！",
+      "career": "投資銀行、管理顧問、跨國企業歐洲管培生、供應鏈與商業戰略",
+      "accreditation": "🏆 RSM 獲 AACSB / EQUIS / AMBA 三重認證，長期穩居歐洲商學院前 10–15 名！",
+      "rank": "🏆 3 年全包 HK$75 萬讀歐洲前 10 三重認證商學院＋送 1 年荷蘭工簽，中產商科性價比神王！",
+      "planBShort": "英國 Warwick/LSE (~160–200萬) vs 鹿特丹 RSM IBA 3年全包 (~75萬！)",
+      "planB": "切記限額專業 1 月 15 日截止，且須有完整 6 科 DSE（包括數學與 2 科甲類選修）！",
+      "alternatives": "荷蘭商科：UvA 商科 (~€13.9k)；意大利：Bocconi (~€17k)；愛爾蘭：UCD Quinn。",
+      "advisorTip": "💡 歐洲商科 CP 值冠軍：RSM IBA 學費僅 €14,000/年（~HK$11.9 萬），直收 HKDSE 6 科 Lv 3+ 進選拔池！"
+    },
+    {
+      "code": "EUR-IBEB",
+      "fac": "伊拉斯姆斯經濟學院 (ESE — 諾貝爾經濟獎搖籃！)",
+      "zh": "國際經濟與商業經濟 (IBEB BSc 3年 🏆 學費僅 €13,500！)",
+      "en": "International Bachelor Economics & Business Economics (IBEB — 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "直收 HKDSE（6 科 Lv 3+＋公民A，數學要求較高待核具體線）；非限額科比 IBA 更易規劃！",
+      "ib": "中上數理商科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "🏆 2026/27 官方非歐盟學費僅【€13,500/年（~HK$11.5 萬/年！）】× 3 年 → 3 年全包僅約【HK$66–85 萬】！",
+      "salary": "首屆諾貝爾經濟學獎得主 Tinbergen 母校！歐洲金融、央行、投行與跨國顧問高度搶聘！",
+      "career": "金融分析師、投資銀行、經濟顧問、商業策略與數據分析",
+      "accreditation": "伊拉斯姆斯經濟學院 (ESE) 長期位居全球經濟與計量學前 30–40 名！",
+      "rank": "🏆 比 IBA 便宜 €500/年兼非限額篩選，3 年僅 HK$72 萬讀歐洲經濟殿堂！",
+      "planBShort": "英國頂尖經濟 (~160萬) vs 鹿特丹 IBEB 3年全包 (~72萬！)",
+      "planB": "極適合想讀歐洲頂級經濟又怕 IBA 限額太競爭的中上港生！",
+      "alternatives": "荷蘭：UvA 經濟 (~€13.9k)；意大利：Bocconi BIEF (~€17k)。",
+      "advisorTip": "鹿特丹生活費一般低於阿姆斯特丹，且距離阿姆斯特丹火車僅 40 分鐘！"
+    },
+    {
+      "code": "EUR-ECONM",
+      "fac": "伊拉斯姆斯經濟學院 (ESE — 計量經濟全球前 10！)",
+      "zh": "計量經濟學與運籌學 (BSc 3年 🏆 量化金融神科！僅 €13,500/年！)",
+      "en": "Econometrics and Operations Research (BSc — 100% English!) [3 yrs, Rotterdam]",
+      "years": 3,
+      "median": "須強數學背景（建議 DSE M1/M2 高分，具體線待核）；荷蘭計量經濟學乃全球發源地之一！",
+      "ib": "數理尖子（量化神科！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方非歐盟學費僅【€13,500/年（~HK$11.5 萬/年！）】× 3 年 → 3 年全包約 HK$66–85 萬！",
+      "salary": "阿姆斯特丹與倫敦頂級量化對沖基金 (Optiver/IMC/Jane Street)、精算與 AI 數據科學最高薪起點！",
+      "career": "量化交易員 (Quant)、精算師、數據科學家、金融風險架構師",
+      "accreditation": "計量經濟學發源地之一，歐洲金融數學與運籌學最高聲譽學位！",
+      "rank": "🏆 3 年僅 HK$72 萬就能打入歐洲最高薪量化金融圈（Princeton ORFE 要 HK$310 萬！）",
+      "planBShort": "美國量化金融 (~300萬) vs 鹿特丹計量經濟 3年全包 (~72萬！)",
+      "planB": "對數學特強、目標量化金融與精算的中產港生，性價比堪稱全歐洲天花板！",
+      "alternatives": "荷蘭：UvA Econometrics；意大利：Bocconi BAI/BEMACS；加拿大：Manitoba 精算。",
+      "advisorTip": "💡 量化隱藏皇牌：很多家長只知商科，唔知荷蘭「計量經濟 (Econometrics)」係歐洲頂級量化基金最愛的學位！"
+    },
+    {
+      "code": "EUR-IBCOM",
+      "fac": "歷史、文化與傳播學院 (ESHCC)",
+      "zh": "國際傳播與媒體 (IBCoM BSc 3年 🏆 學費僅 €13,500！)",
+      "en": "International Bachelor Communication & Media (IBCoM — 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "DSE 6 科 Lv 3+ ＋ 公民 A（須達英文 IELTS 要求）；對文商傳媒生非常友善！",
+      "ib": "中上文科／傳媒生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方非歐盟學費僅【€13,500/年】× 3 年 → 3 年全包約 HK$66–85 萬！",
+      "salary": "歐洲跨國品牌公關、數碼營銷、影視媒體與國際創意機構",
+      "career": "國際品牌傳播、數碼媒體策略、公關與廣告顧問",
+      "accreditation": "荷蘭排名前 2 傳媒名校（緊隨全球 #1 UvA 之後！）",
+      "rank": "比 UvA 傳媒更省錢兼鹿特丹租屋相對容易少許，3 年全包 HK$72 萬！",
+      "planBShort": "英美傳媒 (~160–315萬) vs 鹿特丹 IBCoM (~72萬！)",
+      "planB": "適合對國際傳媒、品牌與數碼創意有興趣的中上文科港生。",
+      "alternatives": "荷蘭：UvA 傳媒 (全球 #1)；新加坡：NTU 黃金輝；台灣：政大傳播 (~20萬)。",
+      "advisorTip": "鹿特丹為歐洲最大港口與現代建築之都，英語普及率高達 90%+，生活零語言障礙！"
+    },
+    {
+      "code": "EUR-PSY",
+      "fac": "社會與行為科學院 (ESSB)",
+      "zh": "國際心理學 / 國際社會挑戰管理 (BSc 3年)",
+      "en": "International Bachelor Psychology / MISOC (100% English!) [3 yrs, Rotterdam]",
+      "years": 3,
+      "median": "DSE 6 科 Lv 3+ ＋ 公民 A（心理學設選拔篩選，MISOC 聚焦公共管理與國際政策）",
+      "ib": "中上社科生友善",
+      "interview": "視專業評審",
+      "tuitionNote": "2026/27 確切單項待核（參考同校社科標準約 €13,500/年）→ 3 年全包約 HK$66–85 萬",
+      "salary": "國際組織、公共政策、企業人力資源與心理諮詢深造",
+      "career": "組織心理與 HR、國際公共政策顧問、升讀心理碩士",
+      "accreditation": "採荷蘭招牌 Problem-Based Learning (PBL) 小班討論教學法，實戰思辨力極強",
+      "rank": "小班 PBL 教學＋歐盟低預算，極適合喜歡互動討論的社科港生！",
+      "planBShort": "英國社科 (~150萬) vs 鹿特丹心理/MISOC (~72萬！)",
+      "planB": "畢業同樣享有 1 年荷蘭 Zoekjaar 開放工簽。",
+      "alternatives": "荷蘭：UvA 心理學/PPLE；英國：Bath/Exeter。",
+      "advisorTip": "荷蘭大學學費透明且 3 年畢業，唯一要注意的是荷蘭學生宿舍供應緊張，提早申請極關鍵！"
+    }
+  ]
+}

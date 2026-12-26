@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-nl",
+  "university": {
+    "name_zh": "代爾夫特理工大學",
+    "name_en": "Delft University of Technology (TU Delft)",
+    "region": "歐洲大陸（第 1 批：荷蘭 · 愛爾蘭 · 意大利英語主力）",
+    "city": "代爾夫特 (荷蘭)",
+    "tuition_policy": "2026/27 官方非歐盟學費 €19,906/年（2027/28 升至 €20,563）＋ 生活費 ~€14,200/年 ＝ 官方總預算 ~€34,106/年（3 年全包約 HK$85–92 萬！）",
+    "admissions_update_2026_27": "DSE 6 科 ≥Lv 3 ＋【強制 M1/M2】（航太另須物理）＋ 1/15 截止！🚨 全校僅 4 個全英文 BSc（機械/電機/土木為荷蘭語！）；🚨 荷蘭非華盛頓協議成員（HKIE 須個案評核）！",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（極嚴格數理門檻＋強制 M1/M2；中游生改看愛爾蘭 UCD 預科或荷蘭 HBO 工程）"
+      ],
+      "provider": "Studielink (1 月 15 日限額截止)",
+      "min_hkdse": "6 科 Lv 3+ ＋ 強制 M1 或 M2 ＋ IELTS 6.5 (單項≥6.0)",
+      "duration_impact": "3 年準時畢業（碩士幾乎 100% 全英文）",
+      "tuition_estimate": "€19,906/年（總預算 ~€34.1k/年）",
+      "budget_delta_hkd": "3 年全包 ~HK$88 萬，比英國 Imperial (~220萬) 平足 HK$130 萬！",
+      "progression_note": "機械/電機/土木想讀英文版，建議先在香港拿 HKIE 認證本科再來讀全英文 MSc！",
+      "advisor_tip": "🚨 雙重避坑：記住 TU Delft 機械/電機/土木本科係荷蘭語，且荷蘭非華盛頓協議成員！"
+    },
+    "official_sources": [
+      {
+        "label": "TU Delft 官方網站",
+        "url": "https://www.tudelft.nl/"
+      },
+      {
+        "label": "荷蘭學歷認證 (Nuffic)",
+        "url": "https://www.nuffic.nl/"
+      },
+      {
+        "label": "荷蘭移民局 (Zoekjaar 工簽)",
+        "url": "https://ind.nl/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "TUD-AERO",
+      "fac": "航空航天工程學院 (歐洲 #1 航太！)",
+      "zh": "航空航天工程 (BSc 3年 🏆 歐洲頂尖！強制 M1/M2＋物理！)",
+      "en": "Aerospace Engineering (BSc — 100% English, Numerus Fixus) [3 yrs, Delft]",
+      "years": 3,
+      "median": "⚠️ 官方核實：DSE 須 6 科全部 ≥Lv 3，【強制要求 M1 或 M2 ＋ 物理】！IELTS 6.5 (單項≥6.0)；⚠️ 限額專業【1 月 15 日】截止＋選拔考試！",
+      "ib": "頂尖數理尖子（必讀 M1/M2＋物理！）",
+      "interview": "設校內分流選拔試",
+      "tuitionNote": "2026/27 官方核實非歐盟學費【€19,906/年】（2027/28 升至 €20,563）＋ 代爾夫特生活費 ~€14,200/年 ＝ 首年總預算【~€34,106】→ 3 年全包約【HK$85–92 萬】！",
+      "salary": "Airbus 空中巴士、歐洲太空總署 (ESA)、ASML 光刻機巨頭與波音歐洲核心人才庫！",
+      "career": "航太與無人機工程師、ASML 精密工程、歐美頂尖工科碩士（⚠️ 回港考 HKIE 須個案評核！）",
+      "accreditation": "🚨【官方核實避坑】：荷蘭【不是】《華盛頓協議》成員國！TU Delft 工程雖享全球前 15 聲望，但回港申請 HKIE 特許工程師【不享自動互認】，須走 HKIE 個案學歷評估！",
+      "rank": "🏆 3 年全包僅 HK$88 萬讀全球前 10 航太神校（帝國理工/MIT 要 HK$220–300 萬！）",
+      "planBShort": "英國 Imperial 航太 (~220萬) vs TU Delft 3年航太 (~88萬，平足 HK$130萬！)",
+      "planB": "目標留在歐洲（Airbus / ASML / ESA）或赴美讀碩選 TU Delft 性價比吊打全球；若目標100%回港考 HKIE 則優先比較英澳加/愛爾蘭！",
+      "alternatives": "有 HKIE 華盛頓協議：愛爾蘭 TCD/UCD、英國 Imperial/Bristol、美國 Purdue (~165萬)。",
+      "advisorTip": "💡 核實級避坑：TU Delft 強制要求 DSE M1/M2 且 1 月 15 日截止！更要向家長說明荷蘭非華盛頓協議成員！"
+    },
+    {
+      "code": "TUD-CSE",
+      "fac": "電機、數學與計算機學院 (EEMCS)",
+      "zh": "計算機科學與工程 (CSE BSc 3年 🏆 100% 全英文！強制 M1/M2！)",
+      "en": "Computer Science and Engineering (BSc — 100% English, Numerus Fixus) [3 yrs]",
+      "years": 3,
+      "median": "DSE 6 科 ≥Lv 3 ＋【強制 M1 或 M2】＋ IELTS 6.5 (單項≥6.0)；限額專業【1 月 15 日】截止＋線上選拔試！",
+      "ib": "頂尖數理生（必讀 M1/M2！）",
+      "interview": "線上分流選拔試",
+      "tuitionNote": "2026/27 官方非歐盟學費【€19,906/年】＋ 生活費 ~€14,200/年 → 3 年全包約【HK$85–92 萬】！",
+      "salary": "荷蘭 ASML、Adyen、Booking.com、歐洲量子計算中心與矽谷 Big Tech 搶手神校！",
+      "career": "軟件與 AI 系統工程師、量子運算研發、歐洲科技大廠（CS 完全不靠 HKIE 執照！）",
+      "accreditation": "歐洲頂尖理工強校（QS 全球工程科技長期穩居前 15！），CS 行業只睇實力不睇華盛頓協議",
+      "rank": "🏆 3 年僅 HK$88 萬讀歐洲前 3 理工名校 CS，畢業享 1 年荷蘭 Zoekjaar 開放工簽！",
+      "planBShort": "英美 CS (~180–315萬) vs TU Delft 3年全英文 CS (~88萬！)",
+      "planB": "讀 CS 完全無須擔心荷蘭非華盛頓協議問題，性價比冠絕歐洲英語區！",
+      "alternatives": "荷蘭：UvA AI (~88萬)；瑞士：ETH Zurich (德語)；英國：Imperial/UCL。",
+      "advisorTip": "TU Delft 鄰近鹿特丹與海牙，治安純樸且生活費低於阿姆斯特丹！"
+    },
+    {
+      "code": "TUD-NANO",
+      "fac": "應用科學院 × 鹿特丹伊拉斯姆斯大學合辦",
+      "zh": "納米生物學 (Nanobiology BSc 3年 🏆 全英文跨校前沿神科！)",
+      "en": "Nanobiology (BSc — Joint with EUR, 100% English!) [3 yrs, Delft/Rotterdam]",
+      "years": 3,
+      "median": "DSE 6 科 ≥Lv 3 ＋ 強制 M1/M2 ＋ 物理/生物/化學理科基礎＋ IELTS 6.5",
+      "ib": "頂尖數理生科跨界生",
+      "interview": "視選拔要求",
+      "tuitionNote": "2026/27 官方非歐盟學費 €19,906/年 → 3 年全包約 HK$85–92 萬！",
+      "salary": "歐洲精準醫療、納米生物科技、ASML 生醫精密儀器與全球頂尖博士深造",
+      "career": "生物物理與納米研發、製藥與精準醫療數據科學家",
+      "accreditation": "TU Delft 與 Erasmus MC 醫學中心聯辦，歐洲極稀缺前沿跨學科本科",
+      "rank": "全校僅 4 個 100% 全英文 BSc 之一，結合物理數學與現代分子生物學！",
+      "planBShort": "英美生醫工程 (~180–300萬) vs TU Delft 納米生物 (~88萬！)",
+      "planB": "極適合數理強且熱愛尖端生命科學的理科尖子。",
+      "alternatives": "荷蘭：UvA AI；韓國：KAIST Bio & Brain (免費!)。",
+      "advisorTip": "TU Delft 碩士 (MSc) 幾乎 100% 全英文，本科畢業後無縫直升全球頂級理工 MSc！"
+    },
+    {
+      "code": "TUD-ECT",
+      "fac": "土木與地球科學院",
+      "zh": "地球、氣候與科技 (BSc 3年 — 全英文綠色能源與氣候工程！)",
+      "en": "Earth, Climate and Technology (formerly Applied Earth Sciences — 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "DSE 6 科 ≥Lv 3 ＋ 強制 M1/M2 ＋ 理科基礎＋ IELTS 6.5（非限額科，申請較航太/CS 友善！）",
+      "ib": "中上至高分理科生（必讀 M1/M2）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方非歐盟學費 €19,906/年 → 3 年全包約 HK$85–92 萬！",
+      "salary": "歐洲離岸風電、碳捕捉、地熱新能源與國際 ESG 工程顧問高薪緊缺！",
+      "career": "新能源與氣候科技工程師、地質與資源工程、國際能源巨頭",
+      "accreditation": "TU Delft 全校 4 個 100% 全英文 BSc 之一，緊貼歐洲綠色轉型核心",
+      "rank": "免面對航太/CS 極端限額淘汰，同樣拿 TU Delft 金字招牌與 1 年荷蘭工簽！",
+      "planBShort": "航太/CS 限額激烈 vs 地球氣候與科技 (非限額，同樣進歐洲前 3 理工！)",
+      "planB": "對喜歡新能源、環保與工程的理科生而言，上岸勝率遠高於航太與 CS。",
+      "alternatives": "紐西蘭：Waikato 氣候變化；英國：Imperial Earth Science。",
+      "advisorTip": "💡 避坑總結：TU Delft 全校本科只有【航太、CSE、納米生物、地球氣候】這 4 個全英文 BSc！"
+    },
+    {
+      "code": "TUD-NL",
+      "fac": "機械 / 電機 / 土木工程 (⚠️ 荷蘭語授課！)",
+      "zh": "機械 / 電機 / 土木工程 (⚠️ 本科僅設荷蘭語！建議改讀 MSc 全英文！)",
+      "en": "Mechanical / Electrical / Civil Engineering (⚠️ Dutch-Taught at BSc Level!) [3 yrs]",
+      "years": 3,
+      "median": "🚨【重要語言避坑】：TU Delft 傳統三大工科（機械/電機/土木）本科【均為荷蘭語授課】，不設全英文本科！",
+      "ib": "須高階荷蘭語 (NT2-II) 或本科讀完再報全英文 MSc！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 非歐盟學費 €19,906/年（但須另花時間學荷蘭語，對香港中學生極不實際）",
+      "salary": "荷蘭與德國頂級製造業與基建龍頭",
+      "career": "建議本科先在香港／愛爾蘭／英國讀完，再赴 TU Delft 讀 2 年【100% 全英文 MSc】！",
+      "accreditation": "⚠️ 本科為荷蘭語且荷蘭非華盛頓協議成員國！",
+      "rank": "千萬別誤以為 TU Delft 所有工程都是全英文——想讀英文機械／電機／土木請看愛爾蘭或英國！",
+      "planBShort": "TU Delft 本科機械/土木 (荷蘭語!) vs 愛爾蘭 TCD/UCD 英文工程 (HKIE 互認!)",
+      "planB": "如果對 TU Delft 有執念，最聰明做法是本科在香港拿 HKIE 認證，碩士再來 TU Delft 讀全英文 MSc！",
+      "alternatives": "歐洲全英文機械/土木：愛爾蘭 TCD/UCD (HKIE 互認！)、德國 TUM 全英文航太/管理。",
+      "advisorTip": "🚨 專業核實價值：幫家長即時避開「以為 TU Delft 土木/電機/機械係全英文」的常見盲點！"
+    }
+  ]
+}

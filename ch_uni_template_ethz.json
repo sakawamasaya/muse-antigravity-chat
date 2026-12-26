@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-ch",
+  "university": {
+    "name_zh": "蘇黎世聯邦理工學院",
+    "name_en": "ETH Zurich",
+    "region": "歐洲大陸（第 2 批：德瑞法頂尖強校）",
+    "city": "蘇黎世 (瑞士)",
+    "tuition_policy": "⚠️ 2025 秋季起國際生學費調升 3 倍至 CHF 2,190/學期（CHF 4,380/年 ≈ HK$3.9 萬！）＋ 雜費 CHF 148/年 ＋ 蘇黎世生活費 ~CHF 23.8k/年 → 3 年全包仍僅約 HK$75–80 萬！（建築系另加材料費 ~CHF 4.8k/年）",
+    "admissions_update_2026_27": "🚨 雙重硬門檻：(1) 3 月 31 日前交【德語 C1 證書】；(2) 【HKDSE 不可無條件直入】須持香港大學同科錄取證考 Reduced 入學試（否則考 Comprehensive 試）；🚨 瑞士非華盛頓協議！",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（全球前 7 神校；建議走「本科港英澳 → 碩士 ETH 100% 全英文 MSc」兩步走！）"
+      ],
+      "provider": "ETH Zurich 招生辦 / swissuniversities",
+      "min_hkdse": "HKDSE 須配香港大學錄取證考 Reduced Entrance Exam ＋ 德語 C1（3/31 死線）",
+      "duration_impact": "本科 3 年（建議改於碩士階段零德語赴讀 2 年全英文 MSc！）",
+      "tuition_estimate": "CHF 4,528/年（連蘇黎世生活費 ~CHF 28.2k/年）",
+      "budget_delta_hkd": "本科 3 年僅 HK$78 萬（碩士 2 年全英文僅 HK$52 萬！），比美國 MIT 便宜逾 220 萬！",
+      "progression_note": "第一年基礎大考 (Basisprüfung) 淘汰率高，學術嚴謹度極高。",
+      "advisor_tip": "💡 最聰明兩步走：香港尖子毋須硬考德語 C1＋入學試讀 ETH 本科，本科留港讀完再衝 ETH 100% 全英文 MSc（2 年僅 52 萬）！"
+    },
+    "official_sources": [
+      {
+        "label": "ETH Zurich 官方網站",
+        "url": "https://ethz.ch/"
+      },
+      {
+        "label": "瑞士大學外國學歷準則 (swissuniversities)",
+        "url": "https://www.swissuniversities.ch/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "ETH-CS",
+      "fac": "計算機科學系 (全球前 7 神校！愛因斯坦母校！)",
+      "zh": "計算機科學 (BSc 3年 🏆 2025 加費 3 倍後仍僅 HK$3.9萬/年！⚠️ 德語 C1＋入學試！)",
+      "en": "Computer Science (BSc — German C1 + ETH Entrance Exam for HKDSE!) [3 yrs, Zurich]",
+      "years": 3,
+      "median": "🚨【雙重超高硬門檻】：(1) 必須於【3 月 31 日前】交【德語 C1 證書】（Goethe C1 均分≥80 / TestDaF 3×5+1×4，遲交即拒！）；(2) 【HKDSE 不可無條件直入！】須持香港大學同科錄取證明考【ETH Reduced 入學試】，否則考 Comprehensive 入學試！",
+      "ib": "全球神級數理尖子＋德語 C1！",
+      "interview": "ETH 入學筆試（Reduced / Comprehensive Exam）",
+      "tuitionNote": "⚠️【2025 秋季起國際生學費調升 3 倍】：由 CHF 730/學期升至【CHF 2,190/學期（CHF 4,380/年 ≈ HK$3.9 萬/年！）】＋ 雜費 CHF 74/學期 ＝ 每年僅 CHF 4,528！＋ 蘇黎世生活費 CHF 23.6k–23.8k/年 ＝ 每年總計 ~CHF 28.2k → 3 年全包僅約【HK$75–80 萬】！",
+      "salary": "Google 蘇黎世 (歐洲最大 AI 研發總部！)、瑞士銀行量化、OpenAI 與全球頂級 PhD 天花板！",
+      "career": "AI 頂尖科學家、Google/Meta 歐洲核心架構師、量化交易員、MIT/Stanford 博士直通車",
+      "accreditation": "QS 世界大學長期穩居全球第 6–7 名、歐洲大陸絕對第 1 名（愛因斯坦與 22 位諾獎母校！）",
+      "rank": "🏆 就算加費 3 倍，3 年連蘇黎世食宿總計僅 HK$78 萬就能讀全球前 7 神校（MIT/史丹福要 HK$300 萬！）",
+      "planBShort": "美國 MIT/Stanford (~300萬) vs 瑞士 ETH Zurich 3年全包 (~78萬，須德語 C1！)",
+      "planB": "💡 聰明兩步走：ETH Zurich 本科要求德語 C1＋入學試難度極高，但【碩士 MSc 100% 全英文且免入學試】！香港尖子本科讀完 HKU/HKUST 再來 ETH 讀 2 年全英文碩士僅花 HK$50 萬！",
+      "alternatives": "歐陸全英文 CS：荷蘭 TU Delft (~88萬)、TUM Heilbronn (~48萬)；免費全英文：KAIST。",
+      "advisorTip": "💡 顧問最強兩步走建議：ETH 本科德語 C1＋入學試門檻太高，不如本科留港省錢，碩士零德語來讀 ETH 全球前 7 全英文 MSc！"
+    },
+    {
+      "code": "ETH-ENG",
+      "fac": "機械 / 電機與資訊科技學院",
+      "zh": "機械 / 電機工程 (BSc 3年 🏆 全球前 5 工程殿堂 ⚠️ 瑞士非華盛頓協議！)",
+      "en": "Mechanical / Electrical Engineering & IT (BSc — German C1) [3 yrs, Zurich]",
+      "years": 3,
+      "median": "強制 3/31 前交德語 C1 證書 ＋ HKDSE 須考 ETH Reduced / Comprehensive 入學試！",
+      "ib": "全球神級數理尖子＋德語 C1",
+      "interview": "ETH 入學筆試",
+      "tuitionNote": "2025/26–2026/27 國際生學費 CHF 4,380/年 ＋ 雜費 CHF 148 ＋ 蘇黎世生活費 ~CHF 23.8k/年 → 3 年全包約 HK$75–80 萬！",
+      "salary": "歐洲機械人 (ETH 機械人全球第 1 梯隊！)、ABB、瑞士精密製造與矽谷頂尖起薪",
+      "career": "機器人與自動化工程師、半導體與能源研發（⚠️ 瑞士非華盛頓協議，回港考 HKIE 須個案評估！）",
+      "accreditation": "🚨 瑞士【不是】《華盛頓協議》成員國，回港考 HKIE 須個案學歷評核——惟 ETH 全球名氣無人不識！",
+      "rank": "歐洲機械人與精密工程絕對霸主，3 年僅 HK$78 萬！",
+      "planBShort": "ETH 本科 (須德語 C1+考入學試) vs 本科讀港/英＋碩士來 ETH 全英文 MSc！",
+      "planB": "對中學生而言，讀完香港或英國本科再申 ETH 全英文 MSc 是更實際的頂尖路線。",
+      "alternatives": "英語區頂尖工程：英國 Imperial/Cambridge、美國 MIT/Stanford、新加坡 NUS/NTU。",
+      "advisorTip": "ETH 蘇黎世本科第一年淘汰率極高（Basisprüfung 基礎大考），學術強度冠絕歐洲！"
+    },
+    {
+      "code": "ETH-PHY",
+      "fac": "物理 / 數學系 (愛因斯坦母系！)",
+      "zh": "物理學 / 數學 (BSc 3年 🏆 愛因斯坦母系！3年全包 ~HK$78萬！)",
+      "en": "Physics / Mathematics (BSc — German C1) [3 yrs, Zurich]",
+      "years": 3,
+      "median": "強制德語 C1 (3/31 死線) ＋ HKDSE 須考 ETH 入學試",
+      "ib": "頂尖數理神童＋德語 C1",
+      "interview": "ETH 入學筆試",
+      "tuitionNote": "學費 CHF 4,380/年 ＋ 蘇黎世生活費 → 3 年全包約 HK$75–80 萬",
+      "salary": "歐洲核子研究組織 (CERN 就在瑞士！)、蘇黎世金融量化交易與全球頂尖學術殿堂",
+      "career": "量子與理論物理研究、量化金融 (Quant)、AI 基礎算法科學家",
+      "accreditation": "愛因斯坦與眾多菲爾茲獎／諾貝爾物理獎得主搖籃！",
+      "rank": "全球基礎科學神殿，學費僅為英美十分之一！",
+      "planBShort": "英美數理 (~200–300萬) vs ETH Zurich (~78萬)",
+      "planB": "如無德語 C1 基礎，建議鎖定 ETH 2 年制全英文 MSc。",
+      "alternatives": "英國：Cambridge/Oxford；日本：京都大學 iUP (零日文起！)。",
+      "advisorTip": "提醒家長：ETH 規定 3 月 31 日前交不出德語 C1 證書會直接被形式拒收，完全不設校內語文補習班！"
+    },
+    {
+      "code": "ETH-ARCH",
+      "fac": "建築系 (D-ARCH — 全球前 3 建築神校！)",
+      "zh": "建築學 (BSc 3年 🏆 全球建築前 3！⚠️ 材料費高達 CHF 4,800/年！)",
+      "en": "Architecture (D-ARCH BSc — German C1) [3 yrs, Zurich]",
+      "years": 3,
+      "median": "強制德語 C1 ＋ HKDSE 須考 ETH 入學試",
+      "ib": "頂尖建築創作與數理生＋德語 C1",
+      "interview": "ETH 入學筆試",
+      "tuitionNote": "學費 CHF 4,380/年 ＋ ⚠️ 官方特別提醒 D-ARCH 建築材料與考察費高達 ~CHF 4,800/年（遠高於其他系 CHF 1k–1.5k！）→ 3 年全包約 HK$85–92 萬",
+      "salary": "全球頂級建築大師事務所 (Herzog & de Meuron 等瑞士建築巨匠！)",
+      "career": "國際建築設計師、數碼建造研發（回港考 HKIA 須核對個案評核）",
+      "accreditation": "QS 全球建築與建築環境長年穩居世界前 3–4 名！",
+      "rank": "建築界夢想神殿，比美國 Cornell/USC 5 年 (~400 萬) 便宜逾 300 萬！",
+      "planBShort": "Cornell/UCL 建築 (~220–400萬) vs ETH 建築 (~88萬，須德語 C1！)",
+      "planB": "同工科一樣，若無德語 C1，建議本科讀香港/英國/台灣建築，碩士再衝 ETH 全英文 MSc！",
+      "alternatives": "英語建築：英國 UCL Bartlett/Bath、美國 Cornell/USC、香港 HKU/CUHK。",
+      "advisorTip": "ETH 官方預算特別點名建築系 (D-ARCH) 每年要多預 ~CHF 3,500 材料考察費，細心幫家長寫入預算表！"
+    },
+    {
+      "code": "ETH-PHARM",
+      "fac": "藥學與健康科學系",
+      "zh": "藥學科學 / 健康科學與科技 (BSc 3年 — 瑞士製藥巨頭中心！)",
+      "en": "Pharmaceutical Sciences / Health Sciences & Technology (BSc — German C1) [3 yrs]",
+      "years": 3,
+      "median": "強制德語 C1 ＋ HKDSE 須考 ETH 入學試",
+      "ib": "頂尖生化生＋德語 C1",
+      "interview": "ETH 入學筆試",
+      "tuitionNote": "學費 CHF 4,380/年 ＋ 蘇黎世生活費 → 3 年全包約 HK$75–80 萬",
+      "salary": "瑞士兩大全球製藥巨頭 (Novartis 諾華 / Roche 羅氏總部都在瑞士！) 核心研發基地！",
+      "career": "新藥與生物科技研發科學家、醫療科技工程師（回港做註冊藥劑師須另核 PPBHK 考試）",
+      "accreditation": "背靠全球最強瑞士醫藥生物科技產業集群",
+      "rank": "全球醫藥科研天花板＋超低瑞士公立學費！",
+      "planBShort": "英美藥學研發 (~180–280萬) vs ETH (~78萬)",
+      "planB": "同樣強烈建議零德語港生改走「本科港英澳 → 碩士 ETH 全英文 MSc」兩步走！",
+      "alternatives": "香港：HKU/CUHK 藥劑；澳洲：Monash 藥劑 (全球前 2！)。",
+      "advisorTip": "瑞士乃全球人均薪資最高國家之一，ETH 畢業生無論留在瑞士或去歐美都屬金字塔頂尖！"
+    }
+  ]
+}

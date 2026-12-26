@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-it",
+  "university": {
+    "name_zh": "博科尼大學",
+    "name_en": "Bocconi University",
+    "region": "歐洲大陸（第 1 批：荷蘭 · 愛爾蘭 · 意大利英語主力）",
+    "city": "米蘭 (意大利)",
+    "tuition_policy": "2026/27 官方統一學費 €17,000/年（分 3 期繳付）＋ 米蘭生活費 €11k–16k/年 → 3 年全包約 HK$70–85 萬！🏆 自動評核 20/40/60/80/100% 獎學金＋ISU 助學金最高全免兼派 €8k/年！",
+    "admissions_update_2026_27": "🚨 常規 3 年 BSc【不接受單獨 HKDSE】：100% 量化審核（無面試無文書！）＝ 55% Bocconi Online Test / SAT / ACT ＋ 45% 中四及中五校內 GPA！（WBB 則經 USC Common App 申請免強制 SAT！）",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（100% 量化成績決勝負：對中四中五 GPA 佳＋擅長標準化考試但課外活動一般的港生反而極有利！）"
+      ],
+      "provider": "Bocconi Online Test / SAT (無面試無文書)",
+      "min_hkdse": "HKDSE 僅用作 12 年學歷資格；錄取純看 55% 考試＋45% 中四中五 GPA",
+      "duration_impact": "3 年準時畢業（省 1 年！）",
+      "tuition_estimate": "€17,000/年（自動評核 20%–100% 減免＋ISU 助學金）",
+      "budget_delta_hkd": "🏆 3 年全包僅 HK$78 萬，比英國 LSE (~180 萬) 省足 HK$100 萬+，卻同享倫敦投行頂尖招募！",
+      "progression_note": "米蘭學生月票僅 €22/月、飯堂 €5/餐，歐陸生活性價比極高。",
+      "advisor_tip": "💡 考試型中產港生絕殺方案：唔想鬥英美虛浮課外活動？靠中四中五 GPA＋Bocconi 線上考，3 年花 78 萬直通倫敦投行！"
+    },
+    "official_sources": [
+      {
+        "label": "博科尼大學英文官網",
+        "url": "https://www.unibocconi.it/en"
+      },
+      {
+        "label": "香港教育局",
+        "url": "https://www.edb.gov.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "BOC-BIEF",
+      "fac": "博科尼商學院 (歐洲金融第 1 梯隊！)",
+      "zh": "國際經濟與金融 (BIEF BSc 3年 🏆 學費僅 €17,000！100% 量化錄取！)",
+      "en": "International Economics and Finance (BIEF — 100% English!) [3 yrs, Milan]",
+      "years": 3,
+      "median": "🚨【極關鍵錄取規則】：【不接受單獨 HKDSE！】100% 量化審核（無面試無文書無推薦信！）＝【55% Bocconi Online Test 或 SAT/ACT ＋ 45% 中四及中五校內成績 (GPA)】！（SAT 最低 1040，熱門 BIEF 競爭實錄約 ~1450–1500+）",
+      "ib": "中上至頂尖數理商科生（必考 Bocconi Test 或 SAT！）",
+      "interview": "無面試、無文書（100% 客觀分數決勝負！）",
+      "tuitionNote": "🏆 2026/27 官方 BSc 統一學費僅【€17,000/年（~HK$14.5 萬/年！）】（分 3 期繳付）＋ 米蘭生活費 €11k–16k/年 → 3 年全包僅約【HK$70–85 萬】！（🏆 自動評核 20/40/60/80/100% 學費減免＋ISU 助學金最高全免兼派 €8k/年！）",
+      "salary": "倫敦金融城 (City of London) 投行招聘量冠絕歐陸！Goldman/Morgan Stanley/JPM 歐洲頭號目標校！",
+      "career": "倫敦／香港／米蘭投資銀行、私募基金 (PE)、資產管理、管理顧問 MBB",
+      "accreditation": "歐洲大陸金融與商學排名長年穩居前 3–5（與 LSE/HEC Paris 齊名！），100% 全英文授課！",
+      "rank": "🏆 3 年全包僅 HK$78 萬打入倫敦華爾街頂級投行圈（比 LSE 省足 HK$100 萬+！）",
+      "planBShort": "英國 LSE 金融 (~180萬) vs 米蘭博科尼 BIEF 3年全包 (~78萬，倫敦投行頭號目標校！)",
+      "planB": "對不擅長寫英美虛浮課外活動文書、但中四中五成績好＋考試能力強的香港學生，博科尼 100% 量化收生簡直是天堂！",
+      "alternatives": "荷蘭低價商科：EUR RSM IBA (~75萬)；美國三聯：USC×HKUST×Bocconi WBB。",
+      "advisorTip": "💡 考試型港生最強跳板：博科尼唔睇課外活動唔睇面試——只要中四中五校內 GPA 佳＋考好 Bocconi 線上測試／SAT，3 年花 78 萬直通倫敦投行！"
+    },
+    {
+      "code": "BOC-BIEM",
+      "fac": "博科尼商學院",
+      "zh": "國際經濟與管理 (BIEM BSc 3年 🏆 學費 €17,000！自動評核最高全免！)",
+      "en": "International Economics and Management (BIEM — 100% English!) [3 yrs, Milan]",
+      "years": 3,
+      "median": "100% 量化審核：55% Bocconi Online Test / SAT / ACT ＋ 45% 中四及中五校內成績 (GPA)（門檻比 BIEF 略友善！）",
+      "ib": "中上商科生（必考 Bocconi Test 或 SAT）",
+      "interview": "無面試、無文書",
+      "tuitionNote": "2026/27 官方學費 €17,000/年 ＋ 米蘭生活費 €11k–16k/年 → 3 年全包約 HK$70–85 萬（自動評核 20%–100% 獎學金！）",
+      "salary": "米蘭全球奢侈品巨頭 (LVMH / Prada / Gucci)、跨國諮詢與歐洲投行核心招人科！",
+      "career": "奢侈品與時尚品牌管理、管理顧問、跨國企業戰略與市場營銷",
+      "accreditation": "歐洲頂級三重認證商學院，坐落全球時尚與設計之都米蘭",
+      "rank": "3 年全包 HK$78 萬讀歐洲頂級商科兼直通米蘭時尚奢侈品總部！",
+      "planBShort": "英國商科 (~160萬) vs 博科尼 BIEM 3年全包 (~78萬！)",
+      "planB": "記住中四中五校內成績佔比高達 45%，中四開始保持高 GPA 極度關鍵！",
+      "alternatives": "荷蘭：EUR RSM IBA (~75萬)、UvA 商科 (~75萬)。",
+      "advisorTip": "米蘭大學生月票 (27 歲以下) 僅 €22/月、校內飯堂正餐僅 €5，生活費遠低於倫敦紐約！"
+    },
+    {
+      "code": "BOC-BAI",
+      "fac": "計算與數據科學院",
+      "zh": "人工智能數學與計算科學 (BAI BSc 3年 🏆 歐洲頂尖 AI 數學！)",
+      "en": "Mathematical & Computing Sciences for Artificial Intelligence (BAI — 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "55% Bocconi Test / SAT (⚠️ 若交 SAT，數學必須 ≥600！) ＋ 45% 中四中五 GPA",
+      "ib": "頂尖數理尖子",
+      "interview": "無面試、無文書",
+      "tuitionNote": "2026/27 官方學費 €17,000/年 → 3 年全包約 HK$70–85 萬（自動評核 20%–100% 獎學金！）",
+      "salary": "倫敦與歐洲量化交易、AI 演算法研發與科技巨頭搶手神科",
+      "career": "AI 演算法科學家、量化研究員、數據架構師、歐美頂尖 AI 碩博",
+      "accreditation": "結合深度數學理論、物理建模與現代 AI 計算的歐洲高難度神科",
+      "rank": "3 年僅 HK$78 萬讀歐洲硬核 AI 數學本科，入學無須繁瑣文書！",
+      "planBShort": "英美 AI/數學 (~180–315萬) vs 博科尼 BAI (~78萬！)",
+      "planB": "對純數理強、想衝刺量化金融或 AI 科研的港生極具性價比。",
+      "alternatives": "荷蘭：UvA AI (~88萬)、EUR 計量經濟 (~72萬)；韓國：KAIST (免費!)。",
+      "advisorTip": "提醒理科生：申請 BAI 如用 SAT 成績，數學部分有硬性最低門檻 ≥600（實錄普遍 750+）！"
+    },
+    {
+      "code": "BOC-BEMACS",
+      "fac": "商學與數據跨學科",
+      "zh": "經濟、管理與電腦科學 (BEMACS BSc 3年 🏆 商科×AI 數據王牌！)",
+      "en": "Economics, Management and Computer Science (BEMACS — 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "55% Bocconi Test / SAT / ACT ＋ 45% 中四中五 GPA",
+      "ib": "中上至頂尖數理商科生",
+      "interview": "無面試、無文書",
+      "tuitionNote": "2026/27 官方學費 €17,000/年 → 3 年全包約 HK$70–85 萬（設 20%–100% 獎學金＋ISU 助學金！）",
+      "salary": "歐洲金融科技 (FinTech)、科技巨頭商業數據分析與策略顧問頂尖出路",
+      "career": "金融科技與商業分析師、數據驅動策略顧問、科技產品經理 (PM)",
+      "accreditation": "全歐洲最具人氣的「商科＋計算機＋大數據」跨界 3 年本科！",
+      "rank": "比純經濟多了硬核編程與數據分析，畢業橫跨投行與科技大廠！",
+      "planBShort": "香港三大雙學位 (極難入) vs 博科尼 BEMACS 3年 (~78萬！)",
+      "planB": "中產家庭若符合 ISU Bocconi 助學金資格，更可獲全免學費＋免費飯堂＋最高 €8,000/年津貼！",
+      "alternatives": "荷蘭：EUR 計量經濟；新加坡：NTU 商學+計算機。",
+      "advisorTip": "💡 中產助學彩蛋：ISU Bocconi 助學金按家庭經濟狀況審核，合資格家庭隨時連學費、飯堂同生活費全包！"
+    },
+    {
+      "code": "BOC-WBB",
+      "fac": "三校聯頒神科 (USC × 香港科大 HKUST × 博科尼！)",
+      "zh": "環球商業學士 (WBB 4年 🏆 跨歐美港三大洲拿 3 間名校聯頒學位！)",
+      "en": "World Bachelor in Business (WBB — USC × HKUST × Bocconi Triple Degree!) [4 yrs]",
+      "years": 4,
+      "median": "⚠️ 申請規則與一般 Bocconi 完全不同！須經【美國 USC Common App】全人審核申請（看 9–12 年級成績、文書、活動、推薦信，【SAT/ACT 屬 Test-Optional 免強制！】＋ IELTS/TOEFL）！",
+      "ib": "頂尖國際全才生（免強制 SAT！）",
+      "interview": "視評審安排",
+      "tuitionNote": "Year 1 美國 USC → Year 2 香港科大 HKUST → Year 3 意大利米蘭博科尼 → Year 4 三校任選！（按各校當年收費，4 年總預算較高，參考約 HK$200–250 萬+）",
+      "salary": "三大洲頂級商學院校友網一次集齊，橫掃全球投行、MBB 顧問與跨國家族企業！",
+      "career": "全球投資銀行、跨國策略顧問、奢侈品與科技高管、家族企業接班",
+      "accreditation": "🏆 全球首創 3 大洲 3 間頂級大學（美國 USC、香港科大、意大利博科尼）聯頒學位！",
+      "rank": "🏆 毋須考 Bocconi Test，大二更直接回香港科大讀書，係香港高淨值家庭最夢幻商科！",
+      "planBShort": "博科尼常規 3年 (~78萬，須考 Test/SAT) vs WBB 三大洲 4年 (~220萬+，免 SAT！)",
+      "planB": "預算約 HK$80 萬選博科尼常規 BIEF/BIEM；預算充裕追求三大洲人脈選 WBB！",
+      "alternatives": "歐美雙學位：Columbia Dual BA (Sciences Po / Trinity Dublin)。",
+      "advisorTip": "💡 提醒申請路徑：WBB 係經美國 USC Common App 報名，千萬別去 Bocconi 官網找 WBB 申請表！"
+    }
+  ]
+}

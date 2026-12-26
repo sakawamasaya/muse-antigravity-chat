@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0-edu-finance-ie",
+  "university": {
+    "name_zh": "都柏林聖三一大學",
+    "name_en": "Trinity College Dublin (TCD)",
+    "region": "歐洲大陸（第 1 批：荷蘭 · 愛爾蘭 · 意大利英語主力）",
+    "city": "都柏林 (愛爾蘭 — 歐洲矽谷)",
+    "tuition_policy": "2026/27 官方非歐盟學費：工程/CS €29,570/年、醫科 €60,000/年、人文/法/商參考 €20k–30k+/年（確數待核 PDF）＋ 雜費 €314（分 3 期繳付！）",
+    "admissions_update_2026_27": "🏆 工程獲 Engineers Ireland→HKIE 互認；普通法 LLB；設 TIFP 預科；學士享 1 年 Stamp 1G 工簽（碩士 2 年！）；🚨 醫科未上香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Trinity International Foundation Programme (TIFP — DSE 5 科含 2 科 Lv 4＋其餘 Lv 3，IELTS 5.0！)"
+      ],
+      "provider": "Trinity International Foundation Programme (TIFP)",
+      "min_hkdse": "DSE 5 科（除中文外至少 2 科 Lv 4、其餘 Lv 3+）；標準流 IELTS 5.0（法/藥/心須 6.0）；中五個案考慮",
+      "duration_impact": "1 年預科＋4 年本科（讀第 5 年碩士即享 2 年 Stamp 1G 工簽！）",
+      "tuition_estimate": "本科工程/CS €29,570/年（分 3 期繳付）",
+      "budget_delta_hkd": "4 年全包 ~HK$145–160 萬，比英國羅素名校便宜約 HK$30–60 萬且同為純英語母語環境！",
+      "progression_note": "都柏林為 Google/Apple/Meta/Stripe 歐洲總部，科技與商科實習機會全歐第一。",
+      "advisor_tip": "💡 脫歐後歐盟英語獨苗：讀完 TCD 工程／CS 既享 HKIE 互認又能直接用 Stamp 1G 衝刺歐洲矽谷！"
+    },
+    "official_sources": [
+      {
+        "label": "都柏林聖三一大學官網",
+        "url": "https://www.tcd.ie/"
+      },
+      {
+        "label": "TCD 2026/27 官方學費表",
+        "url": "https://www.tcd.ie/academicregistry/fees-and-payments/"
+      },
+      {
+        "label": "TCD 國際預科 (TIFP)",
+        "url": "https://www.tcd.ie/study/international/foundation-programme/"
+      },
+      {
+        "label": "愛爾蘭移民局 (Stamp 1G 工簽)",
+        "url": "https://www.irishimmigration.ie/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "TCD-ENG",
+      "fac": "工程學院 (Engineering — Engineers Ireland → HKIE！)",
+      "zh": "工程學 (BAI/MAI 4–5年 🏆 純英語歐盟＋Engineers Ireland→HKIE！)",
+      "en": "Engineering (TR032 — BAI/MAI, Washington Accord → HKIE!) [4 yrs, Dublin]",
+      "years": 4,
+      "median": "接受 HKDSE 直入（具體各院分數線待核官網）；🏆 中游港生可經【TCD TIFP 預科（DSE 5 科含 2 科 Lv 4＋其餘 Lv 3，IELTS 5.0！）】穩陣銜接！",
+      "ib": "中上理科生（設 TIFP 預科保底！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方非歐盟學費【€29,570/年（~HK$25.1 萬/年！）】＋ 雜費 €314 ＋ 都柏林生活費（官數待核，參考 ~€12k–16k/年）→ 4 年全包約【HK$145–160 萬】！（分 3 期繳付！）",
+      "salary": "都柏林為歐洲科技總部（Google / Apple / Meta / Intel / Stripe 歐洲總部！）＋ 享 1 年 Stamp 1G 開放工簽（碩士 2 年）！",
+      "career": "香港註冊工程師 (HKIE 華盛頓協議互認)、歐洲科技／基建／電機／軟件工程師",
+      "accreditation": "🏆 官方核實：Engineers Ireland 與香港 HKIE 同為《華盛頓協議》正式成員，TCD 認證工程學位與 HKIE 學術互認！",
+      "rank": "🏆 歐盟唯一純英語母語頂尖名校（愛爾蘭版牛劍！）＋ 兼獲 HKIE 互認＋歐洲矽谷地利！",
+      "planBShort": "英國頂尖工程 (~180–220萬) vs 都柏林聖三一工程 (~152萬，HKIE 互認！)",
+      "planB": "比英國羅素大學便宜約 HK$30–60 萬，且同樣是 100% 純英語母語環境與普通法/英聯邦學術血統！",
+      "alternatives": "愛爾蘭：UCD 工程 (凍費政策!)；荷蘭：TU Delft (非 HKIE 華盛頓協議)。",
+      "advisorTip": "💡 脫歐後歐盟英語獨苗：愛爾蘭成為歐盟唯一純英語母語國，TCD 工程既獲 HKIE 互認又背靠 Google/Meta 歐洲總部！"
+    },
+    {
+      "code": "TCD-CS",
+      "fac": "電腦科學與統計學院 (TR033)",
+      "zh": "電腦科學 / 商業與計算 (4年 🏆 背靠 Google/Meta/Stripe 歐洲總部！)",
+      "en": "Computer Science (TR033) / Business & Computing [4 yrs, Dublin]",
+      "years": 4,
+      "median": "DSE 直入；或讀 TIFP 預科（DSE 5 科含 2 科 4＋其餘 3，IELTS 5.0）銜接！",
+      "ib": "中上理科生（設 TIFP 預科）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方學費【€29,570/年】＋ 雜費 €314 → 4 年全包約【HK$145–160 萬】！",
+      "salary": "都柏林「歐洲矽谷」(Silicon Docks) 科技大廠招募密度冠絕歐洲！",
+      "career": "軟件與 AI 工程師、雲端架構師、金融科技開發（享 1 年 Stamp 1G 工簽；讀 1 年碩士升 2 年工簽！）",
+      "accreditation": "愛爾蘭排名第 1 頂尖大學電腦科學學院（與牛津/劍橋齊名的古老名校！）",
+      "rank": "🏆 歐洲矽谷心臟＋純英語環境＋4 年比英國省約 HK$30–50 萬！",
+      "planBShort": "英國 UCL/Imperial CS (~220萬) vs TCD 都柏林 CS (~152萬！)",
+      "planB": "如欲將畢業後留愛爾蘭開放工簽由 1 年延長至 2 年，TCD 第 5 年升讀整合碩士 (MAI/MCS) 即自動升級 2 年 Stamp 1G！",
+      "alternatives": "愛爾蘭：UCD CS (凍費政策)；荷蘭：TU Delft / UvA。",
+      "advisorTip": "💡 工簽升級技巧：愛爾蘭學士送 1 年 Stamp 1G 工簽，但讀多 1 年碩士 (NFQ Level 9) 立即升級為 2 年開放工簽！"
+    },
+    {
+      "code": "TCD-BIZ",
+      "fac": "聖三一商學院 (Global Business / BESS)",
+      "zh": "環球商業 / 商業經濟與社科 (BESS 4年 — 歐盟純英語三重認證！)",
+      "en": "Global Business / BESS (Business, Economics & Social Studies) [4 yrs, Dublin]",
+      "years": 4,
+      "median": "DSE 直入；或讀 TIFP 預科銜接（另設 Columbia Dual BA 歐美雙學位通道！）",
+      "ib": "中上商科生（設 TIFP 預科）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 商科學費參考區間約 €25,000–30,000+/年（確切單科代碼歐元數待核 TCD PDF）→ 4 年全包約 HK$135–160 萬",
+      "salary": "都柏林國際金融服務中心 (IFSC)、四大會計師行、科技巨頭商業營運與歐盟總部",
+      "career": "投資與商業銀行、科技企業戰略、管理顧問、會計審計",
+      "accreditation": "TCD 商學院獲 AACSB / EQUIS / AMBA 三重國際認證！",
+      "rank": "歐盟英語金融樞紐第 1 學府，BESS 彈性跨修商學、經濟、政治與社會學！",
+      "planBShort": "英國商科 (~160–200萬) vs TCD 商科 (~145萬，歐盟純英語！)",
+      "planB": "愛爾蘭是全球頂級科技與製藥公司的歐洲總部基地，商科實習與就業機會極豐。",
+      "alternatives": "愛爾蘭：UCD Quinn 商學院 (凍費!)；荷蘭：EUR RSM (~75萬)。",
+      "advisorTip": "聖三一大學 (TCD) 亦有與美國哥倫比亞大學合辦 Dual BA（頭 2 年都柏林＋後 2 年紐約哥大）！"
+    },
+    {
+      "code": "TCD-LAW",
+      "fac": "法學院 (普通法 LLB！) / 藥劑學院",
+      "zh": "法學士 (LLB 普通法 4年) / 藥劑學 (4–5年)",
+      "en": "Law (LLB — Common Law) / Pharmacy [4 yrs, Dublin]",
+      "years": 4,
+      "median": "DSE 直入；TIFP 預科法律/藥劑/心理流須 IELTS 6.0 (單項≥5.5)！",
+      "ib": "中上文科／理科生",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 人文法律參考約 €20,000–26,000+/年（確切代碼數待核 TCD PDF）→ 4 年全包約 HK$115–145 萬",
+      "salary": "愛爾蘭普通法律所、歐盟科技合規與隱私法 (GDPR 歐盟監管總部就在都柏林！) 核心人才！",
+      "career": "愛爾蘭普通法律師／科技合規與 GDPR 法律顧問／經轉換試報考香港 PCLL（細則待核）",
+      "accreditation": "🏆 歐盟唯一【普通法系】頂尖名校 LLB，對接香港普通法法律體系（須經香港 PCEA 轉換試）！",
+      "rank": "全球科技私隱法與 GDPR 監管中心，讀普通法兼享歐盟法律紅利！",
+      "planBShort": "英國 LLB (~160萬) vs TCD 普通法 LLB (~125–140萬！)",
+      "planB": "比英國 LLB 平一截，且坐擁歐盟普通法與科技合規獨特優勢。",
+      "alternatives": "英國普通法：Bristol/Durham/UCL/KCL；香港：HKU/CUHK/CityUHK。",
+      "advisorTip": "留意 TIFP 預科報讀法律／藥劑／心理分流要求較高英語 (IELTS 6.0)，而非一般商工科的 5.0！"
+    },
+    {
+      "code": "TCD-MED",
+      "fac": "醫學院 (MB BCh BAO 5年)",
+      "zh": "內外全科醫學士 (5年 ⚠️ 2026 €60,000/年，未上香港 MCHK 名單！)",
+      "en": "Medicine (MB BCh BAO, 5 yrs — ⚠️ NOT on HK MCHK Special Registration List!)",
+      "years": 5,
+      "median": "高分理科生＋HPAT/面試評核",
+      "ib": "頂尖理科生",
+      "interview": "醫學院選拔評核",
+      "tuitionNote": "⚠️ 2026/27 官方學費高達【€60,000/年（~HK$51 萬/年！）】× 5 年 ＋ 都柏林生活費 → 5 年總開支達【HK$310–330 萬】！",
+      "salary": "愛爾蘭及歐盟執業醫師；⚠️ 回港執業必須考取香港 LMCHK 執業試！",
+      "career": "愛爾蘭／歐盟執業醫生／考取 LMCHK 回港行醫",
+      "accreditation": "🚨【官方核實】：聖三一大學 (TCD) 與都柏林大學 (UCD) 醫科均【未列入】香港醫委會 (MCHK) 特別註冊名單！",
+      "rank": "歐洲頂尖百年醫學院，但花 HK$320 萬卻未上香港 MCHK，目標免試回港行醫應改選英國或紐澳！",
+      "planBShort": "英國/紐西蘭 5–6年 MCHK 醫科 (~280–310萬，免試！) vs 愛爾蘭醫科 (~320萬，須考 LMCHK！)",
+      "planB": "同樣花 HK$300 萬，英國 Bristol/Sheffield/UCL 或紐西蘭奧克蘭大學全部已上香港 MCHK 免試名單！",
+      "alternatives": "上榜 MCHK 醫科：紐西蘭奧克蘭大學 (~280萬)、英國 Bristol/Sheffield (~300萬)、澳洲 Monash (~345萬)。",
+      "advisorTip": "🚨 關鍵避坑：愛爾蘭醫科貴過紐西蘭又未上香港 MCHK 名單，目標回港執業切勿選錯！"
+    }
+  ]
+}

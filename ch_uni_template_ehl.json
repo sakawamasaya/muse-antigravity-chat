@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-ch",
+  "university": {
+    "name_zh": "洛桑酒店管理學院",
+    "name_en": "EHL Hospitality Business School",
+    "region": "歐洲大陸（第 2 批：德瑞法頂尖強校）",
+    "city": "洛桑 (瑞士) / 新加坡校區",
+    "tuition_policy": "2026/27 官方 4 年國際生帳單（預科 AP＋3 年本科）：學費 CHF 123,802 ＋ 設施費 CHF 48,210 ＋ 預付餐飲 CHF 11,863 ＝ 必繳 CHF 183,874；連最低校舍住宿 (~CHF 27k) 與保險 (~CHF 8.4k) → 4 年總計 ~CHF 219,300+（~HK$195–220 萬+，設需要型助學與 0% 貸款！）",
+    "admissions_update_2026_27": "🏆 100% 全英文（免法語）＋ 2 次強制半年全球實習（共 12 個月）＋ 96% 半年就業率！IB 最低 28/42（優先 30+）、HKDSE 須高中最後 3 年讀數學＋線上面試！設洛桑/新加坡/Passugg 三校區！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "全人面試與款待業氣質評核（IB 28/42 起，不唯狀元論，極適合高資產家庭實戰型子女！）",
+        "Passugg 校區瑞士專業文憑 (HF) 實作進階軌道"
+      ],
+      "provider": "EHL Admissions (Lausanne / Singapore / Passugg)",
+      "min_hkdse": "IB 28/42 (優先 30+) 或 HKDSE 具大學入學資格＋高中最後 3 年修讀數學＋線上面試",
+      "duration_impact": "4 年（含預科實戰年＋2 次半年全球帶薪實習！）",
+      "tuition_estimate": "4 年必繳校費 CHF 183,874（連食宿保險總預算 ~CHF 219.3k+ ≈ HK$195–220 萬+）",
+      "budget_delta_hkd": "屬高淨值家庭頂級投資（比美國 Cornell Nolan 酒店省逾 HK$100 萬；預算緊則改看韓國慶熙 ~52 萬／日本 APU ~46 萬）",
+      "progression_note": "錄取須交 CHF 6,000 不可退留位費；超過半數畢業生進 LVMH、私人銀行、豪華地產與管理顧問！",
+      "advisor_tip": "💡 企業老闆子女首選：EHL 係款待業與奢華品牌界「哈佛」，4 年 HK$210 萬正好配合瑞郎／多貨幣教育儲蓄規劃！"
+    },
+    "official_sources": [
+      {
+        "label": "EHL 洛桑酒店管理學院官網",
+        "url": "https://www.ehl.edu/"
+      },
+      {
+        "label": "瑞士大學外國學歷準則",
+        "url": "https://www.swissuniversities.ch/"
+      },
+      {
+        "label": "香港教育局",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "EHL-IHM",
+      "fac": "洛桑酒店管理學院 (全球 #1 酒店管理神殿！)",
+      "zh": "國際款待業管理理學士 (BSc 4年 🏆 全球第 1！100% 全英文＋2 次全球實習！)",
+      "en": "BSc in International Hospitality Management (100% English, 2 Global Internships) [4 yrs, Lausanne/Singapore]",
+      "years": 4,
+      "median": "🏆【100% 全英文授課，零法語起！】接受 IB (最低 28/42，優先 30+) 及 HKDSE（須高中最後 3 年修讀數學＋線上面試/能力評核＋動機書；確切 DSE 分數線未公開待核）！",
+      "ib": "IB 28–30+ / 中上至頂尖全人港生（重服務與管理氣質！）",
+      "interview": "強制線上面試＋能力評核",
+      "tuitionNote": "⚠️【高淨值家庭頂級教育投資！2026/27 官方核實 4 年國際生總帳單】：4 年學費 CHF 123,802 ＋ 設施服務費 CHF 48,210 ＋ 預付餐飲 CHF 11,863 ＝ 必繳校費【CHF 183,874】！連最低校舍住宿 (~CHF 27,035) 與醫保 (~CHF 8,400) → 4 年總預算約【CHF 219,300+ ≈ HK$195–220 萬+】（不含 HK$4.5 萬可退按金、機票及高年級校外租屋差額！設經濟需要部分助學與 0% 榮譽貸款！）",
+      "salary": "🏆 官方 96% 畢業半年內就業率！超過半數畢業生進入 LVMH、L'Oréal、私人銀行、豪華地產與諮詢！",
+      "career": "全球頂級奢華酒店高管、LVMH/開雲奢侈品品牌管理、私人銀行與高端客戶體驗、家族企業接班",
+      "accreditation": "🏆 連續多年穩居【QS 世界大學酒店與休閒管理第 1 名】，獲瑞士聯邦 HES-SO 與美國 NECHE 雙重認證！",
+      "rank": "🏆 全球款待業與奢侈品管理界「哈佛」！4 年含 2 次半年制全球帶薪實習（共 12 個月實戰履歷！）",
+      "planBShort": "香港 PolyU/韓國慶熙/日本 APU 酒管 (~20–55萬) vs 瑞士 EHL 全球 #1 (~205萬，奢華界頂尖人脈！)",
+      "planB": "幫高淨值家庭精準定位：EHL 賣的不是普通酒店前台技能，而是「全球奢華品牌＋高端金融客戶管理＋頂級校友圈」！",
+      "alternatives": "高性價比酒管：香港 PolyU、韓國慶熙 (~52萬)、日本 APU (~46萬)、英國 Surrey (DSE 332)。",
+      "advisorTip": "💡 高資產客戶最愛話題校：EHL 4 年總開支約 HK$205–220 萬，可選瑞士洛桑主校區或【新加坡校區】修讀，極受香港企業家子女青睞！"
+    },
+    {
+      "code": "EHL-LUX",
+      "fac": "奢侈品品牌與款待金融方向",
+      "zh": "奢侈品品牌管理與酒店金融 (BSc 4年 — LVMH / 私人銀行直通車！)",
+      "en": "Luxury Brand Management & Hospitality Finance Specialization [4 yrs, Lausanne]",
+      "years": 4,
+      "median": "100% 全英文＋高中 3 年數學＋線上面試（IB 28–30+ / HKDSE）",
+      "ib": "中上至高分全人港生",
+      "interview": "強制面試＋動機評核",
+      "tuitionNote": "4 年總預算約 CHF 219,300+（約 HK$195–220 萬+，含預科年＋2 次全球實習！）",
+      "salary": "LVMH、Richemont (歷峰集團就在瑞士！)、L'Oréal、瑞士私人銀行與頂級家族辦公室搶人！",
+      "career": "奢侈品集團品牌總監、高端零售與 VIP 客戶體驗、酒店私募與併購金融",
+      "accreditation": "全球唯一同時擁有米芝蓮星級教學餐廳 (Le Berceau des Sens) 與金融實戰課程的商學院！",
+      "rank": "🏆 超過 50% EHL 畢業生並不做傳統酒店，而是殺入奢侈品、私行、地產與跨國品牌管理！",
+      "planBShort": "英美普通商科 (~180–300萬) vs 瑞士 EHL 奢華管理 (~205萬，96% 就業率！)",
+      "planB": "對家族經營酒店、地產、餐飲或品牌生意的企業老闆家庭，EHL 幾乎是度身訂造的接班人搖籃！",
+      "alternatives": "意大利：Bocconi BIEM (米蘭奢侈品 ~78萬)；美國：Cornell Nolan 酒店 (~320萬)。",
+      "advisorTip": "💡 轉化企業老闆客戶金句：EHL 4 年 HK$210 萬預算，正好用你的多貨幣美元／瑞郎教育儲蓄計劃提早規劃！"
+    },
+    {
+      "code": "EHL-RE",
+      "fac": "房地產與酒店資產管理方向",
+      "zh": "房地產金融與酒店資產管理 (BSc 4年 — 地產私募與資產估值！)",
+      "en": "Real Estate & Hospitality Asset Management [4 yrs, Lausanne]",
+      "years": 4,
+      "median": "100% 全英文＋高中 3 年數學＋面試",
+      "ib": "中上商科數理港生",
+      "interview": "強制面試",
+      "tuitionNote": "4 年總預算約 CHF 219,300+（約 HK$195–220 萬+）",
+      "salary": "仲量聯行 (JLL)、世邦魏理仕 (CBRE)、酒店房地產私募基金 (REPE) 及香港大型發展商！",
+      "career": "酒店與商業地產投資分析師、資產管理總監、房地產私募基金",
+      "accreditation": "融合金融建模、酒店物業估值與資產優化的極稀缺商科專修",
+      "rank": "對香港地產與酒店世家而言，這比純理論商科實用十倍！",
+      "planBShort": "美國 Cornell Nolan 酒店地產 (~320萬) vs 瑞士 EHL (~205萬，省逾百萬！)",
+      "planB": "比美國康奈爾酒店學院便宜逾 HK$100 萬，兼享歐洲頂級款待人脈。",
+      "alternatives": "美國：Cornell Nolan；香港：PolyU / HKU 地產測量。",
+      "advisorTip": "EHL 課程包含兩次各 24 週（共 12 個月）強制實習，畢業時已經帶住一年全球大公司工作經驗！"
+    },
+    {
+      "code": "EHL-CUL",
+      "fac": "餐飲創業與高級廚藝方向 (Lausanne / Passugg)",
+      "zh": "餐飲創業與款待創新 (BSc 4年 — 米芝蓮星級教學實戰！)",
+      "en": "Culinary & F&B Entrepreneurship (incl. Passugg Practical Pathway) [4 yrs]",
+      "years": 4,
+      "median": "預科年 (AP) 親身於米芝蓮教學餐廳與酒莊實戰；另設 Passugg 校區瑞士專業文憑 (HF) 實作進階通道！",
+      "ib": "熱愛餐飲／創業的實戰型學生",
+      "interview": "強制面試",
+      "tuitionNote": "4 年洛桑總預算約 CHF 219,300+（約 HK$195–220 萬+；Passugg 專業軌道費用另核）",
+      "salary": "高端餐飲集團創辦人、國際美食與葡萄酒品牌管理、奢華款待業營運總監",
+      "career": "餐飲與精品酒店創業家、跨國 F&B 營運總監、品牌顧問",
+      "accreditation": "全球唯一擁有米芝蓮一星教學餐廳的頂尖商學院！",
+      "rank": "將「對美食與創業的熱愛」直接升級為全球 #1 瑞士商學院學位！",
+      "planBShort": "純廚藝學校 (無商學學位) vs EHL (米芝蓮實戰＋頂尖商管學士！)",
+      "planB": "讓家長放心：孩子不是只學煮飯，而是學成整套高端餐飲商業營運、財務與品牌管理！",
+      "alternatives": "紐西蘭：Lincoln 葡萄酒科學 (~82萬)；香港：PolyU 酒店管理。",
+      "advisorTip": "EHL 新加坡校區同樣提供全英文 BSc 課程，讓香港家長有多一個離家更近的亞洲選擇！"
+    },
+    {
+      "code": "EHL-SG",
+      "fac": "多校區彈性選擇 (洛桑 / 新加坡 / Passugg)",
+      "zh": "洛桑 × 新加坡雙城跨校區修讀 (4年 — 歐亞高端人脈兼得！)",
+      "en": "Multi-Campus BSc Track (Lausanne Switzerland + Singapore Campus) [4 yrs]",
+      "years": 4,
+      "median": "統一 EHL 國際收生標準（100% 全英文，IB 28–30+ / HKDSE）",
+      "ib": "追求歐亞雙棲視野的香港學生",
+      "interview": "強制面試",
+      "tuitionNote": "瑞士洛桑 4 年約 HK$195–220 萬+（新加坡校區生活費及學費細項按當屆調整）",
+      "salary": "歐洲奢華品牌總部 ＋ 亞太新加坡／香港高端酒店與私行雙邊人脈網",
+      "career": "亞太及歐洲高端款待業領袖、奢侈品零售管理、跨國品牌顧問",
+      "accreditation": "頒發同一張全球 #1 瑞士 EHL 學士學位證書！",
+      "rank": "在歐洲建立頂級品味＋在新加坡對接亞太市場，極具戰略眼光！",
+      "planBShort": "全期留瑞士 vs 洛桑＋新加坡雙城體驗",
+      "planB": "若家庭預算暫時未達 200 萬，可先對比英國 Surrey、韓國慶熙 (~52萬) 或日本 APU (~46萬)。",
+      "alternatives": "亞洲頂尖酒管：香港 PolyU、韓國慶熙 (~52萬)、日本 APU (~46萬)。",
+      "advisorTip": "💡 財務規劃提醒：EHL 錄取後須先繳 CHF 6,000 不可退還留位費，且不設自動成績獎學金（僅設經濟需要助學與 0% 貸款），務必提早備足瑞郎資金！"
+    }
+  ]
+}

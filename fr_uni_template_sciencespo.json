@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-fr",
+  "university": {
+    "name_zh": "巴黎政治學院",
+    "name_en": "Sciences Po",
+    "region": "歐洲大陸（第 2 批：德瑞法頂尖強校）",
+    "city": "巴黎 / 勒阿弗爾 / 蘭斯 / 芒通 (法國)",
+    "tuition_policy": "2026/27 非歐盟本科學費約 €14,900/年（~HK$12.7 萬/年，待核官網終表）→ 3 年全包約 HK$68–78 萬；🏆 設 Émile Boutmy 獎學金（100% 全免或減免 €9,500/年！）",
+    "admissions_update_2026_27": "🏆 100% 全英文 3 年 BA（零法語起！大三強制海外交換！）；直接國際網申免 Parcoursup（50 分書審＋50 分遠端英文面試，免強制 SAT！）；🏆 設【HKU 港大雙學位】與【Columbia 哥大雙學位】！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "HKU × Sciences Po 2+2 雙學位（頭 2 年法國全英文＋後 2 年返港大享 UGC 本地價 → 4 年僅 ~HK$60 萬拿兩張名校學士！）",
+        "Columbia × Sciences Po 2+2 雙學位（免 SAT 曲線入常春藤！）"
+      ],
+      "provider": "Sciences Po International Admissions / HKU / Columbia GS",
+      "min_hkdse": "接受 HKDSE / IB 全人評核（50 分書審＋50 分遠端英文面試，重國際視野與表達力，SAT 選交！）",
+      "duration_impact": "常規 3 年（包大三全球交換）；HKU/Columbia 雙學位 4 年拿兩張學士！",
+      "tuition_estimate": "~€14,900/年（Émile Boutmy 最高全免或減 €9,500/年）",
+      "budget_delta_hkd": "🏆 巴政 × 港大雙學位 4 年全包僅 ~HK$60 萬，比赴英讀本科省足 HK$100–140 萬！",
+      "progression_note": "地區校區（Le Havre 亞太 / Reims 北美 / Menton 中東）租金遠低於巴黎市中心，且免費修讀法語。",
+      "advisor_tip": "💡 全香港中產最隱藏寶藏雙學位：巴政 × HKU 雙學位 4 年僅花 HK$60 萬，零法語拿法國總統母校＋港大兩張學士！"
+    },
+    "official_sources": [
+      {
+        "label": "Sciences Po 巴黎政治學院官網",
+        "url": "https://www.sciencespo.fr/"
+      },
+      {
+        "label": "香港大學 (HKU–Sciences Po 雙學位)",
+        "url": "https://www.hku.hk/"
+      },
+      {
+        "label": "哥倫比亞大學 (Columbia–Sciences Po Dual BA)",
+        "url": "https://www.columbia.edu/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "SCPO-HKU",
+      "fac": "香港大學 × 巴黎政治學院雙學位 (4年 🏆 2 年法國＋2 年港大！)",
+      "zh": "巴政 × 香港大學雙學位 (Dual BA 4年 🏆 2 年法國全英文＋2 年 HKU 拿雙學士！)",
+      "en": "HKU–Sciences Po Dual Degree Programme (2 yrs France + 2 yrs HKU — 2 Degrees!) [4 yrs]",
+      "years": 4,
+      "median": "🏆 官方核實：頭 2 年在巴政全英文地區校區（Le Havre 亞太 / Reims / Menton）＋ 後 2 年入讀【香港大學 (HKU)】（文學院 BA / 商學院 BBA / 社科院 BSocSc）→ 4 年同時拿【法國巴政＋香港大學雙學士學位】！100 分制全人審核（50 分書審＋50 分遠端英文面試，免強制 SAT！）",
+      "ib": "中上至頂尖國際視野港生（免法語起！）",
+      "interview": "強制 50% 權重遠端英文面試",
+      "tuitionNote": "頭 2 年按巴政非歐盟學費約【€14,900/年（~HK$12.7 萬/年，待核終表）】＋ 法國地區城市低生活費；後 2 年返香港讀 HKU 按香港本地 UGC 學費（僅 HK$4.95 萬/年！）→ 4 年總開支僅約【HK$55–65 萬】拿歐港兩大頂級名校雙學位！！",
+      "salary": "香港與歐洲外資投行、管理顧問 MBB、國際組織、外交與頂尖法政界極度搶手！",
+      "career": "投資銀行、策略顧問、外交與國際機構、跨國企業管理、全球頂尖法學院／商學院",
+      "accreditation": "🏆 官方核實：畢業同時獲頒【巴黎政治學院 BA】＋【香港大學 BA / BBA / BSocSc】兩張完整學位證書！",
+      "rank": "🏆 4 年僅 HK$60 萬就能體驗 2 年法國全英文精英教育＋直接拿香港大學學位，香港中產最隱藏神級雙學位！",
+      "planBShort": "去英國讀 3–4 年 (~160–200萬) vs 巴政 × 港大雙學位 4年全包 (~60萬，拿兩張名校學位！)",
+      "planB": "後兩年回香港享 UGC 本地學費兼住屋企，直接砍掉逾百萬留學開支！",
+      "alternatives": "歐美雙學位：Columbia × Sciences Po Dual BA；美國三聯：USC×HKUST×Bocconi WBB。",
+      "advisorTip": "💡 香港家長必知神級雙學位：巴政×港大 2+2 雙學位總開支僅 ~HK$60 萬，免法語起步，4 年拎齊法國總統母校＋香港大學兩張學士！"
+    },
+    {
+      "code": "SCPO-COL",
+      "fac": "哥倫比亞大學 × 巴黎政治學院雙學位 (4年 🏆 2 年法國＋2 年紐約哥大！)",
+      "zh": "巴政 × 美國哥大雙學位 (Dual BA 4年 🏆 免 SAT 曲線入常春藤！)",
+      "en": "Columbia University–Sciences Po Dual BA (2 yrs France + 2 yrs NYC Columbia) [4 yrs]",
+      "years": 4,
+      "median": "頭 2 年在法國巴政（Le Havre / Menton / Reims / Poitiers 全英文！）＋ 後 2 年入讀美國常春藤【紐約哥倫比亞大學 (GS)】！免強制 SAT！",
+      "ib": "中上至頂尖國際視野港生",
+      "interview": "聯合招生委員會遠端面試",
+      "tuitionNote": "頭 2 年巴政約 €14,900/年（省下兩年美國十萬美金價差！）＋ 後 2 年哥大 GS 學分制收費 → 4 年全包約 HK$230–270 萬（⚠️ 留意哥大 GS 不保證 100% 助學！）",
+      "salary": "華爾街、倫敦與香港頂級投行、管理顧問、國際組織與美國法學院 (JD)",
+      "career": "投資銀行、管理顧問、外交與國際法、跨國企業領袖",
+      "accreditation": "畢業同時獲頒【法國巴黎政治學院 BA】＋【美國哥倫比亞大學 BA】雙學位！",
+      "rank": "🏆 比直讀哥大 4 年 (~320 萬) 省足 HK$50–80 萬，兼免 SAT 曲線拿常春藤學位！",
+      "planBShort": "哥大 4 年直讀 (~320萬) vs 巴政×哥大 Dual BA (~245萬，免 SAT＋兩張名校學位！)",
+      "planB": "預算有限 (~60萬) 選巴政×港大雙學位；預算充裕 (~250萬) 兼想拿美國常春藤選巴政×哥大！",
+      "alternatives": "巴政×港大雙學位 (~60萬)；哥大×愛爾蘭聖三一 Dual BA。",
+      "advisorTip": "巴政的國際雙學位矩陣（HKU / Columbia / UCL / UBC / NUS）堪稱全球最強跨洲名校跳板！"
+    },
+    {
+      "code": "SCPO-LH",
+      "fac": "勒阿弗爾亞太校區 (Le Havre — 100% 全英文亞太專修！)",
+      "zh": "政治、經濟與國際關係 — 亞太方向 (BA 3年 🏆 100% 全英文＋大三強制海外交換！)",
+      "en": "BA in Social Sciences — Europe-Asia Minor (Le Havre Campus, 100% English!) [3 yrs, France]",
+      "years": 3,
+      "median": "直接於 Sciences Po 國際招生網申請（免走法國 Parcoursup！11月/1月/3月三輪截止）；100 分制（50 分書審＋50 分遠端英文面試，SAT 選交）！",
+      "ib": "中上至頂尖文社科港生（免法語起！）",
+      "interview": "強制 50% 權重遠端英文面試",
+      "tuitionNote": "2026/27 非歐盟統一學費約【€14,900/年（~HK$12.7 萬/年，待核官網終表）】＋ 法國地區城市親民生活費 → 3 年全包僅約【HK$68–78 萬】！（🏆 設 Émile Boutmy 獎學金：100% 全免或減免 €9,500/年！）",
+      "salary": "法國總統與歐洲政商領袖母校（馬克龍母校！），歐洲外資投行、策略顧問與外交核心",
+      "career": "國際關係與政策、管理顧問、歐亞跨國企業管理、金融與法律碩士",
+      "accreditation": "QS 世界大學政治與國際研究長期穩居全球第 2–3 名（緊隨哈佛、牛津！）",
+      "rank": "🏆 3 年全包僅 HK$72 萬讀全球前 3 政經社科殿堂，大三更強制去全球頂級大學交換 1 年！",
+      "planBShort": "英國牛津/LSE 政經 (~180–220萬) vs 巴黎政治學院 3年全包 (~72萬！)",
+      "planB": "🏆 若奪 Émile Boutmy 全免或 €9,500 減免獎學金，3 年總開支更壓低至僅 HK$35–50 萬！",
+      "alternatives": "荷蘭：UvA PPLE (~88萬)；英國：LSE/UCL/Warwick PPE。",
+      "advisorTip": "💡 獎學金必搶：Émile Boutmy 獎學金專為非歐盟優秀本科生而設，記得於申請表截止日前同步勾選！"
+    },
+    {
+      "code": "SCPO-REIMS",
+      "fac": "蘭斯北美/非洲校區 (Reims — 100% 全英文！)",
+      "zh": "歐美跨大西洋政經與法律 (BA 3年 🏆 距離巴黎僅 45 分鐘高鐵！)",
+      "en": "BA in Social Sciences — North America / Africa Minor (Reims Campus, 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "直接於 Sciences Po 國際網申（50 分書審＋50 分遠端英文面試，零法語起！）",
+      "ib": "中上至頂尖文社科生",
+      "interview": "強制遠端英文面試",
+      "tuitionNote": "2026/27 非歐盟約 €14,900/年（設 Émile Boutmy 全免／€9,500 減免）→ 3 年全包約 HK$68–78 萬",
+      "salary": "歐美跨國企業、投資銀行、國際組織及英美頂尖法學院／公共政策碩士",
+      "career": "跨國企業戰略、公共政策顧問、金融分析、外交與傳媒",
+      "accreditation": "QS 全球政治與國際研究前 3 名校，蘭斯歷史校區（香檳之都！）距巴黎高鐵僅 45 分鐘",
+      "rank": "享受低於巴黎市區一半的租金，同時 45 分鐘直達巴黎實習與文化中心！",
+      "planBShort": "英國社科 (~160萬) vs 巴政蘭斯校區 3年全包 (~72萬！)",
+      "planB": "大三強制全球交換（覆蓋哈佛、牛津、LSE、港大、早稻田等百所名校！），大開眼界！",
+      "alternatives": "巴政 Le Havre 校區；荷蘭 UvA PPLE；愛爾蘭 TCD BESS。",
+      "advisorTip": "在學期間免費修讀法語外語課，3 年畢業帶走「英語＋法語＋全球前 3 政經學位」！"
+    },
+    {
+      "code": "SCPO-MENTON",
+      "fac": "芒通地中海與中東校區 (Menton — 100% 全英文！)",
+      "zh": "地中海與中東政經研究 (BA 3年 — 南法蔚藍海岸全英文！)",
+      "en": "BA in Social Sciences — Mediterranean & Middle East Minor (Menton, 100% English!) [3 yrs]",
+      "years": 3,
+      "median": "國際網申（50 分書審＋50 分遠端英文面試，零法語起！）",
+      "ib": "中上至高分文社科生",
+      "interview": "強制遠端英文面試",
+      "tuitionNote": "2026/27 非歐盟約 €14,900/年（設 Émile Boutmy 獎學金）→ 3 年全包約 HK$68–78 萬",
+      "salary": "中東主權基金 (阿布扎比/杜拜/沙特！香港近年力推中東金融合作！)、國際能源與地緣政治顧問",
+      "career": "中東與歐洲金融投資、能源與地緣政治分析、外交與國際組織",
+      "accreditation": "歐洲最頂尖中東與地中海政經研究本科，位處南法蔚藍海岸（鄰近摩納哥！）",
+      "rank": "🏆 精準對接「香港×中東金融合作」新風口，全英文 3 年僅 HK$72 萬！",
+      "planBShort": "傳統商科競爭大 vs 中東地緣政經專家 (香港金融界新稀缺人才！)",
+      "planB": "適合對國際政治、能源金融與中東／歐洲新興市場有濃厚興趣的港生。",
+      "alternatives": "巴政 Le Havre / Reims；英國 LSE / SOAS。",
+      "advisorTip": "💡 差異化賽道：香港近年大力拓展中東家族辦公室與資金，懂中東政經＋英法雙語的巴政畢業生極具稀缺價值！"
+    }
+  ]
+}

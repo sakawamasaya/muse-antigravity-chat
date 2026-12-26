@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-de",
+  "university": {
+    "name_zh": "慕尼黑大學",
+    "name_en": "LMU Munich (Ludwig-Maximilians-Universität München)",
+    "region": "歐洲大陸（第 2 批：德瑞法頂尖強校）",
+    "city": "慕尼黑 (德國)",
+    "tuition_policy": "🏆 堅守【€0 免學費】（不同於 TUM 收費！），2026/27 僅交學期雜費 €97/學期（約 HK$1,650/年，不含交通票）＋ 慕尼黑生活費 → 3 年全包約 HK$36–48 萬！",
+    "admissions_update_2026_27": "本科為德語授課（須德語 C1，不設常規全英文本科）；Anabin HKDSE 直入或 1 年 Studienkolleg；🚨 德國零間醫學院上香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Studienkolleg 1 年預科 → €0 免學費升讀德國綜合排名第 1 大學！"
+      ],
+      "provider": "巴伐利亞公立 Studienkolleg (慕尼黑)",
+      "min_hkdse": "HKDSE＋德語預科過渡至 C1",
+      "duration_impact": "1 年預科＋3 年本科 ＝ 4 年",
+      "tuition_estimate": "€0 學費（雜費 €97/學期）",
+      "budget_delta_hkd": "3 年全包僅 HK$36–48 萬，平過留港讀自資大學！",
+      "progression_note": "零德語港生請改報荷蘭 UvA/EUR、愛爾蘭 TCD/UCD 或法國 Sciences Po 全英文。",
+      "advisor_tip": "💡 巴伐利亞雙雄對比：TUM 已開始收國際生學費，但 LMU 依然 €0 免學費，懂德語的尖子首選 LMU！"
+    },
+    "official_sources": [
+      {
+        "label": "慕尼黑大學官網 (LMU)",
+        "url": "https://www.lmu.de/"
+      },
+      {
+        "label": "DAAD 德國入學資格查詢",
+        "url": "https://www.daad.de/en/studying-in-germany/requirements/admission-database/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "LMU-BWL",
+      "fac": "慕尼黑管理學院 (BWL) / 經濟學院 (VWL)",
+      "zh": "工商管理 / 經濟學 (BSc 3年 🏆 慕尼黑市中心維持 €0 免學費！)",
+      "en": "Business Administration (BWL) / Economics (VWL) [€0 Tuition, German C1, 3 yrs]",
+      "years": 3,
+      "median": "⚠️ 本科為德語授課（須德語 C1，不設常規 100% 全英文本科！）；Anabin HKDSE 直入或 1 年 Studienkolleg W-Kurs！",
+      "ib": "須德語 C1＋中上至高分文商生",
+      "interview": "無常規面試",
+      "tuitionNote": "🏆【官方核實：LMU 堅守 €0 免學費！】雖巴伐利亞州准許收費（TUM 已收），但 LMU 2026/27 維持【€0 學費】，僅交學期費【€97/學期（€194/年 ≈ HK$1,650！）】（不含交通票）＋ 慕尼黑生活費 → 3 年全包僅約【HK$36–48 萬】！",
+      "salary": "慕尼黑金融保險總部 (Allianz / Munich Re 總部！)、MBB 顧問與德國頂尖商界核心校！",
+      "career": "投資銀行、保險與再保險總部、管理顧問、企業財務（享 18 個月德國工簽！）",
+      "accreditation": "德國綜合排名第 1–2 頂尖大學（40+ 位諾貝爾獎得主！），LMU 商院獲 EQUIS 認證！",
+      "rank": "🏆 同在慕尼黑，LMU 比 TUM 每年再省 €4k–€6k 學費，3 年學費僅 HK$5,000！",
+      "planBShort": "TUM 收費管理 (~50萬) vs LMU €0 免學費商科 (~40萬，須德語 C1！)",
+      "planB": "不懂德語選 TUM 英語軌；懂德語 C1 必搶免費的 LMU 慕尼黑大學！",
+      "alternatives": "德國英語商科：TUM Management & Tech；荷蘭全英文：EUR/UvA (~75萬)。",
+      "advisorTip": "💡 政策對比亮點：巴伐利亞州兩大名校分道揚鑣——TUM 開始對國際生收學費，但 LMU 依然堅持 €0 免學費！"
+    },
+    {
+      "code": "LMU-PHY",
+      "fac": "物理學院 / 數學資訊學院",
+      "zh": "物理學 / 計算機科學 (BSc 3年 🏆 40+ 諾獎搖籃＋€0 免學費！)",
+      "en": "Physics / Computer Science (B.Sc. — €0 Tuition, German C1) [3 yrs, Munich]",
+      "years": 3,
+      "median": "須德語 C1；Anabin HKDSE 直入或 Studienkolleg T-Kurs 1 年",
+      "ib": "德語 C1＋頂尖數理生",
+      "interview": "無常規面試",
+      "tuitionNote": "€0 學費 ＋ €97/學期（約 HK$1,650/年）＋ 慕尼黑生活費 → 3 年全包約 HK$36–48 萬！",
+      "salary": "慕尼黑量子科技谷 (Munich Quantum Valley)、馬克斯普朗克研究所及全球頂尖科研博士",
+      "career": "量子與 AI 科學家、軟件與數據架構師、金融量化研究",
+      "accreditation": "歐洲基礎科學與量子物理最高殿堂之一（海森堡、普朗克等傳奇陣地！）",
+      "rank": "幾乎零學費讀歐洲前 5 基礎科學神校！",
+      "planBShort": "英美理科 (~180–300萬) vs LMU €0 物理/CS (~40萬！)",
+      "planB": "對熱愛純科學又懂德語的尖子而言，LMU 是全球最頂尖的免費科研聖地。",
+      "alternatives": "瑞士：ETH Zurich (CHF 4,380/年)；德國：RWTH Aachen (€0)。",
+      "advisorTip": "留意 LMU 2026 夏季起學期雜費由 €85 微調至 €97（仍僅 HK$825/學期！），不含免費交通票須另購月票。"
+    },
+    {
+      "code": "LMU-MED",
+      "fac": "醫學院 (Staatsexamen 6年 — 德國最頂尖醫學院之一！)",
+      "zh": "醫學科 (6年 ⚠️ €0 免費讀醫，但須德語 C1 且未上香港 MCHK！)",
+      "en": "Medicine (Staatsexamen, 6 yrs — €0 Tuition ⚠️ German C1 & NOT on HK MCHK!)",
+      "years": 6,
+      "median": "全德國競爭最激烈專業之一（須極頂尖分數＋德語 C1）；非歐盟名額極少 (~5%)",
+      "ib": "極限尖子＋母語級德語 C1",
+      "interview": "德國醫學測試 (TMS/TestAS)",
+      "tuitionNote": "€0 學費 ＋ €97/學期 × 6 年 → 6 年連慕尼黑生活費僅約 HK$72–90 萬（比英澳便宜 250 萬！）",
+      "salary": "德國大型大學附屬醫院高薪執業；⚠️ 回港行醫必須考取香港 LMCHK 執業試！",
+      "career": "德國／歐盟執業醫師／考取香港 LMCHK 試回港行醫",
+      "accreditation": "🚨【官方核實】：全德國【零間醫學院】列入香港醫委會 (MCHK) 特別註冊名單！",
+      "rank": "免費讀歐洲頂級醫科，但僅適合立志在德國／歐洲執業或懂高階德語的極少數學生！",
+      "planBShort": "紐西蘭/英國 MCHK 醫科 (~280–310萬，英語＋免試！) vs LMU 醫科 (~80萬，德語＋須考 LMCHK！)",
+      "planB": "目標免試回港行醫，直接鎖定香港兩大、紐西蘭奧克蘭、英國、澳洲或內地中山/復旦！",
+      "alternatives": "免試 MCHK 醫科：內地中山/復旦 (~20萬)、紐西蘭奧克蘭 (~280萬)、英國/澳洲。",
+      "advisorTip": "清晰核實：日、韓、台、愛爾蘭、德國均為「零間醫學院上香港 MCHK」，幫家長省下無數查證時間！"
+    },
+    {
+      "code": "LMU-LAW",
+      "fac": "法學院 (Staatsexamen — 德國頂尖法學院)",
+      "zh": "德國法律 (Staatsexamen 4.5年 — €0 免學費，主攻德國/歐盟法務)",
+      "en": "Law (Staatsexamen — €0 Tuition, German Legal System) [5 yrs, Munich]",
+      "years": 5,
+      "median": "須極高階德語 C1/C2 法律閱讀寫作能力",
+      "ib": "德語極佳文科尖子",
+      "interview": "無常規面試",
+      "tuitionNote": "€0 學費 ＋ €97/學期 → 5 年全包僅約 HK$60–75 萬",
+      "salary": "德國跨國律所、歐盟商業法與知識產權（慕尼黑為歐洲專利局總部！）",
+      "career": "德國執業律師／歐洲專利與商業法務（⚠️ 大陸法系不可直考香港 PCLL！）",
+      "accreditation": "德國法律與專利法最高殿堂之一",
+      "rank": "慕尼黑為歐洲專利局 (EPO) 總部所在，讀歐陸商法與專利法極具優勢！",
+      "planBShort": "香港/愛爾蘭普通法 LLB vs LMU 德國法 (主攻歐洲)",
+      "planB": "目標留港執業律師切勿讀德國大陸法本科，應選香港／英國／愛爾蘭普通法 LLB。",
+      "alternatives": "歐洲普通法 LLB：愛爾蘭 TCD/UCD、英國。",
+      "advisorTip": "清楚告知兩地法系差異，避免入錯行！"
+    },
+    {
+      "code": "LMU-HUM",
+      "fac": "人文與傳媒學院 (溝通科學 / 媒體 / 哲學)",
+      "zh": "傳播學 / 媒體與人文 (BA 3年 🏆 €0 免學費！)",
+      "en": "Communication / Media / Humanities (B.A. — €0 Tuition, German C1) [3 yrs]",
+      "years": 3,
+      "median": "須德語 C1（LMU 無常規全英文本科，僅英美文學等含大量英語課但行政框架仍為德語）",
+      "ib": "德語 C1 文科生",
+      "interview": "無常規面試",
+      "tuitionNote": "€0 學費 ＋ €97/學期 → 3 年連慕尼黑生活費約 HK$36–48 萬",
+      "salary": "慕尼黑媒體出版、文化機構與跨國企業公關",
+      "career": "德國與歐洲傳媒公關、文化出版、學術研究（享 18 個月德國工簽）",
+      "accreditation": "德國綜合大學人文社科排名第 1",
+      "rank": "€0 學費享受慕尼黑頂級文化都會與 40+ 諾獎名校底蘊！",
+      "planBShort": "不懂德語 → 荷蘭 UvA 全球 #1 全英文傳媒 (~75萬) vs 懂德語 → LMU (~40萬)",
+      "planB": "零德語文科生請直接鎖定荷蘭 UvA / EUR 或法國 Sciences Po 全英文！",
+      "alternatives": "歐陸全英文文社科：荷蘭 UvA (~75萬)、法國 Sciences Po (~75萬)。",
+      "advisorTip": "LMU 幾乎所有本科皆為德語授課，零德語港生應優先看荷蘭、愛爾蘭、法國巴政或德國 TUM 英語軌！"
+    }
+  ]
+}

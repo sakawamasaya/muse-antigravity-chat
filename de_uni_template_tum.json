@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-de",
+  "university": {
+    "name_zh": "慕尼黑工業大學",
+    "name_en": "Technical University of Munich (TUM)",
+    "region": "歐洲大陸（第 2 批：德瑞法頂尖強校）",
+    "city": "慕尼黑 / 海爾布隆 (德國)",
+    "tuition_policy": "⚠️ 2024/25–2026/27 更新：非歐盟本科收 €2,000–€3,000/學期（€4k–€6k/年 ≈ HK$3.4–5.1 萬！）＋ 雜費 ~€85–97 ＋ Sperrkonto €11,904/年（設經濟困難／績優全免學費獎學金！）",
+    "admissions_update_2026_27": "🏆 設全英文 Aerospace & Heilbronn Information Engineering（傳統 CS/機械為德語 C1）；Anabin HKDSE 未達直入須讀 1 年 Studienkolleg；畢業享 18 個月求職簽證；🚨 德國非華盛頓協議！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Studienkolleg 1 年德國大學預科 (T-Kurs / W-Kurs → 考過 FSP 升讀全德公立大學！)"
+      ],
+      "provider": "公立（免費）或私立 Studienkolleg / uni-assist VPD",
+      "min_hkdse": "HKDSE 未符合 Anabin 直接入學條件者，經 1 年預科考過 FSP 即可入讀",
+      "duration_impact": "1 年預科＋3 年本科 ＝ 4 年",
+      "tuition_estimate": "TUM 本科 €4k–€6k/年（可申經濟／績優全免學費！）",
+      "budget_delta_hkd": "3 年全包約 HK$42–60 萬，比英美工科平足 HK$150–250 萬！",
+      "progression_note": "須開立 Sperrkonto €11,904/年作簽證生活費證明；畢業享 18 個月德國開放求職簽證！",
+      "advisor_tip": "💡 零德語首選 TUM 全英文航太或 Heilbronn 資訊工程，3 年不到 HK$52 萬兼享 18 個月德國工簽！"
+    },
+    "official_sources": [
+      {
+        "label": "慕尼黑工大官網 (TUM)",
+        "url": "https://www.tum.de/"
+      },
+      {
+        "label": "DAAD 德國入學資格查詢",
+        "url": "https://www.daad.de/en/studying-in-germany/requirements/admission-database/"
+      },
+      {
+        "label": "德國官方簽證與 18 個月求職簽",
+        "url": "https://www.make-it-in-germany.com/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "TUM-AERO",
+      "fac": "航空航天學院 (100% 全英文 BSc！)",
+      "zh": "航空航天工程 (BSc 3年 🏆 100% 全英文！2026/27 €4,000–6,000/年！)",
+      "en": "Aerospace (B.Sc. — 100% English!) [3 yrs, Munich/Garching]",
+      "years": 3,
+      "median": "德國 Anabin 核定 HKDSE（須核對 2023/24+ 選科與 M1/M2 組合，未達直入須讀 1 年 Studienkolleg T-Kurs）；須經 uni-assist 辦 VPD！",
+      "ib": "高分理科生（免德語 C1！）",
+      "interview": "視專業評審",
+      "tuitionNote": "⚠️【重大 2024/25–2026/27 政策更新】：TUM 已取消國際生免學費！非歐盟本科現收【€2,000–€3,000/學期（€4,000–€6,000/年 ≈ HK$3.4–5.1 萬/年！）】＋ 學期雜費 ~€85–97 ＋ 限制提款帳戶 (Sperrkonto) €11,904/年（慕尼黑實質生活費較高）→ 3 年全包約【HK$45–60 萬】！（設經濟困難／績優全免學費獎學金！）",
+      "salary": "空中巴士 Airbus 慕尼黑總部、BMW、西門子 (Siemens) 及歐洲航太科技大廠核心招募校！",
+      "career": "航太與無人機工程師、歐洲汽車與工業科技研發（畢業享【18 個月德國開放求職簽證】！）",
+      "accreditation": "🚨【核實避坑】：德國【不是】《華盛頓協議》成員國！TUM 雖為全德第 1 工科名校，但回港申請 HKIE 特許工程師須走個案學歷評核！",
+      "rank": "🏆 即使開始收費，每年僅 HK$3.4–5.1 萬就讀德國第一工科 100% 全英文航太（英美要 HK$200–300 萬！）",
+      "planBShort": "英國 Imperial 航太 (~220萬) vs TUM 全英文航太 3年全包 (~52萬！)",
+      "planB": "經濟困難或成績極優異的國際生更可申請 TUM 全額學費豁免獎學金！",
+      "alternatives": "歐洲全英文航太：荷蘭 TU Delft (~88萬)；德國免學費 (德語)：RWTH Aachen (€0！)。",
+      "advisorTip": "💡 2026/27 資訊更新：很多舊文還寫「TUM 免費」——官方現已對非歐盟本科收 €2k–€3k/學期，但依然平過英國 75%！"
+    },
+    {
+      "code": "TUM-IE",
+      "fac": "計算資訊與科技學院 (Heilbronn 校區 — 英語主導！)",
+      "zh": "資訊工程 (Information Engineering BSc 3年 🏆 英語主導＋企業贊助校區！)",
+      "en": "Information Engineering (B.Sc. — Primarily English, TUM Campus Heilbronn) [3 yrs]",
+      "years": 3,
+      "median": "Anabin HKDSE 直入或 Studienkolleg 1 年預科；Heilbronn 校區生活費明顯低於慕尼黑市中心！",
+      "ib": "中上至高分理科生（英語主導！）",
+      "interview": "視評審安排",
+      "tuitionNote": "非歐盟本科 €2,000–€3,000/學期（€4,000–€6,000/年）＋ Heilbronn 較低生活費 → 3 年全包約 HK$42–52 萬！（可申學費豁免）",
+      "salary": "德國工業 4.0、AI 數碼轉型、SAP / Bosch / Schwarz 集團總部核心數碼人才！",
+      "career": "軟件與 AI 工程師、數據與雲端系統架構師（享 18 個月德國開放求職簽證！）",
+      "accreditation": "由德國零售巨頭 Schwarz 基金會重金打造的現代化全英文科技校區",
+      "rank": "🏆 避開慕尼黑高昂租金＋英語讀德國第 1 工大資訊工程，3 年全包不到 HK$52 萬！",
+      "planBShort": "荷蘭 TU Delft CSE (~88萬) vs TUM Heilbronn 資訊工程 (~48萬！)",
+      "planB": "CS/資訊工程進科技大廠完全不依賴 HKIE 華盛頓協議，性價比冠絕歐陸！",
+      "alternatives": "荷蘭：TU Delft / UvA AI；愛爾蘭：TCD/UCD CS。",
+      "advisorTip": "Heilbronn 校區租金比慕尼黑平近 40%，而且以英語為主導，極適合唔識德文的香港科技生！"
+    },
+    {
+      "code": "TUM-BWL",
+      "fac": "管理學院 (TUM School of Management)",
+      "zh": "管理與科技 / 管理與數據科學 (BSc 3年 🏆 商科×工程雙語/英語軌！)",
+      "en": "Management & Technology / Management & Data Science (TUM-BWL) [3 yrs]",
+      "years": 3,
+      "median": "Anabin HKDSE 直入或 Studienkolleg W-Kurs 1 年預科（確認當屆全英文/雙語軌比例）",
+      "ib": "中上數理商科生",
+      "interview": "視評審安排",
+      "tuitionNote": "非歐盟本科 €2,000–€3,000/學期 ＋ 生活費 → 3 年全包約 HK$45–58 萬",
+      "salary": "BMW、西門子、Allianz、MBB 慕尼黑管理顧問及歐洲科技獨角獸最愛「懂科技的商科生」！",
+      "career": "科技管理顧問、商業數據分析師、企業金融與供應鏈管理（享 18 個月德國工簽！）",
+      "accreditation": "TUM 管理學院獲 AACSB / EQUIS / AMBA 三重國際認證！",
+      "rank": "🏆 3 年全包僅 HK$50 萬讀三重認證「管理×科技」商學院，兼送 18 個月德國開放求職簽證！",
+      "planBShort": "英國三重認證商科 (~160萬) vs TUM 管理與科技 (~50萬！)",
+      "planB": "對數理佳的商科生而言，比荷蘭 EUR (~75萬) 仲平兼背靠德國工業總部群！",
+      "alternatives": "荷蘭：EUR RSM IBA (~75萬)；意大利：Bocconi BEMACS (~78萬)。",
+      "advisorTip": "德國畢業後享長達【18 個月】求職簽證且期間可自由打工無限制，比荷蘭 (12 個月) 更充裕！"
+    },
+    {
+      "code": "TUM-CS",
+      "fac": "計算資訊與科技學院 (慕尼黑 Garching — 德語授課為主)",
+      "zh": "計算機科學 / 機械 / 電機工程 (BSc 3年 ⚠️ 本科須德語 C1！)",
+      "en": "Computer Science / Mechanical / Electrical Engineering (German-Taught BSc) [3 yrs]",
+      "years": 3,
+      "median": "⚠️ 傳統王牌 CS/機械/電機本科以【德語授課（須德語 C1）】！HKDSE 未達直入須讀 1 年 Studienkolleg T-Kurs！",
+      "ib": "須高階德語 C1＋頂尖數理",
+      "interview": "視專業評審",
+      "tuitionNote": "非歐盟本科 €2,000–€3,000/學期 ＋ 慕尼黑生活費 → 3 年全包約 HK$45–60 萬",
+      "salary": "德國汽車 (BMW/賓士/保時捷)、西門子與歐洲 AI 工業巨頭最高起點",
+      "career": "AI 研發、汽車與機械人工程師（⚠️ 德國非華盛頓協議，回港考 HKIE 須個案評估）",
+      "accreditation": "德國工科長期穩居全國第 1、全球前 25！",
+      "rank": "若不懂德語，建議改報 TUM 全英文 Aerospace / Information Engineering 或先在香港讀本科再報 TUM 全英文碩士！",
+      "planBShort": "不懂德語硬考 C1 → 改報 TUM 全英文航太/資訊工程，或本科留港＋碩士來 TUM！",
+      "planB": "德國碩士 (MSc) 大量為全英文，很多香港學生走「本科香港/荷蘭 → 碩士 TUM」更省力！",
+      "alternatives": "德國免學費 (德語)：RWTH Aachen (€0！)；全英文歐洲：TU Delft / 愛爾蘭 TCD。",
+      "advisorTip": "💡 實話實說：德語 C1 對一般香港中學生門檻極高，零德語者應鎖定 TUM 全英文航太／資訊工程／管理軌！"
+    },
+    {
+      "code": "TUM-SUST",
+      "fac": "施特勞賓校區 / 化學與可持續管理",
+      "zh": "可持續管理與科技 / 化學工程 (BSc 3年 — 確認當屆英語軌！)",
+      "en": "Sustainable Management & Technology / Chemical Engineering (B.Sc.) [3 yrs]",
+      "years": 3,
+      "median": "Anabin HKDSE 直入或 Studienkolleg 1 年（2026/27 全英文 BSc 狀態須於 `tum.de` 核實待核）",
+      "ib": "中上理科／ESG 生",
+      "interview": "視專業評審",
+      "tuitionNote": "非歐盟本科 €2,000–€3,000/學期 ＋ 較低城市生活費 → 3 年全包約 HK$42–55 萬",
+      "salary": "歐洲綠色能源、循環經濟、ESG 與化工製藥巨頭 (BASF/Bayer)",
+      "career": "ESG 與能源轉型顧問、綠色化工工程師（享 18 個月德國工簽）",
+      "accreditation": "德國頂尖新能源與可持續科技跨學科本科",
+      "rank": "緊扣歐洲 2030/2050 碳中和政策紅利，就業需求穩定！",
+      "planBShort": "英澳 ESG/環境 (~150萬) vs TUM 可持續科技 (~48萬！)",
+      "planB": "留意開學前須開立德國限制提款帳戶 (Sperrkonto €11,904/年 ≈ HK$10.1 萬) 作簽證生活費證明。",
+      "alternatives": "荷蘭：TU Delft 地球氣候科技 (~88萬)；紐西蘭：Waikato。",
+      "advisorTip": "記得幫家長預備 Sperrkonto €11,904（~HK$10.1 萬）——這筆錢不是學費，而是抵德後每月發還 €992 給子女用的生活費！"
+    }
+  ]
+}

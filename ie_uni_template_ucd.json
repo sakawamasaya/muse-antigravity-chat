@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0-edu-finance-ie",
+  "university": {
+    "name_zh": "都柏林大學",
+    "name_en": "University College Dublin (UCD)",
+    "region": "歐洲大陸（第 1 批：荷蘭 · 愛爾蘭 · 意大利英語主力）",
+    "city": "都柏林 (愛爾蘭)",
+    "tuition_policy": "🏆【非歐盟本科全程凍費不加價（⚠️ 唯獨獸醫 DN300 除外，每年可調升！）】參考：商科 ~€22.6k–25k、工程/CS ~€29.5k–31k、獸醫 ~€38k+、醫科 ~€63.9k+（確數待核）",
+    "admissions_update_2026_27": "🏆 獸醫 MVB 獲 AVMA+RCVS+AVBC+EAEVE 四重認證可直註香港 VSBHK！工程獲 Engineers Ireland→HKIE！DSE 5 科及格含 2 科 3+ 起直申；🚨 醫科未上香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Dublin International Study Centre (UCD ISC 校內預科 — DSE 3,3,2 ＋ IELTS 5.0 保證升讀！)"
+      ],
+      "provider": "Dublin International Study Centre (UCD ISC)",
+      "min_hkdse": "直入最低 5 科及格含 2 科 Lv 3+；ISC 預科僅需 DSE 3,3,2 ＋ IELTS 5.0！",
+      "duration_impact": "預科 1 年＋3 年商科／4 年工程（全程凍費！）",
+      "tuition_estimate": "商科 ~€22.6k–25k/年；工程 ~€29.5k–31k/年",
+      "budget_delta_hkd": "3 年商科全包 ~HK$105 萬，獸醫 5 年 ~HK$235 萬（比英澳獸醫平 HK$70–130 萬！）",
+      "progression_note": "非歐盟生直接於 UCD 官網報名（免走 CAO），畢業享 1 年 Stamp 1G 工簽（碩士 2 年）。",
+      "advisor_tip": "💡 中產雙王牌：UCD 獸醫係全球極罕見「四重認證直註香港 VSBHK」兼平英國百萬；商/工科更享全程凍費！"
+    },
+    "official_sources": [
+      {
+        "label": "都柏林大學官網",
+        "url": "https://www.ucd.ie/"
+      },
+      {
+        "label": "UCD 官方學費政策 (凍費)",
+        "url": "https://www.ucd.ie/students/fees/"
+      },
+      {
+        "label": "UCD 校內預科 (Dublin ISC)",
+        "url": "https://www.dublinisc.com/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK)",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UCD-VET",
+      "fac": "獸醫學院 (MVB 5年 🏆 四大國際認證 → 可直註香港 VSBHK！)",
+      "zh": "獸醫學士 (MVB 5年 🏆 AVMA+RCVS+AVBC+EAEVE 四重認證！可直註香港獸醫！)",
+      "en": "Veterinary Medicine (DN300 MVB — AVMA/RCVS/AVBC/EAEVE → HK VSBHK!) [5 yrs, Dublin]",
+      "years": 5,
+      "median": "競爭激烈，須豐富理科與動物實習履歷（⚠️ 留意：UCD 多年凍費政策【唯獨排除獸醫 DN300】，學費每年可上調！）",
+      "ib": "頂尖理科生＋動物實習",
+      "interview": "獸醫選拔評核",
+      "tuitionNote": "2026/27 參考學費【~€38,000+/年（確切 26/27 數待核 `ucd.ie`，且每年可加價！）】× 5 年 ＋ 生活費 → 5 年全包約【HK$220–255 萬】！（遠平過英國／澳洲獸醫！）",
+      "salary": "同時獲美、英、澳紐、歐盟及香港認可，全球執業自由度天花板！",
+      "career": "香港註冊獸醫 (VSBHK 直接註冊路徑！)、英/美/澳/歐執業獸醫",
+      "accreditation": "🏆 官方核實：UCD MVB 同時獲美國 AVMA、英國 RCVS、澳紐 AVBC 及歐洲 EAEVE 四重認證 → 憑 AVMA/RCVS 認證合資格申請【香港獸醫管理局 (VSBHK) 免試直接註冊】！（報前核對畢業年份指引）",
+      "rank": "🏆 全歐洲唯一同時集齊美英澳歐四重認證的英語獸醫神校！5 年僅 ~HK$235 萬（平英國 HK$100 萬+）！",
+      "planBShort": "英國/澳洲獸醫 (~300–380萬) vs 愛爾蘭 UCD 四重認證獸醫 (~235萬！)",
+      "planB": "在台大獸醫失去 VSBHK 資格後，紐西蘭梅西大學 (~240萬) 與愛爾蘭 UCD (~235萬) 並列香港中產「海外讀獸醫回港」性價比雙王！",
+      "alternatives": "VSBHK 認可獸醫：紐西蘭 Massey (~240萬)、香港 CityUHK、英國 Edinburgh/Bristol。",
+      "advisorTip": "💡 獨門核實寶藏：UCD 獸醫同時手握美/英/澳/歐四國認證兼可直註香港 VSBHK，5 年僅約 HK$235 萬！（唯留意獸醫不享 UCD 凍費！）"
+    },
+    {
+      "code": "UCD-ENG",
+      "fac": "工學院 (BE/ME — Engineers Ireland → HKIE ＋ 全程凍費！)",
+      "zh": "工程學 (BE/ME 4年 🏆 凍費政策不加價＋Engineers Ireland→HKIE！)",
+      "en": "Engineering (BE / ME — Fee Freeze + Washington Accord → HKIE!) [4 yrs, Dublin]",
+      "years": 4,
+      "median": "DSE 基本門檻 5 科及格（含至少 2 科 Lv 3+）可直申；🏆 中游港生可經校內【Dublin ISC 預科 (DSE 3,3,2 ＋ IELTS 5.0)】保證銜接！",
+      "ib": "中游至中上理科生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "🏆【UCD 非歐盟本科全程凍費政策（獸醫除外）！】2026/27 工程參考學費 ~€29,500–31,000+/年（已包學生中心費，確數待核 `ucd.ie`）→ 4 年全包約【HK$145–160 萬】！",
+      "salary": "都柏林歐洲科技、製藥與基建工程中心（Intel/Pfizer/Google 歐洲基地）",
+      "career": "香港註冊工程師 (HKIE 華盛頓協議互認)、土木／機械／電機／生醫工程師",
+      "accreditation": "🏆 官方核實：Engineers Ireland →《華盛頓協議》→【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 入學年學費鎖死 4 年不加價＋中游預科僅 DSE 3,3,2＋HKIE 互認！",
+      "planBShort": "英國工程 (~180–220萬，年年加價) vs UCD 凍費工程 (~152萬，HKIE 互認！)",
+      "planB": "對中游香港學生而言，Dublin ISC 預科 (3,3,2 + IELTS 5.0) 門檻極親民且校內無縫升讀！",
+      "alternatives": "愛爾蘭：TCD 工程；紐西蘭：VUW/UC/Waikato (~128–135萬)。",
+      "advisorTip": "💡 財務規劃賣點：UCD 對非歐盟本科（獸醫除外）實行「入學年全程凍費」，幫家長徹底杜絕 4 年通脹加費焦慮！"
+    },
+    {
+      "code": "UCD-COM",
+      "fac": "奎因商學院 (Lochlann Quinn School of Business)",
+      "zh": "商學 / 經濟與金融 (BComm 3–4年 🏆 全程凍費＋僅 ~€22.6k–25k！)",
+      "en": "Commerce / Economics & Finance (Quinn School — Fee Freeze!) [3–4 yrs, Dublin]",
+      "years": 3,
+      "median": "DSE 5 科及格含 2 科 Lv 3+ 起（商科熱門競爭較高）；未達標走 Dublin ISC 預科 (3,3,2＋IELTS 5.0) 保證升讀！",
+      "ib": "中游至中上商科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 參考學費僅 ~€22,600–25,000+/年（全程凍費！確數待核）× 3 年 → 3 年全包約【HK$98–112 萬】！",
+      "salary": "都柏林 IFSC 歐洲金融中心、Big 4 及跨國科技公司商業營運",
+      "career": "投資銀行、會計審計、金融分析、商業顧問（享 1 年 Stamp 1G 工簽）",
+      "accreditation": "愛爾蘭最具規模與就業口碑商學院（三重認證狀態待核）",
+      "rank": "🏆 3 年全包約 HK$105 萬讀歐盟純英語名校商科，比英國羅素商科省足 HK$50 萬+！",
+      "planBShort": "英國商科 (~160萬) vs UCD 凍費 3年商科 (~105萬！)",
+      "planB": "門檻友善兼設 3,3,2 校內預科，是中游商科港生絕佳的英國替代方案。",
+      "alternatives": "愛爾蘭：TCD 商科；荷蘭：EUR RSM (~75萬)；紐西蘭：UoA/VUW (~85–100萬)。",
+      "advisorTip": "UCD 接受香港非歐盟生直接於官網申請（毋須走愛爾蘭本地 CAO 系統），流程極快捷！"
+    },
+    {
+      "code": "UCD-CS",
+      "fac": "電腦科學 / 精算與金融研究",
+      "zh": "電腦科學 / 精算與金融研究 (4年 🏆 全程凍費＋歐洲矽谷！)",
+      "en": "Computer Science / Actuarial & Financial Studies [4 yrs, Dublin]",
+      "years": 4,
+      "median": "DSE 直入（精算須高數學分）；或走 Dublin ISC 預科銜接 CS！",
+      "ib": "中上數理生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 參考學費 ~€29,500–31,000+/年（全程凍費！確數待核）→ 4 年全包約 HK$145–160 萬",
+      "salary": "都柏林 Google/Meta/Apple/Microsoft 歐洲總部及歐洲精算保險中心高薪招募！",
+      "career": "軟件與 AI 工程師、精算師 (IFoA 豁免)、數據科學家",
+      "accreditation": "愛爾蘭頂尖精算與電腦科學名校，實習機會極豐富",
+      "rank": "純英語歐盟＋全程凍費＋歐洲科技總部，性價比完勝英國倫敦！",
+      "planBShort": "英國 CS/精算 (~180–220萬) vs UCD 凍費 (~152萬！)",
+      "planB": "精算與科技雙皇牌均享 UCD 全程凍費保障。",
+      "alternatives": "愛爾蘭：TCD CS；荷蘭：EUR 計量經濟 (~72萬)；加拿大：Manitoba 精算 (~100萬)。",
+      "advisorTip": "提醒家長：愛爾蘭學士畢業享 1 年開放工簽，讀多 1 年碩士即變 2 年工簽！"
+    },
+    {
+      "code": "UCD-MED",
+      "fac": "醫學院 (DN400 MB BCh BAO 5–6年)",
+      "zh": "內外全科醫學士 (5–6年 ⚠️ ~€63.9k/年，未上香港 MCHK 名單！)",
+      "en": "Medicine (DN400 MB BCh BAO — ⚠️ NOT on HK MCHK List!) [6 yrs, Dublin]",
+      "years": 6,
+      "median": "高分理科生直接於 UCD 官網申請",
+      "ib": "頂尖理科生",
+      "interview": "醫學院選拔評核",
+      "tuitionNote": "2026/27 參考學費 ~€63,890+/年（全程凍費，確數待核）× 6 年 → 6 年總開支逾 HK$380–400 萬！",
+      "salary": "愛爾蘭及北美執業醫師（UCD 醫科大批畢業生考 USMLE 赴美加行醫）；⚠️ 回港須考 LMCHK！",
+      "career": "愛爾蘭／北美執業醫生／考取 LMCHK 回港行醫",
+      "accreditation": "🚨【官方核實】：UCD 醫科【未列入】香港醫委會 (MCHK) 特別註冊名單！",
+      "rank": "愛爾蘭規模最大醫學院，但對目標免試回港執業的香港學生不具性價比！",
+      "planBShort": "英國/紐西蘭 MCHK 醫科 (~280–310萬，免試！) vs UCD 醫科 (~390萬，須考 LMCHK！)",
+      "planB": "若想讀醫療回港免試註冊，UCD 的王牌係【獸醫 MVB (~235萬，VSBHK 認可!)】，而非醫科！",
+      "alternatives": "上榜 MCHK 醫科：紐西蘭奧克蘭大學 (~280萬)、英國 Bristol/Sheffield (~300萬)。",
+      "advisorTip": "💡 精準對焦：UCD 醫療界最強王牌是四重認證可直註香港的【獸醫 MVB】，不是未上 MCHK 的醫科！"
+    }
+  ]
+}
