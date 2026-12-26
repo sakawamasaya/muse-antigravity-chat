@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-kr",
+  "university": {
+    "name_zh": "高麗大學",
+    "name_en": "Korea University (KU)",
+    "region": "亞洲地區（第 2 批：日本私立雙雄與韓國 4 強）",
+    "city": "首爾 (安岩區市中心)",
+    "tuition_policy": "2026 官方國際生學費：人文/DIS/KUBS 商科 KRW 11.6M/年（~HK$6.4萬，4年全包 ~HK$52–60萬！）、自然科學 13.4M、工程/跨科 15.4M（~HK$8.5萬）；設首學期最高 100% 入學獎學金＋在學績優減免＋GKS-U！",
+    "admissions_update_2026_27": "🏆 DIS 國際研究 100% 全英文（零韓文可報！）＋ 專設【環球娛樂研究 (K-pop/影視/網漫)】＋ KUBS 韓國首間 AACSB+EQUIS 雙認證兼 CEMS 成員！部分工科設 ABEEK→HKIE 軌",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DIS 國際研究 (100% 全英文) & 環球娛樂研究 (國際生專屬通道 — 中游至中上港生高性價比入 SKY！)"
+      ],
+      "provider": "高麗大學國際處 (OIA) / DIS 國際學部",
+      "min_hkdse": "接受 HKDSE / IB / SAT 全人審核（對英文佳的中游至中上港生極友善！）",
+      "duration_impact": "4 年全程在首爾市中心校區完成（毋須大一赴外區！）",
+      "tuition_estimate": "人文/DIS/KUBS 僅 KRW 11.6M/年（~HK$6.4 萬/年；工程 KRW 15.4M/年）",
+      "budget_delta_hkd": "🏆 4 年全包僅 HK$52–60 萬（比延世 UIC 平逾 HK$10 萬，比英美平足 HK$120–240 萬！）",
+      "progression_note": "在校期間 GPA 達標可續領績優學費減免，大幅減輕中產家庭現金流壓力。",
+      "advisor_tip": "💡 首爾 SKY 性價比王牌：高麗大學 DIS 100% 全英文且 4 年都在首爾市中心，比延世 UIC 平足 HK$11 萬，更獨設 K-pop 環球娛樂系！"
+    },
+    "official_sources": [
+      {
+        "label": "高麗大學英文官網",
+        "url": "https://www.korea.edu/"
+      },
+      {
+        "label": "高麗大學國際事務處 (OIA)",
+        "url": "https://oia.korea.ac.kr/"
+      },
+      {
+        "label": "高麗大學 DIS 國際學部官網",
+        "url": "https://int.korea.ac.kr/"
+      },
+      {
+        "label": "韓國工程認證 (ABEEK)",
+        "url": "https://www.abeek.or.kr/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "KU-DIS",
+      "fac": "國際學部 (Division of International Studies — 100% 全英文！)",
+      "zh": "國際研究 (DIS 4年 🏆 100% 全英文 SKY 名校！學費僅 ~HK$6.4萬/年！)",
+      "en": "Division of International Studies (DIS — 100% English!) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "🏆【零韓文基礎可報！】接受 HKDSE / IB / SAT / A-Level 全人審核；比延世 UIC 學費平近 30%，對中游至中上港生極友善！",
+      "ib": "中游至中上英語佳港生極友善！",
+      "interview": "視審查需要",
+      "tuitionNote": "🏆 2026 官方國際生學費（人文/DIS）：【KRW 11,600,000/年（~HK$6.4 萬/年！）】（比延世 UIC 平足 HK$2.7 萬/年！）→ 4 年連首爾食宿全包約【HK$52–60 萬】！（設首學期最高 100% 入學獎學金＋在學績優減免＋GKS-U 獎學金！）",
+      "salary": "跨國企業首爾／香港分部、國際貿易、外資公關顧問與歐美名校碩士",
+      "career": "國際商業與貿易、跨國公關與顧問、外交及國際組織、企業策略",
+      "accreditation": "韓國 SKY 三大頂級名校之一，DIS 為韓國最早創辦的全英文國際研究學部之一！",
+      "rank": "🏆 比延世 UIC 4 年足足平 HK$11 萬！零韓文入讀韓國 SKY 首爾市中心名校的最佳性價比之選！",
+      "planBShort": "延世 UIC (~64萬) vs 高麗大學 DIS (~55萬，省逾 HK$10 萬！)",
+      "planB": "校園位於首爾市中心安岩區（4 年全部在首爾市區，毋須大一搬去松島！），生活極便利。",
+      "alternatives": "韓國全英文：延世 UIC (~64萬)；日本全英文：早稻田 TAISI/SPSE (~62萬)。",
+      "advisorTip": "💡 精明對比：想零韓文讀韓國 SKY 名校兼 4 年都住首爾市區，高麗大學 DIS 比延世 UIC 平 HK$10 萬+！"
+    },
+    {
+      "code": "KU-KUBS",
+      "fac": "經營大學 (Korea University Business School — KUBS)",
+      "zh": "工商管理 (KUBS 4年 🏆 韓國首間 AACSB+EQUIS 雙認證＋CEMS！)",
+      "en": "Business Administration (KUBS — Dual AACSB & EQUIS, CEMS Member) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人審核（接受 HKDSE/IB/SAT）；提供極高比例英文授課商科選修（配基本韓語更佳）",
+      "ib": "中上商科生友善",
+      "interview": "視審查需要",
+      "tuitionNote": "2026 官方學費【KRW 11,600,000/年（~HK$6.4 萬/年！）】→ 4 年連首爾食宿約 HK$52–60 萬（設入學及在學績優獎學金！）",
+      "salary": "韓國商界最強校友凝聚力之一（與延世商院齊名），跨國投行、Big 4 及財團核心招人校",
+      "career": "投資銀行、品牌市場營銷、會計與金融分析、跨國企業亞太管培生",
+      "accreditation": "🏆 官方核實：韓國第一間同時獲得【AACSB ＋ EQUIS 雙重國際認證】的商學院，更為全球頂尖【CEMS 國際管理聯盟】成員！",
+      "rank": "🏆 4 年全包約 HK$55 萬讀韓國第 1 梯隊雙認證＋CEMS 頂級商學院！",
+      "planBShort": "英國雙認證商科 (~160萬) vs 高麗大學 KUBS (~55萬，省逾百萬！)",
+      "planB": "CEMS 聯盟網絡覆蓋 LSE、HEC Paris、HKUST、NUS 等全球頂級商學院，交換資源驚人！",
+      "alternatives": "韓國：延世商院、首爾大商科；台灣：政大商學院 (~20萬)。",
+      "advisorTip": "高麗大學 KUBS 的 CEMS 國際商學院聯盟身份含金量極高，有助日後申請歐洲／香港頂尖商科碩士！"
+    },
+    {
+      "code": "KU-ENT",
+      "fac": "媒體學院 (Division of Global Entertainment Studies)",
+      "zh": "環球娛樂與媒體管理 (K-pop / K-drama / 影視遊戲 4年 🏆 港生最愛特色科！)",
+      "en": "Global Entertainment Studies / Media & Communication (K-pop, Film, Webtoon, Gaming) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "專為國際生打造的韓國娛樂與全球媒體專科！接受 HKDSE/IB/SAT 全人審核，中游至中上創意港生極具吸引力！",
+      "ib": "中游至中上媒體創意生極友善！",
+      "interview": "視審查需要",
+      "tuitionNote": "2026 人文媒體組學費約【KRW 11,600,000/年（~HK$6.4 萬/年！）】（確切所屬收費組別待核）→ 4 年連首爾食宿約 HK$52–60 萬！",
+      "salary": "HYBE / SM / JYP / Netflix Korea / Kakao Entertainment 及香港與亞洲娛樂品牌市場！",
+      "career": "國際娛樂與藝人經紀管理、串流影視製片、Webtoon/遊戲營運、跨國品牌市場總監",
+      "accreditation": "韓國 SKY 名校中極具話題性與實戰性的國際娛樂媒體專科",
+      "rank": "🏆 全球韓流 (K-pop/K-drama/網漫) 心臟地帶！對熱愛流行文化與媒體的香港中游文科生堪稱夢幻科系！",
+      "planBShort": "英美電影傳媒 (~180–330萬) vs 高麗大學環球娛樂 (~55萬，首爾韓流核心！)",
+      "planB": "幫熱愛 K-pop／影視媒體的中產子女把興趣變成韓國 SKY 名校正規學位，預算更只需英美三分之一！",
+      "alternatives": "日本文化傳媒：早稻田 JCulP (~63萬)；台灣：政大傳播 (~20萬)。",
+      "advisorTip": "💡 家長與子女共鳴王牌：子女迷韓流不想硬讀傳統會計？高麗大學「環球娛樂研究」既有 SKY 名校招牌又切合興趣！"
+    },
+    {
+      "code": "KU-CS",
+      "fac": "情報大學 / 工科大學 (Computer Science & Engineering)",
+      "zh": "計算機科學 / 工程學 (4年 ⚠️ 2026 學費 KRW 15.4M/年！留意 ABEEK！)",
+      "en": "Computer Science & Engineering (KU) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人審核（接受 HKDSE/IB/SAT）；高比例英文授課選修＋韓語環境",
+      "ib": "中上理科生",
+      "interview": "視審查需要",
+      "tuitionNote": "⚠️ 2026 核實更新：高麗大工程／跨學科組國際生學費已調升至【KRW 15,400,000/年（~HK$8.5 萬/年！）】（自然科學 KRW 13.4M/年）→ 4 年連首爾食宿約 HK$60–68 萬！",
+      "salary": "Samsung/Naver/SK、網絡安全（高麗大資安為韓國第 1！）與香港科技業",
+      "career": "軟件與 AI 工程師、網絡安全專家、數據架構師（⚠️ 目標 HKIE 須於 `abeek.or.kr` 核實當屆 ABEEK 認證軌！）",
+      "accreditation": "高麗大學資訊安全與 AI 研究位居韓國頂尖（部分工科設 ABEEK→HKIE 認證軌，入學前必核）",
+      "rank": "首爾市中心 SKY 頂尖資安與 CS 強校，惟 2026 工科學費已升至 KRW 15.4M/年！",
+      "planBShort": "KAIST 免費全英文 CS (~HK$0–8萬) vs 高麗大 CS (~64萬，門檻較親民)",
+      "planB": "尖子理科生首選免費 KAIST；中上理科生則以高麗大 CS 作首爾 SKY 務實選擇。",
+      "alternatives": "韓國免費理工：KAIST；日本：早稻田 FSE (~75萬)、京都大學 iUP (~22萬)。",
+      "advisorTip": "留意 2026 高麗大國際生工科學費比人文/商科貴近 KRW 380 萬/年，規劃預算必分清院系！"
+    },
+    {
+      "code": "KU-ECON",
+      "fac": "政經大學 / 數據科學部",
+      "zh": "經濟學 / 數據科學 (4年 — 首爾 SKY 商數雙修！)",
+      "en": "Economics / Data Science (KU) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人審核（接受 HKDSE/IB/SAT）；可善用首學期最高 100% 獎學金＋在學 GPA 績優減免！",
+      "ib": "中上數理商科生",
+      "interview": "視審查需要",
+      "tuitionNote": "2026 經濟組 KRW 11.6M/年（~HK$6.4 萬）；數據科學/理組 KRW 13.4M–15.4M/年 → 4 年全包約 HK$52–68 萬！",
+      "salary": "首爾與香港金融分析、商業數據科學及跨國顧問公司",
+      "career": "數據科學家、金融與經濟分析師、商業顧問、歐美名校碩士深造",
+      "accreditation": "SKY 聯盟政經與數據分析核心強系",
+      "rank": "首爾市區高性價比 SKY 經濟／數據學位，獎學金階梯友善！",
+      "planBShort": "香港自資商數 (~40–50萬) vs 高麗大學經濟 (~55萬，韓國 SKY 名校！)",
+      "planB": "多花十萬即可升級為全球排名前 70 的韓國 SKY 頂尖綜合名校！",
+      "alternatives": "韓國：延世 UIC 經濟/QRM (~64萬)、首爾大 (~40萬)；新加坡：SMU (~92萬津貼)。",
+      "advisorTip": "高麗大學在學績優獎學金對 GPA 表現優良的國際生提供可觀減免，鼓勵學生衝 GPA 減輕家庭負擔！"
+    }
+  ]
+}

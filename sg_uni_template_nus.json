@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0-edu-finance-sg",
+  "university": {
+    "name_zh": "新加坡國立大學",
+    "name_en": "National University of Singapore (NUS)",
+    "region": "亞洲地區（第 1 批：新加坡 4 校與日本國立雙雄）",
+    "city": "新加坡",
+    "tuition_policy": "2026/27 香港 (Other IS，含 9% GST，入學年固定)：CS/工程 MOE 津貼 S$21,400（非津貼 S$39,700）、商科 TG S$22,200（非津貼 S$33,400）、醫科 TG S$87,800（非津貼 S$190,150！）＋ 生活費 ~S$10k–14k/年",
+    "admissions_update_2026_27": "DSE 最低英文 4＋兩核心 3＋兩選修（實質極競爭）；🏆 楊潞齡醫學院 MBBS 上榜香港 MCHK（TG 綁 5–6 年約！）；CDE 工程獲 IES→HKIE 互認！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "新加坡理工學院 3 年文憑 (SP/NP/TP — DAE 收 DSE 港生，高 GPA 轉入 NUS！)",
+        "SIM Global Education (英澳合辦學位 2–3 年，免 3 年工作合約！)"
+      ],
+      "provider": "Singapore Polytechnic / Ngee Ann Poly / Temasek Poly / SIM Global Education",
+      "min_hkdse": "理工學院透過 DAE 收中游 DSE 港生；SIM 設 Foundation/Diploma 給較低分學生",
+      "duration_impact": "理工學院 3 年＋升讀大學 2–3 年（部分獲學分豁免）；SIM 2–3 年快速拿英澳學位",
+      "tuition_estimate": "理工學院 TG ~S$13.6k–14.95k/年（3年約）；SIM 全期 2–3 年總學費僅 S$30k–70k（~HK$17–40 萬）",
+      "budget_delta_hkd": "直入 NUS 拿 MOE 津貼 4 年全包僅 ~HK$80 萬（比英美省逾 HK$100 萬！）；SIM 更低至 HK$35–55 萬全包！",
+      "progression_note": "中游港生可循新加坡理工學院 (SP/NP/TP 3年文憑，TG 學費 ~S$13.6k–14.95k/年，高 GPA 升公立大學) 或 SIM Global Education (合辦英澳學位 2–3 年全期僅 S$30k–70k，免 3 年合約！) 曲線翻身！",
+      "advisor_tip": "💡 新加坡必懂條款：港生拿 MOE 津貼學費平近半，但須履行 3 年新加坡工作合約（醫科 5–6 年）；不拿津貼則零合約！"
+    },
+    "official_sources": [
+      {
+        "label": "NUS 官方網站",
+        "url": "https://www.nus.edu.sg/"
+      },
+      {
+        "label": "NUS 2026/27 官方本科學費表 (PDF)",
+        "url": "https://www.nus.edu.sg/registrar/info/ug/UGTuitionCurrent.pdf"
+      },
+      {
+        "label": "新加坡工程師學會 (IES)",
+        "url": "https://www.ies.org.sg/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "NUS-MED",
+      "fac": "楊潞齡醫學院 (Yong Loo Lin School of Medicine)",
+      "zh": "內外全科醫學士 (MBBS 5年 🏆 香港 MCHK 認可 ⚠️ 津貼須綁 5–6 年約！)",
+      "en": "Bachelor of Medicine & Bachelor of Surgery (MBBS) [5 yrs, Singapore]",
+      "years": 5,
+      "median": "DSE 最低門檻英文 4＋兩核心 3＋兩選修，惟醫科競爭屬全亞洲天花板（不公開分數線待核）；須醫學院高強度面試",
+      "ib": "頂尖尖子（通常 IB 43–45 / DSE 多 5**）",
+      "interview": "強制醫學院多站面試 (FSA/MMI)",
+      "tuitionNote": "2026/27 香港 (Other IS) 學費（含 9% GST，入學年固定）：🏆 MOE 津貼價【S$87,800/年】（5年約 HK$257萬，⚠️ 但強制綁定 5–6 年新加坡公營醫療合約！）；若免合約非津貼全費高達【S$190,150/年】（5年單計學費破 HK$556萬！）＋ 生活費 ~S$10k–14k/年！",
+      "salary": "新加坡公立醫院及香港醫管局特別註冊醫生最高梯隊薪酬",
+      "career": "新加坡執業醫生／完成合約後返港走 MCHK 特別註冊執業",
+      "accreditation": "🏆 官方核實：NUS 楊潞齡醫學院 5 年 MBBS（2022/4/29 刊憲）正式列入香港醫委會 (MCHK) 特別註冊名單 (mchk.org.hk)！",
+      "rank": "🏆 亞洲第一學府醫學院＋上榜香港 MCHK，但「拿津貼綁 5–6 年約 vs 不拿津貼花 580 萬」必須一早算清！",
+      "planBShort": "NUS 非津貼 (~580萬) vs 英國/澳洲 5年 MCHK 醫科 (~300–350萬，無工作合約！)",
+      "planB": "除非子女願意在新加坡執業 5–6 年，否則不拿津貼讀 NUS 醫科比英澳貴近一倍！若想直返香港行醫，英澳或內地 MCHK 更划算。",
+      "alternatives": "無工作合約 MCHK 醫科：英國 Bristol/Sheffield/UCL (~300萬)、澳洲 Monash (~345萬)、內地中山/復旦 (~20萬)。",
+      "advisorTip": "💡 財務規劃必問條款：NUS 醫科拿 MOE 津貼（平逾 300 萬）必須在新加坡公立醫院服務 5–6 年，否則違約賠償極重！"
+    },
+    {
+      "code": "NUS-CS",
+      "fac": "計算機學院 (School of Computing — SoC)",
+      "zh": "電腦科學 / 人工智能 (B.Comp 4年 🏆 亞洲 #1！津貼 4年僅 ~HK$78萬！)",
+      "en": "Computer Science / Artificial Intelligence (SoC B.Comp) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "DSE 英文≥4＋兩核心≥3＋兩選修（實質極競爭，通常須高階數學／M1/M2 優異）",
+      "ib": "頂尖數理尖子",
+      "interview": "視專業及獎學金評審",
+      "tuitionNote": "2026/27 香港 (Other IS) 學費（含 9% GST）：🏆 MOE 津貼價僅【S$21,400/年】（3 年新加坡工作合約 → 4 年連食宿總計僅約【HK$75–85 萬】！）；非津貼免合約全費【S$39,700/年】（4 年全包約 HK$118–128 萬！）",
+      "salary": "新加坡東南亞科技總部（Google / Meta / Sea / Grab / ByteDance）及香港量化金融頂尖起薪",
+      "career": "AI 演算法科學家、矽谷／新加坡 Big Tech 軟件工程師、量化金融開發、科技創業",
+      "accreditation": "QS 世界排名前 8、全亞洲第 1 計算機學院！",
+      "rank": "🏆 亞洲第 1 電腦科學神校！拿 MOE 津貼 4 年連食宿不到 HK$85 萬，畢業直接在新加坡高薪科技圈做 3 年即解約！",
+      "planBShort": "英美 CS (~180–315萬) vs NUS 津貼 CS 4年全包 (~80萬，省逾百萬！)",
+      "planB": "對不介意畢業後在新加坡高薪工作 3 年的科技生而言，MOE 津貼簡直是「白送半價學費＋保送東南亞科技圈履歷」！",
+      "alternatives": "新加坡同級：NTU CCDS；香港：HKU/CUHK/HKUST CS；美國：UIUC/Purdue。",
+      "advisorTip": "💡 最強性價比算盤：新加坡科技起薪高、稅率低，讀 NUS CS 拿 MOE 津貼（省逾 HK$43 萬）順勢在當地 Big Tech 工作 3 年履約，雙贏！"
+    },
+    {
+      "code": "NUS-BIZ",
+      "fac": "商學院 (NUS Business School) / 理學院",
+      "zh": "工商管理 / 量化金融 (BBA / QFin 4年 🏆 津貼僅 ~HK$80萬！)",
+      "en": "Business Administration / Quantitative Finance [4 yrs, Singapore]",
+      "years": 4,
+      "median": "DSE 英文≥4＋兩核心≥3＋兩選修（實質商科／量化金融競爭激烈）",
+      "ib": "頂尖商科數理背景",
+      "interview": "視專業及獎學金安排",
+      "tuitionNote": "2026/27 香港 (Other IS) 學費：🏆 MOE 津貼價【S$22,200/年】（3 年合約 → 4 年全包約【HK$78–88 萬】）；非津貼免合約【S$33,400/年】（4 年全包約【HK$105–115 萬】！）",
+      "salary": "新加坡金融中心（私人銀行、家族辦公室、主權基金 GIC/Temasek、外資投行）核心招人校",
+      "career": "私行與家族辦公室、投資銀行、量化金融、管理顧問、跨國企業亞太總部",
+      "accreditation": "AACSB & EQUIS 雙認證全亞洲頂尖商學院",
+      "rank": "🏆 即使不拿津貼免合約，4 年全包也僅 HK$110 萬（遠平過英美澳！），坐擁亞洲家族辦公室金融核心！",
+      "planBShort": "英國/美國商科 (~160–315萬) vs NUS 商科免合約 (~110萬) / 津貼 (~82萬)",
+      "planB": "新加坡非津貼商科僅 S$33,400/年，比讀英國羅素大學還便宜，且全英文免時差！",
+      "alternatives": "新加坡：NTU NBS (3年制更省1年!)、SMU；香港：HKU/CUHK/HKUST 商科。",
+      "advisorTip": "💡 顧問實話：新加坡與香港雙金融中心互通，讀 NUS 商科拿津貼在新加坡做 3 年私行／投行再回港，身價倍增！"
+    },
+    {
+      "code": "NUS-ENG",
+      "fac": "設計與工程學院 (CDE)",
+      "zh": "工程學 (B.Eng 4年 🏆 IES 華盛頓協議→HKIE 互認！)",
+      "en": "Engineering (Civil / EE / MechE / ChemE / BME — B.Eng, IES→HKIE) [4 yrs]",
+      "years": 4,
+      "median": "DSE 英文≥4＋兩核心≥3＋兩選修（須含高階數學及物理／化學）",
+      "ib": "高分理科生",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 香港 (Other IS) 學費：MOE 津貼價【S$21,400/年】（3年合約 → 4年全包 ~HK$75–85萬）；非津貼【S$39,700/年】（4年全包 ~HK$118–128萬）",
+      "salary": "新加坡基建、半導體、能源、航太與香港工程顧問頂尖起薪",
+      "career": "香港註冊工程師 (HKIE Scheme 'A' 互認)、新加坡註冊工程師、科技研發與管理顧問",
+      "accreditation": "🏆 官方核實：NUS 工程 B.Eng 獲新加坡工程師學會 (IES EAB) 認證 → 透過《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "QS 世界工程排名前 10 強校，兼備亞洲超低預算與 HKIE 互認！",
+      "planBShort": "英澳工程 (~160–220萬) vs NUS 工程津貼 (~80萬) / 非津貼 (~122萬)",
+      "planB": "拿 MOE 津貼 4 年不到 HK$85 萬，且無時差、離香港僅 4 小時航程。",
+      "alternatives": "新加坡同級：NTU Engineering、SUTD EPD (全獲 IES→HKIE)；香港：HKU/HKUST/PolyU。",
+      "advisorTip": "留意 NUS 與香港一樣採入學年固定學費制，4 年預算完全鎖定不加價！"
+    },
+    {
+      "code": "NUS-LAW",
+      "fac": "法學院 / 設計與工程學院 (建築)",
+      "zh": "法學士 (LLB) / 建築學 (BA Arch 4年)",
+      "en": "Bachelor of Laws (LLB) / Architecture (B.A.) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "DSE 英文≥4＋頂尖全科成績；法學院須筆試及面試；建築須作品集",
+      "ib": "頂尖文理全才",
+      "interview": "法學院強制筆試與面試；建築須面試/作品集",
+      "tuitionNote": "2026/27 法律／建築單項確切 SGD 學費待核 `UGTuitionCurrent.pdf`（參考新加坡標準：MOE 津貼約 S$22k–26k/年、非津貼約 S$35k–45k/年）",
+      "salary": "亞洲頂級國際律師事務所（新加坡與香港均屬普通法系！）及國際建築事務所",
+      "career": "新加坡執業律師／香港轉考普通法 PCLL（轉換細則待核）／建築設計（須讀 M.Arch 考牌）",
+      "accreditation": "亞洲排名第 1 法學院（同屬普通法系，惟回港考 PCLL 轉換細則須核實）；建築本科後須升讀 M.Arch",
+      "rank": "亞洲普通法與建築最高殿堂，與香港法律及商業文化高度相通！",
+      "planBShort": "英國頂尖 LLB (~150–180萬) vs NUS LLB (~85–125萬)",
+      "planB": "新加坡與香港同屬普通法體系，跨兩地執業與亞太商事仲裁優勢極大。",
+      "alternatives": "香港普通法：HKU/CUHK/CityUHK LLB；新加坡：SMU Law。",
+      "advisorTip": "提醒家長：申請新加坡公立大學必須留意「MOE 津貼 3 年工作合約」選項，入學前就要決定拿不拿津貼！"
+    }
+  ]
+}

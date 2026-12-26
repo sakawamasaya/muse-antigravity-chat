@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-cn",
+  "university": {
+    "name_zh": "深圳大學",
+    "name_en": "Shenzhen University (SZU)",
+    "region": "華語地區（第 2 批：大灣區港校分校與中游逆襲）",
+    "city": "深圳 (南山科技園)",
+    "tuition_policy": "2026/27 港生同內地生價：學費 RMB 6,061–7,656/年 ＋ 宿舍 RMB 800–1,500/年 → 4 年連食宿僅約 HK$10–15 萬！（中外合作班 RMB 81.5k/年另計）",
+    "admissions_update_2026_27": "DSE 最低 3, 3, 2, A（2026 計劃招 25 名）；🏆 計算機/軟件/土木過 CEEAA→HKIE（⚠️ 電子信息工程待核）；⚠️ 臨床醫學未上 MCHK",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DSE 文憑試收生計劃低門檻 332A 直入",
+        "校長推薦計劃 (SPN 公民A＋中英數≥8)"
+      ],
+      "provider": "深圳大學文憑試收生計劃（2026 計劃 25 名）",
+      "min_hkdse": "最低 3, 3, 2, A（CS 騰班及金融競爭較高）",
+      "duration_impact": "4 年直讀（毋須預科）",
+      "tuition_estimate": "RMB 6,061–7,656/年（宿舍 RMB 800–1,500/年）",
+      "budget_delta_hkd": "🏆 4 年全包僅 HK$10–15 萬，比香港副學士＋自資學位省足 HK$25–35 萬！",
+      "progression_note": "緊鄰騰訊總部與深圳灣口岸，週末輕鬆回港。",
+      "advisor_tip": "💡 深港創科性價比神校：4 年 HK$13 萬讀騰訊「騰班」＋CEEAA→HKIE 互認 CS！"
+    },
+    "official_sources": [
+      {
+        "label": "深圳大學本科招生網",
+        "url": "https://zs.szu.edu.cn/"
+      },
+      {
+        "label": "深圳大學官方網站",
+        "url": "https://www.szu.edu.cn/"
+      },
+      {
+        "label": "中國工程教育專業認證協會 (CEEAA)",
+        "url": "https://www.ceeaa.org.cn/"
+      },
+      {
+        "label": "香港教育局 (內地高校收生計劃)",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "SZU-CS",
+      "fac": "計算機與軟件學院 (騰訊雲 AI 學院「騰班」)",
+      "zh": "計算機科學 / AI 騰班 (4年 🏆 騰訊馬化騰母校＋CEEAA→HKIE！)",
+      "en": "Computer Science & Technology / AI 'Teng Class' (Tencent) [4 yrs, Shenzhen]",
+      "years": 4,
+      "median": "2026/27 文憑試收生最低門檻【3, 3, 2, A】！校長推薦公民A＋中英數≥8（2026 計劃招 25 名，CS/AI 競爭較高）",
+      "ib": "中上理科生極具性價比",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 港生同內地生價：學費僅【RMB 6,061–6,853/年】＋ 校內宿舍 RMB 800–1,500/年 ＋ 深圳生活費 RMB 15k–25k/年 → 4 年連食宿僅約【HK$10–15 萬】！（註：切勿與深大香港學院 HK$10萬/年混淆）",
+      "salary": "騰訊 (Tencent) 總部就在對面！深大-騰訊雲 AI 學院「騰班」直連大廠工程師實戰與實習！",
+      "career": "香港註冊工程師 (HKIE)、騰訊/華為/大疆軟件與 AI 工程師、深港創科創業",
+      "accreditation": "🏆 官方核實：深大【計算機科學與技術】及【軟件工程】已通過中國工程教育認證 (CEEAA) → 透過《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！（須留意畢業屆別在有效期內）",
+      "rank": "🏆 離香港最近（過關即達南山科技園！）、4 年全包不到 HK$15 萬兼拿 HKIE 互認＋騰訊生態！",
+      "planBShort": "香港自資 CS (~40萬) vs 深大 CS「騰班」4年全包 (~13萬，HKIE 互認！)",
+      "planB": "既可每週輕鬆回港與家人團聚，又能直接打入深圳南山「中國矽谷」科技圈！",
+      "alternatives": "大灣區科技：中山大學、科大(廣州)、中大(深圳)。",
+      "advisorTip": "💡 地理與產業無敵：深大就在騰訊總部旁，4 年全包 HK$13 萬讀 CEEAA→HKIE 互認 CS，堪稱深港創科第一性價比！"
+    },
+    {
+      "code": "SZU-ENG",
+      "fac": "電子與信息工程 / 土木與交通 / 軟件工程",
+      "zh": "軟件 / 土木 / 電子信息工程 (4年 — 留意 CEEAA 認證分別！)",
+      "en": "Software / Civil / Environmental / Electronic Info Engineering [4 yrs, Shenzhen]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A（2026 計劃招 25 名）",
+      "ib": "中上理科生友善",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 學費 RMB 6,061–6,853/年 ＋ 宿舍 RMB 800–1,500/年 → 4 年連食宿約 HK$10–15 萬！",
+      "salary": "深圳硬件、通訊 (華為/中興)、基建及香港工程顧問公司高性價比招聘",
+      "career": "香港註冊工程師 (須選已過 CEEAA 主修！)、軟件／土木／通訊硬件工程師",
+      "accreditation": "🏆【軟件工程 / 土木工程 / 環境工程 / 高分子材料】已過 CEEAA→HKIE 互認！⚠️【電子信息工程】尚未確認列 CEEAA 已通過名單（最新批次待核）！",
+      "rank": "4 年僅 HK$13 萬即可過關讀深大工科，選對已認證專業更可銜接香港 HKIE！",
+      "planBShort": "香港工程自資 vs 深大 CEEAA 工程 4年全包 (~13萬)",
+      "planB": "報讀時如目標回港考 HKIE，優先選已獲 CEEAA 認證的計算機、軟件或土木工程！",
+      "alternatives": "大灣區 HKIE 認證：澳門大學 (HKIE 直接認證!)、中山大學。",
+      "advisorTip": "💡 細緻把關：深大軟件/土木/計算機已過 CEEAA→HKIE，但電子信息工程尚待核認證，選科前務必查清！"
+    },
+    {
+      "code": "SZU-ARCH",
+      "fac": "建築與城市規劃學院",
+      "zh": "建築學 (5年 — 華南實戰建築強校！)",
+      "en": "Architecture [5 yrs, Shenzhen]",
+      "years": 5,
+      "median": "2026/27 DSE 最低 3, 3, 2, A（深大建築為王牌優勢專業，競爭較高）",
+      "ib": "中上美術與空間能力",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 學費約 RMB 6,853/年 ＋ 宿舍 RMB 800–1,500/年 × 5 年 → 5 年連食宿僅約 HK$13–19 萬！",
+      "salary": "深圳大型建築設計院、大灣區城市規劃及地產發展商核心實戰主力",
+      "career": "建築設計師、城市規劃、房地產項目設計（⚠️ 回港考 HKIA 互認須個別核對 NBAA/HKIA 名單待核）",
+      "accreditation": "華南地區最具口碑與實戰力的建築學院之一（HKIA 個案互認待核）",
+      "rank": "5 年連食宿不到 HK$19 萬，在中國最具活力的現代建築城市深圳實戰學習！",
+      "planBShort": "英美 5 年建築 (~300–400萬) vs 深大 5年建築 (~16萬！)",
+      "planB": "極適合有建築夢、預算有限且看好大灣區城市發展的香港學生。",
+      "alternatives": "香港：HKU/CUHK 建築；內地：清華/華南理工。",
+      "advisorTip": "深圳本身就是現代建築與城市規劃的超級實驗室，實習機會極多！"
+    },
+    {
+      "code": "SZU-FIN",
+      "fac": "經濟學院 (前海／南山金融區)",
+      "zh": "金融學 / 經濟學 (4年 — 4年全包僅 ~HK$10–15萬！)",
+      "en": "Finance / Economics [4 yrs, Shenzhen]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A（金融屬熱門專業）",
+      "ib": "中上文商科",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 普通經濟金融學費僅 RMB 6,061/年（⚠️ 留意：深大微眾金融科技中外合作班學費達 RMB 81,500/年另計！）→ 普通班 4 年全包僅 HK$10–15 萬！",
+      "salary": "深圳前海深港現代服務業合作區、券商、科技企業財務與香港跨境金融",
+      "career": "深港跨境金融、商業銀行、金融科技、企業財務管理",
+      "accreditation": "緊鄰前海金融區與騰訊微眾銀行生態，實習極為便利",
+      "rank": "比香港副學士還要便宜的 4 年制深圳核心大學商科！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 深大普通金融班 (~13萬！)",
+      "planB": "填志願時分清普通班（RMB 6,061/年）與中外合作班（RMB 81,500/年）的十倍學費差！",
+      "alternatives": "大灣區：中山嶺南、暨大國際學院、中大(深圳)。",
+      "advisorTip": "提醒家長：深大就在深圳灣口岸旁，港生過關僅半小時，生活適應幾乎零門檻！"
+    },
+    {
+      "code": "SZU-MED",
+      "fac": "深圳大學醫學部",
+      "zh": "臨床醫學 (5年 ⚠️ 未上香港 MCHK，回港須考 LMCHK！)",
+      "en": "Clinical Medicine [5 yrs, Shenzhen]",
+      "years": 5,
+      "median": "2026/27 DSE 最低 3, 3, 2, A（須具理科背景）",
+      "ib": "中上理科生",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 醫學學費僅 RMB 7,656/年 ＋ 宿舍 RMB 800–1,500/年 → 5 年連食宿僅約 HK$14–19 萬！",
+      "salary": "深圳附屬醫院及大灣區醫療健康產業發展迅速",
+      "career": "內地執業西醫／考取香港 LMCHK 試回港行醫／生科醫藥研發",
+      "accreditation": "⚠️ 官方核實：深大臨床醫學【未列入】香港醫委會 (MCHK) 特別註冊名單，回港執業須考 LMCHK！",
+      "rank": "ESI 全球排名前列的新興醫學院，5 年僅 HK$16 萬，但目標免試回港行醫應選中山大學！",
+      "planBShort": "中山大學 5年 MCHK 醫科 (~19萬，免試特別註冊) vs 深大醫科 (須考 LMCHK)",
+      "planB": "同樣在廣東省、學費一樣僅 RMB 7,660，想回港走特別註冊務必首選中山大學！",
+      "alternatives": "廣東上榜 MCHK 醫科：中山大學 (廣州/深圳校區！)。",
+      "advisorTip": "💡 關鍵比較：中山大學在深圳亦有校區且臨床醫學已上 MCHK，目標回港執業首選中山！"
+    }
+  ]
+}

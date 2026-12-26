@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-kr",
+  "university": {
+    "name_zh": "漢陽大學",
+    "name_en": "Hanyang University",
+    "region": "亞洲地區（中游逆襲黑馬：日韓 3 校）",
+    "city": "首爾 (市中心地鐵直達)",
+    "tuition_policy": "🏆 免入學金 (KRW 0)！2026 學費：人文/商/DIS 僅 KRW 10.56M/年（~HK$5.86萬）、工程/CS/數據 KRW 13.92M/年（~HK$7.7萬）；TOPIK 5/6 首學期免 50%/100% ＋ 在學 HIEA (GPA≥3.0/4.5) 減免 30%/50%/70%！",
+    "admissions_update_2026_27": "雙軌中游通道：(A) DIS 100% 全英文 (IELTS 6.5/TOEFL 89 免 TOPIK) ＋ AACSB 商科英文軌；(B) 漢陽語學堂 IIE (KRW 1.85M/10 週) → TOPIK 4 升讀韓國前 3 工科／傳媒！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DIS 100% 全英文 / 商科 Global Management 英文軌 (免 TOPIK！)",
+        "漢陽語學堂 IIE (0.5–1 年 KRW 3.7M–7.4M → TOPIK 4 → 本科工科/商科/傳媒！)"
+      ],
+      "provider": "漢陽大學國際處 (OIA) / 漢陽國際教育院 (IIE 語學堂)",
+      "min_hkdse": "英文軌須 IELTS 6.5 / TOEFL 89；韓文軌透過語學堂考獲 TOPIK 4 即可大幅推高錄取率！",
+      "duration_impact": "英文軌 4 年直讀；語學堂路線 0.5–1 年 ＋ 4 年本科",
+      "tuition_estimate": "人文/商/DIS KRW 10.56M/年；工科/CS KRW 13.92M/年；語學堂 KRW 1.85M/10週",
+      "budget_delta_hkd": "🏆 4 年連首爾食宿約 HK$50–66 萬（配合 HIEA 30–70% 減免更省！），比延世 UIC 平足 HK$10 萬+！",
+      "progression_note": "在學考獲 TOPIK 5–6 更可另領 KRW 300k–500k 現金獎勵。",
+      "advisor_tip": "💡 韓國中游雙料王牌：英文好直報免 TOPIK 的 DIS/英文商科；想讀頂級工科則先讀半年至 1 年語學堂翻身！"
+    },
+    "official_sources": [
+      {
+        "label": "漢陽大學國際招生與獎學金網 (OIA)",
+        "url": "https://oia.hanyang.ac.kr/"
+      },
+      {
+        "label": "漢陽大學國際教育院 (IIE 語學堂)",
+        "url": "https://iie.hanyang.ac.kr/"
+      },
+      {
+        "label": "漢陽大學官方網站",
+        "url": "https://www.hanyang.ac.kr/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "HYU-DIS",
+      "fac": "國際學部 (Division of International Studies — 100% 全英文！)",
+      "zh": "國際研究 (DIS 4年 🏆 100% 全英文免 TOPIK！首爾市區＋免入學金！)",
+      "en": "Division of International Studies (100% English — No TOPIK Required!) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "🏆【零韓文直申通道】：無須 TOPIK！僅須【IELTS 6.5+ 或 TOEFL iBT 89+】＋ HKDSE/高中成績全人審核！對英文中上的香港中游生非常友善！",
+      "ib": "中游至中上英語佳港生友善（免韓文！）",
+      "interview": "視審查需要",
+      "tuitionNote": "🏆【免入學金 KRW 0！】2026 官方學費僅【KRW 10,558,000/年（~HK$5.86 萬/年！）】＋ 首爾生活費 ~HK$6.5–8.5 萬/年 → 4 年連食宿全包約【HK$50–58 萬】！（在學 GPA ≥ 3.0/4.5 可申【HIEA 30%/50%/70% 學費減免】！）",
+      "salary": "首爾市中心名校，外資企業、跨國貿易、香港韓資企業與歐美碩士高度認可",
+      "career": "國際商業與貿易、跨國企業管理、顧問與公關、海外名校碩士深造",
+      "accreditation": "韓國排名前 5–7 名門私立大學（緊隨 SKY 之後），首爾市中心交通極便利",
+      "rank": "🏆 比延世 UIC (HK$9.1萬/年) 平足 35%！免韓文、免入學金兼 GPA 3.0 即有得搶 30–70% 減免！",
+      "planBShort": "延世 UIC (~64萬) vs 漢陽大學 DIS (~53萬，門檻更友善＋HIEA 減免！)",
+      "planB": "如果擔心延世/高麗競爭太烈，漢陽大學 DIS 是首爾市中心最穩陣的全英文名校保底！",
+      "alternatives": "韓國全英文：高麗大學 DIS (~55萬)、慶熙國際研究 (~48萬)。",
+      "advisorTip": "💡 獎學金激勵：漢陽大學在學 HIEA 獎學金門檻僅 GPA ≥ 3.0/4.5，即可爭取 30%/50%/70% 學費減免！"
+    },
+    {
+      "code": "HYU-BIZ",
+      "fac": "經營大學 (School of Business — 設全英文 Global Management 軌！)",
+      "zh": "工商管理 / 環球管理全英文軌 (BBA 4年 🏆 AACSB 認證＋KRW 10.56M！)",
+      "en": "Business Administration / Global Management Track (AACSB — English Track Available!) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "🏆 雙軌友善：(A) 直報全英文 Global Management 軌（免 TOPIK）；(B) 先讀【漢陽語學堂 IIE】（KRW 1.85M/10 週）考 TOPIK 4 入讀（TOPIK 5 首學期免 50%、TOPIK 6 免 100%！）",
+      "ib": "中游商科港生極友善！",
+      "interview": "視入學通道",
+      "tuitionNote": "免入學金！2026 學費僅【KRW 10,558,000/年（~HK$5.86 萬/年！）】→ 4 年全包約 HK$50–58 萬（語學堂 0.5–1 年另計 KRW 3.7M–7.4M ≈ HK$2–4 萬）",
+      "salary": "現代汽車集團 (Hyundai)、Samsung、LG 及韓國商界龐大實業校友網（韓國企業界口碑極佳！）",
+      "career": "跨國企業財務與市場、商業分析、中韓港跨境電商與品牌管理",
+      "accreditation": "🏆 官方核實：漢陽經營大學獲【AACSB 國際商學院認證】",
+      "rank": "🏆 4 年 HK$53 萬讀首爾市中心 AACSB 英文商科，門檻比 SKY 親民得多！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 漢陽 AACSB 英文商科 (~53萬，韓國前 6 名校！)",
+      "planB": "想讀韓文軌更可先在漢陽語學堂讀半年至一年，考到 TOPIK 5/6 首學期仲直接送 50%–100% 學費減免！",
+      "alternatives": "韓國商科：慶熙商科 (~50萬)、高麗 KUBS (~55萬)。",
+      "advisorTip": "漢陽大學商科設有全英文 Global Management Track 且學費與韓文班同價（無像延世 UIC 般加價 80%！），極抵讀！"
+    },
+    {
+      "code": "HYU-ENG",
+      "fac": "工科大學 (韓國「工程師搖籃」— 現代汽車等財團主力！)",
+      "zh": "機械 / 電機 / 汽車工程 (4年 🏆 韓國頂級工科＋ABEEK→HKIE！)",
+      "en": "Mechanical / Electrical / Automotive Engineering (ABEEK→HKIE) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "可經【漢陽語學堂 IIE (0.5–1年 → TOPIK 4)】中游翻身入讀！漢陽工科在韓國業界名聲僅次於首爾大/KAIST！",
+      "ib": "中游至中上理科生（語學堂通道友善！）",
+      "interview": "視入學通道",
+      "tuitionNote": "免入學金！2026 工程學費【KRW 13,920,000/年（~HK$7.7 萬/年！）】→ 4 年連首爾食宿約 HK$58–66 萬（TOPIK 5/6 及在學 HIEA 可減免 30–100%！）",
+      "salary": "現代汽車 (Hyundai)、Samsung 半導體、LG 新能源及韓國頂尖製造業總工程師搖籃！",
+      "career": "汽車與電動車工程師、電機／機械研發、香港註冊工程師（須選讀 ABEEK 認證軌並於 `abeek.or.kr` 核對！）",
+      "accreditation": "🏆 漢陽大學素有「韓國工科名門」美譽，核心工程學系對接韓國 ABEEK →《華盛頓協議》→ HKIE 互認架構（分流細則待核）",
+      "rank": "🏆 成績未夠入首爾大/KAIST 的理科港生，靠 1 年漢陽語學堂翻身入韓國前 3 工學院！",
+      "planBShort": "英澳工科 (~160–220萬) vs 漢陽語學堂+工科 (~62萬，省逾百萬！)",
+      "planB": "語學堂 1 年僅 ~HK$4.1 萬學費，幫 DSE 12–16 分理科生零壓力過渡到韓國頂級工科！",
+      "alternatives": "韓國工科：高麗大/延世/首爾大；台灣低價工科：成大/台科大 (~16–20萬)。",
+      "advisorTip": "💡 語學堂現金獎勵：在漢陽在學期間考獲 TOPIK 5–6 級更可另領 KRW 300k–500k 現金獎學金！"
+    },
+    {
+      "code": "HYU-CS",
+      "fac": "軟件 / 數據科學學院",
+      "zh": "計算機科學 / 數據科學 (4年 — 首爾市中心科技重鎮！)",
+      "en": "Computer Science / Data Science [4 yrs, Seoul]",
+      "years": 4,
+      "median": "可經漢陽語學堂→TOPIK 4 或英語能力通道報讀（具體數據科學英文課程比例待核）",
+      "ib": "中上理科生",
+      "interview": "視入學通道",
+      "tuitionNote": "2026 學費 KRW 13,920,000/年（~HK$7.7 萬/年）→ 4 年全包約 HK$58–66 萬（設 HIEA 30–70% 減免）",
+      "salary": "Naver / Kakao / Coupang / Samsung AI 及香港科技公司廣泛招募",
+      "career": "軟件與 AI 工程師、數據科學家、科技創業",
+      "accreditation": "漢陽大學獲韓國政府選為重點 AI 及軟件中心大學，產學合作極強",
+      "rank": "首爾市區高性價比中上科技名校，獎學金覆蓋面廣！",
+      "planBShort": "高麗大 CS (~64萬) vs 漢陽大學 CS (~60萬，HIEA 30–70% 減免友善)",
+      "planB": "配合漢陽語學堂，讓中游理科生在 4–5 年內同時掌握韓語＋CS 技能。",
+      "alternatives": "韓國：KAIST (頂尖免費)、慶熙 CS；台灣：台科大/成大資工 (~18萬)。",
+      "advisorTip": "漢陽大學位處首爾聖水洞／往十里潮流科技圈旁，校園地鐵直達（漢陽大站），生活極方便！"
+    },
+    {
+      "code": "HYU-MEDIA",
+      "fac": "社會科學院 / 建築學院",
+      "zh": "媒體傳播 / 建築學 (4–5年 — 首爾時尚文創圈！)",
+      "en": "Media & Communication / Architecture [4–5 yrs, Seoul]",
+      "years": 4,
+      "median": "語學堂→TOPIK 4 中游港生熱門文創／建築通道（建築 KAAB 認證細則待核）",
+      "ib": "中游文創／設計生友善",
+      "interview": "視入學通道",
+      "tuitionNote": "媒體傳播 KRW 10.56M/年（~HK$5.86萬）；建築屬工科 KRW 13.92M/年 → 4 年全包約 HK$50–66 萬",
+      "salary": "韓國影視製作、廣告公關、時尚品牌營銷及建築設計事務所",
+      "career": "影視與媒體製作、廣告公關、建築與空間設計",
+      "accreditation": "漢陽戲劇電影與媒體傳播在韓國演藝圈校友眾多（多位韓國一線演員導演母校！）",
+      "rank": "緊鄰首爾聖水洞文創設計核心區，對愛韓流與設計的中游港生極具吸引力！",
+      "planBShort": "英澳傳媒 (~160萬) vs 漢陽傳媒 (~53萬，首爾市中心！)",
+      "planB": "預算僅為英澳三分之一，同時享首爾國際都會生活圈。",
+      "alternatives": "韓國：慶熙媒體傳播、高麗大環球娛樂；日本：APU / 早稻田。",
+      "advisorTip": "漢陽大學已取消入學金 (KRW 0)，加上學費減免制度清晰，預算管理極透明！"
+    }
+  ]
+}

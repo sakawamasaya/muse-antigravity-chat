@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-cn",
+  "university": {
+    "name_zh": "暨南大學",
+    "name_en": "Jinan University (JNU)",
+    "region": "華語地區（第 2 批：大灣區港校分校與中游逆襲）",
+    "city": "廣州 / 珠海 / 深圳",
+    "tuition_policy": "2026/27 普通學費 RMB 6,060–7,660/年（國際學院全英文 RMB 12,000–18,000/年）＋ 宿舍 RMB 975–4,000/年 → 4 年全包僅約 HK$12–22 萬！",
+    "admissions_update_2026_27": "4 大通道（保送生前30%免筆試、兩校聯招≥405、DSE 4科≥10分、預科班 7–9 分！）；🏆 5年中醫/針灸獲香港 CMCHK 認可；⚠️ 6年臨床醫學未上 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "預科 A 班 (DSE 4科 9分) / 預科 B 班 (DSE 4科 7–8分) — 1 年考核直升 211 本科！",
+        "兩校聯招 (預科 A ≥365 / B ≥355) ＋ 香港保送生 (中五全級前 30% 免筆試！)"
+      ],
+      "provider": "暨南大學華文學院預科部 / 兩校聯招辦",
+      "min_hkdse": "🏆 DSE 公民A ＋ 4 科總分僅 7–9 分即可入讀預科班（直入本科 4 科 ≥10 分！）",
+      "duration_impact": "1 年預科 ＋ 4 年本科 ＝ 5 年拿國家 211 重點大學學士！",
+      "tuition_estimate": "普通本科 RMB 6,060–7,660/年（國際學院全英文 RMB 12k–18k/年）",
+      "budget_delta_hkd": "🏆 5 年 1+4 總開支僅 ~HK$18–24 萬，比香港副學士＋自資 Top-up (~35–45 萬) 仲平一半！",
+      "progression_note": "通過 1 年預科考核即可直升暨大本科；在港逾十萬校友網助力就業。",
+      "advisor_tip": "💡 全港中游生最強安全網：DSE 7–9 分讀 1 年暨大預科拿 211 大學學位，兼設 CMCHK 認可中醫與全英文國際商科！"
+    },
+    "official_sources": [
+      {
+        "label": "暨南大學本科招生網",
+        "url": "https://zsb.jnu.edu.cn/"
+      },
+      {
+        "label": "暨大/華僑兩校聯招及 DSE 報名網",
+        "url": "https://lxlz.jnu.edu.cn/"
+      },
+      {
+        "label": "香港中醫藥管理委員會 (CMCHK)",
+        "url": "https://www.cmchk.org.hk/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "JNU-TCM",
+      "fac": "中醫學院",
+      "zh": "中醫學 / 針灸推拿學 (5年 🏆 香港 CMCHK 認可！可考香港中醫執業試！)",
+      "en": "Chinese Medicine / Acupuncture & Tuina (5 yrs, HK CMCHK Recognised)",
+      "years": 5,
+      "median": "🏆 港生 4 大靈活通道：文憑試直收（公民A＋中英數＋1選修共 ≥10分，332優先）、香港保送生（中五全級前 30% 免筆試！）、兩校聯招 (≥405分) 或【1年預科 A/B 班（DSE 4科僅 7–9 分即可逆襲升本科！）】",
+      "ib": "中游學生最友善大灣區通道！",
+      "interview": "保送生設線上面試；DSE 直收免面試",
+      "tuitionNote": "2026/27 港生同內地生價：醫學類學費僅【RMB 7,660/年】＋ 宿舍 RMB 975–4,000/年 → 5 年連食宿總計僅約【HK$16–22 萬】！",
+      "salary": "香港中醫醫院（將軍澳首間中醫醫院啟用！）及私營中醫診所需求持續上升",
+      "career": "香港註冊中醫師（須考香港中醫執業資格試）、大灣區中醫診療與養生產業",
+      "accreditation": "🏆 官方核實：暨南大學【5年全日制中醫學】及【5年針灸推拿學】均列香港中醫藥管理委員會 (CMCHK) 認可名單 (cmchk.org.hk)（須內地全日制面授修讀）！",
+      "rank": "🏆 遠勝澳科大中醫（未上 CMCHK！）—— 5 年僅 HK$19 萬拿香港認可報考中醫牌照資格！",
+      "planBShort": "香港三大中醫 (極難入) vs 暨大中醫 5年全包 (~19萬，CMCHK 認可！)",
+      "planB": "對未能考入港大／中大／浸大中醫的中游港生，暨南大學是香港官方認可度最高、成本最低且設預科保底的中醫跳板！",
+      "alternatives": "香港：HKU/CUHK/HKBU 中醫；內地：廣州中醫藥大學。",
+      "advisorTip": "💡 避坑對比：暨大中醫在香港 CMCHK 認可名單內（可考牌），但澳科大中醫不在名單內（2023 新例下不可考香港牌）——千萬別報錯！"
+    },
+    {
+      "code": "JNU-MED",
+      "fac": "基礎醫學與公共衛生學院 / 國際學院",
+      "zh": "臨床醫學 (6年 ⚠️ 未上香港 MCHK，回港執業須考 LMCHK！)",
+      "en": "Clinical Medicine (6 yrs — Chinese or English-taught International School)",
+      "years": 6,
+      "median": "DSE 4科 ≥10分（須含化/生等理科選修；強烈建議化學＋生物）；兩校聯招須考化+生或物+生",
+      "ib": "中上理科生（遠較香港醫科易入）",
+      "interview": "視入學通道而定",
+      "tuitionNote": "中文班學費僅 RMB 7,660/年（國際學院全英文班 RMB 12,000–18,000/年，2026 單項確數待核）→ 6 年連食宿僅約 HK$20–30 萬！",
+      "salary": "大灣區及內地三甲醫院執業醫師；通過香港 LMCHK 後可於香港行醫",
+      "career": "內地執業西醫／考取香港醫委會執業試 (LMCHK) 回港行醫／醫藥企業",
+      "accreditation": "⚠️ 官方核實：暨南大學臨床醫學【未列入】香港醫委會 (MCHK) 特別註冊名單（註：其研究生 MD 僅屬可引用資歷，不賦予註冊資格），回港行醫必須考取 LMCHK！",
+      "rank": "香港讀醫門檻最親民的內地名校之一，但必須清楚回港須考 LMCHK 試！",
+      "planBShort": "中山大學 5年 MCHK 醫科 (~19萬，免執業試) vs 暨大 6年醫科 (須考 LMCHK)",
+      "planB": "如果 DSE 成績能衝 443A+，優先選已上 MCHK 名單的中山大學／復旦／上交；若分數屬中游才選暨大並早作 LMCHK 備試計劃！",
+      "alternatives": "上榜 MCHK 內地醫科：中山大學/復旦/上交/浙大/北大/清華。",
+      "advisorTip": "💡 專業核查：暨大臨床醫學未上 MCHK 特別註冊名單！切勿與已上榜的中山大學混淆！"
+    },
+    {
+      "code": "JNU-JOUR",
+      "fac": "新聞與傳播學院 / 國際學院",
+      "zh": "新聞與傳播學類 / 國際新聞 (4年 🏆 華南傳媒王牌＋全英文可選！)",
+      "en": "Journalism & Communication / International Journalism [4 yrs, Guangzhou]",
+      "years": 4,
+      "median": "DSE 4科 ≥10分（公民A）；或中五全級前 30% 申請保送生免筆試；DSE 7–9 分可讀 1 年預科 A/B 班升讀！",
+      "ib": "中游學生極友善",
+      "interview": "保送生面試 / DSE 直收免面試",
+      "tuitionNote": "中文班 RMB 6,060/年、國際學院全英文新聞 RMB 12,000/年 ＋ 宿舍 RMB 975–4,000/年 → 4 年連食宿僅約 HK$12–18 萬！",
+      "salary": "香港主流傳媒、大灣區公關廣告、跨國企業市場推廣與新媒體核心人才庫",
+      "career": "新聞記者與編輯、品牌公關、數碼營銷、大灣區跨媒體內容製作",
+      "accreditation": "華南地區最具影響力傳媒學院，香港校友會網絡極度龐大（在港傳媒界人脈深厚）",
+      "rank": "🏆 香港中游文科生最穩陣、性價比最高的傳媒學位（兼設全英文國際新聞）！",
+      "planBShort": "香港自資傳媒 (~35–45萬) vs 暨大新聞 4年全包 (~14萬！)",
+      "planB": "全英文國際學院班只需 RMB 12,000/年，4 年總預算不到香港自資大學一半！",
+      "alternatives": "內地：復旦/中山；香港：CUHK/HKBU/樹仁；澳門：澳門大學。",
+      "advisorTip": "暨南大學在香港擁有逾十萬校友，傳媒與商科校友互助網極強！"
+    },
+    {
+      "code": "JNU-FIN",
+      "fac": "經濟學院 / 管理學院 / 國際學院",
+      "zh": "金融學 / 會計學 (CPA Canada 全英文班 🏆 RMB 12k–18k/年！)",
+      "en": "Finance / Accounting (Standard or International School CPA Canada Track) [4 yrs]",
+      "years": 4,
+      "median": "DSE 4科 ≥10分；保送生前 30% 免筆試；DSE 7–9 分可走 1 年預科班！",
+      "ib": "中游學生極友善",
+      "interview": "保送生面試 / DSE 直收免面試",
+      "tuitionNote": "中文班僅 RMB 6,060/年；🏆 國際學院全英文金融 RMB 12,000/年、全英文會計 (對接 CPA Canada) RMB 18,000/年 → 4 年全包僅約 HK$13–22 萬！",
+      "salary": "香港銀行、會計師行、中資金融機構及大灣區跨境理財廣泛認可",
+      "career": "香港與大灣區會計師、商業銀行、金融分析、企業財務與財富管理",
+      "accreditation": "國際學院全英文會計融合 CPA Canada (CGA) 課程體系，適合留港及海外深造",
+      "rank": "🏆 4 年 HK$20 萬內讀全英文金融／會計，兼備 DSE 7–9 分預科保底！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 暨大全英文商科 4年全包 (~18–22萬！)",
+      "planB": "對英文不錯但 DSE 總分屬中游（10–14 分）的港生，暨大國際學院全英文商科是隱藏性價比皇牌！",
+      "alternatives": "大灣區：中山嶺南、深圳大學、澳門大學；香港：恒大/都會。",
+      "advisorTip": "💡 隱藏寶藏：暨大國際學院全英文授課每年僅 RMB 12,000–18,000，比香港讀副學士仲平！"
+    },
+    {
+      "code": "JNU-CS",
+      "fac": "信息科學技術學院 / 藥學院",
+      "zh": "計算機科學 / 藥學 (4年 — 7–9 分可讀 1 年預科逆襲！)",
+      "en": "Computer Science / Pharmacy [4 yrs, Guangzhou]",
+      "years": 4,
+      "median": "DSE 4科 ≥10分；DSE 7–9 分可入讀 1 年預科 A/B 班考核直升本科！",
+      "ib": "中游理科生最強保底",
+      "interview": "DSE 直收免面試",
+      "tuitionNote": "CS 學費 RMB 6,850/年、藥學 RMB 7,660/年 → 4 年連食宿僅約 HK$13–18 萬！",
+      "salary": "大灣區 IT 科技公司、跨國藥企及生物科技研發就業",
+      "career": "軟件開發、數據分析、醫藥研發與註冊（⚠️ 藥學回港做註冊藥劑師須考香港藥劑試）",
+      "accreditation": "國家「雙一流」暨 211 重點大學（藥學回港註冊個別試程待核）",
+      "rank": "DSE 失手（7–9 分）依然能透過 1 年預科班拿 211 重點大學學位，全港性價比最強安全網！",
+      "planBShort": "香港副學士+自資 Top-up (~30–40萬) vs 暨大 1+4 預科升本科 (~18萬！)",
+      "planB": "幫中游家庭省去「副學士升唔到八大」的焦慮，直接穩陣拿 211 大學本科。",
+      "alternatives": "大灣區中游：深圳大學、澳門科技大學；海外：澳洲 TAFE/Diploma、加拿大 ICM。",
+      "advisorTip": "💡 7–9 分救生艇：暨大預科 A 班 (DSE 9分) / B 班 (7–8分) 是全大灣區門檻最低的 211 名校逆襲通道！"
+    }
+  ]
+}

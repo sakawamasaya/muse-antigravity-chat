@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-jp",
+  "university": {
+    "name_zh": "早稻田大學",
+    "name_en": "Waseda University",
+    "region": "亞洲地區（第 2 批：日本私立雙雄與韓國 4 強）",
+    "city": "東京 (新宿區)",
+    "tuition_policy": "2025/26–2026/27 首年總學費（含 ¥200k 入學金）：TAISI ¥1.257M、SPSE ¥1.288M、JCulP ¥1.295M、SILS ¥1.693M、FSE/CSE 理工 ¥1.859M–1.891M ＋ 東京生活費 ~¥1.68M/年 → 4 年全包 ~HK$59–80 萬（設 50% 學費減免！）",
+    "admissions_update_2026_27": "🏆 直接接受 HKDSE (4核心＋≥2選修，免強制 SAT！)＋TOEFL/IELTS，零日文可報；SILS 國際生 SP2 出國交換為選修；⚠️ ASE 英文班已停招；FSE/CSE 英文班不自動附 JABEE！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "SILS / TAISI / JCulP 100% 全英文直收 HKDSE（免 SAT、零日文、全人書審友善中上港生！）"
+      ],
+      "provider": "早稻田大學國際招生網 (TAO Online Portal)",
+      "min_hkdse": "HKDSE 4 核心＋≥2 選修（無硬性最低分，重英文能力與文書；免考 SAT！）",
+      "duration_impact": "4 年準時畢業（國際生在 SILS 無須強制出國交換，並同步修習日語）",
+      "tuition_estimate": "TAISI/SPSE 首年僅 ~¥1.26M–1.29M；SILS ~¥1.69M（設 50% 學費減免獎學金）",
+      "budget_delta_hkd": "🏆 4 年連東京食宿僅 HK$59–75 萬，比赴英美讀本科省足 HK$100–240 萬！",
+      "progression_note": "東京大學城核心＋龐大日本與大中華商界校友網絡。",
+      "advisor_tip": "💡 中上港生東京第一首選：直收 HKDSE 免 SAT、零日文起步，TAISI/SPSE 甚至比 SILS 4 年平足 HK$10 萬！"
+    },
+    "official_sources": [
+      {
+        "label": "早稻田大學國際招生官網 (英語課程/學費)",
+        "url": "https://www.waseda.jp/inst/admission/"
+      },
+      {
+        "label": "日本工程認證 (JABEE)",
+        "url": "https://jabee.org/en/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "WAS-SILS",
+      "fac": "國際教養學部 (SILS — 100% 全英文博雅！)",
+      "zh": "國際教養學 (SILS 4年 🏆 直收 HKDSE＋零日文＋中上港生極友善！)",
+      "en": "School of International Liberal Studies (SILS — 100% English!) [4 yrs, Tokyo]",
+      "years": 4,
+      "median": "🏆 直接接受【HKDSE（4核心＋至少2選修）】經 TAO 網上直申（SAT 選交非強制！）＋ TOEFL/IELTS（全人書審無硬性分數線，中上成績港生極易上岸！）；🏆 核實：國際生屬 SP2，出國交換 1 年為【選修】而非強制！",
+      "ib": "中上至高分文商生（免日文！）",
+      "interview": "書審為主（免赴日！）",
+      "tuitionNote": "2025/26–2026/27 官方費用：首年總學費【¥1,693,000】（含 ¥200k 入學金）、第 2–4 年 ~¥1,690,000/年 ＋ 東京生活費 ~¥140k/月（~¥1.68M/年）→ 4 年連食宿全包約【HK$68–75 萬】！（設 50% 學費減免或 Azusa Ono ¥360k–400k 獎學金！）",
+      "salary": "日本跨國企業、外資顧問、東京與香港日資金融機構及歐美名校碩士黃金跳板",
+      "career": "跨國企業管理、國際商業與金融、品牌市場、歐美名校 MBA/碩士深造",
+      "accreditation": "日本最具規模且最國際化的全英文博雅學院，必修日語課讓畢業生帶走流利中英日三語！",
+      "rank": "🏆 不想考 SAT、不懂日文、DSE 中上成績想讀東京頂級名校的首號王牌！",
+      "planBShort": "英美博雅/商科 (~180–315萬) vs 早稻田 SILS 4年全包 (~70萬，直收 HKDSE！)",
+      "planB": "相較英美動輒 200 萬起跳，早稻田 SILS 4 年僅 HK$70 萬且免費在學期間修好日文，CP 值極高！",
+      "alternatives": "日本全英文：早稻田 TAISI (~62萬更平！)、慶應 GIGA、京都大學 iUP (~22萬)；韓國：延世 UIC。",
+      "advisorTip": "💡 中上港生東京首選：早稻田 SILS 直接接受 HKDSE、零日文起步，且國際生無須強制再飛外國交換，4 年穩陣畢業！"
+    },
+    {
+      "code": "WAS-SPSE",
+      "fac": "政治經濟學部 (SPSE — 早稻田鎮校之寶！)",
+      "zh": "政治學 / 經濟學 / 環球政經 (SPSE 4年 🏆 全英文＋首年僅 ¥128.8萬！)",
+      "en": "Political Science / Economics / Global Political Economy (SPSE — 100% English!) [4 yrs]",
+      "years": 4,
+      "median": "直接接受 HKDSE (4核心＋≥2選修)＋TOEFL/IELTS（早稻田招牌王牌學部，競爭較 SILS 激烈；SAT 選交加強競爭力）",
+      "ib": "中上至頂尖商政生（免日文！）",
+      "interview": "書審為主",
+      "tuitionNote": "🏆 意外比 SILS 平一大截！2025/26–2026/27 首年總計僅【¥1,288,000】（含 ¥200k 入學金）、第 2–4 年 ~¥1,281,000/年 → 4 年連東京食宿全包僅約【HK$60–66 萬】！",
+      "salary": "日本財經政界、外資投行東京／香港分部、五大商社 (三菱/三井/伊藤忠) 頭號招人學部！",
+      "career": "投資銀行、經濟與金融分析、跨國商社、管理顧問、國際組織",
+      "accreditation": "早稻田歷史最顯赫、政商校友（多位日本首相及財團 CEO！）最龐大的第一招牌學部！",
+      "rank": "🏆 比 SILS 更便宜（省足 ¥160 萬日圓！）兼手握早稻田最強政商校友網！",
+      "planBShort": "慶應 PEARL (須強制 SAT!) vs 早稻田 SPSE (直收 HKDSE，4年 ~63萬！)",
+      "planB": "慶應 PEARL 經濟不接受單獨 HKDSE（強制配 SAT），如果沒考 SAT 想讀日本全英文經濟，早稻田 SPSE 是唯一頂尖直通車！",
+      "alternatives": "日本全英文經濟：慶應 PEARL (須 SAT/IB)、京都大學 iUP 經濟；新加坡：SMU/NUS。",
+      "advisorTip": "💡 省錢＋免 SAT 雙重驚喜：早稻田最勁的 SPSE 政經學部反而比 SILS 平 ¥40 萬/年，而且直接收 HKDSE 免 SAT！"
+    },
+    {
+      "code": "WAS-FSE",
+      "fac": "理工學術院 (FSE / CSE — 100% 全英文理工！)",
+      "zh": "電腦科學 / 數學 / 機械 / 土木工程 (4年 ⚠️ 英文班不自動獲 JABEE！)",
+      "en": "CS & Communications Eng / Math (FSE) / Mechanical & Civil Eng (CSE) [100% English, 4 yrs]",
+      "years": 4,
+      "median": "直接接受 HKDSE (須含數學及物理/化學等理科)＋TOEFL/IELTS；⚠️ 留意：ASE 先進理工英文班已於 2023 起停招，現只招 FSE 與 CSE！",
+      "ib": "中上至高分理科生（免日文！）",
+      "interview": "書審為主",
+      "tuitionNote": "2025/26–2026/27 官方費用：FSE 首年 ¥1,859,000、CSE 首年 ¥1,889,000–1,891,000（第 2–4 年 ~¥1,784,000/年）→ 4 年連東京食宿約【HK$72–80 萬】！",
+      "salary": "日本及全球科技大廠 (Sony/豐田/樂天/Google Japan)、AI 軟件與機械人研發",
+      "career": "軟件與通訊工程師、AI 研發、機械／土木工程師（⚠️ 回港考 HKIE 須注意無自動 JABEE！）",
+      "accreditation": "🚨【官方手冊核實避坑】：早稻田英文理工課程（如 CSE 機械等）手冊明文標註【不自動具備 JABEE 認證】（亦不附日本一級建築師資格），回港申請 HKIE 須個案評估！",
+      "rank": "日本極少數直接收 HKDSE 的 100% 全英文私立名校 CS／工程，4 年全包約 HK$75 萬！",
+      "planBShort": "英美 CS/工程 (~180–315萬) vs 早稻田全英文 CS (~75萬，免日文！)",
+      "planB": "讀 CS 進科技大廠完全不靠 JABEE/HKIE 執照，性價比極佳；但若目標回港做土木/機械 HKIE 特許工程師，應優先選新加坡/台灣/澳門大學！",
+      "alternatives": "有 HKIE 認證的亞洲英語工程：新加坡 NUS/NTU/SUTD、澳門大學 (~65萬)。",
+      "advisorTip": "💡 專業細節把關：早稻田全英文 CS 適合做科技/AI，但機械/土木英文班手冊明文不自動包 JABEE，務必向家長講清！"
+    },
+    {
+      "code": "WAS-TAISI",
+      "fac": "社會科學部 (SSS — TAISI 全英文社會創新！)",
+      "zh": "跨國社會創新與永續商業 (TAISI 4年 🏆 早稻田最平全英文科！首年 ¥125.7萬！)",
+      "en": "Transnational & Interdisciplinary Studies in Social Innovation (TAISI — 100% English!) [4 yrs]",
+      "years": 4,
+      "median": "直接接受 HKDSE＋TOEFL/IELTS（零日文起！全人書審，對中上文商港生極為友善！）",
+      "ib": "中游至中上文商生極友善！",
+      "interview": "書審為主",
+      "tuitionNote": "🏆 早稻田最抵讀全英文學部！首年僅【¥1,256,800】（含入學金）、第 2–4 年 ~¥1,251,000/年 → 4 年連東京食宿僅約【HK$59–65 萬】！",
+      "salary": "ESG 永續金融、跨國企業社會責任、日本與香港商業顧問、品牌管理",
+      "career": "ESG 與可持續發展顧問、跨國企業市場與策略、非牟利機構與公共事務",
+      "accreditation": "融合商業管理、經濟、法律與 ESG 社會創新的全英文跨學科學位",
+      "rank": "🏆 門檻較 SPSE 親民、學費比 SILS 平 25%，中游文商港生進駐早稻田的最佳性價比入口！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 早稻田 TAISI 4年全包 (~62萬，日本名校！)",
+      "planB": "僅比留港讀自資大學多十多萬，即可換取東京名校早稻田學位＋全英文國際視野＋流利日語！",
+      "alternatives": "日本全英文社科：早稻田 SILS、慶應 GIGA；韓國：延世 UIC / 高麗大學 DIS。",
+      "advisorTip": "💡 隱藏性價比冠軍：早稻田 TAISI 比 SILS 4 年平足 HK$10 萬，兼收生門檻親民，極推給中游文商港生！"
+    },
+    {
+      "code": "WAS-JCULP",
+      "fac": "文化構想學部 (CMS — JCulP 全英文日本文化傳媒！)",
+      "zh": "全球日本文化研究與傳媒 (JCulP 4年 🏆 文化創意＋傳媒首選！)",
+      "en": "Global Studies in Japanese Cultures Program (JCulP — 100% English!) [4 yrs]",
+      "years": 4,
+      "median": "直接接受 HKDSE＋TOEFL/IELTS（熱愛日本動漫、電影、文化創意與媒體的港生夢幻科系！）",
+      "ib": "中上文化與傳媒愛好者",
+      "interview": "書審為主",
+      "tuitionNote": "首年總計僅【¥1,295,000】、第 2–4 年 ~¥1,291,000/年 → 4 年連東京食宿約【HK$60–66 萬】！",
+      "salary": "日本與香港文化創意、娛樂影視、出版傳媒、旅遊策劃與跨國品牌公關",
+      "career": "影視與文化策展、跨國品牌公關、數碼內容與媒體製作、創意產業管理",
+      "accreditation": "早稻田文化構想學部專設全英文文化傳媒通道，緊貼東京全球軟實力核心",
+      "rank": "比英美文化／傳媒本科便宜逾百萬，零日文即可深入研究日本文化與創意產業！",
+      "planBShort": "英美文化傳媒 (~180–300萬) vs 早稻田 JCulP (~63萬！)",
+      "planB": "對喜歡日本文化、動漫電影與傳媒的香港文科生而言，這是最具吸引力的東京名校入口。",
+      "alternatives": "韓國 K-pop 娛樂對比：高麗大學 Global Entertainment；台灣：政大傳播 (~20萬)。",
+      "advisorTip": "提醒申請人：早稻田 50% 學費減免與 Azusa Ono 獎學金一般不可同時兼領，入學後按當年指引擇優申請！"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-mo",
+  "university": {
+    "name_zh": "澳門科技大學",
+    "name_en": "Macau University of Science and Technology (MUST)",
+    "region": "華語地區（第 2 批：大灣區港校分校與中游逆襲）",
+    "city": "澳門 (氹仔)",
+    "tuition_policy": "2026/27 港生學費：酒管 ~HK$163k/年、商科/AI ~HK$179k/年、藝術 ~HK$206k–211k/年、MBBS HK$258k/年（6年 HK$154.8萬）＋ 全包宿舍（含餐券）~HK$40k–49.8k/年",
+    "admissions_update_2026_27": "DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（MBBS 須英/數/化 4+ 及面試）；🚨【雙重避坑】：MBBS 未上香港 MCHK（須考 HKMLE）；中醫學【未列 CMCHK 名單】，2023 新例下無法考香港中醫試！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DSE 332A+33 高確定性中游保底通道（酒管 / 商科 / AI 等非發牌專業！）"
+      ],
+      "provider": "澳門科技大學網上直接報名 (OAS)",
+      "min_hkdse": "3, 3, 2, A ＋ 兩選修 3, 3（中游港生極容易獲錄取的安全網）",
+      "duration_impact": "4 年直讀（宿費包餐券水電，生活零操心）",
+      "tuition_estimate": "酒管/商科/AI HK$163k–179k/年 ＋ 全包宿舍 HK$40k–49.8k/年",
+      "budget_delta_hkd": "4 年總計約 HK$85–95 萬（比澳門大學貴約 25 萬，主攻非發牌酒管/商科保底；⚠️ 切忌為回港考牌誤報中醫！）",
+      "progression_note": "酒店與旅遊管理背靠路氹五星級綜合度假村，實習與就業表現最突出。",
+      "advisor_tip": "🚨 專業把關價值：幫家長避開「花 115 萬讀澳科大中醫卻不能考香港牌」的致命大坑；報澳科大應鎖定酒管／商科保底！"
+    },
+    "official_sources": [
+      {
+        "label": "澳門科技大學官方網站",
+        "url": "https://www.must.edu.mo/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港中醫藥管理委員會 (CMCHK)",
+        "url": "https://www.cmchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "MUST-MBBS",
+      "fac": "醫學院 (Faculty of Medicine)",
+      "zh": "內外全科醫學士 (MBBS 6年 ⚠️ 未上香港 MCHK！須考 HKMLE 執業試！)",
+      "en": "Bachelor of Medicine & Bachelor of Surgery (MBBS) [6 yrs, Macau]",
+      "years": 6,
+      "median": "門檻高於一般學科：通常要求英/數/化達第 4 級或以上（如交國際英語須 IELTS 6.5+）＋ 強制醫學院面試（2026 確切計分細則待核）",
+      "ib": "中上理科生（比港大/中大醫科門檻低一截）",
+      "interview": "強制醫學院面試",
+      "tuitionNote": "⚠️ 2026/27 香港（非本地）生學費【HKD 258,000/年】（6 年學費共 HK$154.8 萬，且每年有 ~5% 調整空間！）＋ 全包宿舍（含餐券）~HK$40k–49.8k/年 → 6 年總開支約【HK$180–200 萬】！",
+      "salary": "澳門本地執業醫師；通過香港 HKMLE 後可於香港執業（首屆畢業生已有通過 HKMLE 紀錄）",
+      "career": "澳門執業醫生／考取香港醫委會執業試 (HKMLE) 回港行醫",
+      "accreditation": "🚨【重大核實】：截至目前最新刊憲批次，澳科大 MBBS【未列入】香港醫委會 (MCHK) 特別註冊名單！回港執業必須走傳統路徑考取【HKMLE 執業試】＋ 實習！",
+      "rank": "澳門首間西醫學院，離港 1 小時，但 6 年花費近 200 萬且回港須考 HKMLE！",
+      "planBShort": "中山大學 5年 MCHK 醫科 (~19萬，免執業試！) vs 澳科大 MBBS (~190萬，須考 HKMLE！)",
+      "planB": "幫家長算一筆震撼帳：澳科大 MBBS 花費 HK$190 萬還要考香港執業試；若花多 100 萬去英國 Bristol/Sheffield (~300萬) 或省 170 萬去中山/復旦 (~20萬) 皆已上香港 MCHK 免試名單！",
+      "alternatives": "上榜 MCHK 免試醫科：英國 Bristol/Sheffield (~300萬)、澳洲 Monash (~345萬)、內地中山/復旦/上交 (~20萬)。",
+      "advisorTip": "💡 財務與風險把關：澳科大 MBBS 6 年近 200 萬但未上 MCHK，必須讓家長先了解 HKMLE 考試難度，再對比英澳與內地 MCHK 醫學院！"
+    },
+    {
+      "code": "MUST-TCM",
+      "fac": "中醫藥學院",
+      "zh": "中醫學學士 (5年 ❌ 核彈避坑！未列香港 CMCHK 認可名單，無法考香港中醫牌！)",
+      "en": "Bachelor of Chinese Medicine [5 yrs — ❌ NOT on HK CMCHK Recognised List!]",
+      "years": 5,
+      "median": "DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（中藥學／藥學等須化學第 3 級或以上）",
+      "ib": "中游理科生",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 非本地學費約 HK$179,000/年 ＋ 全包宿舍 ~HK$40k–49.8k/年 → 5 年總計約 HK$110–120 萬！（⚠️ 學費每年或微調 ~5%）",
+      "salary": "澳門中醫執業；⚠️ 目前無法直接報考香港註冊中醫執業資格試！",
+      "career": "澳門註冊中醫師／中醫藥大健康產業（❌ 不適用於目標在港執業的中醫學生！）",
+      "accreditation": "🚨【核彈級紅燈警告】：澳科大中醫學【不在】香港中醫藥管理委員會 (CMCHK) 認可課程名單內！按 2023 年 1 月 1 日生效新例，入讀非名單課程者【無資格報考香港中醫執業資格試】！",
+      "rank": "❌ 香港學生切忌為回港做中醫而報讀——花費過百萬隨時無法在港考牌！",
+      "planBShort": "暨南大學 5年 CMCHK 認可中醫 (~19萬，可考香港牌！) vs 澳科大中醫 (~115萬，不可考香港牌！)",
+      "planB": "想讀中醫回港執業，請立即改看【暨南大學】（~HK$19 萬且 100% 在 CMCHK 名單內！）或香港三大中醫！",
+      "alternatives": "香港 CMCHK 認可中醫：HKU/CUHK/HKBU、內地暨南大學/廣州中醫藥大學。",
+      "advisorTip": "🚨 幫家長避開百萬大坑：2023 年 CMCHK 新例後，報讀非名單中醫課程已無法報考香港中醫試——這一條情報直接值回你顧問的專業身價！"
+    },
+    {
+      "code": "MUST-HTM",
+      "fac": "酒店與旅遊管理學院 (FHTM)",
+      "zh": "國際旅遊管理 / 酒店管理 (4年 🏆 澳科大王牌非發牌學科！)",
+      "en": "International Tourism / Hotel Management (FHTM) [4 yrs, Macau]",
+      "years": 4,
+      "median": "2026/27 DSE 最低【3, 3, 2, A ＋ 兩選修 3, 3】！中游港生極務實的大灣區保底王牌",
+      "ib": "中游學生極友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 港生學費約【HKD 163,000/年】＋ 全包宿舍（含餐券水電！）~HK$40k–49.8k/年 → 4 年全包約【HK$82–88 萬】！",
+      "salary": "澳門路氹世界級綜合度假村（威尼斯人/永利/美高梅/銀河）實習與就業直通車！",
+      "career": "國際五星級酒店與綜合度假村管理、會展策劃 (MICE)、高端旅遊與航空服務",
+      "accreditation": "UNWTO TedQual 國際旅遊教育認證，實習就業高度緊貼澳門路氹世界級酒店集群",
+      "rank": "🏆 不受執業牌照限制的澳科大最強皇牌，背靠全球最密集五星級綜合度假村！",
+      "planBShort": "瑞士酒管 (~200–250萬) vs 澳科大酒管 4年全包 (~85萬，離港 1 小時！)",
+      "planB": "對喜歡酒店旅遊與活動策劃的中游港生，既不用飛瑞士花 200 萬，又能直接在路氹五星酒店實習。",
+      "alternatives": "香港：PolyU 酒店管理；英國：Surrey (DSE 332 全球前列！)。",
+      "advisorTip": "澳科大宿舍費（~HK$4–5 萬/年）已包含餐券、水電、網絡與洗衣，生活開支極易預算！"
+    },
+    {
+      "code": "MUST-BIZ",
+      "fac": "商學院 (School of Business)",
+      "zh": "工商管理 / 商業分析 / 應用經濟 (BBA 4年 — 中游港生保底！)",
+      "en": "Business Administration / Business Intelligence / Applied Economics [4 yrs]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（中游港生熱門保底選擇）",
+      "ib": "中游學生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 港生學費約【HKD 179,000/年】＋ 全包宿舍 ~HK$40k–49.8k/年 → 4 年全包約【HK$88–95 萬】！（註：學費每年或調整 ~5%）",
+      "salary": "大灣區及港澳商貿、金融服務、零售與企業管理就業，並適合申請英澳碩士跳板",
+      "career": "企業管理、市場營銷、商業數據分析、港澳跨境金融服務",
+      "accreditation": "澳門規模最大綜合私立大學商學院，近年國際大學排名表現亮眼",
+      "rank": "DSE 達 332A+33 即可作為高確定性保底，惟 4 年約 HK$90 萬比澳門大學 (~65萬) 貴一截！",
+      "planBShort": "澳門大學三重認證商科 (~65萬) vs 澳科大商科 (~90萬，門檻較親民)",
+      "planB": "分數夠衝澳門大學優先報澳大（平 25 萬兼公立三重認證）；分數屬中游保底才選澳科大。",
+      "alternatives": "大灣區：澳門大學 (~65萬)、暨大國際學院 (~20萬)；香港：恒大/都會。",
+      "advisorTip": "💡 誠實性價比比較：澳科大商科比澳門大學貴約 HK$25 萬，主要價值在於「較易錄取的中游安全網」！"
+    },
+    {
+      "code": "MUST-AI",
+      "fac": "創新工程學院 / 人文藝術學院",
+      "zh": "人工智能 / 計算機科學 / 影視與藝術設計 (4年)",
+      "en": "AI / Computer Science / Art & Design (Film & Media) [4 yrs, Macau]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（藝術設計須提交作品集）",
+      "ib": "中游科技／創意學生友善",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 創工/AI 學費約 HKD 179,000/年（4年全包 ~HK$88–95 萬）；藝術設計類達 HKD 206,000–211,000/年（影視單項確數待核，4年全包破 HK$100 萬！）",
+      "salary": "大灣區數碼媒體、IT 開發與澳門文旅科技產業就業",
+      "career": "軟件與 AI 開發、數碼媒體設計、影視製作、日後赴英澳讀碩士",
+      "accreditation": "澳科大在太空科學、AI 及藝術設計投入龐大，校園設施新穎",
+      "rank": "中游科技與設計學生的大灣區穩陣選擇，但總開支逼近 HK$90–105 萬，須與澳門大學／英國名校橫向比價！",
+      "planBShort": "澳門大學 HKIE CS (~65萬) vs 澳科大 AI (~90萬) / 藝術 (~105萬)",
+      "planB": "留意 4 年花費近百萬港元已與澳洲 Curtin/Deakin 或加拿大 Calgary/Manitoba 相若，建議連同海外方案一併比較！",
+      "alternatives": "大灣區：澳門大學 (~65萬)、科大(廣州) (~55萬)；海外：加拿大 Calgary/York。",
+      "advisorTip": "幫家長算清性價比：澳科大藝術設計 4 年逾 HK$100 萬，若分數足夠可先比較澳門大學、科大廣州或加拿大低價公立名校！"
+    }
+  ]
+}

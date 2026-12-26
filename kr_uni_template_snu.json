@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-kr",
+  "university": {
+    "name_zh": "首爾國立大學",
+    "name_en": "Seoul National University (SNU)",
+    "region": "亞洲地區（第 2 批：日本私立雙雄與韓國 4 強）",
+    "city": "首爾",
+    "tuition_policy": "2026 韓國國立大學超低學費：人文/商科 KRW 4.88M/年（~HK$2.7萬）、工程 KRW 6.00M/年（~HK$3.3萬）→ 4 年連首爾食宿僅約 HK$34–48 萬（設 Global Talent 全額獎學金！）",
+    "admissions_update_2026_27": "全人審核接受 HKDSE/IB/SAT（選交）；多數本科以韓語授課 (TOPIK 3+)；ABEEK→HKIE 為分系選修軌須查 `abeek.or.kr`；🚨 韓國零間醫學院上香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（頂尖韓語尖子專區；零韓文港生改報延世 UIC / 高麗 DIS / KAIST！）"
+      ],
+      "provider": "首爾大學國際招生辦",
+      "min_hkdse": "全人頂尖審核＋韓語 TOPIK 3+（申請費僅 KRW 70,000）",
+      "duration_impact": "4 年直讀（醫科 6 年）",
+      "tuition_estimate": "KRW 4.88M–6.00M/年（~HK$2.7–3.3 萬/年）",
+      "budget_delta_hkd": "4 年全包僅 HK$34–48 萬，堪稱亞洲國立頂尖名校超低價代表",
+      "progression_note": "若不具韓語基礎，應改選延世 UIC、高麗 DIS 或全免學費的 KAIST。",
+      "advisor_tip": "💡 語言決定選校：懂韓文的尖子讀首爾大僅 HK$2.7 萬/年學費；零韓文者直接鎖定 KAIST 或延世 UIC！"
+    },
+    "official_sources": [
+      {
+        "label": "首爾大學英文官網",
+        "url": "https://en.snu.ac.kr/"
+      },
+      {
+        "label": "首爾大學國際招生網",
+        "url": "https://admission.snu.ac.kr/"
+      },
+      {
+        "label": "韓國工程認證 (ABEEK)",
+        "url": "https://www.abeek.or.kr/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "SNU-BIZ",
+      "fac": "經營大學 (College of Business Administration — 韓國第 1！)",
+      "zh": "工商管理 (BBA 4年 🏆 韓國第 1 學府！學費僅 ~HK$2.7萬/年！)",
+      "en": "Business Administration (Seoul National University) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人國際生審核：直接接受【HKDSE】、IB、SAT/ACT (選交補強)、A-Level；⚠️ 課程以韓語為主（一般須 TOPIK 3+，高年級有部分英語課；確切純英文比例待核）",
+      "ib": "頂尖商科生（須韓語 TOPIK 3+！）",
+      "interview": "視學系安排",
+      "tuitionNote": "🏆 韓國國立大學超低學費奇蹟！2025/26–2026/27 人文/商科僅【KRW 4,884,000/年（~HK$2.7 萬/年！）】＋ 首爾生活費（參考約 KRW 10M–15M/年 ≈ HK$5.5–8.3 萬，官方數待核）→ 4 年全包僅約【HK$34–45 萬】！（設 Global Talent 全額獎學金！）",
+      "salary": "韓國財閥巨頭 (Samsung / SK / Hyundai / Naver)、外資投行首爾／香港分部最高殿堂！",
+      "career": "投資銀行、跨國財團策略、管理顧問、亞太商業管理",
+      "accreditation": "韓國 SKY 聯盟之首（大韓民國第 1 學府），AACSB 認證商學院",
+      "rank": "🏆 4 年連首爾食宿不到 HK$45 萬讀韓國第 1 學府商學院，惟韓語門檻為關鍵！",
+      "planBShort": "英美商科 (~180–315萬) vs 首爾大商科 4年全包 (~40萬，須韓語！)",
+      "planB": "如果完全不懂韓文又想讀韓國 SKY 名校商科，請直接改看【延世大學 UIC（100% 全英文！）】或【高麗大學 DIS/KUBS】！",
+      "alternatives": "韓國全英文 SKY：延世大學 UIC (~9.1萬/年)、高麗大學 DIS (~6.4萬/年)。",
+      "advisorTip": "💡 語言關鍵分水嶺：首爾大學費最平（~HK$2.7 萬/年），但以韓文為主；零韓文港生應首選 KAIST、延世 UIC 或高麗 DIS！"
+    },
+    {
+      "code": "SNU-CS",
+      "fac": "工科大學 (Computer Science & Engineering)",
+      "zh": "計算機科學與工程 (4年 🏆 學費僅 ~HK$3.3萬/年！留意 ABEEK！)",
+      "en": "Computer Science & Engineering (SNU) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人審核（接受 HKDSE / IB / SAT 補強）；韓語為主（TOPIK 3+），部分高階課英語授課",
+      "ib": "頂尖理科生（須韓語）",
+      "interview": "視學系安排",
+      "tuitionNote": "2026 工程學費僅【KRW 5,996,000/年（~HK$3.3 萬/年！）】→ 4 年連首爾食宿僅約【HK$36–48 萬】！",
+      "salary": "Samsung AI、Naver/Kakao、矽谷 Big Tech 與全球頂尖 CS 博士核心輸送校",
+      "career": "AI 演算法科學家、晶片與軟件工程師、科技創業（⚠️ 回港考 HKIE 須於 `abeek.or.kr` 核實當屆分流是否選讀 ABEEK 認證軌！）",
+      "accreditation": "🏆 韓國 ABEEK 屬《華盛頓協議》(→HKIE) 成員，但首爾大工程 ABEEK 為【分系/選修軌】，入學前必核當屆有效名單！",
+      "rank": "韓國第一科技與 AI 學府，4 年總預算不到 HK$48 萬！",
+      "planBShort": "不懂韓文 → KAIST (100% 全英文＋全免學費！) vs 懂韓文 → 首爾大 (~42萬)",
+      "planB": "不懂韓文的頂尖理科港生，直接報【KAIST】既全英文又 100% 免學費兼派月薪級津貼！",
+      "alternatives": "韓國全英文理工神校：KAIST (全免學費＋津貼！)；新加坡：NUS/NTU。",
+      "advisorTip": "💡 精準比較：首爾大工科便宜但須懂韓文；KAIST 100% 英語兼免費讀，對香港理科尖子幾乎是降維打擊！"
+    },
+    {
+      "code": "SNU-ECON",
+      "fac": "社會科學大學 (經濟學部)",
+      "zh": "經濟學 (4年 🏆 學費僅 ~HK$2.7萬/年！)",
+      "en": "Economics (College of Social Sciences) [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人審核（接受 HKDSE / IB / SAT 補強）；韓語為主（TOPIK 3+）",
+      "ib": "頂尖文商生（須韓語）",
+      "interview": "視學系安排",
+      "tuitionNote": "2026 學費僅 KRW 4,884,000/年（~HK$2.7 萬/年！）→ 4 年連首爾食宿約 HK$34–45 萬！",
+      "salary": "韓國央行、首爾及香港投行、管理顧問及美國頂尖經濟學 PhD 搖籃",
+      "career": "投資銀行、宏觀經濟研究、策略顧問、跨國金融機構",
+      "accreditation": "韓國最具學術影響力經濟學系，全球 QS 排名前列",
+      "rank": "4 年僅 HK$40 萬讀韓國第 1 大學經濟系！",
+      "planBShort": "延世 UIC 全英文經濟 (~75萬全包) vs 首爾大韓文經濟 (~40萬全包)",
+      "planB": "懂韓文選首爾大省一半；零韓文選延世 UIC 全英文經濟！",
+      "alternatives": "韓國全英文經濟：延世 UIC 經濟/QRM；日本：慶應 PEARL / 早稻田 SPSE。",
+      "advisorTip": "首爾大 Global Talent Scholarship (GT) 涵蓋學費減免與生活津貼，尖子切記同步申請！"
+    },
+    {
+      "code": "SNU-IR",
+      "fac": "社會科學 / 人文大學",
+      "zh": "政治外交 / 國際關係 / 人文 (4年 — 韓國領袖搖籃)",
+      "en": "Political Science & International Relations / Humanities [4 yrs, Seoul]",
+      "years": 4,
+      "median": "全人審核（接受 HKDSE / IB / SAT）；須韓語 TOPIK 3+",
+      "ib": "頂尖文科生（須韓語）",
+      "interview": "視學系安排",
+      "tuitionNote": "2026 學費僅 KRW 4,884,000/年（~HK$2.7 萬/年！）→ 4 年連食宿約 HK$34–45 萬！",
+      "salary": "國際組織、外交與智庫、跨國企業公關及中韓港文化商貿領袖",
+      "career": "國際關係與政策分析、跨國企業公共事務、傳媒與文化交流",
+      "accreditation": "韓國政界、外交界與頂尖學界第一殿堂",
+      "rank": "中英韓三語兼備的香港文科生性價比之王！",
+      "planBShort": "香港/海外社科 vs 首爾大 4年全包 (~40萬)",
+      "planB": "零韓文者改報高麗大學 DIS 或延世大學 UIC 國際研究！",
+      "alternatives": "韓國全英文國關：高麗大學 DIS (~6.4萬/年)、延世 UIC (~9.1萬/年)。",
+      "advisorTip": "首爾大申請費僅 KRW 70,000 (~HK$390)，懂韓文的香港尖子絕對值得同步遞表！"
+    },
+    {
+      "code": "SNU-MED",
+      "fac": "醫科大學 (6年制韓文授課 — 韓國醫科第 1！)",
+      "zh": "醫學科 (6年 ⚠️ 韓文授課且未上香港 MCHK，回港須考 LMCHK！)",
+      "en": "Medicine (6 yrs Korean-taught ⚠️ NOT on HK MCHK Special Registration List!)",
+      "years": 6,
+      "median": "韓國最難考神科（韓文授課，國際生名額極稀少）",
+      "ib": "極限尖子＋母語級韓語",
+      "interview": "高強度韓語面試",
+      "tuitionNote": "預科階段約 KRW 6,144,000/年（~HK$3.4 萬/年；臨床年級較高確數待核）",
+      "salary": "首爾大學醫院（韓國第一醫院）；⚠️ 回港行醫須考取香港 LMCHK 試！",
+      "career": "韓國執業醫師／醫學研究／考取 LMCHK 回港行醫",
+      "accreditation": "🚨【官方核實】：首爾大學（及全韓國所有醫學院）均【未列入】香港醫委會 (MCHK) 特別註冊名單！",
+      "rank": "韓國第一醫學院，但不適用於目標免試回港執業的香港學生！",
+      "planBShort": "香港/新加坡/英澳/內地 MCHK 醫科 vs 韓國醫科 (須考 LMCHK)",
+      "planB": "目標免試回港行醫，直接鎖定香港兩大、新加坡 NUS/NTU、英澳或內地 MCHK 名單院校！",
+      "alternatives": "亞洲上榜 MCHK 醫科：新加坡 NUS/NTU、內地清北復交浙中山。",
+      "advisorTip": "實測結論：日、韓、台三地目前均為「零間醫學院上榜香港 MCHK」，亞洲區免試回港讀醫只睇香港、新加坡與內地名單校！"
+    }
+  ]
+}

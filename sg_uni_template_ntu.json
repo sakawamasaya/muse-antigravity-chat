@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-sg",
+  "university": {
+    "name_zh": "南洋理工大學",
+    "name_en": "Nanyang Technological University (NTU)",
+    "region": "亞洲地區（第 1 批：新加坡 4 校與日本國立雙雄）",
+    "city": "新加坡",
+    "tuition_policy": "2026/27 香港 (Other IS，含 9% GST)：工程 TG S$21,400（非津貼 S$40,600）、🏆 3 年商/會計 TG S$21,800（非津貼 S$45,600）、醫科 TG S$91,250（不設非津貼！）＋ 生活費 ~S$10k–14k/年",
+    "admissions_update_2026_27": "⚠️ 工程/多數理科強制 DSE M1/M2 ＋ 強制 IELTS 6.5/TOEFL 90（3/19 左右截止）；🏆 工程 IES→HKIE；LKCMedicine MBBS 上 MCHK（強制 5 年約！）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "新加坡理工學院 3 年文憑 (SP/NP/TP → 高 GPA 升讀 NTU，可獲學分豁免！)",
+        "SIM Global Education (新加坡全英文英澳合辦學位)"
+      ],
+      "provider": "Singapore Polytechnics / SIM Global Education",
+      "min_hkdse": "理工學院 DAE 收中游 DSE 港生；SIM 設預科／文憑",
+      "duration_impact": "理工學院高 GPA 升 NTU 可縮短修業期；NTU 南洋商學院直入本身已為 3 年直接榮譽！",
+      "tuition_estimate": "理工學院 TG ~S$13.6k–14.95k/年；NTU 商科 3 年津貼全包僅 ~HK$62 萬",
+      "budget_delta_hkd": "🏆 NTU 3 年商科比 4 年制省足 1 年時間與學費，津貼價 3 年僅 HK$62 萬！",
+      "progression_note": "中游港生可循新加坡理工學院 (SP/NP/TP 3年文憑，TG 學費 ~S$13.6k–14.95k/年，高 GPA 升公立大學) 或 SIM Global Education (合辦英澳學位 2–3 年全期僅 S$30k–70k，免 3 年合約！) 曲線翻身！",
+      "advisor_tip": "💡 選科與時間避坑：報 NTU 工科必讀 M1/M2、必考 IELTS 6.5，且截止日在 3 月中（早於 DSE 放榜！）"
+    },
+    "official_sources": [
+      {
+        "label": "NTU 官方網站",
+        "url": "https://www.ntu.edu.sg/"
+      },
+      {
+        "label": "新加坡工程師學會 (IES)",
+        "url": "https://www.ies.org.sg/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "NTU-ENG",
+      "fac": "工學院 (College of Engineering — 亞洲工程巨無霸)",
+      "zh": "工程學 (B.Eng 4年 🏆 全球 Top 15 工科＋IES→HKIE 互認！)",
+      "en": "Engineering (EEE / MechE / Civil / Aero / Computer Eng — IES→HKIE) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "⚠️【重要選科要求】：DSE 須具 4–5+ 混合佳績，且工程及多數理科【嚴格強制要求修讀 M1 或 M2】！＋ 強制提交兩年內英語試（IELTS 6.5 / TOEFL 90）！3月19日左右截止！",
+      "ib": "高分理科（DSE 必讀 M1/M2！）",
+      "interview": "視專業及獎學金安排",
+      "tuitionNote": "2026/27 香港 (Other IS) 學費（含 9% GST）：🏆 MOE 津貼價【S$21,400/年】（3年合約 → 4年全包僅約【HK$75–85 萬】！）；非津貼免合約【S$40,600/年】（4年全包 ~HK$120–130 萬）",
+      "salary": "新加坡半導體、航太、晶片製造、新能源與全球工程顧問高薪招募",
+      "career": "香港註冊工程師 (HKIE 互認)、電機／機械／航太／晶片工程師、科技管理",
+      "accreditation": "🏆 官方核實：NTU 工程學位獲新加坡 IES (EAB) 認證 → 透過《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 全球工程排名前 10–15、亞洲最強工科之一，拿 MOE 津貼 4 年不到 HK$85 萬！",
+      "planBShort": "英澳工程 (~160–220萬) vs NTU 津貼工程 4年全包 (~80萬！)",
+      "planB": "⚠️ 提醒香港理科生：沒讀 M1/M2 不能報 NTU 多數工程與理科，且必須另考 IELTS 6.5！",
+      "alternatives": "新加坡：NUS CDE、SUTD EPD；香港：HKUST/HKU/PolyU 工程。",
+      "advisorTip": "💡 硬性避坑提醒：NTU 工程與多數理科強制要求 DSE M1/M2 及額外考 IELTS 6.5，中五選科與考期必提前規劃！"
+    },
+    {
+      "code": "NTU-NBS",
+      "fac": "南洋商學院 (Nanyang Business School — 3 年直接榮譽！)",
+      "zh": "商學 / 會計 (B.Bus / B.Acc 🏆 3 年直接榮譽學士！省足 1 年學費與時間！)",
+      "en": "Nanyang Business School (Business / Accountancy — 3-Year Direct Honours!) [3 yrs, Singapore]",
+      "years": 3,
+      "median": "DSE 4–5+ 混合佳績 ＋ 強制 IELTS 6.5 / TOEFL 90（3 月中旬截止）",
+      "ib": "中上至高分商科生",
+      "interview": "視專業安排",
+      "tuitionNote": "🏆【全新加坡最大省錢王牌：3 年制直接榮譽學士！】2026/27 香港 (Other IS) 學費：MOE 津貼【S$21,800/年】× 3 年（3 年連食宿全包僅約【HK$58–65 萬】！）；非津貼免合約【S$45,600/年】× 3 年（3 年全包約【HK$100–108 萬】！）",
+      "salary": "新加坡金融中心、Big 4 會計師行、外資投行及跨國企業亞太總部核心目標校",
+      "career": "投資銀行、會計審計、商業分析、企業財務與亞太管培生",
+      "accreditation": "AACSB & EQUIS 雙認證亞洲頂尖商學院，3 年即拿 Honours 學位早 1 年出社會賺錢！",
+      "rank": "🏆 比 4 年制大學足足省下 1 年學費＋1 年生活費＋早 1 年賺起薪，3 年津貼全包僅 HK$62 萬！",
+      "planBShort": "NUS/SMU 4年商科 (~82–100萬) vs NTU 南洋商學院 3年直接榮譽 (~62萬！)",
+      "planB": "對預算約 60–100 萬、想速戰速決拿頂尖亞洲名校商科榮譽學位的家庭，NTU 3 年制無懈可擊！",
+      "alternatives": "新加坡 4 年制：NUS Business、SMU；英國 3 年制：LSE/Warwick/Manchester (~150萬+)。",
+      "advisorTip": "💡 財務規劃絕佳賣點：NTU 商學／會計係罕見「3 年直接榮譽學士」，津貼價 3 年全包僅 HK$62 萬，平過英國 3 年制近 100 萬！"
+    },
+    {
+      "code": "NTU-CS",
+      "fac": "計算與數據科學學院 (CCDS)",
+      "zh": "電腦科學 / 人工智能 / 數據科學 (4年 🏆 亞洲 AI 頂尖強校！)",
+      "en": "Computer Science / Data Science & AI (CCDS) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "DSE 4–5+ 佳績（嚴格要求 M1/M2！）＋ 強制 IELTS 6.5 / TOEFL 90",
+      "ib": "頂尖數理生（必讀 M1/M2）",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 香港 (Other IS)：電腦工程/理科組 MOE 津貼 S$21,400/年（非津貼 S$40,600）；商學與計算機雙學位組津貼 S$21,800/年（非津貼 S$45,600）→ 4 年全包約 HK$75–130 萬",
+      "salary": "新加坡 AI 研究中心、Big Tech、金融科技與量化交易頂尖起薪",
+      "career": "AI 演算法科學家、數據科學家、軟件工程師、量化金融開發",
+      "accreditation": "NTU 在 AI 與電腦科學全球排名穩居前 10–15，科研與產業轉化力極強",
+      "rank": "亞洲 AI 與數據科學雙雄之一，拿 MOE 津貼 4 年不到 HK$85 萬！",
+      "planBShort": "美國 CS (~200–315萬) vs NTU CCDS 津貼 4年全包 (~80萬！)",
+      "planB": "另有「商學＋計算機」雙學位王牌，深受香港數理商科尖子歡迎。",
+      "alternatives": "新加坡：NUS SoC；香港：HKU/CUHK/HKUST CS。",
+      "advisorTip": "提醒申請人：NTU 截止日期通常在 3 月中旬，早於香港 DSE 放榜，記得提前準備預測成績與 IELTS！"
+    },
+    {
+      "code": "NTU-MED",
+      "fac": "李光前醫學院 (LKCMedicine)",
+      "zh": "內外全科醫學士 (MBBS 5年 🏆 香港 MCHK 認可 ⚠️ 強制綁 5 年約無免約選項！)",
+      "en": "Lee Kong Chian School of Medicine (MBBS) [5 yrs, Singapore]",
+      "years": 5,
+      "median": "極頂尖成績＋UCAT＋高強度醫學院面試（國際生名額極稀少）",
+      "ib": "最頂尖理科尖子",
+      "interview": "強制 MMI 多站面試",
+      "tuitionNote": "⚠️ 2026/27 香港 (Other IS) 僅設 MOE 津貼價【S$91,250/年】（5 年學費 ~HK$267 萬 ＋ 生活費 ~HK$35 萬 ≈ HK$300 萬）——【不設非津貼選項】，所有國際生必須簽署 5 年新加坡公營醫療服務合約！",
+      "salary": "新加坡公立醫療體系及完成合約後香港醫管局特別註冊醫生薪酬",
+      "career": "新加坡執業醫生（綁約 5 年）／完成服務後返港申請 MCHK 特別註冊",
+      "accreditation": "🏆 官方核實：NTU 李光前醫學院 5 年 MBBS（2022/12/30 刊憲，原與帝國理工合辦名單條目）列入香港 MCHK 名單——⚠️ 須留意帝國理工合作轉型後 MCHK 名單最新措辭！",
+      "rank": "亞洲頂級創新醫學院，但強制 5 年新加坡服務合約且無自費免約選項！",
+      "planBShort": "NTU 醫科 (強制綁 5 年新加坡約!) vs 英國/澳洲 5年 MCHK 醫科 (~300–350萬，無約！)",
+      "planB": "如果計劃畢業即返香港執業，英國 Bristol/Sheffield 或澳洲 Monash 同樣 ~300–350 萬但零工作合約束縛！",
+      "alternatives": "無合約 MCHK 醫科：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW、內地中山/復旦。",
+      "advisorTip": "💡 精細法規提醒：LKCMedicine 既強制 5 年合約，且與 Imperial 結束聯合學位後的屆別須持續留意香港 MCHK 名單最新字眼！"
+    },
+    {
+      "code": "NTU-COMM",
+      "fac": "黃金輝傳播與信息學院 (WKWSCI)",
+      "zh": "傳播學 (Communication Studies 4年 🏆 亞洲 #1 傳媒學院！)",
+      "en": "Communication Studies (Wee Kim Wee School of Communication) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "DSE 4–5+ 佳績 ＋ 強制 IELTS 6.5 / TOEFL 90（文商科免 M1/M2！）",
+      "ib": "中上至高分文科生",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 非津貼約 S$36,350/年（非實驗室類津貼 Other IS 確數待核，參考 ~S$19k–21k/年）→ 4 年全包約 HK$75–115 萬",
+      "salary": "亞太國際 4A 廣告、科技巨頭亞太公關 (Google/Apple/TikTok 新加坡總部) 及國際媒體",
+      "career": "國際公關與品牌傳播、數碼媒體策略、廣告創意、新聞與影視製作",
+      "accreditation": "QS 傳播與媒體研究長年穩居全球前 5–10、全亞洲第 1！",
+      "rank": "🏆 全亞洲最強傳媒學院，背靠跨國企業亞太區總部，比英美傳媒省逾百萬！",
+      "planBShort": "美國 BU/USC 傳媒 (~315萬) vs NTU 黃金輝傳播 (~75–115萬！)",
+      "planB": "文科港生無須 M1/M2 即可憑優異語文與 IELTS 6.5 衝刺亞洲第一傳媒學院！",
+      "alternatives": "香港：CUHK/HKBU 傳理；台灣：政大傳播 (~20萬)；英國：LSE/KCL。",
+      "advisorTip": "新加坡乃跨國科技與消費品牌亞太總部聚集地，讀完 WKWSCI 留星工作 3 年實戰含金量極高！"
+    }
+  ]
+}

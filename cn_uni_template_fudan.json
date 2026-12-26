@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-cn",
+  "university": {
+    "name_zh": "復旦大學",
+    "name_en": "Fudan University",
+    "region": "華語地區（第 1 批：內地頂尖 C9＋MCHK 醫科）",
+    "city": "上海",
+    "tuition_policy": "2026/27 基準預收學費約 RMB 6,500–8,140/年 ＋ 住宿約 RMB 1,200/年 ＋ 上海生活費 RMB 22k–26k/年 → 4 年連食宿僅約 HK$13–15 萬！",
+    "admissions_update_2026_27": "須應考≥6科，最低 4, 4, 4, A ＋ 兩選修 4, 4（主看中英數總分！）；5年/6年/8年制臨床醫學 3 項全數上榜香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（頂尖尖子專區；可善用校長推薦計劃 SPN）"
+      ],
+      "provider": "文憑試收生計劃",
+      "min_hkdse": "最低 4, 4, 4, A ＋ 兩選修 4, 4（錄取主看中英數三科總分）",
+      "duration_impact": "4 年直讀（醫科 5–8 年）",
+      "tuition_estimate": "RMB 6,500–8,140/年",
+      "budget_delta_hkd": "5 年 MCHK 醫科連食宿總開支不到 HK$20 萬（比英澳省逾 HK$280 萬！）",
+      "progression_note": "上海國際化程度高，港生適應力極佳。",
+      "advisor_tip": "復旦 3 項臨床醫學學制全部上榜香港 MCHK，且錄取主看中英數總分！"
+    },
+    "official_sources": [
+      {
+        "label": "復旦大學官方網站",
+        "url": "https://www.fudan.edu.cn/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港政府新聞公報 (MCHK 名單)",
+        "url": "https://www.info.gov.hk/"
+      },
+      {
+        "label": "香港教育局 (內地高校收生計劃)",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "FDU-MED",
+      "fac": "復旦大學上海醫學院",
+      "zh": "臨床醫學 (5年/6年/8年制 🏆 3 項全數上榜香港 MCHK！)",
+      "en": "Clinical Medicine (5-yr / 6-yr MBBS / 8-yr MD) [5–8 yrs, Shanghai]",
+      "years": 5,
+      "median": "2026/27 須應考≥6 科，最低 4, 4, 4, A ＋ 兩選修 4, 4；錄取【主看中英數總分】，同分比兩選修（校長推薦最低公民A＋中英數≥8）",
+      "ib": "實質錄取遠高於 44444",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 學分制預收學費約 RMB 6,500–8,140/年 ＋ 住宿 RMB 1,200/年 ＋ 上海生活費 RMB 22k–26k/年 → 5 年連食宿總計僅約 HK$17–20 萬！",
+      "salary": "上海頂級三甲醫院（華山/中山醫院）及香港醫管局特別註冊醫生薪酬",
+      "career": "香港公營醫院特別註冊醫生（無須先考執業試）／內地頂尖專科醫師／醫學科研",
+      "accreditation": "🏆 官方核實：復旦大學【5年制臨床醫學】、【6年制 MBBS】及【8年制 MD】三項資格全部列入香港醫務委員會 (MCHK) 特別註冊名單 (mchk.org.hk)！",
+      "rank": "🏆 上海醫學殿堂，3 大學制全數上榜香港 MCHK，5 年總開支不到 HK$20 萬！",
+      "planBShort": "英澳 5 年醫科 (~300–350萬) vs 復旦 5年 MCHK 醫科 (~18萬！)",
+      "planB": "上海環境國際化、生活貼近香港，對希望兼顧大灣區／上海發展及回港執業的醫科生極具吸引力。",
+      "alternatives": "上海同級：上交醫學院（同上 MCHK）；內地：北大/浙大/中山；香港：HKU/CUHK 醫科。",
+      "advisorTip": "💡 選校秘訣：復旦錄取【主看中英數三科總分】，中英數尖子報復旦極具優勢！"
+    },
+    {
+      "code": "FDU-ECON",
+      "fac": "經濟學院 / 泛海國際金融學院",
+      "zh": "經濟學 / 金融學 (4年 🏆 全包 ~HK$13–15萬！)",
+      "en": "Economics / Finance (School of Economics / Fanhai) [4 yrs, Shanghai]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（主看中英數總分）",
+      "ib": "頂尖商科高分",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 基準學費約 RMB 6,500–8,140/年 ＋ 住宿 RMB 1,200/年 → 4 年連食宿總計約 HK$13–15 萬！",
+      "salary": "上海陸家嘴金融中心（外資投行/券商/公募私募）及香港投行極度搶手",
+      "career": "投資銀行、資產管理、私募基金、金融科技、管理顧問",
+      "accreditation": "復旦經濟與金融長期穩居全中國前 3–4 名，坐擁上海陸家嘴核心金融地利",
+      "rank": "4 年僅 HK$14 萬讀上海第一財經強校，性價比極致！",
+      "planBShort": "香港三大金融 (~19.8萬學費) vs 復旦經濟/金融 4年全包 (~14萬)",
+      "planB": "適合立志打通「上海陸家嘴＋香港中環」雙金融圈人脈的學生。",
+      "alternatives": "內地同級：清華經管、北大光華、上交安泰。",
+      "advisorTip": "把省下的百萬教育基金留作碩士赴英美深造，是最精明的中產階梯投資！"
+    },
+    {
+      "code": "FDU-CS",
+      "fac": "計算機科學技術學院",
+      "zh": "計算機科學 / 人工智能 (4年 — 上海張江科技圈！)",
+      "en": "Computer Science / AI [4 yrs, Shanghai]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（主看中英數總分）",
+      "ib": "頂尖數理高分",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 基準學費約 RMB 6,500–8,140/年 ＋ 住宿 RMB 1,200/年 → 4 年連食宿約 HK$13–15 萬！",
+      "salary": "上海張江 AI 藥谷、晶片與互聯網大廠及香港 FinTech 強勁招募",
+      "career": "AI 演算法工程師、軟件架構師、數據科學家、金融科技開發",
+      "accreditation": "復旦計算機與自然語言處理 (NLP) 研究實力位居中國前列",
+      "rank": "背靠上海國際化科研與金融科技生態，4 年全包約 HK$14 萬！",
+      "planBShort": "美國私校 CS (~315萬) vs 復旦 CS 4年全包 (~14萬)",
+      "planB": "性價比無敵，適合數理強兼喜歡上海國際化都市生活的學生。",
+      "alternatives": "內地同級：清華/北大/上交/浙大 CS。",
+      "advisorTip": "復旦對英語要求高、國際化程度貼近香港，港生適應速度快！"
+    },
+    {
+      "code": "FDU-JOUR",
+      "fac": "新聞學院 (Journalism)",
+      "zh": "新聞傳播學 / 廣告 (4年 — 中國傳媒頂尖名校)",
+      "en": "Journalism / Communication / Advertising [4 yrs, Shanghai]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（主看中英數總分）",
+      "ib": "頂尖語文與創意能力",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 基準學費約 RMB 6,500–8,140/年 ＋ 住宿 RMB 1,200/年 → 4 年連食宿約 HK$13–15 萬！",
+      "salary": "上海跨國 4A 廣告公關、數碼媒體、財經傳媒及大企業品牌市場總監搖籃",
+      "career": "國際品牌傳播、財經新聞、公關與危機管理、新媒體內容創業",
+      "accreditation": "復旦新聞學院與中國人民大學並列中國傳媒教育最高殿堂",
+      "rank": "4 年僅 HK$14 萬讀上海頂尖傳媒，性價比遠超英美傳媒科！",
+      "planBShort": "BU/USC 傳媒 (~315萬) vs 復旦新聞傳播 4年全包 (~14萬)",
+      "planB": "對中英雙語俱佳的港生而言，在上海讀新聞傳播極具跨界優勢。",
+      "alternatives": "香港：CUHK/HKBU 傳理；內地：清華/北大/中山。",
+      "advisorTip": "提醒文科生：上海文化產業發達，實習機會遠比香港多元且生活成本合理。"
+    },
+    {
+      "code": "FDU-IR",
+      "fac": "國際關係與公共事務學院 / 法學院",
+      "zh": "國際政治 / 法學 (4年 — 上海國際化窗口)",
+      "en": "International Politics / Law [4 yrs, Shanghai]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（主看中英數總分）",
+      "ib": "頂尖語文與思辨能力",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 基準學費約 RMB 6,500–8,140/年 ＋ 住宿 RMB 1,200/年 → 4 年連食宿約 HK$13–15 萬！",
+      "salary": "外資機構、國際組織、紅圈律所、管理顧問與跨國企業公共事務",
+      "career": "外交與國際政策分析、跨境法務、企業合規、策略顧問",
+      "accreditation": "復旦國際政治為中國最具影響力智庫型學院之一",
+      "rank": "4 年連食宿僅約 HK$14 萬，海外交換院校覆蓋全球頂尖大學！",
+      "planBShort": "香港社科 (~19.8萬學費) vs 復旦國際政治 4年全包 (~14萬)",
+      "planB": "適合立志日後赴歐美讀公共政策 (MPP) 或國際法碩士的學生。",
+      "alternatives": "內地同級：北大國關/法學、清華社科。",
+      "advisorTip": "同步提醒家長留意港府「內地大學升學資助計劃」年度申請期。"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-tw",
+  "university": {
+    "name_zh": "國立成功大學",
+    "name_en": "National Cheng Kung University (NCKU)",
+    "region": "華語地區（第 3 批：台灣 6 大皇牌名校）",
+    "city": "台南 (物價較台北低 30%+)",
+    "tuition_policy": "🏆 港澳生比照本國生：114學年度工學院僅 NTD 51,200/年（~HK$1.25萬）、管院 NTD 58.5k、建築 NTD 59k、電資 NTD 62.1k、醫學 NTD 79.1k ＋ 台南宿舍 NTD 13.4k–42k/年 → 4 年全包僅 ~HK$14–20 萬！",
+    "admissions_update_2026_27": "除海聯會個人申請/聯合分發外，更設 8–10 月【成大單獨招生】！工科 IEET→HKIE、5年建築屬堪培拉協議框架；⚠️ 醫學系未上香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "臺師大僑生先修部 (林口校區 1 年預科 → 第四梯次分發翻身！)",
+        "海聯會個人申請 (11–12月，4志願落選自動轉分發) ＋ 聯合分發 (70 志願保底！)"
+      ],
+      "provider": "國立臺灣師範大學僑生先修部 (nups.ntnu.edu.tw) / 海聯會",
+      "min_hkdse": "DSE 未達直入公立名校分數線者，可讀 1 年僑先部憑該年成績於第四梯次衝刺台大/清大/陽明交大/成大/政大/台科大！",
+      "duration_impact": "1 年僑先部 ＋ 4 年本科 ＝ 5 年（若直入個人申請/聯合分發則 4 年準時畢業）",
+      "tuition_estimate": "僑先部 1 年必繳費（學雜＋住宿＋健保）僅 ~NTD 73.5k–78.2k（~HK$1.8–2.0 萬！）",
+      "budget_delta_hkd": "🏆 連同 1 年僑先部＋4 年台灣國立大學全包僅約 HK$20–28 萬，依然平過香港讀自資大學一半！",
+      "progression_note": "僑先部絕大多數結業生可順利升讀台灣大學，惟衝入台大/成大/政大/台科大須在僑先部名列前茅。",
+      "advisor_tip": "💡 台灣低成本逆襲秘技：先報 11–12 月「個人申請」(4 志願零風險)，落選自動轉 70 志願「聯合分發」，再不行有僅 HK$1.9 萬的「臺師大僑先部」保底！"
+    },
+    "official_sources": [
+      {
+        "label": "國立成功大學官方網站",
+        "url": "https://www.ncku.edu.tw/"
+      },
+      {
+        "label": "成大註冊組 (學雜費表)",
+        "url": "https://reg.acad.ncku.edu.tw/"
+      },
+      {
+        "label": "成大住宿服務組",
+        "url": "https://housing-osa.ncku.edu.tw/"
+      },
+      {
+        "label": "IEET 工程與建築認證查詢",
+        "url": "https://www.ieet.org.tw/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "NCKU-ENG",
+      "fac": "工學院 / 電機資訊學院 (台南)",
+      "zh": "機械 / 土木 / 航太 / 電機工程 (4年 🏆 台灣企業最愛工科＋IEET→HKIE！)",
+      "en": "Mechanical / Civil / Aerospace / Electrical Engineering (IEET→HKIE) [4 yrs, Tainan]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發（70 志願！）＋ 成大【學士班單獨招生】（前一年 8–10 月！）；中游至中上理科港生極具上岸機會！",
+      "ib": "中游至中上理科生友善",
+      "interview": "個人申請/單招書審；聯合分發免面試",
+      "tuitionNote": "🏆 港澳生比照本國生：114學年度工學院僅【NTD 51,200/年（~HK$1.25 萬！）】、電資學院 NTD 62,080/年（~HK$1.52 萬！）＋ 台南宿舍僅 ~NTD 13.4k–22.8k/年 ＋ 台南超低生活費 → 4 年全包僅約【HK$14–19 萬】！",
+      "salary": "連續多年獲選「台灣企業最愛大學」第 1–2 名！工科校友遍布台積電、航太與大型基建！",
+      "career": "香港註冊工程師 (HKIE)、機械／土木／航太／電機工程師、半導體製造與研發",
+      "accreditation": "🏆 官方核實：台灣 IEET (EAC) 與香港 HKIE 同為《華盛頓協議》正式成員，成大認證工程系享 HKIE 學術互認！（核對當屆有效週期）",
+      "rank": "🏆 4 年連台南食宿僅 HK$15–18 萬就能拿「台灣企業最愛工科」＋HKIE 互認，全亞洲性價比神王！",
+      "planBShort": "香港自資工程 (~40萬) vs 成大工科 4年全包 (~16萬，HKIE 互認！)",
+      "planB": "台南物價比台北便宜 30%+，中游理科生若未入港八大工程，來成大讀 4 年省錢又有專業認證！",
+      "alternatives": "台灣同級：台灣清華、台科大；大灣區：澳門大學 (HKIE 認證 ~65萬)。",
+      "advisorTip": "💡 隱藏申請捷徑：除了海聯會，成大每年 8–10 月更設有「單獨招生」，提早鎖定 Offer 零壓力！"
+    },
+    {
+      "code": "NCKU-ARCH",
+      "fac": "規劃與設計學院 (建築學系 5年 — 1944 創系！)",
+      "zh": "建築學系 (5年 B.Arch 🏆 台灣建築龍頭＋堪培拉協議框架！)",
+      "en": "Bachelor of Architecture (5 yrs — IEET AAC / Canberra Accord) [5 yrs, Tainan]",
+      "years": 5,
+      "median": "海聯會個人申請 / 聯合分發 / 成大單招（台灣歷史最悠久、口碑第一的建築名門！）",
+      "ib": "中上空間與設計能力",
+      "interview": "個人申請重作品集；聯合分發免面試",
+      "tuitionNote": "114學年度規劃設計院學雜費僅【NTD 58,980/年（~HK$1.45 萬/年！）】× 5 年 ＋ 台南超低食宿 → 5 年全包僅約【HK$18–23 萬】！",
+      "salary": "台灣與亞洲頂尖建築事務所、城市規劃與地產開發核心主力",
+      "career": "建築師（台灣建築師執照；回港須依堪培拉協議核對當屆 IEET AAC 認證週期＋本地實務與 HKIA 專業試）",
+      "accreditation": "🏆 台灣 IEET (AAC) 與香港 HKIA/ARB 同為《堪培拉協議》正式成員（具體當屆成大建築認證週期須於 ieet.org.tw 核對！）",
+      "rank": "🏆 5 年全包僅 HK$20 萬讀台灣建築界第一招牌（Cornell/USC 5 年要 HK$400 萬！）",
+      "planBShort": "美國 5 年 B.Arch (~400萬) vs 成大 5年建築 (~20萬，平足 95%！)",
+      "planB": "預算有限又有建築夢的香港中產子女，成大與台科大建築是全球性價比最誇張的選擇。",
+      "alternatives": "台灣：台科大建築 (已確認 IEET AAC!)；香港：HKU/CUHK 建築。",
+      "advisorTip": "提醒建築學生：報讀前於 ieet.org.tw 確認該入學年度的 IEET AAC 認證效期，確保銜接堪培拉協議！"
+    },
+    {
+      "code": "NCKU-CS",
+      "fac": "電機資訊學院 (資訊工程學系)",
+      "zh": "資訊工程 (CS 4年 🏆 4年全包僅 ~HK$16–20萬！)",
+      "en": "Computer Science & Information Engineering [4 yrs, Tainan]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發 / 成大單招（註：另設 Purdue 雙聯學位學費 NTD 134k/學期另計）",
+      "ib": "中上理科生友善",
+      "interview": "個人申請書審 / 聯合分發免面試",
+      "tuitionNote": "114學年度電資學院僅 NTD 62,080/年（~HK$1.52 萬/年！）→ 4 年連台南食宿僅約 HK$16–20 萬！",
+      "salary": "南部科學園區 (台積電 3nm/2nm 基地！)、台北科技大廠與香港 IT 就業極旺",
+      "career": "軟件與 AI 工程師、半導體系統研發、歐美名校 CS 碩士（亦可考慮成大-Purdue 雙聯軌道！）",
+      "accreditation": "台灣頂尖電資名校（IEET 框架，核對當屆週期）；更有與美國 Purdue 合作雙聯學位通道",
+      "rank": "緊貼南科台積電最先進製程基地，4 年不到 HK$20 萬！",
+      "planBShort": "香港自資 IT (~40萬) vs 成大資工 4年全包 (~18萬！)",
+      "planB": "若想之後銜接美國名校，成大與美國普渡大學 (Purdue) 更有電機/機械/資工雙聯合作項目！",
+      "alternatives": "台灣：台大/清華/陽明交大/台科大資工。",
+      "advisorTip": "💡 隱藏彩蛋：成大設有「成大×美國 Purdue 雙聯學位」選項，想低預算起步再拿美國名校學位值得留意！"
+    },
+    {
+      "code": "NCKU-BIZ",
+      "fac": "管理學院 (會計 / 企管 / 經濟)",
+      "zh": "會計學 / 企業管理 / 工業與資訊管理 (4年 🏆 全包 ~HK$15–19萬！)",
+      "en": "Accountancy / Business Administration / Industrial & Info Management [4 yrs, Tainan]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發 / 成大單招（中游商科生極具上岸機會！）",
+      "ib": "中游至中上商科生友善",
+      "interview": "個人申請書審 / 聯合分發免面試",
+      "tuitionNote": "114學年度管理學院僅 NTD 58,500/年（~HK$1.43 萬/年！）→ 4 年連台南食宿僅約 HK$15–19 萬！",
+      "salary": "台灣 Big 4 會計師行、科技業供應鏈管理與跨國企業管培生高度認可",
+      "career": "會計與審計、供應鏈管理、商業數據分析、企業財務",
+      "accreditation": "台灣南部第一綜合大學商學院（成大管院 AACSB 最新狀態待核）",
+      "rank": "4 年僅 HK$17 萬讀台灣四大名校管理學院，適合中游港生低成本翻身！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 成大商科 4年全包 (~17萬！)",
+      "planB": "台南生活步調舒適且治安極佳，深受香港中產家庭好評。",
+      "alternatives": "台灣：政大商學院 (三重認證)、清華經濟、台科大工管。",
+      "advisorTip": "台南住宿費每年僅約 HK$3,300–5,600，堪稱全華語區生活壓力最低的頂尖名校城市！"
+    },
+    {
+      "code": "NCKU-MED",
+      "fac": "醫學院 (醫學系 6年)",
+      "zh": "醫學系 (6年 ⚠️ 未上香港 MCHK，回港須考 LMCHK！)",
+      "en": "Doctor of Medicine (6 yrs — ⚠️ NOT on HK MCHK Special Registration List!)",
+      "years": 6,
+      "median": "海聯會聯合分發為主（須在港連續居留 ≥8 年！）；台灣排名前 3 公立醫學院",
+      "ib": "頂尖理科生",
+      "interview": "聯合分發免面試",
+      "tuitionNote": "114學年度醫學系僅【NTD 79,100/年（~HK$1.94 萬/年！）】→ 6 年連台南食宿僅約 HK$24–30 萬！",
+      "salary": "成大醫院及台灣頂級醫學中心；⚠️ 回港行醫須考香港 LMCHK 執業試！",
+      "career": "台灣執業醫師／考取香港 LMCHK 試回港行醫",
+      "accreditation": "🚨【官方核實】：成大醫學系【未列入】香港 MCHK 特別註冊名單，回港執業必須通過 LMCHK＋實習！",
+      "rank": "6 年僅 HK$27 萬讀台灣前 3 公立醫學院，惟適合留台執業或有心理準備考 LMCHK 者！",
+      "planBShort": "中山大學 5年 MCHK 醫科 (~19萬，免試！) vs 成大 6年醫科 (~27萬，須考 LMCHK)",
+      "planB": "再次提醒：想免試回港走 MCHK 特別註冊，必須選內地中山/復旦/上交/浙大/清北或英澳名單醫學院。",
+      "alternatives": "免試 MCHK 醫科：中山/復旦/上交/浙大 (~20萬)、英國/澳洲名單醫學院。",
+      "advisorTip": "幫家長對比清單：台灣醫科優勢在於極低成本留台行醫，而非免試回港執業！"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-jp",
+  "university": {
+    "name_zh": "慶應義塾大學",
+    "name_en": "Keio University",
+    "region": "亞洲地區（第 2 批：日本私立雙雄與韓國 4 強）",
+    "city": "東京 (三田/日吉) / 湘南藤澤 (SFC)",
+    "tuition_policy": "2026 官方總學費（含 ¥200k 入學金）：PEARL 首年 ¥1,508,350（其後 ¥1,308,250）、GIGA 首年 ¥1,781,350（其後 ¥1,581,250）→ 4 年連食宿約 HK$58–72 萬！（GIGA 可同步報 MEXT 全免！）",
+    "admissions_update_2026_27": "🚨 關鍵區分：PEARL【不接受單獨 HKDSE】，須配 SAT（或 IB；2027/9 起停收 ACT！）且所有人強制 TOEFL/IELTS；🏆 GIGA【直接接受 HKDSE】且免面試免赴日！醫科未上 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "GIGA (SFC) 100% 全英文直收 HKDSE（Winter AO 100% 書審免面試，同步申報 MEXT！）"
+      ],
+      "provider": "慶應 SFC GIGA 招生辦 / PEARL 經濟學部",
+      "min_hkdse": "GIGA 直接接受 HKDSE＋TOEFL/IELTS；⚠️ PEARL 必須配 SAT 或持 IB Diploma！",
+      "duration_impact": "4 年準時畢業（零日文基礎起步）",
+      "tuition_estimate": "PEARL ~¥1.31M–1.51M/年；GIGA ~¥1.58M–1.78M/年",
+      "budget_delta_hkd": "4 年連食宿約 HK$58–72 萬，省卻赴英美逾百萬開支，更可於 GIGA 申請表同步搶 MEXT 全額獎學金！",
+      "progression_note": "PEARL 與 GIGA 均採 100% 書審免面試，免卻飛日本考試的額外旅費。",
+      "advisor_tip": "🚨 必查門檻差異：無考 SAT 的香港 DSE 學生請報【慶應 GIGA】或【早稻田 SPSE】，切勿誤報不收單獨 DSE 的 PEARL！"
+    },
+    "official_sources": [
+      {
+        "label": "慶應大學英文官網",
+        "url": "https://www.keio.ac.jp/en/"
+      },
+      {
+        "label": "慶應 PEARL 全英文經濟官網",
+        "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "KEIO-PEARL",
+      "fac": "經濟學部 (PEARL — 100% 全英文頂尖經濟！)",
+      "zh": "全英文經濟學 (PEARL 4年 🏆 日本金融界第一私立招牌 ⚠️ 不收單獨 DSE 須配 SAT！)",
+      "en": "PEARL: Programme in Economics for Alliances, Research & Leadership (100% English) [4 yrs, Tokyo]",
+      "years": 4,
+      "median": "🚨【極關鍵考試規定】：PEARL【不接受單獨 HKDSE】！香港 DSE 學生【必須配搭 SAT】（或持 IB Diploma；⚠️ 2027/9 入學起已取消接受 ACT！）＋ 所有人（含母語者）強制交 TOEFL/IELTS！100% 書審免面試！",
+      "ib": "頂尖商科生（須 IB 或 DSE+SAT！）",
+      "interview": "100% 書審（免面試免赴日！）",
+      "tuitionNote": "2026 官方費用：首年總計【¥1,508,350】（含 ¥200k 入學金）、第 2–4 年【¥1,308,250/年】＋ 東京生活費 ~¥1.2M–1.5M/年 → 4 年全包約【HK$58–66 萬】！",
+      "salary": "日本商界最強校友幫「三田會」！外資投行 (Goldman/Morgan Stanley)、日本大銀行與五大商社首選！",
+      "career": "投資銀行、私募與資產管理、管理顧問、五大綜合商社、歐美頂尖商學院碩士",
+      "accreditation": "慶應經濟學部與東京大學並列日本財經界第一雙雄，三田會商業人脈冠絕日本私立大學！",
+      "rank": "🏆 4 年全包約 HK$62 萬打入日本最強金融人脈網「三田會」，100% 全英文兼免面試！",
+      "planBShort": "英美頂級經濟 (~180–315萬) vs 慶應 PEARL 4年全包 (~62萬！)",
+      "planB": "⚠️ 如果香港學生沒考 SAT 又不是讀 IB，無法報 PEARL——請立即轉報【慶應 GIGA（直收 HKDSE！）】或【早稻田 SPSE（直收 HKDSE！）】！",
+      "alternatives": "直收 HKDSE 免 SAT 日本全英文經濟：早稻田 SPSE (~63萬)；新加坡：SMU/NUS。",
+      "advisorTip": "🚨 核實級避坑：慶應 PEARL 不收單獨 HKDSE（須配 SAT），且 2027/9 起停收 ACT——想報 PEARL 的中五港生必須早考 SAT！"
+    },
+    {
+      "code": "KEIO-GIGA",
+      "fac": "湘南藤澤校區 SFC (GIGA — 100% 全英文創科/AI/設計/治理！)",
+      "zh": "環球資訊與治理 (GIGA 4年 🏆 直接接受 HKDSE＋免面試＋AI/設計跨界！)",
+      "en": "GIGA: Global Information & Governance Academic Program (SFC — 100% English!) [4 yrs]",
+      "years": 4,
+      "median": "🏆 與 PEARL 不同，GIGA【直接接受 HKDSE】（亦收 IB/SAT/ACT/A-Level）＋ TOEFL/IELTS！透過 Winter AO 100% 書審錄取（免面試免赴日！）；可同步申請 MEXT 全免獎學金！",
+      "ib": "中上至高分創科／跨學科生（直收 HKDSE！）",
+      "interview": "100% 書審（免面試免赴日！）",
+      "tuitionNote": "2026 官方費用：首年總計【¥1,781,350】（含入學金）、第 2–4 年【¥1,581,250/年】＋ 湘南藤澤生活費 ~¥1.2M–1.5M/年 → 4 年全包約【HK$65–72 萬】！（可於申請表同步報 MEXT / 小林獎學金！）",
+      "salary": "日本與矽谷 AI 科技、UX/互動設計、創業孵化與跨國數碼轉型顧問",
+      "career": "AI 與數據產品經理、軟件與互動設計、科技創業、公共與科技政策顧問",
+      "accreditation": "慶應 SFC 為日本最前衛的「科技 × 設計 × 社會治理」創新實驗室（日本互聯網之父村井純陣地！）",
+      "rank": "🏆 直收 HKDSE、免面試、免赴日、可同步搶 MEXT 全額獎學金的慶應全英文王牌！",
+      "planBShort": "早稻田 FSE (~75萬) vs 慶應 GIGA (~68萬，直收 HKDSE＋可搶 MEXT！)",
+      "planB": "對喜歡 AI、數據、設計與商業創新的中上港生，GIGA 是慶應最友善且免 SAT 的入口！",
+      "alternatives": "日本全英文科技/跨科：早稻田 FSE/TAISI、東大 CoD (5年)；韓國：延世 UIC IID。",
+      "advisorTip": "💡 申請神技：報慶應 GIGA 時可直接在同張 Winter AO 表格勾選申請 MEXT 全免獎學金，一石二鳥！"
+    },
+    {
+      "code": "KEIO-BIZ",
+      "fac": "商學部 / 法學部 (日文授課 — EJU 路徑)",
+      "zh": "商學 / 法學 (日文授課 4年 — 三田會政商核心！)",
+      "en": "Business & Commerce / Law (Japanese-taught via EJU) [4 yrs, Tokyo]",
+      "years": 4,
+      "median": "須循留學生考試 EJU (高階日語 N1 級) ＋ 校內筆試／面試報考",
+      "ib": "高階日語＋文商實力",
+      "interview": "校內筆試＋面試",
+      "tuitionNote": "2026 官方費用：商學首年 ¥1,509,850（其後 ¥1,309,750/年）、法學首年 ¥1,513,350 → 4 年連東京食宿約 HK$58–66 萬",
+      "salary": "日本銀行、券商、大型企業高管及跨國商社最高就業率私立名校",
+      "career": "日本金融與商業管理、企業法務（日本法系不可直考香港 PCLL）、跨國企業亞太高管",
+      "accreditation": "慶應商學與法學穩居日本私立第 1–2 名，三田會校友凝聚力舉世聞名",
+      "rank": "懂高階日語港生進軍東京主流商界的頂級私立通道！",
+      "planBShort": "日文路徑 (須 EJU N1) vs 全英文 PEARL / GIGA (零日文起！)",
+      "planB": "不懂日文的香港中學生無須硬考 EJU，直接鎖定全英文 PEARL（配 SAT/IB）或 GIGA（直收 HKDSE）！",
+      "alternatives": "全英文日本商科：慶應 PEARL、早稻田 SPSE/SILS。",
+      "advisorTip": "慶應畢業生就職率與平均薪資長年位居日本私立大學第 1 位！"
+    },
+    {
+      "code": "KEIO-SCI",
+      "fac": "理工學部 (日文授課 — EJU 路徑)",
+      "zh": "理工學 (電機 / 機械 / 資訊工程 4年 — 日文授課)",
+      "en": "Science & Technology (Japanese-taught via EJU) [4 yrs, Yokohama/Tokyo]",
+      "years": 4,
+      "median": "須 EJU (日語＋數學2＋理科2科) ＋ 英語成績 ＋ 校內選考",
+      "ib": "高階日語＋頂尖數理",
+      "interview": "校內筆試＋面試",
+      "tuitionNote": "2026 官方費用：首年 ¥2,093,350、第 2–4 年 ¥1,893,250/年 → 4 年連食宿約 HK$72–82 萬",
+      "salary": "日本頂尖科技大廠、汽車、半導體、AI 與金融工程高薪招募",
+      "career": "軟件與硬件工程師、科研人員、科技顧問（⚠️ 留意 JABEE 認證須逐系核實！）",
+      "accreditation": "日本私立大學公認最強理工學部之一（與早稻田理工齊名）",
+      "rank": "日語流利理科生的頂級私立選擇，若零日文則選慶應 GIGA 或早稻田 FSE！",
+      "planBShort": "慶應日文理工 (~78萬，須 N1) vs 慶應全英文 GIGA (~68萬，零日文直收 DSE！)",
+      "planB": "對不具 N1 日語的港生，GIGA 或京都大學 iUP 遠較實際。",
+      "alternatives": "零日文日本理工：京都大學 iUP (~22萬)、早稻田 FSE (~75萬)、慶應 GIGA (~68萬)。",
+      "advisorTip": "慶應理工學費比文商科貴約 ¥60 萬日圓/年，規劃預算時須留意分院價差！"
+    },
+    {
+      "code": "KEIO-MED",
+      "fac": "醫學部 (6年制日文授課 — 日本私立醫科第 1！)",
+      "zh": "醫學科 (6年 ⚠️ 私立醫科之王，但未上香港 MCHK！)",
+      "en": "School of Medicine (6 yrs Japanese-taught ⚠️ NOT on HK MCHK List!)",
+      "years": 6,
+      "median": "日本私立醫科難度第 1，須母語級日語＋極頂尖理科筆試與面試",
+      "ib": "極限尖子＋母語級日語",
+      "interview": "高強度日語筆試與面試",
+      "tuitionNote": "慶應醫科為私立醫科收費（遠高於一般學部，確切 2026 醫科年費待核，一般約 ¥3.8M+/年）",
+      "salary": "日本頂級私立教學醫院（慶應義塾大學醫院）；⚠️ 回港執業須考 LMCHK！",
+      "career": "日本執業醫師／臨床科研／考取香港 LMCHK 試回港行醫",
+      "accreditation": "🚨【官方核實】：慶應醫學部【未列入】香港醫委會 (MCHK) 特別註冊名單，回港必須考 LMCHK！",
+      "rank": "日本私立醫學最高殿堂，但對香港中學生既貴、難考又不享香港 MCHK 免試資格！",
+      "planBShort": "香港/新加坡/英澳/內地 MCHK 醫科 vs 慶應醫科 (須 N1 且須考 LMCHK)",
+      "planB": "目標免試回港行醫請直接鎖定香港、新加坡、英澳或內地 MCHK 名單院校。",
+      "alternatives": "亞洲上榜 MCHK 醫科：新加坡 NUS/NTU、內地清北復交浙中山。",
+      "advisorTip": "再次確認：全日本零間醫學院在香港 MCHK 特別註冊名單內，目標回港做醫生千萬別誤報日本醫科！"
+    }
+  ]
+}

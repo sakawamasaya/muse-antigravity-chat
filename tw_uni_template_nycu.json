@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-tw",
+  "university": {
+    "name_zh": "國立陽明交通大學",
+    "name_en": "National Yang Ming Chiao Tung University (NYCU)",
+    "region": "華語地區（第 3 批：台灣 6 大皇牌名校）",
+    "city": "新竹 (電資) / 台北 (醫科)",
+    "tuition_policy": "🏆 港澳生比照本國生：114學年度管理/人文 ~NTD 49.5k/年、工程 ~NTD 57.5k/年、醫科 NTD 76.8k/年（比外籍生醫科 NTD 46 萬平足 1/6！）→ 4 年連食宿僅約 HK$17–23 萬！",
+    "admissions_update_2026_27": "海聯會個人申請＋聯合分發；新竹電機/半導體/光電直連台積電與聯發科＋IEET→HKIE 互認；⚠️ 台北陽明醫學系【未上香港 MCHK】！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "臺師大僑生先修部 (林口校區 1 年預科 → 第四梯次分發翻身！)",
+        "海聯會個人申請 (11–12月，4志願落選自動轉分發) ＋ 聯合分發 (70 志願保底！)"
+      ],
+      "provider": "國立臺灣師範大學僑生先修部 (nups.ntnu.edu.tw) / 海聯會",
+      "min_hkdse": "DSE 未達直入公立名校分數線者，可讀 1 年僑先部憑該年成績於第四梯次衝刺台大/清大/陽明交大/成大/政大/台科大！",
+      "duration_impact": "1 年僑先部 ＋ 4 年本科 ＝ 5 年（若直入個人申請/聯合分發則 4 年準時畢業）",
+      "tuition_estimate": "僑先部 1 年必繳費（學雜＋住宿＋健保）僅 ~NTD 73.5k–78.2k（~HK$1.8–2.0 萬！）",
+      "budget_delta_hkd": "🏆 連同 1 年僑先部＋4 年台灣國立大學全包僅約 HK$20–28 萬，依然平過香港讀自資大學一半！",
+      "progression_note": "僑先部絕大多數結業生可順利升讀台灣大學，惟衝入台大/成大/政大/台科大須在僑先部名列前茅。",
+      "advisor_tip": "💡 台灣低成本逆襲秘技：先報 11–12 月「個人申請」(4 志願零風險)，落選自動轉 70 志願「聯合分發」，再不行有僅 HK$1.9 萬的「臺師大僑先部」保底！"
+    },
+    "official_sources": [
+      {
+        "label": "國立陽明交通大學官方網站",
+        "url": "https://www.nycu.edu.tw/"
+      },
+      {
+        "label": "陽明交大教務處 (學雜費)",
+        "url": "https://aa.nycu.edu.tw/"
+      },
+      {
+        "label": "海外聯招會 (海聯會香港專區)",
+        "url": "https://cmn-hant.overseas.ncnu.edu.tw/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "NYCU-ECE",
+      "fac": "電機學院 (原交通大學王牌 — 新竹)",
+      "zh": "電機工程學系 (4年 🏆 台灣科技業 CEO 搖籃＋IEET→HKIE！)",
+      "en": "Electrical & Computer Engineering (ECE — IEET→HKIE) [4 yrs, Hsinchu]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發（2021 陽明醫科與交通大學強強合併，電資與半導體實力頂尖！）",
+      "ib": "中上至頂尖理科生",
+      "interview": "個人申請書審 / 聯合分發免面試",
+      "tuitionNote": "🏆 港澳生比照本國生：114學年度工程組學雜費約【NTD 57,480/年（~HK$1.4 萬/年！）】（具體院系對應表待核 `aa.nycu.edu.tw`）＋ 新竹宿舍 ~NTD 20k–36k/年 → 4 年全包僅約【HK$17–23 萬】！",
+      "salary": "台灣科技業上市櫃公司 CEO 與半導體高管校友比例稱冠全台（聯發科、宏碁、台積電核心陣地！）",
+      "career": "香港註冊工程師 (HKIE)、IC 晶片設計工程師、AI 與通訊系統研發、歐美名校碩博",
+      "accreditation": "🏆 IEET 認證工程學位 → 透過《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 每年學費僅 HK$1.4 萬入讀「台灣矽谷」交大電機，與台大、清大並列台灣電資三神殿！",
+      "planBShort": "英美電機 (~180–300萬) vs 陽明交大電機 4年全包 (~19萬，HKIE 互認！)",
+      "planB": "對比外籍／陸生學費高達數倍，香港永久居民享本地生價是極難得的政策紅利！",
+      "alternatives": "台灣同級：台大電機、台灣清華電機；大灣區：澳門大學 ECE (HKIE 認證)。",
+      "advisorTip": "💡 政策紅利對比：陽明交大外籍／陸生學費貴港生 2–6 倍，香港學生切記用「港澳生／海聯會」身份申請！"
+    },
+    {
+      "code": "NYCU-CS",
+      "fac": "資訊學院 (新竹光復校區)",
+      "zh": "資訊工程 / 人工智能 (CS & AI 4年 🏆 學費 ~HK$1.4萬！)",
+      "en": "Computer Science & Artificial Intelligence [4 yrs, Hsinchu]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發",
+      "ib": "中上至頂尖理科生",
+      "interview": "個人申請書審 / 聯合分發免面試",
+      "tuitionNote": "114學年度工程/電資組約 NTD 57,480/年（~HK$1.4 萬/年）→ 4 年連新竹食宿約 HK$17–23 萬！",
+      "salary": "矽谷大廠（Nvidia / Google 台灣研發中心）、聯發科與香港 AI/FinTech 核心招募校",
+      "career": "AI 與系統架構師、晶片軟件工程師、網絡安全、美國 Top 20 CS 碩博",
+      "accreditation": "原國立交通大學資訊學院長期位居台灣 CS 前 2 名，科研產出極強",
+      "rank": "4 年僅 HK$19 萬即可讀台灣最硬核 CS 之一，CP 值爆棚！",
+      "planBShort": "香港自資 CS (~40萬) vs 陽明交大資工 4年全包 (~19萬！)",
+      "planB": "結合陽明醫學院資源，近年「AI＋生醫資訊」跨領域發展更是全台獨有。",
+      "alternatives": "台灣同級：台大/清華/成大資工。",
+      "advisorTip": "陽明交大合併後橫跨「台北醫學＋新竹半導體」，AI 醫療科技研究極具前瞻性！"
+    },
+    {
+      "code": "NYCU-SEMI",
+      "fac": "半導體工程學系 / 光電工程學系",
+      "zh": "半導體工程 / 光電工程 (4年 🏆 全球晶片核心專業！)",
+      "en": "Semiconductor Engineering / Photonics [4 yrs, Hsinchu]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發（設有獨立半導體專才軌道，門檻較純資工友善）",
+      "ib": "中上理科生",
+      "interview": "個人申請書審 / 聯合分發免面試",
+      "tuitionNote": "114學年度工程組約 NTD 57,480/年 → 4 年連食宿僅約 HK$17–23 萬！",
+      "salary": "全球最緊缺的先進製程晶片、矽光子與光電工程人才，起薪領跑工程界",
+      "career": "半導體製程／封裝／IC 設計工程師、光電研發、香港／海外科技企業",
+      "accreditation": "與台積電、聯發科等龍頭深度產學共建，相關工程系具 IEET→HKIE 互認架構",
+      "rank": "全球罕見大學本科直設頂級「半導體＋光電」專精訓練，4 年不到 HK$20 萬！",
+      "planBShort": "海外半導體本科 vs 陽明交大半導體 4年全包 (~19萬！)",
+      "planB": "對物理／化學感興趣的港生而言，這是最具全球護城河的實體科技專業。",
+      "alternatives": "台灣：台灣清華材料/電機；大灣區：科大(廣州)微電子。",
+      "advisorTip": "全球 AI 浪潮下晶片人才長期供不應求，陽明交大半導體堪稱低預算高回報神科！"
+    },
+    {
+      "code": "NYCU-IMF",
+      "fac": "管理學院 (資訊管理與財務金融學系)",
+      "zh": "資訊管理與財務金融 (FinTech 4年 🏆 學費僅 HK$1.2萬！)",
+      "en": "Information Management & Finance (FinTech Hybrid) [4 yrs, Hsinchu]",
+      "years": 4,
+      "median": "海聯會個人申請 / 聯合分發",
+      "ib": "中上數理商科生",
+      "interview": "個人申請書審 / 聯合分發免面試",
+      "tuitionNote": "114學年度管理組約 NTD 49,540/年（~HK$1.2 萬/年，具體對應表待核）→ 4 年連食宿約 HK$16–22 萬！",
+      "salary": "台北與香港金融科技 (FinTech)、數據分析、商業銀行科技部與顧問公司搶手",
+      "career": "金融科技分析師、企業數據顧問、商業分析、投資與資產管理",
+      "accreditation": "交大資財系為台灣最早結合「資訊＋財務金融」的跨界王牌系之一",
+      "rank": "4 年不到 HK$20 萬讀台灣最強 FinTech 跨界商科！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 陽明交大資財 4年全包 (~18萬！)",
+      "planB": "兼具編程與金融雙技能，無論留台、回港或赴美讀商業分析碩士都極吃香。",
+      "alternatives": "台灣：清華計量財金、政大商學院；大灣區：科大(廣州) FinTech (~55萬)。",
+      "advisorTip": "對不想讀純理論經濟、想兼學 IT 與金融的港生，資財系極度對口！"
+    },
+    {
+      "code": "NYCU-MED",
+      "fac": "醫學院 (原陽明大學 — 台北校區)",
+      "zh": "醫學系 (6年 ⚠️ 未上香港 MCHK，回港須考 LMCHK！)",
+      "en": "Doctor of Medicine (6 yrs, Taipei Yangming — ⚠️ NOT on HK MCHK List!)",
+      "years": 6,
+      "median": "海聯會聯合分發為主（須在港連續居留 ≥8 年！）；原國立陽明大學為台灣排名第 2 頂尖醫學院",
+      "ib": "頂尖理科生",
+      "interview": "聯合分發免面試",
+      "tuitionNote": "🏆 港澳生比照本國生：114學年度醫科僅【NTD 76,760/年（~HK$1.88 萬/年！）】（對比外籍/陸生 NTD 46 萬/年平足 1/6！）→ 6 年全包約【HK$26–34 萬】！",
+      "salary": "台北榮民總醫院等頂級醫學中心；⚠️ 回港行醫須考香港 LMCHK 執業試！",
+      "career": "台灣執業醫師／考取香港 LMCHK 試回港行醫／生醫科研",
+      "accreditation": "🚨【官方核實】：陽明交大醫學系【未列入】香港 MCHK 特別註冊名單（最新第 6 批零間台灣醫學院），回港行醫必須考 LMCHK！",
+      "rank": "台灣頂尖醫學殿堂＋港澳生學費平過外籍生 6 倍，但目標免試回港執業必選 MCHK 名單院校！",
+      "planBShort": "中山/復旦 5年 MCHK 醫科 (~19萬，免試！) vs 陽明交大醫科 (~30萬，須考 LMCHK)",
+      "planB": "若打算留台行醫或投身醫療科技科研，陽明交大性價比驚人；若一心免試回港行醫請選內地中山/復旦或英澳。",
+      "alternatives": "免試 MCHK 醫科：中山/復旦/上交/浙大 (~20萬)、英國 Bristol/Sheffield、澳洲 Monash。",
+      "advisorTip": "清楚告知家長「港澳生本地價平足 6 倍」與「未上香港 MCHK」兩大核心事實，協助理性決策！"
+    }
+  ]
+}

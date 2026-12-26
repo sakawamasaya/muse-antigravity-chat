@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-cn",
+  "university": {
+    "name_zh": "浙江大學",
+    "name_en": "Zhejiang University (ZJU)",
+    "region": "華語地區（第 1 批：內地頂尖 C9＋MCHK 醫科）",
+    "city": "杭州",
+    "tuition_policy": "2026/27 預收學費 RMB 5,300–6,900/年 ＋ 住宿 ≤¥1,600/年 ＋ 杭州生活費 RMB 24k–42k/年 → 4 年連食宿約 HK$15–21 萬！",
+    "admissions_update_2026_27": "須報≥6科；最低 4, 4, 4, A ＋ 兩選修 4, 4（⚠️ 官方列明選修成績【不計入總成績】！）；5 年制臨床醫學上榜香港 MCHK；CEEAA 工程獲 HKIE 互認",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（2026 計劃招 20 名，為上交兩倍）"
+      ],
+      "provider": "文憑試收生計劃",
+      "min_hkdse": "最低 4, 4, 4, A ＋ 兩選修 4, 4（錄取時選修科不計入總成績！）",
+      "duration_impact": "4 年直讀（醫科 5 年）",
+      "tuition_estimate": "RMB 5,300–6,900/年",
+      "budget_delta_hkd": "4 年全包約 HK$15–21 萬（5 年 MCHK 醫科約 HK$18–25 萬！）",
+      "progression_note": "杭州為「杭州六小龍」AI 與互聯網創業重鎮，實習資源極佳。",
+      "advisor_tip": "💡 選科攻略：浙大選修科不計入總分，中英數三科特強的港生報浙大最具優勢！"
+    },
+    "official_sources": [
+      {
+        "label": "浙江大學本科招生網",
+        "url": "https://zdzsc.zju.edu.cn/"
+      },
+      {
+        "label": "中國工程教育專業認證協會 (CEEAA)",
+        "url": "https://www.ceeaa.org.cn/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "ZJU-CS",
+      "fac": "計算機學院 / 竺可楨學院",
+      "zh": "計算機科學 / 人工智能 (4年 🏆 杭州矽谷！全包僅 ~HK$15–20萬！)",
+      "en": "Computer Science / AI (Chu Kochen / CS) [4 yrs, Hangzhou]",
+      "years": 4,
+      "median": "2026/27 須報≥6科；最低 4, 4, 4, A ＋ 兩科甲類選修 4, 4（⚠️ 官方列明：錄取時選修科成績【不計入總成績】！2026 計劃招 20 名）",
+      "ib": "實質錄取高於 444A",
+      "interview": "視當屆簡章（DSE 能否直入竺可楨學院待核）",
+      "tuitionNote": "2026/27 學分制預收學費僅 RMB 5,300–6,900/年 ＋ 住宿 ≤¥1,600/年 ＋ 杭州生活費 RMB 24k–42k/年 → 4 年連食宿僅約 HK$15–21 萬！",
+      "salary": "背靠杭州阿里巴巴總部、DeepSeek、字節等「杭州六小龍」AI 生態，畢業生搶手程度全國頂尖！",
+      "career": "AI 大模型與演算法工程師、雲端架構師、科技創業、全球頂尖博士深造",
+      "accreditation": "浙大 CS 與 AI 穩居中國前 3–4 名，創業校友密度冠絕中國高校！",
+      "rank": "🏆 中國創業與 AI 神校（杭州六小龍搖籃！），4 年總計不到 HK$20 萬！",
+      "planBShort": "香港三大 CS vs 浙大 CS 4年全包 (~18萬！)",
+      "planB": "杭州生活費較北京上海溫和，創業與 AI 氛圍全中國最強之一。",
+      "alternatives": "內地同級：清華/北大/上交 CS；香港：HKUST/HKU/CUHK CS。",
+      "advisorTip": "💡 計分關鍵提醒：浙大錄取時兩科選修科須達 4，但【不計入總成績】——核心科中英數高分的學生極具優勢！"
+    },
+    {
+      "code": "ZJU-ENG",
+      "fac": "工學院 (電機 / 機械 / 土木 / 光電)",
+      "zh": "工程學 (4年 🏆 CEEAA 華盛頓協議→HKIE 互認！)",
+      "en": "EE / Mechanical / Civil / Optoelectronics Engineering [4 yrs]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（不計入總分；2026 計劃招 20 名）",
+      "ib": "頂尖數理高分",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 預收學費 RMB 5,300–6,900/年 ＋ 住宿 ≤¥1,600/年 → 4 年連食宿約 HK$15–21 萬！",
+      "salary": "光電、晶片、機械人、新能源與大型基建領域高薪起薪",
+      "career": "香港註冊工程師 (HKIE)、光電與晶片工程師、自動化與新能源研發",
+      "accreditation": "🏆 官方核實：浙江大學多項本科工程專業獲 CEEAA 認證，透過《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "全國學科門類最齊全的頂尖工科強校之一，4 年僅約 HK$18 萬！",
+      "planBShort": "美國私校工程 (~315萬) vs 浙大工程 4年全包 (~18萬！)",
+      "planB": "適合目標科技製造、新能源、AI 硬件或大灣區／長三角工程發展的學生。",
+      "alternatives": "內地同級：清華/上交/中山工程。",
+      "advisorTip": "對電機與光電有興趣的尖子，浙大是亞洲頂級殿堂之一！"
+    },
+    {
+      "code": "ZJU-MED",
+      "fac": "浙江大學醫學院",
+      "zh": "臨床醫學 (5年制 🏆 香港 MCHK 特別註冊名單認可！)",
+      "en": "Clinical Medicine (5-yr, Bachelor of Medicine) [5 yrs, Hangzhou]",
+      "years": 5,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（名額競爭激烈，具體分數線待核）",
+      "ib": "頂尖理科與核心科",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 預收學費約 RMB 5,300–6,900/年 ＋ 住宿 ≤¥1,600/年 → 5 年連食宿總計僅約 HK$18–25 萬！",
+      "salary": "浙江頂級附屬醫院（浙一/浙二）及香港醫管局特別註冊醫生薪酬",
+      "career": "香港公營醫院特別註冊醫生（無須先考執業試）／內地專科醫師／醫學科研",
+      "accreditation": "🏆 官方核實：浙江大學【臨床醫學專業五年制 (Bachelor of Medicine)】正式列入香港醫務委員會 (MCHK) 特別註冊名單 (mchk.org.hk)！",
+      "rank": "🏆 5 年僅 HK$20 萬左右即可直取香港 MCHK 特別註冊認可醫學學位！",
+      "planBShort": "英澳 5 年醫科 (~300–350萬) vs 浙大 5年 MCHK 醫科 (~20萬！)",
+      "planB": "比清華 8 年制快 3 年畢業，且較北大/復旦競爭略為分散，值得同步填報。",
+      "alternatives": "內地 MCHK 醫科：復旦/上交/北大/中山（5年制）。",
+      "advisorTip": "提醒醫科申請人：報考時可同步將復旦、上交、北大、浙大、中山全部研究，善用文憑試收生志願排序！"
+    },
+    {
+      "code": "ZJU-ECON",
+      "fac": "經濟學院 / 管理學院",
+      "zh": "經濟學 / 金融學 (4年 — 長三角創業商科強校)",
+      "en": "Economics / Finance [4 yrs, Hangzhou]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（不計入總分）",
+      "ib": "高分文商科",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 預收學費 RMB 5,300–6,900/年 ＋ 住宿 ≤¥1,600/年 → 4 年連食宿約 HK$15–21 萬！",
+      "salary": "杭州互聯網科技金融 (Ant Group)、上海陸家嘴金融及香港創投",
+      "career": "互聯網金融與商業分析、投資銀行、創投基金、跨境電商管理",
+      "accreditation": "浙大商科與長三角民營經濟及科技創投網絡緊密結合",
+      "rank": "4 年僅 HK$18 萬，兼享杭州科技巨頭實習紅利！",
+      "planBShort": "香港商科 (~19.8萬學費) vs 浙大經濟金融 4年全包 (~18萬)",
+      "planB": "對數字商業、電商與創投有興趣的港生極具優勢。",
+      "alternatives": "內地：清華/北大/復旦/上交/中山。",
+      "advisorTip": "浙大校風鼓勵創新創業，適合目標 FinTech 與商業模式的學生。"
+    },
+    {
+      "code": "ZJU-ARCH",
+      "fac": "農學 / 食品科學 / 建築學",
+      "zh": "農學 / 食品科學 / 建築學 (4–5年 — 全國頂尖傳統強科)",
+      "en": "Agriculture / Food Science / Architecture [4–5 yrs, Hangzhou]",
+      "years": 4,
+      "median": "2026/27 最低 4, 4, 4, A ＋ 兩選修 4, 4（具體當年開放目錄待核）",
+      "ib": "高分綜合能力",
+      "interview": "視當屆簡章",
+      "tuitionNote": "2026/27 預收學費 RMB 5,300–6,900/年 ＋ 住宿 ≤¥1,600/年 → 4 年連食宿約 HK$15–21 萬！",
+      "salary": "全國食品科技、環保、農業生科及建築設計院高性價比出路",
+      "career": "食品科學與安全研發、生物科技、建築與景觀設計",
+      "accreditation": "浙大農學與食品科學長期穩居全國第 1–2 名",
+      "rank": "預算超低、學科底蘊深厚的長三角綜合性名校！",
+      "planBShort": "海外相關本科 (~150–250萬) vs 浙大 4年全包 (~18萬)",
+      "planB": "報讀前須先確認當年專業目錄是否開放予 HKDSE 考生。",
+      "alternatives": "內地：中山/清華；海外：荷蘭瓦赫寧根/澳洲 UQ。",
+      "advisorTip": "提醒家長：浙江大學 2026 計劃招 20 名港生，名額比上交 (10 名) 多一倍！"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-kr",
+  "university": {
+    "name_zh": "延世大學",
+    "name_en": "Yonsei University (UIC & Regular)",
+    "region": "亞洲地區（第 2 批：日本私立雙雄與韓國 4 強）",
+    "city": "首爾 (新村) / 仁川 (松島國際校區)",
+    "tuition_policy": "2026 官方學費：UIC 全英文 KRW 16.4M–16.6M/年（~HK$9.1萬，4年全包 ~HK$60–68萬）；本院韓文商科僅 KRW 9.2M/年（~HK$5.1萬）、工程 12.0M/年；🏆 UIC 自動審核最高 4 年 100% 全免學費獎學金！",
+    "admissions_update_2026_27": "🏆 UIC 零韓文可報（UD/HASS/ISED 三大部，HKDSE/IB/SAT 全人審核＋英文面試）；大一全體住松島書院 (RC)，UD 高年級返首爾新村！本院部分工程設 ABEEK→HKIE 軌",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "UIC 安德伍德國際學院 100% 全英文博雅入學（零韓文、接受 HKDSE、重視英文面試與全人履歷！）"
+      ],
+      "provider": "Yonsei UIC 國際招生辦",
+      "min_hkdse": "接受 HKDSE / IB / SAT / A-Level（無硬性分數線，對英文佳的中上港生非常友善！）",
+      "duration_impact": "4 年準時畢業（大一松島書院無縫適應，高年級可選新村/松島）",
+      "tuition_estimate": "UIC ~KRW 16.4M/年（自動審核最高 4 年 100% 全免獎學金！）",
+      "budget_delta_hkd": "🏆 4 年全包約 HK$60–68 萬，僅為英美三分之一價錢即可手握韓國 SKY 頂級名校全英文學位！",
+      "progression_note": "在學續領獎學金設 100% / 50% / 33% 三級減免。",
+      "advisor_tip": "💡 香港 EMI/直資中上生最愛：延世 UIC 100% 全英文＋自動審核 4 年全免獎學金，4 年省逾百萬兼享首爾 SKY 招牌！"
+    },
+    "official_sources": [
+      {
+        "label": "延世大學英文官網",
+        "url": "https://www.yonsei.ac.kr/en_sc/"
+      },
+      {
+        "label": "延世 UIC 國際學院官網",
+        "url": "https://uic.yonsei.ac.kr/"
+      },
+      {
+        "label": "延世大學國際招生網",
+        "url": "https://admission.yonsei.ac.kr/"
+      },
+      {
+        "label": "韓國工程認證 (ABEEK)",
+        "url": "https://www.abeek.or.kr/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "YON-UIC-ECON",
+      "fac": "安德伍德國際學院 (UIC — 100% 全英文！)",
+      "zh": "經濟學 / 量化風險管理 (UIC Econ / QRM 4年 🏆 零韓文＋SKY 名校！)",
+      "en": "UIC Economics (UD) / Quantitative Risk Management (QRM — 100% English!) [4 yrs, Seoul/Songdo]",
+      "years": 4,
+      "median": "🏆【零韓文基礎可報！】接受 HKDSE / IB / SAT / AP / A-Level 全人審核＋英文面試！對香港 EMI 英中／直資／國際學校中上成績港生極友善！大一住松島國際書院 (RC)，UD 高年級返首爾新村校區（QRM 紮根松島）！",
+      "ib": "中上英語佳港生極友善（免韓文！）",
+      "interview": "強制英文面試",
+      "tuitionNote": "2026 官方 UIC 國際生學費：【KRW 16,404,000–16,618,000/年（~HK$9.1–9.2 萬/年！）】＋ 首爾/松島生活費 ~HK$6–8 萬/年 → 4 年全包約【HK$60–68 萬】！（🏆 入學自動審核最高【4 年 100% 全免學費獎學金】；在學另設 33%/50%/100% 減免！）",
+      "salary": "首爾與香港外資銀行、財富風險管理、管理顧問及歐美頂尖商學院碩士高度認可",
+      "career": "金融與量化風險分析師、投資銀行、管理顧問、跨國企業亞太區總部",
+      "accreditation": "韓國 SKY 三巨頭之一，UIC 採美式頂尖博雅學院小班全英文教學！",
+      "rank": "🏆 零韓文進駐韓國 SKY 頂級名校！4 年全包 ~HK$64 萬兼有機會奪 4 年全免學費獎學金！",
+      "planBShort": "英美商科 (~180–315萬) vs 延世 UIC 全英文經濟/QRM (~64萬，免韓文！)",
+      "planB": "對喜歡韓國文化、英文流利但不想花 200 萬去英美的中產港生，延世 UIC 是首爾圈性價比與體面度最高之選！",
+      "alternatives": "日本對比：早稻田 SILS/SPSE (~63–70萬)、慶應 PEARL (~62萬)；韓國：高麗大學 DIS (~55萬)。",
+      "advisorTip": "💡 獎學金暗招：延世 UIC 入學自動審核 4 年 100% 全免學費獎學金（免另交表格！），英文與面試出眾的港生極易突圍！"
+    },
+    {
+      "code": "YON-UIC-IID",
+      "fac": "UIC HASS (資訊與互動設計 / 創意科技管理)",
+      "zh": "資訊與互動設計 (IID) / 創意科技管理 (UIC 4年 🏆 100% 全英文 UX/科技設計！)",
+      "en": "Information & Interaction Design (IID) / Creative Technology Mgmt (UIC — 100% English!) [4 yrs]",
+      "years": 4,
+      "median": "零韓文可報！接受 HKDSE/IB/SAT 全人審核＋英文面試（註：純 CS 主修屬新村本院，UIC 學生可透過雙主修路徑修讀，具體細則待核）",
+      "ib": "中上創意與科技跨界生",
+      "interview": "強制英文面試",
+      "tuitionNote": "2026 UIC 學費 ~KRW 16.4M–16.6M/年（~HK$9.1 萬/年）→ 4 年全包約 HK$60–68 萬（設最高 100% 獎學金！）",
+      "salary": "Samsung Design、Naver/Kakao、香港與矽谷 UX/UI 產品設計與數碼媒體高薪職位",
+      "career": "UX/UI 產品設計師、科技產品經理 (PM)、數碼互動媒體總監、創意創業",
+      "accreditation": "結合韓國世界級設計美學與全英文美式博雅訓練",
+      "rank": "免作品集高壓也能入讀亞洲頂尖設計×科技全英文本科！",
+      "planBShort": "英國/美國 UX 設計 (~180–280萬) vs 延世 UIC IID (~64萬！)",
+      "planB": "大一松島國際校區強制住宿書院 (RC) 幫助香港中學生無縫適應海外獨立生活。",
+      "alternatives": "台灣超低價設計：台科大設計 (~20萬)；日本：慶應 GIGA (~68萬)。",
+      "advisorTip": "提醒家長：UIC HASS 與 ISED 多數高年級核心課設於仁川松島校區（距離首爾約 1 小時），UD 則返首爾新村校區！"
+    },
+    {
+      "code": "YON-UIC-IS",
+      "fac": "UIC Underwood / HASS (國際研究 / 司法與公民領袖)",
+      "zh": "國際研究 / 司法與公民領袖 (UIC 4年 🏆 100% 全英文＋首爾新村！)",
+      "en": "International Studies (UD) / Justice & Civil Leadership (HASS — 100% English!) [4 yrs]",
+      "years": 4,
+      "median": "零韓文可報！接受 HKDSE/IB/SAT ＋ 英文面試（UD 國際研究大二起返首爾市中心新村校區！）",
+      "ib": "中上文科與國際事務生",
+      "interview": "強制英文面試",
+      "tuitionNote": "2026 UIC 學費 ~KRW 16.4M–16.6M/年 → 4 年全包約 HK$60–68 萬",
+      "salary": "國際組織、外資公關顧問、跨國企業亞太事務及歐美法學院 (JD)／公共政策碩士",
+      "career": "國際商業顧問、外交與政策研究、跨國公關、歐美名校法學／政經碩士",
+      "accreditation": "延世 UIC 創始王牌學科，全英文師資多為歐美名校博士",
+      "rank": "香港直資／國際學校文科生極受歡迎的亞洲全英文 SKY 名校入口！",
+      "planBShort": "英國國際關係 (~160萬) vs 延世 UIC 國際研究 (~64萬，省近百萬！)",
+      "planB": "在首爾新村大學城讀全英文 SKY 名校，4 年省足近百萬港元！",
+      "alternatives": "韓國：高麗大學 DIS (~55萬更平！)；日本：早稻田 SILS/TAISI (~62–70萬)。",
+      "advisorTip": "💡 新村 vs 松島選擇：想大二起住在繁華首爾市中心新村校區，優先選 UIC Underwood Division (UD) 轄下經濟或國際研究！"
+    },
+    {
+      "code": "YON-BIZ",
+      "fac": "延世經營大學 (School of Business — 本院常規軌)",
+      "zh": "工商管理 (本院 4年 🏆 學費僅 KRW 9.2M/年 ≈ HK$5.1萬！比 UIC 平近半！)",
+      "en": "Yonsei School of Business (Regular Track — Korean + English Courses) [4 yrs, Sinchon Seoul]",
+      "years": 4,
+      "median": "懂韓文 (TOPIK) 的港生可直報延世本院商學院（亦設大量英文授課商科選修）",
+      "ib": "中上商科生（具韓語基礎！）",
+      "interview": "視入學批次",
+      "tuitionNote": "🏆 2026 官方本院商科學費僅【KRW 9,180,000–9,394,000/年（~HK$5.1–5.2 萬/年！）】——比 UIC (~9.1萬) 足足便宜近一半！4 年全包僅約【HK$45–52 萬】！",
+      "salary": "韓國三大商學院之一（SKY 商院），Samsung/LG/外資投行與香港商界極高認可度",
+      "career": "投資銀行、企業金融、品牌市場營銷、會計與管理顧問",
+      "accreditation": "AACSB & EQUIS 雙認證韓國頂級商學院",
+      "rank": "懂韓文港生讀延世商院 4 年僅 HK$48 萬，比讀 UIC 省足 HK$16 萬！",
+      "planBShort": "延世 UIC (~64萬，零韓文) vs 延世本院商科 (~48萬，須韓語！)",
+      "planB": "清楚按語言能力分流：零韓文讀 UIC；有 TOPIK 韓文基礎直報本院省 16 萬！",
+      "alternatives": "韓國本院商科：高麗大學 KUBS (~55萬)、首爾大商科 (~40萬)。",
+      "advisorTip": "幫家長算清價差：延世 UIC 全英文比本院貴 ~HK$4 萬/年，若子女本身有學韓文直報本院更抵！"
+    },
+    {
+      "code": "YON-ISED",
+      "fac": "UIC ISED (綜合科學與工程) / 本院工學院",
+      "zh": "生物融合 / 納米 / 能源環境工程 (UIC 100% 全英文 vs 本院工程)",
+      "en": "Bio-Convergence / Nano / Energy & Env Engineering (UIC ISED 100% English / Regular Eng) [4 yrs]",
+      "years": 4,
+      "median": "UIC ISED 零韓文可報（HKDSE/IB/SAT＋英文面試）；本院常規工程須韓語且設有部分 ABEEK 認證軌",
+      "ib": "中上理科生（ISED 免韓文！）",
+      "interview": "UIC 強制英文面試",
+      "tuitionNote": "2026 UIC ISED ~KRW 16.4M/年（4年全包 ~HK$64萬）；本院工程僅 KRW 12.0M–12.2M/年（~HK$6.7萬/年，4年全包 ~HK$52萬）",
+      "salary": "韓國生物製藥巨頭 (Samsung Biologics / Celltrion 總部就在松島！)、半導體與新能源",
+      "career": "生物科技與製藥研發、納米材料與能源工程、歐美生科碩博（⚠️ 目標 HKIE 須核實本院 ABEEK 認證軌！）",
+      "accreditation": "UIC ISED 坐落仁川松島全球生科製造重鎮；本院部分工科具 ABEEK→HKIE 認證（須於 `abeek.or.kr` 核實當屆）",
+      "rank": "緊鄰松島全球最大生物製藥園區，零韓文即可入讀 SKY 名校生科與納米工程！",
+      "planBShort": "英美生科工程 (~180–280萬) vs 延世 UIC ISED (~64萬！)",
+      "planB": "對喜歡生物科技與能源、英文佳但未達 KAIST 尖子線的中上理科港生極具吸引力。",
+      "alternatives": "韓國免費理工：KAIST (全免！)；日本：京都大學 iUP (~22萬)。",
+      "advisorTip": "松島正是韓國生科製藥 (Samsung Biologics) 核心基地，UIC 生物融合系與產業零距離對接！"
+    }
+  ]
+}

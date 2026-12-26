@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-sg",
+  "university": {
+    "name_zh": "新加坡科技設計大學",
+    "name_en": "Singapore University of Technology and Design (SUTD)",
+    "region": "亞洲地區（第 1 批：新加坡 4 校與日本國立雙雄）",
+    "city": "新加坡",
+    "tuition_policy": "⚠️ 2026 香港 (Other IS，含 9% GST) 為新加坡四校最高：MOE 津貼 S$31,600/年（4年全包 ~HK$100–110 萬）；非津貼高達 S$62,076/年（4年全包 ~HK$172–182 萬！）",
+    "admissions_update_2026_27": "採全人審核＋面試（重數理創科作品集，具體獨立 DSE 換算表待核）；🏆 EPD 工程獲 IES→HKIE 互認；首創 Design & AI (DAI) 跨界本科！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "全人創科項目與面試通道 (較 NUS/NTU 純高分門檻友善)",
+        "新加坡理工學院 (SP/NP/TP) 3 年文憑升讀 / SIM Global Education"
+      ],
+      "provider": "SUTD 全人招生 / Singapore Polytechnics / SIM",
+      "min_hkdse": "重數理化＋創意設計實作與面試（確切 DSE 分數線待核）",
+      "duration_impact": "4 年直讀（大一統一共同核心，大二選專業支柱）",
+      "tuition_estimate": "TG S$31,600/年（非津貼 S$62,076/年）",
+      "budget_delta_hkd": "⚠️ 拿 MOE 津貼比非津貼直省【HK$72 萬】！不拿津貼性價比反不如 NUS/NTU 或英國！",
+      "progression_note": "中游港生可循新加坡理工學院 (SP/NP/TP 3年文憑，TG 學費 ~S$13.6k–14.95k/年，高 GPA 升公立大學) 或 SIM Global Education (合辦英澳學位 2–3 年全期僅 S$30k–70k，免 3 年合約！) 曲線翻身！",
+      "advisor_tip": "💡 預算紅線：SUTD 非常適合動手能力強的創科生，但非津貼年費逾 HK$36 萬，必須以獲批 MOE 津貼或獎學金為前提！"
+    },
+    "official_sources": [
+      {
+        "label": "SUTD 官方網站",
+        "url": "https://www.sutd.edu.sg/"
+      },
+      {
+        "label": "新加坡工程師學會 (IES)",
+        "url": "https://www.ies.org.sg/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "SUTD-EPD",
+      "fac": "工程產品開發支柱 (EPD — 與 MIT 合作創校！)",
+      "zh": "工程產品開發 (B.Eng 4年 🏆 IES→HKIE 互認！MIT 創新基因！)",
+      "en": "Engineering Product Development (B.Eng — IES→HKIE) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "採全人評核＋面試（重數理化與設計創科潛質，不死磕純狀元分！具體獨立 DSE 分數換算表待核官方招生辦）；須交英語試 (IELTS/TOEFL/SAT)",
+      "ib": "中上創科／設計理科生友善！",
+      "interview": "強制全人面試",
+      "tuitionNote": "⚠️ 2026/27 SUTD 學費為新加坡四校最高（含 9% GST）：MOE 津貼價【S$31,600/年】（3年合約 → 4年全包 ~HK$100–110 萬）；非津貼高達【S$62,076/年】（4年全包破【HK$172–182 萬】！）→ 強烈建議爭取 MOE 津貼或獎學金！",
+      "salary": "新加坡及全球科技硬件、機器人、產品設計 (Dyson 新加坡總部！) 與創新工程高薪就業",
+      "career": "香港註冊工程師 (HKIE 互認)、機器人與智能硬件工程師、產品研發總監、科技創業",
+      "accreditation": "🏆 官方核實：SUTD 工程產品開發 (EPD B.Eng) 獲新加坡 IES (EAB) 認證 → 透過《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！（建議核對當屆分支）",
+      "rank": "🏆 與美國 MIT 合作創辦的創新設計工科名校，對動手能力強的中上理科生比 NUS/NTU 友善，兼獲 HKIE 互認！",
+      "planBShort": "SUTD 非津貼 (~178萬，太貴！) vs SUTD MOE 津貼 (~105萬，省逾 HK$70 萬！)",
+      "planB": "💡 財務決策紅線：SUTD 非津貼學費高達 S$62,076/年（幾乎等同英國 UCL/Imperial！），務必申請 MOE 津貼或獎學金才具性價比！",
+      "alternatives": "新加坡：NUS/NTU 工程 (~80萬津貼)；香港：HKUST/PolyU 工程；大灣區：科大(廣州) (~55萬)。",
+      "advisorTip": "💡 幫家長算清價差：SUTD 拿不拿 MOE 津貼相差高達 HK$72 萬！不拿津貼的話，性價比反而不如 NUS/NTU 或英國名校！"
+    },
+    {
+      "code": "SUTD-CSD",
+      "fac": "資訊系統技術與設計支柱 (ISTD)",
+      "zh": "電腦科學與設計 (CSD B.Eng 4年 — AI × 設計思維！)",
+      "en": "Computer Science and Design (CSD B.Eng) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "全人審核＋面試（重編程／創科作品集與數理基礎，具體 DSE 換算待核）",
+      "ib": "中上創科生友善",
+      "interview": "強制全人面試",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$31,600/年（4年全包 ~HK$100–110 萬）；非津貼 S$62,076/年（4年全包 ~HK$172–182 萬）",
+      "salary": "新加坡科技大廠、AI 產品設計、遊戲與網絡安全高薪就業",
+      "career": "AI 軟件工程師、科技產品經理 (PM)、UX/互動系統架構師、科技創業",
+      "accreditation": "結合 MIT 課程設計框架，專注「編程＋產品設計」雙重實作",
+      "rank": "比 NUS/NTU 純 CS 更看重創意項目實作與跨學科設計思維！",
+      "planBShort": "NUS/NTU CS (純高分競爭) vs SUTD CSD (重創科項目與面試，津貼 ~105萬)",
+      "planB": "對喜歡做 App／AI 硬件原型、但成績略低於 NUS/NTU 狀元線的港生極具吸引力。",
+      "alternatives": "新加坡：SMU SCIS；大灣區：科大(廣州) AI (~55萬)。",
+      "advisorTip": "SUTD 大一採統一共同核心課程（涵蓋數學、科學、人文與設計），大二才選定專業支柱！"
+    },
+    {
+      "code": "SUTD-ASD",
+      "fac": "建築與可持續設計支柱 (ASD)",
+      "zh": "建築與可持續設計 (BSc 3.5年 ＋ M.Arch 1年 🏆 4.5年快軌！)",
+      "en": "Architecture and Sustainable Design (ASD — BSc + M.Arch) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "全人審核＋面試＋設計作品集（結合數碼建築與綠色可持續科技）",
+      "ib": "中上設計與數理生",
+      "interview": "強制面試＋作品集",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$31,600/年；非津貼 S$62,076/年（須計入 M.Arch 階段費用）",
+      "salary": "新加坡頂尖綠色建築事務所、城市規劃與國際地產設計團隊",
+      "career": "可持續建築設計師、數碼運算建築師、城市規劃（回港考 HKIA 須核對 M.Arch 認證）",
+      "accreditation": "結合 AI 參數化設計與新加坡世界領先的綠色建築標準",
+      "rank": "亞洲最具科技前瞻性的數碼建築學院之一！",
+      "planBShort": "英美建築 (~200–400萬) vs SUTD ASD 津貼 (~105萬+)",
+      "planB": "同樣強烈建議配合 MOE 津貼申請，並在新加坡累積綠色建築實戰履歷。",
+      "alternatives": "新加坡：NUS 建築；香港：HKU/CUHK 建築；台灣：成大/台科大建築 (~20萬)。",
+      "advisorTip": "新加坡乃全球綠色永續建築典範城市，ASD 畢業生在東南亞與國際事務所搶手度高！"
+    },
+    {
+      "code": "SUTD-DAI",
+      "fac": "設計與人工智能支柱 (DAI — 全亞洲首創！)",
+      "zh": "設計與人工智能 (Design & AI BSc 4年 🏆 跨界 AI 產品王牌！)",
+      "en": "Design and Artificial Intelligence (DAI BSc) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "全人審核＋面試（重邏輯、設計創意思維與數理能力）",
+      "ib": "中上創科設計生",
+      "interview": "強制面試",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$31,600/年（4年全包 ~HK$100–110 萬）；非津貼 S$62,076/年（~HK$172–182 萬）",
+      "salary": "AI 產品設計、智能消費電子、數碼金融介面與跨國創新實驗室高薪職位",
+      "career": "AI 產品設計師、生成式 AI 體驗架構師、科技產品經理 (PM)、創新顧問",
+      "accreditation": "亞洲罕見將「AI 算法」與「人類中心設計」深度融合的本科專科",
+      "rank": "對不想只做枯燥編程、想做 AI 時代產品領袖的中上港生堪稱夢幻科系！",
+      "planBShort": "美國 Stanford SymSys/UCSD COGS vs SUTD DAI (津貼 ~105萬，離港 4 小時！)",
+      "planB": "拿 MOE 津貼比去美國省下 HK$100–200 萬，兼直接對接新加坡 AI 創新樞紐。",
+      "alternatives": "美國：UCSD Cognitive Science (2+2 ~180萬)；大灣區：科大(廣州) (~55萬)。",
+      "advisorTip": "💡 特色選科亮點：DAI 是為 AI 時代量身打造的稀缺專業，但切記爭取 MOE 津貼控制預算！"
+    },
+    {
+      "code": "SUTD-ESD",
+      "fac": "工程系統與設計支柱 (ESD)",
+      "zh": "工程系統與設計 (B.Eng 4年 — 金融工程 / 供應鏈 / 航空系統！)",
+      "en": "Engineering Systems and Design (ESD B.Eng) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "全人審核＋面試（重視系統思維與數學建模能力）",
+      "ib": "中上數理商科生",
+      "interview": "強制面試",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$31,600/年（4年全包 ~HK$100–110 萬）；非津貼 S$62,076/年",
+      "salary": "新加坡金融服務、航空物流（樟宜機場/新航）、供應鏈分析與管理顧問",
+      "career": "金融與風險分析師、供應鏈與營運系統顧問、商業數據分析師",
+      "accreditation": "涵蓋金融系統、商業分析、航空與供應鏈優化等高薪工業工程領域",
+      "rank": "結合運籌學與商業系統分析，畢業出路橫跨金融、顧問與大型科技營運！",
+      "planBShort": "美國運籌/金融工程 (~300萬) vs SUTD ESD 津貼 (~105萬)",
+      "planB": "適合數理不錯、想做商業系統與金融分析的中上理科港生。",
+      "alternatives": "新加坡：SMU / NTU；台灣：台科大工管 (~18萬)。",
+      "advisorTip": "SUTD 雖門檻比 NUS/NTU 友善，但非津貼學費偏高；中游生若未能獲 SUTD 津貼，可同步對比新加坡理工學院 (Poly) 或 SIM Global Education！"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-sg",
+  "university": {
+    "name_zh": "新加坡管理大學",
+    "name_en": "Singapore Management University (SMU)",
+    "region": "亞洲地區（第 1 批：新加坡 4 校與日本國立雙雄）",
+    "city": "新加坡 (市中心 CBD)",
+    "tuition_policy": "2025/26–2026/27 香港 (Other IS，含 9% GST，4 年固定)：商/會/經/CS TG S$26,200（非津貼 S$47,700）；法律 TG S$30,450（非津貼 S$56,150）＋ 生活費 ~S$10k–14k/年",
+    "admissions_update_2026_27": "DSE 接受學校簽發預測成績（~3/31 截止）；⚠️ 強制單次標化不拼分：IELTS 7.0（法律 7.5）或 SAT 1,350+ ＋ 強制互動面試！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "全人潛質與互動面試入學 (重口才、領袖與實績，毋須全科 5**！)",
+        "新加坡理工學院 / SIM Global Education 替代通道"
+      ],
+      "provider": "SMU 全人招生 / Singapore Polytechnics / SIM",
+      "min_hkdse": "DSE 核心 3+/英 4+ ＋ 優秀課外活動/面試（惟須達單次 IELTS 7.0 / SAT 1,350+）",
+      "duration_impact": "4 年直讀（強制包 10 週實習＋全球交流）",
+      "tuition_estimate": "SMU TG S$26,200/年（4 年全包 ~HK$88–98 萬）；非津貼 ~HK$138–148 萬",
+      "budget_delta_hkd": "拿 MOE 津貼 4 年省足 HK$50 萬，且免 M1/M2 硬性限制！",
+      "progression_note": "極適合口才好、英文佳、具商業頭腦的中上成績港生。",
+      "advisor_tip": "💡 口才型中上港生首選：SMU 校園就在新加坡 CBD，重視互動面試而非唯分數論，但記得提早考過單次 IELTS 7.0！"
+    },
+    "official_sources": [
+      {
+        "label": "SMU 官方網站",
+        "url": "https://www.smu.edu.sg/"
+      },
+      {
+        "label": "Singapore Polytechnic (DAE 通道)",
+        "url": "https://www.sp.edu.sg/"
+      },
+      {
+        "label": "SIM Global Education",
+        "url": "https://www.sim.edu.sg/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "SMU-BIZ",
+      "fac": "李光前商學院 (LKCSB — 新加坡市中心商務區！)",
+      "zh": "工商管理學士 (BBM 4年 🏆 全人審核較 NUS/NTU 友善＋華爾街風格小班！)",
+      "en": "Bachelor of Business Management (LKCSB) [4 yrs, Downtown Singapore]",
+      "years": 4,
+      "median": "DSE 接受預測成績（通常核心 3+、英文 4+ ＋ 優秀選修）＋ ⚠️【強制單次標化成績不拼分】：SAT 1,350+ (EBRW≥650) 或 IELTS 7.0 (讀≥7.0/寫≥6.5) 或 TOEFL 93 ＋ 強制面試！",
+      "ib": "中上全人表現（比 NUS/NTU 重面試與領袖特質！）",
+      "interview": "強制團體／個人互動面試",
+      "tuitionNote": "2025/26–2026/27 香港 (Other IS) 固定學費（含 9% GST）：MOE 津貼價【S$26,200/年】（3 年合約 → 4 年全包約【HK$88–98 萬】）；非津貼免合約【S$47,700/年】（4 年全包約【HK$138–148 萬】）",
+      "salary": "新加坡金融區 (CBD) 就在校園對面！以美式 Wharton 研討會式教學著稱，商界口才與實戰力冠絕新加坡",
+      "career": "投資銀行、私募與財富管理、管理顧問、科技企業亞太管培生",
+      "accreditation": "AACSB、EQUIS、AMBA「三重認證」亞洲頂級商學院，就業率與起薪長期領跑",
+      "rank": "🏆 對成績未必全 5**、但口才出眾、具領袖與課外活動實績的香港中上學生，SMU 遠比 NUS/NTU 更有機會上岸！",
+      "planBShort": "英澳商科 (~160–200萬) vs SMU 津貼商科 (~92萬) / 非津貼 (~142萬)",
+      "planB": "⚠️ 必須提早備戰英文門檻：SMU 要求單次 IELTS 7.0（閱讀 7.0、寫作 6.5），比 NTU (6.5) 嚴格！",
+      "alternatives": "新加坡：NTU NBS (3年制更平)、NUS Business；香港：HKUST/CUHK/HKU。",
+      "advisorTip": "💡 升學定位精準配對：如果子女口才好、愛表達、英文佳但 DSE 未必滿分 5**，SMU 嘅全人互動面試係絕佳翻身舞台！"
+    },
+    {
+      "code": "SMU-ACC",
+      "fac": "會計學院 (School of Accountancy)",
+      "zh": "會計學士 (BAcc 4年 🏆 亞洲會計與金融分析強校！)",
+      "en": "Bachelor of Accountancy (SoA) [4 yrs, Downtown Singapore]",
+      "years": 4,
+      "median": "DSE 核心 3+/英 4+ ＋ 強制單次 IELTS 7.0 / SAT 1,350+ ＋ 面試",
+      "ib": "中上商科生（重英語與溝通）",
+      "interview": "強制面試",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$26,200/年（4年全包 ~HK$88–98 萬）；非津貼 S$47,700/年（4年全包 ~HK$138–148 萬）",
+      "salary": "新加坡 Big 4 會計師行、金融審計、數據分析與企業 CFO 搖籃",
+      "career": "新加坡／香港特許會計師、Big 4 交易與併購諮詢、金融合規與風險管理",
+      "accreditation": "獲新加坡特許會計師 (ISCA)、ICAEW、CPA Australia、ACCA 等廣泛專業豁免",
+      "rank": "會計研究全球排名前列，更首創「會計數據分析」專修切合現代金融趨勢！",
+      "planBShort": "NTU 會計 3年 (~62萬津貼) vs SMU 會計 4年 (~92萬津貼，市中心小班互動)",
+      "planB": "預算想最省選 NTU 3 年制；喜歡市中心研討會小班與強口才訓練選 SMU。",
+      "alternatives": "新加坡：NTU NBS；香港：HKU/CUHK/PolyU 會計。",
+      "advisorTip": "SMU 校園位於新加坡核心商務區，學生平日在學期中就能輕鬆做投行／Big 4 兼職實習！"
+    },
+    {
+      "code": "SMU-SCIS",
+      "fac": "計算與資訊系統學院 (SCIS)",
+      "zh": "電腦科學 / 資訊系統 / 軟件工程 (4年 🏆 金融科技與商業 IT 王牌！)",
+      "en": "Computer Science / Information Systems / Software Eng (SCIS) [4 yrs]",
+      "years": 4,
+      "median": "DSE 核心 3+/英 4+ ＋ 強制單次 IELTS 7.0 / SAT 1,350+ ＋ 面試",
+      "ib": "中上科技商科跨界生",
+      "interview": "強制面試",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$26,200/年（4年全包 ~HK$88–98 萬）；非津貼 S$47,700/年（4年全包 ~HK$138–148 萬）",
+      "salary": "新加坡銀行科技部 (DBS/JPM/Goldman)、FinTech 及科技顧問高薪招聘",
+      "career": "金融科技架構師、軟件工程師、商業數據分析師、科技顧問與產品經理",
+      "accreditation": "極度側重「商業＋科技」實戰融合（另設 Computing & Law 跨界學位！）",
+      "rank": "對想做 FinTech／科技顧問而非純學術研發的港生而言，SMU SCIS 極度對口！",
+      "planBShort": "NUS/NTU CS (極難入) vs SMU SCIS (全人審核友善得多！)",
+      "planB": "毋須像 NTU 般硬性強制 M1/M2，對修讀常規數學但邏輯與商業觸覺佳的學生是一大窗口。",
+      "alternatives": "新加坡：SUTD CSD；大灣區：科大(廣州) FinTech (~55萬)。",
+      "advisorTip": "SMU 容許極高比例學生修讀「雙主修」(如資訊系統＋金融)，畢業競爭力極強！"
+    },
+    {
+      "code": "SMU-ECON",
+      "fac": "經濟學院 (School of Economics)",
+      "zh": "經濟學士 (BSc Econ 4年 — 計量經濟與商業數據！)",
+      "en": "Bachelor of Science (Economics) [4 yrs, Downtown Singapore]",
+      "years": 4,
+      "median": "DSE 核心 3+/英 4+ ＋ 強制單次 IELTS 7.0 / SAT 1,350+ ＋ 面試",
+      "ib": "中上數理商科生",
+      "interview": "強制面試",
+      "tuitionNote": "2026/27 香港 (Other IS)：MOE 津貼 S$26,200/年（4年全包 ~HK$88–98 萬）；非津貼 S$47,700/年（4年全包 ~HK$138–148 萬）",
+      "salary": "新加坡金融管理局、商業銀行、經濟顧問與大數據商業分析",
+      "career": "宏觀與金融分析師、商業數據科學家、管理顧問、政策研究",
+      "accreditation": "計量經濟學研究亞洲排名前列，可輕鬆配搭商學或數據科學雙主修",
+      "rank": "比 NUS/NTU 經濟收生更重綜合潛質，小班研討會大幅鍛煉英文演說與談判力！",
+      "planBShort": "英國經濟 (~160萬) vs SMU 經濟津貼 (~92萬)",
+      "planB": "適合希望在亞洲金融核心接受全英文精英小班訓練的中上成績港生。",
+      "alternatives": "新加坡：NUS/NTU 經濟；香港：HKU/CUHK/HKUST。",
+      "advisorTip": "提醒申請人：SMU 強制要求所有學生完成至少 10 週實習及全球交流，確保畢業即具職場履歷！"
+    },
+    {
+      "code": "SMU-LAW",
+      "fac": "楊邦孝法學院 (Yong Pung How School of Law)",
+      "zh": "法學士 (LLB 4年 — 商法強校，強制 IELTS 7.5！)",
+      "en": "Bachelor of Laws (LL.B. — Common Law) [4 yrs, Singapore]",
+      "years": 4,
+      "median": "⚠️ 門檻極高：強制單次【IELTS 7.5（讀/寫≥7.0）】或【SAT 1,350+ (EBRW≥700)】＋ 法律寫作試 ＋ 面試！",
+      "ib": "頂尖語文與邏輯尖子",
+      "interview": "強制法律寫作筆試＋面試",
+      "tuitionNote": "2026/27 香港 (Other IS) 法律學費較高：MOE 津貼【S$30,450/年】（3 年合約 → 4 年全包 ~HK$98–108 萬）；非津貼【S$56,150/年】（4 年全包 ~HK$158–168 萬！）",
+      "salary": "新加坡及亞太跨國商事律師事務所、仲裁中心高薪就業",
+      "career": "新加坡普通法執業律師／亞太商事與金融合規法務（回港 PCLL 轉換細則須另核）",
+      "accreditation": "新加坡兩大頂級普通法法學院之一，特別擅長商業法、金融科技法與國際仲裁",
+      "rank": "全英文蘇格拉底式互動教學，對比英國頂尖 LLB 費用相若但專精亞太商法！",
+      "planBShort": "英國頂尖 LLB (~160萬) vs SMU LLB 津貼 (~102萬) / 非津貼 (~162萬)",
+      "planB": "⚠️ 提醒：法律系非津貼總費用已貼近英國名校，除非打算拿津貼在新加坡執業 3 年，否則宜與英國/香港 LLB 橫向比價。",
+      "alternatives": "新加坡：NUS Law；香港：HKU/CUHK/CityUHK LLB；英國：UCL/KCL/LSE。",
+      "advisorTip": "法律系要求單次 IELTS 7.5（寫作與閱讀均≥7.0），務必早作準備！"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-mo",
+  "university": {
+    "name_zh": "澳門大學",
+    "name_en": "University of Macau (UM)",
+    "region": "華語地區（第 2 批：大灣區港校分校與中游逆襲）",
+    "city": "澳門 (橫琴校區 — 離港 1 小時)",
+    "tuition_policy": "2026/27 香港（非本地）生學費 MOP 122,600/年（4年 MOP 490,400）＋ 書院住宿 MOP 16,500/年（⚠️ 膳食另計！）→ 4 年連食宿約 HK$62–68 萬（尖子設蓮花獎學金）",
+    "admissions_update_2026_27": "DSE 一次考試最低 3, 3, 2, A ＋ 兩選修 3, 3；🏆 土木/電機電腦/機電工程及計算機科學 4 大學位直接獲【香港工程師學會 (HKIE) 認證至 2029/30】！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DSE 332A+33 直接申請「全英文英式書院制」公立名校（香港八大最強平替！）"
+      ],
+      "provider": "澳門大學非本地生直接入學",
+      "min_hkdse": "一次考試達 3, 3, 2, A ＋ 兩選修 3, 3（切合香港八大最低門檻！）",
+      "duration_impact": "4 年直讀（全英文教學＋10 大住宿書院）",
+      "tuition_estimate": "MOP 122,600/年 ＋ 住宿 MOP 16,500/年（膳食另計）",
+      "budget_delta_hkd": "🏆 4 年全包約 HK$65 萬，比赴英澳省足 HK$100 萬+，更直接手握香港 HKIE 認證！",
+      "progression_note": "港珠澳大橋金巴 1 小時直達，全英文環境與三重認證商學院深受香港家長青睞。",
+      "advisor_tip": "💡 隱藏香港八大平替：332A+33 起跳就能讀全英文公立書院名校＋HKIE 直接認證工程/CS，4 年僅 HK$65 萬！"
+    },
+    "official_sources": [
+      {
+        "label": "澳門大學官方網站",
+        "url": "https://www.um.edu.mo/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 認可課程",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港教育局",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UM-ENG",
+      "fac": "科技學院 (FST — HKIE 直接認證！)",
+      "zh": "土木 / 電機電腦 / 機電工程 / 計算機科學 (BSc 4年 🏆 HKIE 認證至 2029/30！)",
+      "en": "Civil / ECE / Electromechanical Engineering & Computer Science (BSc — HKIE Accredited) [4 yrs, Macau]",
+      "years": 4,
+      "median": "2026/27 香港非本地生直申最低門檻【3, 3, 2, A ＋ 兩選修 3, 3】（須一次考試達標！部分工科須物理/化學）；尖子可獲大蓮花／金蓮花／銀蓮花全額或部分學費＋書院費獎學金！",
+      "ib": "中游至中上理科生（332A+33 起！）",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 香港（非本地）生學費【MOP 122,600/年】（4年共 MOP 490,400 ≈ HK$47.6萬）＋ 書院住宿 MOP 16,500/年（⚠️ 僅包住宿，膳食另計！）→ 4 年連生活費總計約【HK$62–68 萬】！",
+      "salary": "無縫對接香港大型工程顧問、基建與科技企業（直接獲香港 HKIE 認證，與香港八大工程同等待遇！）",
+      "career": "香港註冊工程師 (HKIE Scheme 'A' 培訓直通！)、軟件與 AI 工程師、基建項目經理",
+      "accreditation": "🏆 官方核實：澳門大學【土木、電機電腦、機電工程及計算機科學】4 大 BSc 學位直接獲【香港工程師學會 (HKIE) 全面認證】（涵蓋 2011/12 至 2029/30 入學！），享《華盛頓協議》全球互認！",
+      "rank": "🏆 離香港 1 小時金巴／船程！DSE 332A+33 起跳就能讀全英文＋直接獲香港 HKIE 認證的工程與 CS！",
+      "planBShort": "英澳工程 (~160–220萬) vs 澳門大學 HKIE 工程 4年全包 (~65萬！)",
+      "planB": "如果子女 DSE 16–20 分無緣香港八大工程，去澳門大學 4 年僅 HK$65 萬就能拿一模一樣的香港 HKIE 認證兼全英文書院體驗！",
+      "alternatives": "香港：PolyU/CityUHK/HKUST 工程；大灣區：深大 CEEAA 工程。",
+      "advisorTip": "💡 震撼家長級情報：澳門大學土木、電機電腦、機電工程及 CS 四大課程直接由香港 HKIE 認證至 2029/30，回港考牌零障礙！"
+    },
+    {
+      "code": "UM-FIN",
+      "fac": "工商管理學院 (FBA)",
+      "zh": "金融學 / 環球商業管理 (BSc/BBA 4年 🏆 全英文書院制＋三重認證！)",
+      "en": "Finance / Global Business Management (FBA — Full EMI) [4 yrs, Macau]",
+      "years": 4,
+      "median": "2026/27 香港非本地生最低 3, 3, 2, A ＋ 兩選修 3, 3（一次考試達標；實際錄取視競爭擇優）",
+      "ib": "中游至中上商科生友善",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 非本地學費 MOP 122,600/年 ＋ 書院住宿 MOP 16,500/年（膳食另計）→ 4 年連食宿約 HK$62–68 萬！",
+      "salary": "港澳銀行業、四大會計師行、跨境理財與綜合度假村金融管理核心人才",
+      "career": "港澳銀行與財富管理、商業分析、會計審計、跨國企業管理",
+      "accreditation": "澳大工商管理學院獲 AACSB、AMBA、EQUIS「三重國際商學院認證」",
+      "rank": "🏆 亞洲罕見全英文英式住宿書院制（10 間書院），離港 1 小時且總成本僅英美三分之一！",
+      "planBShort": "英國商科 (~160萬) vs 澳門大學三重認證商科 (~65萬，離港 1 小時！)",
+      "planB": "適合希望保持英語環境、體驗住宿書院生活又不想遠赴歐美的中產家庭。",
+      "alternatives": "大灣區全英文：中大(深圳) (~75萬)、科大(廣州) FinTech (~55萬)；香港：恒大/都會。",
+      "advisorTip": "提醒家長：澳大將香港學生歸類為「非本地生」（學費 MOP 122,600/年），且書院費 MOP 16,500 僅包住宿不包三餐！"
+    },
+    {
+      "code": "UM-LAW",
+      "fac": "法學院 (FLL — 中/英/雙語)",
+      "zh": "法學士 (LLB 4–5年 — 中英雙語／葡語法律特色)",
+      "en": "Bachelor of Laws (Chinese / English / Bilingual) [4–5 yrs, Macau]",
+      "years": 4,
+      "median": "2026/27 最低 3, 3, 2, A ＋ 兩選修 3, 3（視中/英授課語言而定）",
+      "ib": "中上語文能力",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 非本地學費 MOP 122,600/年（5年制共 MOP 613,000）＋ 住宿生活費 → 4 年約 HK$62–68 萬",
+      "salary": "澳門本地律所、跨境商事仲裁、大灣區企業合規與法務",
+      "career": "澳門執業律師／大灣區跨境合規／企業法務（⚠️ 香港普通法 PCLL 轉換資格待核）",
+      "accreditation": "澳門最具權威公立大學法學院（屬大陸法／澳門法系；欲回港做普通法律師須另核 PCLL 轉換要求）",
+      "rank": "大灣區及葡語系國家商貿法律特色通道，惟目標留港做普通法律師應首選香港三間法學院。",
+      "planBShort": "香港普通法 LLB vs 澳門大學 LLB (澳門/大灣區法系)",
+      "planB": "報讀前須明確子女日後執業地點（澳門/大灣區 vs 香港普通法）。",
+      "alternatives": "香港普通法：HKU/CUHK/CityUHK LLB；內地：中山/北大法學。",
+      "advisorTip": "清晰向家長界定法系差異，避免誤以為澳門 LLB 可直接報香港 PCLL！"
+    },
+    {
+      "code": "UM-AI",
+      "fac": "科技學院 (FST)",
+      "zh": "人工智能 / 數據科學 (BSc 4年 🏆 計算機科學獲 HKIE 認證！)",
+      "en": "Computer Science / Artificial Intelligence (FST — HKIE Accredited CS) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 最低 3, 3, 2, A ＋ 兩選修 3, 3（須含數學／理科優勢）",
+      "ib": "中上理科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 非本地學費 MOP 122,600/年 ＋ 書院住宿 MOP 16,500/年 → 4 年連食宿約 HK$62–68 萬",
+      "salary": "港澳金融科技、大灣區 AI 研發與海外名校碩博深造",
+      "career": "軟件工程師、AI 與數據分析師、香港註冊工程師 (選 HKIE 認證 CS 軌道)",
+      "accreditation": "🏆 BSc Computer Science 獲香港工程師學會 (HKIE) 直接認證至 2029/30！",
+      "rank": "4 年僅 HK$65 萬讀全英文 HKIE 認證 CS，性價比冠絕港澳自資課程！",
+      "planBShort": "香港自資 IT (~40–50萬) vs 澳門大學 HKIE 認證 CS (~65萬，公立名校！)",
+      "planB": "澳門大學近年 QS 世界排名穩步攀升，學術聲譽與書院體驗遠超一般自資院校。",
+      "alternatives": "大灣區：科大(廣州) AI (~55萬)、中大(深圳) CS (~75萬)。",
+      "advisorTip": "港珠澳大橋金巴過境僅 1 小時，澳門大學堪稱香港中游理科生的「隱藏八大替代方案」！"
+    },
+    {
+      "code": "UM-BMS",
+      "fac": "健康科學學院 (FHS)",
+      "zh": "生物醫藥學 / 藥物科學 (BSc 4年 — 全英文生科科研！)",
+      "en": "Biomedical Sciences / Pharmaceutical Sciences (FHS — Full EMI) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 最低 3, 3, 2, A ＋ 兩選修 3, 3（須含化學／生物等指定理科）",
+      "ib": "中上理科生（須化/生）",
+      "interview": "視專業安排",
+      "tuitionNote": "2026/27 非本地學費 MOP 122,600/年 ＋ 書院住宿 MOP 16,500/年 → 4 年約 HK$62–68 萬",
+      "salary": "港澳與大灣區生科研究、藥企研發及海外頂尖醫藥碩博跳板",
+      "career": "生物醫學研究員、藥企註冊與臨床試驗（⚠️ 香港藥劑業管理局註冊資格待核）",
+      "accreditation": "擁有國家重點中藥與腫瘤研究實驗室，全英文科研實力雄厚",
+      "rank": "預算約 HK$65 萬的全英文生科跳板，方便日後衝刺英美港生科碩博！",
+      "planBShort": "英澳生科 (~160–200萬) vs 澳門大學生科 (~65萬)",
+      "planB": "⚠️ 提醒：藥物科學 (Pharmaceutical Sciences) 偏研發，不等同可直接註冊香港藥劑師的 BPharm。",
+      "alternatives": "香港：HKU/CUHK 藥劑或生科；澳洲：Monash/Sydney 藥劑。",
+      "advisorTip": "幫家長區分「藥物科學 (研發)」與「藥劑學 (註冊藥劑師)」，避免入錯行！"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-kr",
+  "university": {
+    "name_zh": "韓國科學技術院",
+    "name_en": "KAIST (Korea Advanced Institute of Science & Technology)",
+    "region": "亞洲地區（第 2 批：日本私立雙雄與韓國 4 強）",
+    "city": "大田 (韓國科學城，物價遠低於首爾)",
+    "tuition_policy": "🏆【KAIST Scholarship 全覆蓋】：100% 全免學費 (8 學期 KRW 0) ＋ 每月生活津貼 KRW 350,000 ＋ 韓國國民健保（僅須大一後維持 GPA > 2.7/4.3！）→ 4 年淨自付近乎 HK$0–8 萬！",
+    "admissions_update_2026_27": "🏆 全英文 STEM（零韓文可報！）；接受 HKDSE/IB/AP/SAT（選交）；大一不分系，大二自由任選 CS/AI/電機/機械/BTM！⚠️ KAIST 不參與 ABEEK（HKIE 須走個案評核）！",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（全球頂尖免費理工尖子專區；中上理科生可改看延世 UIC ISED 或高麗大 CS！）"
+      ],
+      "provider": "KAIST 國際招生網（入學表直接勾選 KAIST Scholarship）",
+      "min_hkdse": "接受 HKDSE/IB/AP（可附 1 頁評分制說明）＋ 英語試，重頂尖數理與科研潛質",
+      "duration_impact": "4 年直讀（大一不分系，免選錯科風險！）",
+      "tuition_estimate": "KRW 0（100% 全免學費＋月領 KRW 35 萬生活津貼＋健保！）",
+      "budget_delta_hkd": "🏆 4 年比美國 MIT/Stanford 直接省足【HK$300 萬】，幾乎零學費負擔讀亞洲 MIT！",
+      "progression_note": "維持 GPA > 2.7/4.3 即可全程續領全額免學費與生活津貼。",
+      "advisor_tip": "💡 震撼香港理科中產家庭：KAIST 全英文、零韓文起、100% 免學費兼派月薪級津貼，堪稱全亞洲最強免費神校！"
+    },
+    "official_sources": [
+      {
+        "label": "KAIST 英文官網",
+        "url": "https://www.kaist.ac.kr/en/"
+      },
+      {
+        "label": "KAIST 國際招生與全額獎學金網",
+        "url": "https://admission.kaist.ac.kr/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "KAIST-CS",
+      "fac": "計算學院 / AI 學院 (100% 全英文 STEM！)",
+      "zh": "計算機科學 / 人工智能 (4年 🏆 國際生 100% 免學費＋月領 KRW 35萬＋大一不分系！)",
+      "en": "Computer Science / AI (School of Computing — Full Tuition Waiver + Stipend!) [4 yrs, Daejeon]",
+      "years": 4,
+      "median": "🏆【全英文 STEM，零韓文基礎可報！】全人審核接受【HKDSE】、IB、AP、A-Level（SAT/ACT 選交補強！）＋ TOEFL/IELTS；🏆【大一不分系】入學，大一結束後【自由任選主修無名額封鎖！】",
+      "ib": "頂尖理科／AI 尖子（免韓文！）",
+      "interview": "視審查需要安排線上英文面試",
+      "tuitionNote": "🏆【全亞洲最誇張神級獎學金！】所有獲錄取國際本科生只需在申請表勾選「KAIST Scholarship」，即享：【8 學期 100% 全免學費 (KRW 0) ＋ 每月生活費津貼 KRW 350,000 ＋ 韓國國民健保！】（僅須大一後維持 GPA > 2.7/4.3！）加上大田物價遠低於首爾 → 4 年淨自付可近乎【HK$0–8 萬】！",
+      "salary": "韓國「MIT」！Samsung/SK Hynix/Naver AI、矽谷 Big Tech 與美國 Top 10 CS PhD 頭號直通車！",
+      "career": "AI 與大語言模型科學家、矽谷軟件架構師、半導體與機器人研發、科技創業",
+      "accreditation": "亞洲理工科研前三甲（素有「韓國 MIT」之稱），全英文授課國際聲譽爆棚！",
+      "rank": "🏆 0 學費＋月領生活費＋全英文＋大一自由選 CS/AI——香港中產理科尖子的終極免費神校！",
+      "planBShort": "美國 MIT/Stanford CS (~300萬) vs KAIST 全英文 CS (~HK$0–8萬，全免學費＋津貼！)",
+      "planB": "簡直是「不用花父母一分錢讀世界頂尖 AI 學院」，省下 200–300 萬教育基金！",
+      "alternatives": "全免／超低預算亞洲理工：京都大學 iUP (~22萬)、清華免學費 (~11萬)、NUS 津貼 (~80萬)。",
+      "advisorTip": "💡 核彈級財策亮點：KAIST 國際本科生幾乎人人有「100% 免學費＋月領 KRW 35 萬津貼＋國民健保」（維持 GPA > 2.7/4.3 即可）！"
+    },
+    {
+      "code": "KAIST-EE",
+      "fac": "電機工程學院 (School of Electrical Engineering)",
+      "zh": "電機工程 / 半導體晶片 (4年 🏆 全免學費＋月領津貼！⚠️ 留意無 ABEEK！)",
+      "en": "Electrical Engineering (100% English — Full Scholarship!) [4 yrs, Daejeon]",
+      "years": 4,
+      "median": "零韓文可報！接受 HKDSE/IB/AP/SAT ＋ 英語試；大一不分系，大二自由選入電機工程！",
+      "ib": "頂尖數理尖子（免韓文！）",
+      "interview": "視需要安排英文面試",
+      "tuitionNote": "🏆 KAIST Scholarship：8 學期 100% 全免學費＋每月 KRW 350,000 津貼＋健保（維持 GPA > 2.7/4.3）→ 4 年淨開支近乎 HK$0–8 萬！",
+      "salary": "Samsung 半導體、SK Hynix (全球 AI HBM 記憶體霸主！)、Nvidia 與歐美頂尖電機 PhD！",
+      "career": "AI 晶片與半導體架構師、電機與通訊研發、全球科技大廠工程師",
+      "accreditation": "⚠️【專業核實避坑】：KAIST 屬特殊憲章大學，【並不參與韓國 ABEEK 認證】，故不走《華盛頓協議》自動直通香港 HKIE（回港考特許工程師須走 HKIE 個案評核）——但全球科技業與歐美名校 PhD 認可度天花板級！",
+      "rank": "全球晶片與 AI 硬件最強學府之一，免費讀兼派生活費！",
+      "planBShort": "英美電機 (~180–300萬) vs KAIST 免費電機 (~HK$0–8萬！)",
+      "planB": "目標全球科技大廠／半導體／美國名校 PhD 選 KAIST 無敵；目標100%回港做建築基建 HKIE 特許工程師則選新加坡/香港/澳門大學。",
+      "alternatives": "有 HKIE 華盛頓協議互認：新加坡 NUS/NTU (~80萬)、台灣清華/陽明交大 (~18萬)。",
+      "advisorTip": "💡 細節顯功力：KAIST 不參與 ABEEK，這對進 Nvidia/Samsung/MIT 毫無影響，但若目標回港考 HKIE 牌照要預先說明須個案評估！"
+    },
+    {
+      "code": "KAIST-MECH",
+      "fac": "機械 / 航空航天工程學院",
+      "zh": "機械工程 / 航空航天 / 機器人 (4年 🏆 全免學費＋月領津貼！)",
+      "en": "Mechanical / Aerospace Engineering (100% English — Full Scholarship!) [4 yrs]",
+      "years": 4,
+      "median": "零韓文可報！接受 HKDSE/IB/AP/SAT；大一不分系自由選科！",
+      "ib": "頂尖數理尖子",
+      "interview": "視需要安排英文面試",
+      "tuitionNote": "🏆 100% 全免學費 (8 學期) ＋ 每月 KRW 350,000 ＋ 健保（維持 GPA > 2.7/4.3）！",
+      "salary": "人形機器人 (KAIST HUBO 世界聞名！)、航太火箭、電動車與自動化大廠頂級起薪",
+      "career": "機器人與自動駕駛工程師、航太研發、跨國科技企業、歐美名校 PhD",
+      "accreditation": "亞洲機器人與航太科研頂尖強校（⚠️ 同電機，屬非 ABEEK 特殊憲章體系）",
+      "rank": "免費讀亞洲機器人聖地，大田科學園區科研資源全國集中！",
+      "planBShort": "美國 Purdue/UMich 機械 (~165–295萬) vs KAIST 免費機械 (~HK$0–8萬！)",
+      "planB": "極度適合熱愛機械人、無人機與實體創科的香港數理尖子。",
+      "alternatives": "亞洲：新加坡 NTU/NUS、科大(廣州)機器人 (~55萬)。",
+      "advisorTip": "大田為韓國「矽谷科學城」，生活費遠低於首爾，每月 KRW 35 萬津貼足以抵銷大部分校內餐費！"
+    },
+    {
+      "code": "KAIST-BIO",
+      "fac": "生命科學與生物工程學院",
+      "zh": "生物與腦工程 (Bio & Brain Engineering 4年 🏆 全免學費＋津貼！)",
+      "en": "Bio and Brain Engineering (100% English — Full Scholarship!) [4 yrs, Daejeon]",
+      "years": 4,
+      "median": "零韓文可報！大一不分系自由選擇神經工程／生物科技主修！",
+      "ib": "頂尖數理生科尖子",
+      "interview": "視需要安排英文面試",
+      "tuitionNote": "🏆 100% 全免學費 (8 學期) ＋ 每月 KRW 350,000 ＋ 健保（維持 GPA > 2.7/4.3）！",
+      "salary": "腦機介面 (BCI)、AI 醫療診斷、生物製藥與歐美頂級生醫 PhD",
+      "career": "神經科學與腦機介面研發、生醫工程師、跨國藥企 AI 研發",
+      "accreditation": "亞洲最早設立「生物與腦工程」的頂尖前沿學系之一",
+      "rank": "結合 AI 與腦科學的前沿神科，免費讀兼全英文！",
+      "planBShort": "英美生醫工程 (~180–300萬) vs KAIST 免費生腦工程 (~HK$0–8萬！)",
+      "planB": "對喜歡生物科技但不想做臨床醫生的尖子，這是最具未來感的免費跳板。",
+      "alternatives": "香港：HKU/CUHK 生醫工程；新加坡：NUS/NTU。",
+      "advisorTip": "記得在 `admission.kaist.ac.kr` 填表時直接勾選「KAIST Scholarship」，無須另交繁複財助申請！"
+    },
+    {
+      "code": "KAIST-BTM",
+      "fac": "商學院 (Business & Technology Management)",
+      "zh": "商業與科技管理 (BTM 4年 🏆 免費讀全英文科技商管！)",
+      "en": "Business and Technology Management (100% English — Full Scholarship!) [4 yrs]",
+      "years": 4,
+      "median": "零韓文可報！大一不分系，大二自由選修 BTM 或配搭 CS/AI 雙主修！",
+      "ib": "頂尖數理商科跨界生",
+      "interview": "視需要安排英文面試",
+      "tuitionNote": "🏆 100% 全免學費 (8 學期) ＋ 每月 KRW 350,000 ＋ 健保（維持 GPA > 2.7/4.3）！",
+      "salary": "科技創投 (VC)、管理顧問 (MBB)、金融科技與科技企業產品戰略",
+      "career": "科技產品經理 (PM)、金融科技與商業分析、管理顧問、科技創業",
+      "accreditation": "極罕見在世界頂級理工學院內免費修讀的全英文「科技×商業」本科！",
+      "rank": "🏆 免費讀全英文科技商管，還能自由雙主修 KAIST CS/AI！",
+      "planBShort": "UPenn M&T (~315萬) vs KAIST BTM+CS 雙主修 (~HK$0–8萬！)",
+      "planB": "對想做科技創業／科技投資的香港數理商科生，KAIST BTM 是隱藏版性價比天花板！",
+      "alternatives": "香港：HKUST 科技及管理雙學位；新加坡：SUTD/SMU。",
+      "advisorTip": "KAIST 維持獎學金的門檻僅為 GPA > 2.7/4.3（屬合理中等表現），絕非遙不可及的陷阱條款！"
+    }
+  ]
+}

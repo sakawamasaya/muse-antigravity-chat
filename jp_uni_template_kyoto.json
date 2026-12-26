@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-jp",
+  "university": {
+    "name_zh": "京都大學",
+    "name_en": "Kyoto University (KyotoU)",
+    "region": "亞洲地區（第 1 批：新加坡 4 校與日本國立雙雄）",
+    "city": "京都 (生活費遠低於東京)",
+    "tuition_policy": "🏆 維持日本國立標準學費 JPY 535,800/年（~HK$2.75 萬/年，未加價！）＋ 京都生活費 ~JPY 81k–93k/月；Kyoto iUP 更享【免入學金＋4.5年全/半學費豁免＋首半年月領 JPY 12萬＋首年宿舍保證！】",
+    "admissions_update_2026_27": "🏆 Kyoto iUP 零日文基礎可報（涵蓋工/理/經/法/農等，⚠️ 醫學部除外！）；另設 100% 全英文土木工程 ICP！日本零間醫學院上 MCHK；JABEE 須逐系核實！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Kyoto iUP (4.5年：半年密集日語預科＋4年本科 — 零日文起步兼包學費豁免！)",
+        "Civil Engineering ICP (100% 全英文 4 年制本科！)"
+      ],
+      "provider": "京都大學 iUP 辦公室 / 地球工學科 ICP",
+      "min_hkdse": "接受 IB / SAT / A-Level / EJU ＋ TOEFL/IELTS（HKDSE 須核實 12 年等效並通常配 SAT/EJU，獨立細則待核）",
+      "duration_impact": "iUP 為 4.5 年（半年密集日語＋4 年本科）；ICP 為 4 年準時畢業",
+      "tuition_estimate": "標準 JPY 535,800/年（iUP 享免入學金＋4.5 年全額或部分學費豁免＋預科月領 JPY 120,000！）",
+      "budget_delta_hkd": "🏆 走 Kyoto iUP 4.5 年自付總開支可壓低至僅【HK$18–28 萬】，附送流利日語 N1＋亞洲諾獎名校學位！",
+      "progression_note": "京都物價遠低於東京，首年保證入住京都大學國際宿舍 (JPY 12.4k–25k/月)。",
+      "advisor_tip": "💡 全日本最強性價比神通道：唔識日文又想低成本讀日本前 2 國立名校？Kyoto iUP 4.5 年平過香港讀大學！"
+    },
+    "official_sources": [
+      {
+        "label": "京都大學英文官網",
+        "url": "https://www.kyoto-u.ac.jp/en"
+      },
+      {
+        "label": "Kyoto iUP 官方網站 (零日文 4.5 年)",
+        "url": "https://www.iup.kyoto-u.ac.jp/"
+      },
+      {
+        "label": "京大土木工程全英文 ICP 官網",
+        "url": "https://www.s-ge.t.kyoto-u.ac.jp/int/en/admission/financial/tuition"
+      },
+      {
+        "label": "日本工程認證 (JABEE)",
+        "url": "https://jabee.org/en/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "KYOTO-IUP-ENG",
+      "fac": "工學部 (Kyoto iUP 4.5年 — 零日文基礎直入！)",
+      "zh": "工程學 / 計算機科學 (Kyoto iUP 4.5年 🏆 零日文起＋4.5年學費豁免＋預科月領12萬日圓！)",
+      "en": "Engineering & CS via Kyoto iUP (4.5 yrs: 6-mo Japanese Prep + 4-yr UG — Zero Japanese Required!)",
+      "years": 4,
+      "median": "🏆【零日文基礎可報！】接受 IB / SAT / A-Level / EJU ＋ TOEFL/IELTS（HKDSE 須核實 12 年學歷等效並通常配 SAT/EJU，獨立 DSE 細則待核）；首半年密集學日文，其後 4 年由英語逐步過渡至日語授課！",
+      "ib": "中上至頂尖理科（免日文基礎！）",
+      "interview": "線上面試評核",
+      "tuitionNote": "🏆【全亞洲最慷慨日本國立神級通道！】京大維持標準學費 JPY 535,800/年（未加價！），且【所有 Kyoto iUP 錄取生一律享：全免入學金 (JPY 282k) ＋ 整個 4.5 年全額或部分學費豁免 ＋ 首 6 個月預科月領高達 JPY 120,000 生活費 ＋ 保證首年國際宿舍 (JPY 12.4k–25k/月)！】→ 4.5 年自付開支可壓低至僅【HK$18–28 萬】！",
+      "salary": "日本諾貝爾獎得主搖籃（全亞洲最多諾貝爾科學獎！），直通日本科技巨頭與全球頂尖研究院",
+      "career": "AI 與軟件工程師、材料／電機／機械研發、跨國科技企業、歐美名校 PhD",
+      "accreditation": "京都大學工學部穩居亞洲前 10（⚠️ 同東大，JABEE 認證屬自願分系申請，目標 HKIE 必先於 `jabee.org` 核實當屆有效認證！）",
+      "rank": "🏆 不懂日文也能讀亞洲諾貝爾獎神校京都大學！還包免入學金、4.5 年學費豁免、預科月薪級津貼與首年宿舍！",
+      "planBShort": "英美工科 (~180–300萬) vs 京都大學 iUP 4.5年 (~18–28萬，免日文起＋包學費豁免！)",
+      "planB": "京都生活費（JPY 81k–93k/月）遠低於東京（130k–150k/月），對香港中產家庭極度友善！",
+      "alternatives": "日本零日文名校：東大 CoD (5年)、早稻田 FSE、慶應 GIGA。",
+      "advisorTip": "💡 震驚中產家長的寶藏通道：Kyoto iUP 零日文起步、首半年月領 12 萬日圓兼 4.5 年學費豁免，平過香港讀大學！"
+    },
+    {
+      "code": "KYOTO-ICP",
+      "fac": "工學部地球工學科 (ICP — 100% 全英文土木工程！)",
+      "zh": "土木與環境工程 (ICP B.Eng 4年 🏆 100% 全英文＋學費僅 HK$2.75萬！)",
+      "en": "Undergraduate International Course Program of Civil Engineering (ICP — 100% English!) [4 yrs, Kyoto]",
+      "years": 4,
+      "median": "100% 全英文授課免日文！接受 IB (數/物 HL, 化 SL)、SAT/ACT、A-Level 或 EJU（HKDSE 須初步核實 12 年學歷等效，獨立細則待核）",
+      "ib": "中上至高分理科（全英文！）",
+      "interview": "書審＋面試",
+      "tuitionNote": "2025/26–2026/27 官方學費維持【JPY 535,800/年（~HK$2.75 萬/年！）】＋ 入學金 JPY 282,000 ＋ 京都生活費 ~JPY 81k–93k/月 → 4 年全包僅約【HK$32–38 萬】（可爭取免學費／MEXT／JASSO 獎學金！）",
+      "salary": "日本基建、防災工程、國際大型工程顧問 (Arup/AECOM) 及全球環保基建領袖",
+      "career": "土木／結構／環境與防災工程師、國際基建項目管理（⚠️ 回港考 HKIE 須先於 `jabee.org` 核實當屆認證狀態！）",
+      "accreditation": "日本罕見 100% 全英文國立頂尖大學土木工程 B.Eng（JABEE 有效週期待核）",
+      "rank": "🏆 4 年連京都食宿僅 HK$35 萬讀全英文京都大學土木工程，防災與基建科研全球頂尖！",
+      "planBShort": "英澳土木 (~160–200萬) vs 京大 ICP 全英文土木 (~35萬，省逾 HK$125萬！)",
+      "planB": "適合對基建、環保、防災工程有興趣且完全不懂日文的中產家庭理科生。",
+      "alternatives": "全英文亞洲土木：新加坡 NUS/NTU (~80萬，HKIE 確認)、澳門大學 (~65萬，HKIE 確認)。",
+      "advisorTip": "京大未跟隨東大加價，學費維持 JPY 53.58 萬/年（約 HK$2.75 萬），加上京都低物價，CP 值極致！"
+    },
+    {
+      "code": "KYOTO-IUP-SCI",
+      "fac": "理學部 (Kyoto iUP 4.5年 — 諾貝爾科學獎搖籃！)",
+      "zh": "理學 (物理 / 化學 / 數學 / 生物 — Kyoto iUP 4.5年 🏆 零日文＋學費豁免！)",
+      "en": "Science (Physics / Chemistry / Math / Bio via Kyoto iUP) [4.5 yrs, Kyoto]",
+      "years": 4,
+      "median": "零日文基礎可報！IB / SAT / A-Level / EJU ＋ TOEFL/IELTS（HKDSE 須核實 12 年等效）",
+      "ib": "熱愛基礎科學尖子",
+      "interview": "線上面試",
+      "tuitionNote": "Kyoto iUP 全免入學金＋4.5 年全額或部分學費豁免＋首半年預科月領高達 JPY 120,000＋首年宿舍保證 → 4.5 年自費僅約 HK$18–28 萬！",
+      "salary": "全球頂尖科研機構、半導體與醫藥研發中心、歐美名校 PhD 直通車",
+      "career": "基礎科學研究員、AI／量子／生科研發專家、跨國藥企與科技研發",
+      "accreditation": "亞洲擁有最多諾貝爾自然科學獎得主的大學（湯川秀樹、山中伸彌等母校！）",
+      "rank": "🏆 喜歡純科學與科研的香港尖子夢想學府，零日文入場兼享全額／部分學費豁免！",
+      "planBShort": "英美純理科 (~180–300萬) vs 京大 iUP 理學 (~22萬！)",
+      "planB": "省下百萬教育基金，且畢業時已精通中、英、日三語兼手握京都大學學位！",
+      "alternatives": "香港：HKU/CUHK/HKUST 理學；日本：東大 CoD。",
+      "advisorTip": "Kyoto iUP 最迷人之處在於「4.5 年後免費附送流利日語 N1 能力＋京都大學學位」，就業面橫跨港日歐美！"
+    },
+    {
+      "code": "KYOTO-IUP-ECON",
+      "fac": "經濟學部 / 法學部 (Kyoto iUP 4.5年)",
+      "zh": "經濟學 / 法學 (Kyoto iUP 4.5年 🏆 零日文＋學費豁免！)",
+      "en": "Economics / Law via Kyoto iUP (4.5 yrs — Zero Japanese Required!)",
+      "years": 4,
+      "median": "零日文基礎可報！接受 IB / SAT / A-Level / EJU ＋ TOEFL/IELTS",
+      "ib": "中上至頂尖文商生（免日文起！）",
+      "interview": "線上面試",
+      "tuitionNote": "Kyoto iUP 免入學金＋4.5 年學費豁免＋首半年月領高達 JPY 120,000＋保證首年宿舍 → 4.5 年自費僅約 HK$18–28 萬！",
+      "salary": "日本關西及東京跨國企業、五大綜合商社、外資銀行與香港日資金融機構",
+      "career": "日本與亞太金融分析、綜合商社管理、跨國企業戰略、法務合規（日本法系不可直考香港 PCLL）",
+      "accreditation": "日本關西第 1 學府經濟與法學院，學術自由度全日本最高",
+      "rank": "🏆 比早稻田／慶應全英文商科（4 年 ~HK$60–75 萬）便宜足足一半，且免日文直入日本前 2 國立名校！",
+      "planBShort": "早稻田/慶應全英文 (~65萬) vs 京大 iUP 經濟 (~22萬，包學費豁免！)",
+      "planB": "唯一考量是 iUP 須讀 4.5 年並逐步過渡至日文授課；若堅持 4 年 100% 全英文讀完商科，則選早稻田/慶應。",
+      "alternatives": "日本 100% 全英文經濟：慶應 PEARL、早稻田 PSE；新加坡：SMU/NUS。",
+      "advisorTip": "💡 語言增值投資：對想學好日文、低成本讀日本頂尖國立名校的文商港生，Kyoto iUP 幾乎找不到對手！"
+    },
+    {
+      "code": "KYOTO-MED",
+      "fac": "醫學部 (6年制純日文授課 — ⚠️ 不納入 iUP 且未上 MCHK！)",
+      "zh": "醫學科 (6年 ⚠️ 不參與 iUP 必須考 EJU 日文，且未上香港 MCHK！)",
+      "en": "Medicine (6 yrs Japanese-taught ONLY — Excluded from iUP & NOT on HK MCHK!)",
+      "years": 6,
+      "median": "⚠️ 官方明確規定【醫學部不參與 Kyoto iUP】！必須循常規日語留考 EJU ＋ 校內極高難度筆試面試報考",
+      "ib": "極限神級尖子＋母語級日語",
+      "interview": "極難日語筆試與面試",
+      "tuitionNote": "學費 JPY 535,800/年（~HK$2.75 萬/年）× 6 年 → 6 年連京都食宿約 HK$48–56 萬",
+      "salary": "日本頂級醫學科研（iPS 幹細胞諾獎山中伸彌陣地！）；⚠️ 回港執業須考 LMCHK！",
+      "career": "日本執業醫師／幹細胞與尖端醫學研究員／考取 LMCHK 回港行醫",
+      "accreditation": "🚨【官方核實】：京都大學醫學部【未列入】香港醫委會 (MCHK) 特別註冊名單，且不開放零日文 iUP 申請！",
+      "rank": "尖端醫學科研世界頂尖，但對香港中學生而言「語言＋MCHK」雙重門檻極高！",
+      "planBShort": "香港/新加坡/英澳/內地 MCHK 醫科 vs 京大醫學 (須日語 N1+ 且須考 LMCHK)",
+      "planB": "目標免試回港行醫，直接鎖定香港兩大、新加坡 NUS/NTU、英澳或內地中山/復旦。",
+      "alternatives": "亞洲 MCHK 醫科：新加坡 NUS/NTU、內地清北復交浙中山。",
+      "advisorTip": "務必提醒家長：Kyoto iUP 幾乎開放全部學院，唯獨【醫學部除外】！"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-jp",
+  "university": {
+    "name_zh": "東京大學",
+    "name_en": "The University of Tokyo (UTokyo)",
+    "region": "亞洲地區（第 1 批：新加坡 4 校與日本國立雙雄）",
+    "city": "東京",
+    "tuition_policy": "2025/4 起本科學費上調 20% 至 JPY 642,960/年（~HK$3.3 萬/年！）＋ 入學金 JPY 282,000 ＋ 東京生活費 ~JPY 130k–150k/月 → 4 年全包約 HK$48–56 萬（設 UTokyo/MEXT 全額獎學金！）",
+    "admissions_update_2026_27": "🚨 重大變動：PEAK 全英文課程於【2026/9 最後一屆停招】，由全新【UTokyo College of Design (CoD) 5年全英文本碩連讀】接棒！日本零間醫學院上香港 MCHK；JABEE 認證須逐系核實！",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無低分預科（頂尖尖子專區；零日文可衝刺全新 CoD 5年全英文，或改看早稻田/慶應/京大 iUP！）"
+      ],
+      "provider": "UTokyo CoD (Route B 國際資格) / EJU 特別選考第 1 種",
+      "min_hkdse": "歷史 PEAK 錄取率僅 ~9.7–14.2%（極限競爭；CoD 獨立 HKDSE 對照待核）",
+      "duration_impact": "CoD 為 5 年本碩連讀（一次過拿學士＋碩士！）",
+      "tuition_estimate": "JPY 642,960/年（~HK$3.3 萬/年）＋ 入學金 JPY 282,000",
+      "budget_delta_hkd": "5 年全包僅約 HK$58–68 萬，不到英美 5 年本碩的四分之一！",
+      "progression_note": "東京租屋初期費用高且獎學金抵日後 1–1.5 個月才入帳，須先備妥首季現金流。",
+      "advisor_tip": "💡 最新 2026/27 情報：PEAK 已經走入歷史，2027 起全英文申請東大請鎖定全新 5 年制 College of Design (CoD)！"
+    },
+    "official_sources": [
+      {
+        "label": "東京大學英文官網",
+        "url": "https://www.u-tokyo.ac.jp/en/"
+      },
+      {
+        "label": "UTokyo PEAK 官方專頁",
+        "url": "https://peak.c.u-tokyo.ac.jp/"
+      },
+      {
+        "label": "日本工程認證 (JABEE)",
+        "url": "https://jabee.org/en/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UTOKYO-COD",
+      "fac": "UTokyo College of Design (CoD — 取代 PEAK 的全新 5 年制全英文學院！)",
+      "zh": "設計學院 5 年本碩連讀 (CoD 🏆 100% 全英文！2026/9 PEAK 最後一屆後接棒！)",
+      "en": "UTokyo College of Design (5-yr Integrated BA+MA, Full English — Successor to PEAK) [5 yrs, Tokyo]",
+      "years": 5,
+      "median": "🚨【2026/27 重大更新】：東大舊全英文課程 PEAK 於【2026 年 9 月最後一屆】停招！全新 70 年來首個新學院【College of Design (CoD)】接棒，年收 100 人（50 席 Route B 國際資格：IB / A-Level 等；HKDSE 確切對照待核）！",
+      "ib": "頂尖全人跨學科國際生（免日文！）",
+      "interview": "線上／現場綜合面試",
+      "tuitionNote": "🏆 2025/4 起東大本科學費上調 20% 至【JPY 642,960/年（仍僅約 HK$3.3 萬/年！）】＋ 入學金 JPY 282,000 ＋ 東京生活費 ~JPY 130k–150k/月（~HK$8–9.5萬/年）→ 5 年全包僅約【HK$58–68 萬】！（尖子更可奪 UTokyo/MEXT 全免＋月領 ~JPY 12 萬生活費！）",
+      "salary": "日本跨國巨頭、全球設計與科技創新顧問、聯合國及歐美頂尖研究院黃金通行證",
+      "career": "跨學科創新與可持續發展顧問、科技產品戰略、國際機構、全球頂尖博士深造",
+      "accreditation": "東京大學 70 年來首個全新學院，5 年直取全英文「學士＋碩士」雙學位！",
+      "rank": "🏆 每年學費僅 HK$3.3 萬就能零日文讀亞洲頂級神校東京大學兼 5 年直取碩士！",
+      "planBShort": "英美 5 年本碩 (~250–380萬) vs 東大 CoD 5年全英文全包 (~63萬！)",
+      "planB": "提醒家長：東大官方明確提醒東京租屋初期押金禮金高，且獎學金抵日後 1–1.5 個月才發放，須先備妥頭 2–3 個月現金流！",
+      "alternatives": "日本全英文/零日文名校：京都大學 iUP (零日文 4.5年免學費!)、早稻田 SILS、慶應 PEARL。",
+      "advisorTip": "💡 超前部署情報：很多機構還在講東大 PEAK——官方已確認 2026/9 是 PEAK 最後一屆，之後全面轉軌 5 年本碩全英文 College of Design！"
+    },
+    {
+      "code": "UTOKYO-PEAK",
+      "fac": "教養學部 (PEAK 全英文課程 — 2026/9 最後一屆歷史基準)",
+      "zh": "東亞日本研究 / 環境科學 (PEAK 全英文 4年 ⚠️ 2026/9 最後一屆停招！)",
+      "en": "PEAK: Japan in East Asia / Environmental Sciences [4 yrs — Final Intake Sept 2026]",
+      "years": 4,
+      "median": "歷史錄取率僅 ~9.7–14.2%（2026/9 最後一屆 568 人申請僅錄 55 人）；接受 IB/SAT/A-Level/HKDSE＋IELTS/TOEFL；⚠️ 2027 起不再招生，請改報 College of Design (CoD)！",
+      "ib": "歷史極頂尖尖子（~10% 錄取率）",
+      "interview": "面試評核",
+      "tuitionNote": "2025/4 起學費 JPY 642,960/年（~HK$3.3萬/年）＋ 入學金 JPY 282,000 → 4 年連東京食宿約 HK$48–56 萬（設 UTokyo / MEXT 全額免學費＋月領 ~12萬日圓獎學金！）",
+      "salary": "東京外資投行、管理顧問、跨國企業總部與歐美名校研究所",
+      "career": "國際商業與政策、ESG 與環境顧問、金融分析、學術研究",
+      "accreditation": "東京大學經典全英文跨學科本科（2027 年起由全新 CoD 5 年制承接）",
+      "rank": "對 2027 年以後入學的學生，務必改為追蹤全新 College of Design (CoD) 簡章！",
+      "planBShort": "PEAK (已於 2026/9 最後一屆) → 改報東大 CoD 或京都大學 iUP！",
+      "planB": "若希望讀 4 年制純英文日本名校本科，立即同步關注早稻田、慶應及京都大學 ICP/iUP！",
+      "alternatives": "日本全英文 4 年制：早稻田 SILS/PSE、慶應 PEARL/GIGA、京都大學 ICP/iUP。",
+      "advisorTip": "💡 資訊時效碾壓：能第一時間提醒家長「東大 PEAK 2026/9 已是尾班車、新學院叫 CoD」，瞬間立起專業權威！"
+    },
+    {
+      "code": "UTOKYO-ENG",
+      "fac": "工學部 / 理科一類 (日文授課 — EJU 留考路徑)",
+      "zh": "工程學 / 計算機科學 (理科一類 4年 — 學費僅 HK$3.3萬！⚠️ 留意 JABEE！)",
+      "en": "Engineering / Computer Science (Riken 1-rui — Japanese-taught via EJU) [4 yrs, Tokyo]",
+      "years": 4,
+      "median": "須循「外國學校畢業生特別選考 (第 1 種)」報考：EJU (日語＋數學2＋理科2科) ＋ TOEFL/IELTS ＋ 2–3 月赴日校內筆試面試；先入教養學部 1.5–2 年再憑成績「進學選擇」分流！",
+      "ib": "頂尖日語 (N1 級) ＋ 頂尖數理",
+      "interview": "赴日校內筆試＋面試",
+      "tuitionNote": "2025/4 起學費 JPY 642,960/年（~HK$3.3 萬/年！）＋ 入學金 JPY 282,000 → 4 年連東京生活費僅約【HK$48–56 萬】！",
+      "salary": "日本及全球頂級科技大廠、機器人、AI、半導體與量化金融神級學歷",
+      "career": "AI 與機械人研發、半導體與電機工程、跨國科技企業、全球頂尖博士",
+      "accreditation": "⚠️【專業核實避坑】：雖日本 JABEE 屬《華盛頓協議》(→HKIE)，但日本國立頂尖名校工科採自願認證，多數科系【未必逐一申請 JABEE】！報讀前須於 `jabee.org` 核實當屆是否有效，否則回港須由 HKIE 個案評估！",
+      "rank": "亞洲最頂尖理工科研殿堂之一，4 年連東京生活費不到 HK$56 萬！",
+      "planBShort": "英美頂尖工科 (~200–315萬) vs 東大理一 4年全包 (~52萬，須高階日語！)",
+      "planB": "對懂日語 (N1) 或願意先讀 1 年語言學校考 EJU 的香港數理尖子，這是性價比天花板！",
+      "alternatives": "零日文讀日本國立工科：京都大學 iUP (4.5年零日文起!) / 京都大學全英文土木 ICP。",
+      "advisorTip": "💡 細節把關：別以為所有日本名校工科都自動 HKIE 互認——東大/京大很多學系未逐一申請自願性 JABEE，目標回港考牌必先查 `jabee.org`！"
+    },
+    {
+      "code": "UTOKYO-ECON",
+      "fac": "經濟學部 / 法學部 (文科一/二類 — EJU 日文路徑)",
+      "zh": "經濟學 / 法學 (文科一/二類 4年 — 學費僅 HK$3.3萬！)",
+      "en": "Economics / Law (Bunken 1/2-rui — Japanese-taught via EJU) [4 yrs, Tokyo]",
+      "years": 4,
+      "median": "EJU (日語＋數學1＋綜合科目) ＋ TOEFL/IELTS ＋ 2–3 月赴日校內筆試面試（極高日語寫作與論述要求）",
+      "ib": "頂尖日語＋文商科實力",
+      "interview": "赴日校內筆試＋面試",
+      "tuitionNote": "2025/4 起學費 JPY 642,960/年（~HK$3.3 萬/年！）→ 4 年連東京生活費約 HK$48–56 萬！",
+      "salary": "東京外資投行 (Goldman/Morgan Stanley)、綜合商社 (三菱/三井)、MBB 顧問最高殿堂",
+      "career": "日本外資投行與商社、管理顧問、跨國企業亞太高管、日本法務",
+      "accreditation": "日本政商界絕對第 1 校友網絡（⚠️ 日本法律屬大陸法系，不可直考香港 PCLL）",
+      "rank": "4 年僅 HK$52 萬打入日本頂尖外資投行與五大商社核心圈！",
+      "planBShort": "英美商科 (~180–315萬) vs 東大經濟 4年全包 (~52萬)",
+      "planB": "如果不懂日文又想讀日本頂尖經濟，可優先改報【慶應 PEARL 全英文經濟】或【京都大學 iUP 經濟】！",
+      "alternatives": "全英文日本經濟：慶應 PEARL、早稻田 PSE、京都大學 iUP。",
+      "advisorTip": "中英日三語俱佳的港生在東京外資投行與日本商社香港分部極度搶手！"
+    },
+    {
+      "code": "UTOKYO-MED",
+      "fac": "醫學部 (理科三類 — 6年制日文授課)",
+      "zh": "醫學科 (理科三類 6年 ⚠️ 未上香港 MCHK！全日本最難考！)",
+      "en": "Medicine (Riken 3-rui — 6 yrs Japanese-taught ⚠️ NOT on HK MCHK List!)",
+      "years": 6,
+      "median": "全日本難度天花板「東大理三」！須頂尖 EJU＋高階日語＋極難校內筆試面試",
+      "ib": "極限神級尖子＋母語級日語",
+      "interview": "高強度校內筆試＋面試",
+      "tuitionNote": "2025/4 起學費 JPY 642,960/年 × 6 年 → 6 年連東京食宿約 HK$72–84 萬",
+      "salary": "日本最高醫學研究與臨床殿堂；⚠️ 回港行醫須考取香港 LMCHK 執業試！",
+      "career": "日本執業醫師／世界頂級醫學研究員／考取 LMCHK 回港行醫",
+      "accreditation": "🚨【官方核實】：東京大學（及全日本所有醫學院）目前均【未列入】香港醫委會 (MCHK) 特別註冊名單！",
+      "rank": "學術與難度皆為日本之巔，但對目標免試回港執業的港生完全不適用！",
+      "planBShort": "香港/英澳/新加坡/內地 MCHK 醫科 vs 東大理三 (須考 LMCHK 且難度爆表)",
+      "planB": "目標免試回港行醫，直接鎖定香港兩大、新加坡 NUS/NTU、英澳或內地中山/復旦！",
+      "alternatives": "亞洲上榜 MCHK 醫科：新加坡 NUS/NTU、內地清北復交浙中山。",
+      "advisorTip": "清晰告知家長：日本零間醫學院在香港 MCHK 免試名單內，切勿誤走冤枉路！"
+    }
+  ]
+}

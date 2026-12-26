@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-jp",
+  "university": {
+    "name_zh": "立命館亞洲太平洋大學",
+    "name_en": "Ritsumeikan Asia Pacific University (APU)",
+    "region": "亞洲地區（中游逆襲黑馬：日韓 3 校）",
+    "city": "別府 (日本九州大分縣 — 物價遠低於東京)",
+    "tuition_policy": "入學金 ¥200,000 ＋ 首年學費 ~¥1,455,000（2–4 年 ~¥1,655,000/年）＋ AP House 宿舍 ¥50k–56.8k/月 ＋ 別府生活費 ¥80k–90k/月；🏆 設 30%/50%/65%/80%/100% 4 年學費減免（減免後 4 年全包僅 HK$38–52 萬！）",
+    "admissions_update_2026_27": "🏆 100% 全英文零日文起步！直收 HKDSE（4 核心＋至少 1 選修，接受預測成績！）；APM 獲 AACSB 認證（非 EQUIS）、ST 獲 UN Tourism TedQual 認證；校內系統培訓日語直通日本職場！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "100% 全英文直收 HKDSE (4核心＋1選修，免 SAT、零日文、同步評核 30%–100% 學費減免！)"
+      ],
+      "provider": "APU 國際招生辦 (admissions.apu.ac.jp)",
+      "min_hkdse": "HKDSE 4 核心＋至少 1 選修（接受預測成績！對 DSE 12–18 分中游港生極友善！）",
+      "duration_impact": "4 年準時畢業（免讀 1 年日本語言學校與 EJU 留考風險！）",
+      "tuition_estimate": "首年 ~¥1.455M（獲 50%–80% 減免後年學費僅 ~HK$1.6–4.2 萬！）",
+      "budget_delta_hkd": "🏆 獲 50%–80% 減免後 4 年連別府食宿僅【HK$38–52 萬】，平過香港自資大學兼附送日語＋三語職場履歷！",
+      "progression_note": "學費減免涵蓋 4 年 8 學期（須每學期達標續領，不含入學金與食宿）。",
+      "advisor_tip": "💡 日本中游黑馬第 1 推薦：DSE 12–18 分想去日本？直接報 APU 全英文兼搶 50% 學費減免，一步到位免考 EJU！"
+    },
+    "official_sources": [
+      {
+        "label": "APU 國際招生與學費減免官網",
+        "url": "https://admissions.apu.ac.jp/"
+      },
+      {
+        "label": "APU 英文主頁",
+        "url": "https://en.apu.ac.jp/"
+      },
+      {
+        "label": "香港教育局",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "APU-APM",
+      "fac": "國際經營學院 (APM — AACSB 國際認證！)",
+      "zh": "國際經營學 / 金融會計 / 市場營銷 (APM 4年 🏆 直收 HKDSE＋最高 100% 學費減免！)",
+      "en": "International Management / Accounting & Finance / Marketing (APM — 100% English!) [4 yrs, Beppu]",
+      "years": 4,
+      "median": "🏆【日本中游港生最著名全英文跳板！】零日文起！直接接受【HKDSE（4核心＋至少1選修，接受預測成績！）】＋ 英語試（確切 2026 IELTS/TOEFL 線待核）；入學申請【同步自動評核 30%/50%/65%/80%/100% 4 年學費減免】！",
+      "ib": "中游至中上港生極友善（免日文！）",
+      "interview": "線上錄像／線上面試評核",
+      "tuitionNote": "2025/26–2026/27 官方費用：入學金 ¥200,000 ＋ 首年學費 ~¥1,455,000（第 2–4 年 ~¥1,655,000/年）＋ AP House 宿舍 ¥50k–56.8k/月 ＋ 別府超低生活費 ¥80k–90k/月！🏆【若獲 50%–80% 學費減免】4 年連食宿全包僅約【HK$38–52 萬】（無減免約 HK$60–65 萬）！",
+      "salary": "逾 100 國家學生同校，日本跨國企業（樂天/Uniqlo/Sony/外資顧問）於校園大規模招募雙語國際人才！",
+      "career": "跨國企業日本／香港亞太管培生、國際市場營銷、會計與金融分析、跨境貿易",
+      "accreditation": "🏆 官方核實：APM 國際經營學院獲【AACSB 國際商學院認證】（GSM 碩士另獲 AMBA；註：非 EQUIS 三重認證）",
+      "rank": "🏆 門檻友善＋30%–100% 4 年學費減免＋九州別府低物價＋免費學日文，DSE 12–18 分港生最穩陣的日本全英文名校！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 日本 APU 50%減免 4年全包 (~46萬，AACSB＋三語！)",
+      "planB": "用差不多香港自資大學的預算，就能在日本住國際宿舍、讀 AACSB 全英文商科兼修好日文，畢業競爭力完勝！",
+      "alternatives": "日本全英文：早稻田 TAISI (~62萬)；韓國中游：慶熙大學 / 漢陽大學 (~45–55萬)。",
+      "advisorTip": "💡 中游家庭必看神獎學金：APU 學費減免分 30/50/65/80/100% 五級，入學時同張表申請免另填繁複文件，中游生極易拿 30%–50%！"
+    },
+    {
+      "code": "APU-ST",
+      "fac": "永續觀光學院 (College of Sustainability & Tourism — ST)",
+      "zh": "永續發展與觀光旅遊管理 (ST 4年 🏆 UN Tourism TedQual 認證！)",
+      "en": "Sustainability and Tourism (ST — UN Tourism TedQual, 100% English!) [4 yrs, Beppu]",
+      "years": 4,
+      "median": "零日文可報！直收 HKDSE (4核心＋≥1選修，接受預測成績)＋同步評核 30%–100% 學費減免！",
+      "ib": "中游文商／旅遊愛好者極友善！",
+      "interview": "線上評核",
+      "tuitionNote": "首年學費 ~¥1,455,000（2–4年 ~¥1,655,000/年）；獲 50%–80% 學費減免後 4 年全包僅約 HK$38–52 萬！",
+      "salary": "日本與亞太五星級國際酒店集團、航空旅遊業、ESG 可持續發展顧問與日本觀光廳相關機構",
+      "career": "國際酒店與度假村管理、ESG 與永續旅遊策劃、會展及航空管理",
+      "accreditation": "🏆 官方核實：獲聯合國世界旅遊組織【UN Tourism (原 UNWTO) TedQual】國際認證！",
+      "rank": "坐落日本第一溫泉觀光勝地「別府」，理論與日本頂級款待業實戰完美結合！",
+      "planBShort": "瑞士酒管 (~200–250萬) vs APU 永續觀光 (~45–60萬，UN Tourism 認證！)",
+      "planB": "對喜歡旅遊款待與 ESG 的中游港生，比瑞士便宜近 80%，比澳科大 (~85萬) 仲平兼拿三語優勢！",
+      "alternatives": "亞洲酒管：慶熙大學酒店觀光 (~48萬)、澳門科技大學 (~85萬)、香港 PolyU。",
+      "advisorTip": "APU 的 AP House 宿舍月費僅 ¥50k–56.8k（包水電管理與寢具！），生活開支遠低於東京！"
+    },
+    {
+      "code": "APU-APS",
+      "fac": "亞太學院 (College of Asia Pacific Studies — APS)",
+      "zh": "國際關係與和平研究 / 環境與發展 (APS 4年 🏆 100% 全英文！)",
+      "en": "International Relations & Peace Studies / Environment & Development (APS) [4 yrs]",
+      "years": 4,
+      "median": "零日文可報！直收 HKDSE (4核心＋≥1選修)＋同步評核 30%–100% 4 年學費減免！",
+      "ib": "中游文社科港生極友善！",
+      "interview": "線上評核",
+      "tuitionNote": "首年學費 ~¥1,455,000（獲 50%–80% 減免 4 年全包僅 HK$38–52 萬；無減免 ~HK$62 萬）",
+      "salary": "國際組織、非牟利機構、跨國企業公共事務、 ESG 顧問與歐美名校社科碩士",
+      "career": "國際關係分析、ESG 與環保政策、跨國公關、歐美名校碩士深造",
+      "accreditation": "立命館學園旗下全英文多文化旗艦校園（半數為來自百國的國際學生！）",
+      "rank": "零壓力的日本全英文多文化大學城，幫助中游港生建立超強英語簡報與跨文化溝通自信！",
+      "planBShort": "英澳社科 (~160–200萬) vs APU 全英文社科 (~45–60萬，省逾百萬！)",
+      "planB": "特別適合在香港中學覺得讀書壓力過大、但在開放多文化環境能大放異彩的中游學生！",
+      "alternatives": "韓國全英文：高麗大學 DIS (~55萬)、慶熙國際研究 (~48萬)。",
+      "advisorTip": "APU 學費減免僅涵蓋學費（不含 ¥20 萬入學金與食宿），且須每學期達標續領，提醒學生入學後保持穩定 GPA！"
+    },
+    {
+      "code": "APU-CSM",
+      "fac": "亞太學院 (文化、社會與媒體)",
+      "zh": "文化、社會與媒體 (APS 4年 — 跨文化傳媒與數碼內容！)",
+      "en": "Culture, Society and Media (APS — 100% English!) [4 yrs, Beppu]",
+      "years": 4,
+      "median": "零日文可報！直收 HKDSE (4核心＋≥1選修)＋同步評核 30%–100% 學費減免！",
+      "ib": "中游創意／傳媒生極友善！",
+      "interview": "線上評核",
+      "tuitionNote": "首年 ~¥1,455,000（獲 50% 減免 4 年全包約 HK$46–52 萬）",
+      "salary": "日本與亞太品牌公關、新媒體策劃、文化交流機構及跨國廣告公司",
+      "career": "品牌公關與數碼營銷、跨文化傳媒製作、企業傳訊",
+      "accreditation": "雙語校園環境（英語為主＋系統日語訓練），極利進軍日本及大中華文創媒體界",
+      "rank": "比早稻田 JCulP 門檻更親民且設高額學費減免，中游文科港生安心之選！",
+      "planBShort": "早稻田 JCulP (~63萬，門檻較高) vs APU 文化媒體 (~46萬，門檻友善＋減免！)",
+      "planB": "對喜歡日本文化但擔心早稻田競爭太激烈的港生，APU 是最穩陣的同級全英文選擇。",
+      "alternatives": "日本：早稻田 JCulP；韓國：慶熙／高麗大傳媒。",
+      "advisorTip": "別府物價比東京低逾 35%，對預算緊絀的中產家庭非常友善！"
+    },
+    {
+      "code": "APU-CAREER",
+      "fac": "雙語職場直通車 (英語本科＋系統日語)",
+      "zh": "環球商管＋日本職場日語雙軌 (4年 🏆 日本大型企業高就業率！)",
+      "en": "Global Business + Structured Japanese Career Track [4 yrs, Beppu]",
+      "years": 4,
+      "median": "零日文入場，透過校內系統日語課 4 年內由零基礎衝上商用日語 N2/N1，直通日本大型企業就業！",
+      "ib": "中游想留日工作港生首選！",
+      "interview": "線上評核",
+      "tuitionNote": "4 年學費減免後全包約 HK$38–52 萬（無減免 ~HK$62 萬）",
+      "salary": "APU 國際生日本求職支援全九州最強，大批畢業生成功留日入職跨國大廠／顧問／金融業！",
+      "career": "日本跨國企業正式社員、香港日資銀行與商社、亞太商業拓展",
+      "accreditation": "獲日本文部科學省「超級全球大學 (SGU)」重點認證，校內每年逾數百家企業親臨招聘",
+      "rank": "🏆 不懂日文也能靠 4 年 APU 畢業留日工作，堪稱中游港生「曲線移居／就業日本」第一跳板！",
+      "planBShort": "讀 1 年語言學校＋考 EJU (風險高) vs 直入 APU 拿學位＋學日文 (穩陣一步到位！)",
+      "planB": "免卻讀完語言學校考唔到心儀日本大學的風險，直接由中六直入全英文正規大學同步學日文！",
+      "alternatives": "日本國立 4.5 年零日文：京都大學 iUP (頂尖尖子版)。",
+      "advisorTip": "💡 最強賣點總結：對 DSE 12–17 分想去日本發展的港生，APU 幫你免去 EJU 風險、省去語言學校 1 年時間兼有機會拿半額學費減免！"
+    }
+  ]
+}

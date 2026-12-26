@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-cn",
+  "university": {
+    "name_zh": "香港科技大學（廣州）",
+    "name_en": "HKUST (Guangzhou)",
+    "region": "華語地區（第 2 批：大灣區港校分校與中游逆襲）",
+    "city": "廣州 (南沙 — 西九高鐵 40 分鐘)",
+    "tuition_policy": "2026/27 官方學費 RMB 100,000/年（比中大深圳平 4–6 萬/年！）＋ 雙人宿舍 ~RMB 5,000/年 → 4 年連食宿約 HK$52–58 萬（設入學獎學金）",
+    "admissions_update_2026_27": "獨立招收 DSE 港生最低 3, 3, 2, A ＋ 兩選修 3, 3；全英文授課；大一大二大類培養 → AI、數據科學、智能製造、微電子、材料、FinTech、機器人、新能源 8 大前沿專業！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DSE 332A+33 獨立直申「全英文港科大體系」大類培養！"
+      ],
+      "provider": "香港科技大學（廣州）本科獨立招生",
+      "min_hkdse": "3, 3, 2, A ＋ 兩選修 3, 3（含生/化/物/ICT 理科選修）",
+      "duration_impact": "4 年直讀（大二末才選定專業，避免盲目選錯科！）",
+      "tuition_estimate": "RMB 100,000/年 ＋ 宿舍 ~RMB 5,000/年",
+      "budget_delta_hkd": "🏆 4 年全包僅 ~HK$55 萬，比赴英美省足 HK$130–240 萬且保持 100% 全英文環境！",
+      "progression_note": "「港科大一體、雙校互補」，西九龍高鐵直達校園旁慶盛站僅 40 分鐘。",
+      "advisor_tip": "💡 全英文創科性價比新星：預算 50–60 萬想讀全英文 AI/FinTech/微電子兼背靠港科大體系，這是最強黑馬！"
+    },
+    "official_sources": [
+      {
+        "label": "香港科技大學(廣州)官方網站",
+        "url": "https://www.hkust-gz.edu.cn/"
+      },
+      {
+        "label": "港科大(廣州)本科招生網",
+        "url": "https://ugadmissions.hkust-gz.edu.cn/zh-CN"
+      },
+      {
+        "label": "香港教育局",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "USTGZ-AI",
+      "fac": "信息樞紐 (Information Hub)",
+      "zh": "人工智能 / 數據科學與大數據技術 (4年 🏆 全英文＋大類培養＋RMB 10萬！)",
+      "en": "Artificial Intelligence / Data Science & Big Data Technology (Full EMI) [4 yrs, Guangzhou]",
+      "years": 4,
+      "median": "2026/27 獨立招收 HKDSE 港生最低門檻【3, 3, 2, A ＋ 兩選修 3, 3】（選修 1 須生/化/物/ICT 等，選修 2 或 M1/M2 ≥3）；🏆 採大一大二「大類培養」，大二結束自由選定主修！",
+      "ib": "中上理科生（332A+33 起跳！）",
+      "interview": "綜合評審（具體面試比重待核）",
+      "tuitionNote": "2026/27 官方學費【RMB 100,000/年】（比中大深圳平 4–6 萬/年！）＋ 現代雙人宿舍僅 ~RMB 5,000/年（包基本水電）→ 4 年連食宿約【HK$52–58 萬】！（🏆 設優異港生半免／全免學費入學獎學金！）",
+      "salary": "「港科大一體、雙校互補」共享清水灣港科大龐大校友網與廣深港 AI 創科資源（大疆系等）！",
+      "career": "AI 演算法與大模型工程師、數據科學家、大灣區科技創業、歐美名校 PhD",
+      "accreditation": "全英文教學，採用跨學科四大樞紐（功能/信息/系統/社會）創新模式，與清水灣港科大課程互認互通！",
+      "rank": "🏆 門檻 332A+33 起跳、4 年總開支僅 ~HK$55 萬（比中大深圳平逾 HK$20 萬！）讀全英文港科大 AI 體系！",
+      "planBShort": "英美 AI 本科 (~180–300萬) vs 科大(廣州) 4年全包 (~55萬！)",
+      "planB": "對中上理科生而言，大一大二先探索再定專業，加上全英文授課與高鐵 40 分鐘直達廣州南沙，性價比驚人！",
+      "alternatives": "大灣區全英文：中大(深圳) (~70–80萬)、澳門大學 (~60萬，HKIE認證)；香港：HKUST 清水灣。",
+      "advisorTip": "💡 高性價比全英文港校：科大(廣州)學費 RMB 10 萬/年兼現代宿舍超平，4 年全包約 HK$55 萬，完美填補香港中產「想全英文但不想花 200 萬」的空白！"
+    },
+    {
+      "code": "USTGZ-SM",
+      "fac": "系統樞紐 (Systems Hub)",
+      "zh": "智能製造工程 / 機器人工程 (4年 🏆 全英文前沿工科！)",
+      "en": "Smart Manufacturing Engineering / Robotics Engineering (Full EMI) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（大類培養，大二末分流）",
+      "ib": "中上理科生友善",
+      "interview": "綜合評審",
+      "tuitionNote": "2026/27 學費 RMB 100,000/年 ＋ 宿舍 ~RMB 5,000/年 → 4 年連食宿約 HK$52–58 萬（設入學獎學金）",
+      "salary": "大灣區機械人、無人機 (大疆 DJI 源自港科大！)、智能製造與新能源汽車龍頭核心人才",
+      "career": "機器人與自動化工程師、智能製造系統架構師、科技創業、海外名校工科碩士",
+      "accreditation": "承襲香港科技大學硬核創科創業基因（⚠️ 新校個別工科 HKIE/CEEAA 認證進度待核）",
+      "rank": "背靠大灣區全球最強硬件供應鏈＋全英文教學，科技創業夢首選基地！",
+      "planBShort": "英國/美國機械人工程 (~180–280萬) vs 科大(廣州) (~55萬！)",
+      "planB": "留意新興跨學科工科如欲回港考 HKIE 牌照，須跟進最新認證批次。",
+      "alternatives": "大灣區：澳門大學 (已獲 HKIE 認證)、中山大學、深圳大學。",
+      "advisorTip": "大疆 (DJI) 等硬科技獨角獸出自港科大體系，對愛動手搞機器人的香港中學生極具號召力！"
+    },
+    {
+      "code": "USTGZ-ME",
+      "fac": "功能樞紐 (Function Hub)",
+      "zh": "微電子科學與工程 / 材料科學 / 新能源 (4年 — 新增前沿晶片強科！)",
+      "en": "Microelectronics / Materials Science / New Energy Science & Eng (Full EMI) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（大類培養）",
+      "ib": "中上數理化生背景",
+      "interview": "綜合評審",
+      "tuitionNote": "2026/27 學費 RMB 100,000/年 ＋ 宿舍 ~RMB 5,000/年 → 4 年連食宿約 HK$52–58 萬",
+      "salary": "半導體晶片、新能源電池與先進材料高薪緊缺賽道",
+      "career": "晶片設計與微電子工程師、新能源研發、先進材料科學家、歐美頂尖工科碩博",
+      "accreditation": "全英文前沿硬科技本科，配搭世界級微納製造實驗室",
+      "rank": "精準押注未來 10 年國家與全球最缺人的半導體與新能源賽道！",
+      "planBShort": "台灣/海外半導體工程 vs 科大(廣州) 全英文晶片工程 (~55萬)",
+      "planB": "適合有志攻讀半導體、新能源並保持英語環境以便日後赴美歐深造的理科生。",
+      "alternatives": "台灣低價半導體：台灣清華/陽明交大 (~25–30萬)；香港：HKUST 清水灣。",
+      "advisorTip": "科大(廣州)大一大二免急著鎖定冷熱門專業，給予學生 2 年時間認清科技興趣！"
+    },
+    {
+      "code": "USTGZ-FT",
+      "fac": "社會樞紐 (Society Hub)",
+      "zh": "金融科技 (FinTech 4年 🏆 2025/26 新增皇牌！全英文！)",
+      "en": "Financial Technology (FinTech — Full EMI) [4 yrs, Guangzhou]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3（大類培養，大二末選定 FinTech）",
+      "ib": "中上數理商科綜合",
+      "interview": "綜合評審",
+      "tuitionNote": "2026/27 學費 RMB 100,000/年 ＋ 宿舍 ~RMB 5,000/年 → 4 年連食宿約 HK$52–58 萬",
+      "salary": "香港中環與深圳前海金融科技、數字銀行、量化分析與 AI 金融高薪就業",
+      "career": "金融科技產品經理、量化與數據分析師、數字資產與合規、投行科技部",
+      "accreditation": "結合港科大商學院與數據科學基因，全英文授課無縫接軌香港金融圈",
+      "rank": "🏆 毋須死磕 28+ 分入港三大商科，332A+33 起跳讀全英文港科大 FinTech！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 科大(廣州) 全英文 FinTech (~55萬)",
+      "planB": "多花十萬港元即可享有全英文港科大體系、超現代校園與跨學科 FinTech 訓練。",
+      "alternatives": "大灣區：中大(深圳) 金融工程、澳門大學金融；香港：HKUST/HKU FinTech。",
+      "advisorTip": "💡 升學顧問賣點：FinTech 乃科大(廣州)最新增設王牌，對想回香港中環做金融科技的港生極對口！"
+    },
+    {
+      "code": "USTGZ-CORE",
+      "fac": "紅鳥碩士銜接 / 大類培養直通車",
+      "zh": "跨學科創科通才 (4年大類培養＋雙校資源互通)",
+      "en": "Broad-Based Interdisciplinary STEM Admission (Unified HKUST Framework) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 DSE 最低 3, 3, 2, A ＋ 兩選修 3, 3；設有針對港生的多層級入學獎學金（確切 DSE 減免線待核）",
+      "ib": "中上全人理科生",
+      "interview": "綜合評審",
+      "tuitionNote": "2026/27 學費 RMB 100,000/年 ＋ 宿舍 ~RMB 5,000/年 → 4 年連食宿約 HK$52–58 萬",
+      "salary": "畢業生深造率極高，直通清水灣港科大及全球頂尖大學碩博",
+      "career": "跨學科科技研發、產品管理、創投與科技創業",
+      "accreditation": "「港科大一體、雙校互補」框架下可選修兩校區資源與交換",
+      "rank": "高鐵 40 分鐘直達香港西九龍，中上成績學生保持全英文國際化視野的最佳大灣區新星！",
+      "planBShort": "英澳預科+本科 (~180–220萬) vs 科大(廣州) (~55萬，直省 HK$130萬！)",
+      "planB": "替家庭省下逾 HK$130 萬，同時完全保留全英文授課優勢。",
+      "alternatives": "大灣區全英文：中大(深圳)、澳門大學。",
+      "advisorTip": "高鐵西九龍站到慶盛站（就在校園旁！）僅約 40 分鐘，週末回家極度輕鬆！"
+    }
+  ]
+}

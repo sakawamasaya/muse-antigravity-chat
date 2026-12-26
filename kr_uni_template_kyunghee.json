@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-kr",
+  "university": {
+    "name_zh": "慶熙大學",
+    "name_en": "Kyung Hee University (KHU)",
+    "region": "亞洲地區（中游逆襲黑馬：日韓 3 校）",
+    "city": "首爾 (商/酒店/人文) / 龍仁水原 (國際校區：CIS/工科/CS)",
+    "tuition_policy": "2026 學費：人文/商/CIS 僅 KRW 9.95M/年（~HK$5.5萬）、酒店觀光 KRW 9.95M–11.57M/年、工科/CS KRW 13.44M/年（~HK$7.45萬）；🏆 CIS 英文軌入學前 50% 免首期 100% 學費（韓文軌 TOPIK 6 免 100%、5 級免 50%）！",
+    "admissions_update_2026_27": "雙軌中游通道：(A) 慶熙語學堂 IIE（2026 秋季起 KRW 1.85M/期，D-4 須報滿 2 期）→ TOPIK 3+ 升讀全球前 15 酒店管理／商科／傳媒；(B) CIS 100% 全英文＋全英文商科／環球酒店旅遊！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "慶熙語學堂 IIE (0.5–1 年 → TOPIK 3+ 直升首爾名校本科！)",
+        "CIS 國際學院 100% 全英文 (入學排名前 50% 免首學期 100% 學費！)"
+      ],
+      "provider": "慶熙大學國際招生辦 / 國際教育院 (IIE 語學堂)",
+      "min_hkdse": "DSE 中游港生友善！韓文軌 TOPIK 3+ 即可申請（語學堂 4 級結業尤佳）；英文軌免 TOPIK！",
+      "duration_impact": "英文軌 4 年直讀；語學堂路線 0.5–1 年 ＋ 4 年本科",
+      "tuition_estimate": "人文/商/CIS 僅 KRW 9.95M/年（~HK$5.5 萬）；語學堂 KRW 1.85M/期",
+      "budget_delta_hkd": "🏆 4 年全包僅【HK$45–58 萬】，讀全球前 15 酒店觀光管理比瑞士酒管直省近 HK$200 萬！",
+      "progression_note": "⚠️ 留意規則：英文軌學生不可領 TOPIK 入學獎學金，改按入學排名領前 50% 首學期全免獎學金。",
+      "advisor_tip": "💡 韓國中游人氣王：DSE 12–16 分港生讀半年慶熙語學堂（約 HK$2.1 萬學費）考 TOPIK 3+ 即可衝刺全球前 15 酒店管理與首爾名校商科！"
+    },
+    "official_sources": [
+      {
+        "label": "慶熙大學國際招生網",
+        "url": "https://iadmission.khu.ac.kr/"
+      },
+      {
+        "label": "慶熙大學國際教育院 (IIE 語學堂)",
+        "url": "https://iie.khu.ac.kr/en/"
+      },
+      {
+        "label": "慶熙大學官方網站",
+        "url": "https://www.khu.ac.kr/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "KHU-HTM",
+      "fac": "酒店與觀光學院 (College of Hotel & Tourism Management — 亞洲頂尖！)",
+      "zh": "酒店與觀光管理 / 環球酒店旅遊英文軌 (4年 🏆 全球前 15 酒店神校！)",
+      "en": "Hotel & Tourism Management / Global Hospitality & Tourism (Seoul Campus) [4 yrs]",
+      "years": 4,
+      "median": "🏆 雙軌友善中游港生：(A) 設全英文 Global Hospitality 選項（確切 IELTS 線待核）；(B) 先讀【慶熙語學堂 IIE】（2026 秋季起 KRW 1.85M/學期，D-4 簽證須報滿 2 期）達【TOPIK 3+】即可入讀本科！",
+      "ib": "中游至中上港生最愛韓國王牌！",
+      "interview": "視入學通道",
+      "tuitionNote": "2026 官方學費僅【KRW 9,954,800 – 11,570,800/年（~HK$5.5–6.4 萬/年！）】→ 4 年連首爾食宿全包約【HK$48–58 萬】！（韓文軌 TOPIK 6 首學期免 100%、TOPIK 5 免 50%！）",
+      "salary": "首爾、香港與全球五星級奢華酒店 (四季/半島/文華東方)、航空及會展管理核心招人名門！",
+      "career": "國際五星級酒店與度假村管理、會展與大型活動策劃 (MICE)、高端旅遊與航空業",
+      "accreditation": "QS 酒店與款待管理長期穩居【全韓國第 1、全球前 15】的殿堂級學院！",
+      "rank": "🏆 4 年僅 HK$52 萬讀全球前 15 酒店管理學院，仲係首爾最美歐式古堡校園，中游港生超人氣之選！",
+      "planBShort": "瑞士酒管 (~200–250萬) vs 慶熙全球前 15 酒店管理 (~52萬，省近 200 萬！)",
+      "planB": "相較瑞士酒管或澳科大 (~85萬)，慶熙無論全球排名、預算或首爾生活體驗都極具碾壓優勢！",
+      "alternatives": "亞洲酒管：日本 APU 永續觀光 (~46萬)、香港 PolyU、英國 Surrey (DSE 332)。",
+      "advisorTip": "💡 中游生超值首選：慶熙酒店觀光全球前 15，讀半年至 1 年慶熙語學堂達 TOPIK 3+ 就能入讀，性價比吊打歐美！"
+    },
+    {
+      "code": "KHU-CIS",
+      "fac": "國際學院 (College of International Studies — 100% 全英文！)",
+      "zh": "國際研究 (CIS 4年 🏆 100% 全英文免 TOPIK＋首 50% 新生免首期學費！)",
+      "en": "College of International Studies (100% English — Global Campus Suwon/Yongin) [4 yrs]",
+      "years": 4,
+      "median": "🏆 100% 全英文免 TOPIK！對中游英語佳港生極友善；🏆 獨家亮點：英文軌入學評核【排名前 50% 即享首學期 100% 免學費獎學金！】（⚠️ 留意英文軌不適用 TOPIK 入學獎學金！）",
+      "ib": "中游至中上英語佳港生極友善！",
+      "interview": "視審查需要",
+      "tuitionNote": "2026 人文社科學費僅【KRW 9,954,800/年（~HK$5.5 萬/年！）】＋ 龍仁/水原國際校區低於首爾市區生活費 → 4 年全包僅約【HK$45–52 萬】！",
+      "salary": "跨國企業亞太商務、國際貿易、外資公關及歐美碩士跳板",
+      "career": "國際商業與貿易、跨國企業管理、國際組織與公關",
+      "accreditation": "韓國知名全英文國際研究學院，外籍教授比例極高",
+      "rank": "🏆 4 年全包不到 HK$52 萬讀韓國名校 100% 全英文學位，而且一半新生直接免首學期學費！",
+      "planBShort": "延世 UIC (~64萬) vs 慶熙國際學院 (~48萬，前 50% 免首期學費！)",
+      "planB": "對預算約 HK$45–50 萬、想零韓文讀韓國名校的中游港生，慶熙 CIS 性價比無敵！",
+      "alternatives": "韓國全英文：漢陽 DIS (~53萬)、高麗 DIS (~55萬)；日本：APU (~46萬)。",
+      "advisorTip": "💡 獎學金細則把關：慶熙英文軌不可領 TOPIK 獎學金，但「入學排名前 50% 免首學期 100% 學費」中獎率高達一半！"
+    },
+    {
+      "code": "KHU-BIZ",
+      "fac": "經營大學 (首爾校區 — 設全英文商科選項！)",
+      "zh": "工商管理 / 經濟學 (4年 🏆 學費僅 KRW 9.95M/年 ≈ HK$5.5萬！)",
+      "en": "Business Administration / Economics (Seoul Campus — English Track Option!) [4 yrs]",
+      "years": 4,
+      "median": "可選英文商科軌，或經慶熙語學堂 IIE 達 TOPIK 3+ 升讀韓文軌（中游港生錄取友善！）",
+      "ib": "中游商科港生友善！",
+      "interview": "視入學通道",
+      "tuitionNote": "2026 官方學費僅【KRW 9,954,800/年（~HK$5.5 萬/年！）】→ 4 年連首爾食宿約 HK$48–55 萬（韓文軌 TOPIK 5/6 送 50%–100% 首學期減免！）",
+      "salary": "韓國企業、跨境電商、中韓港金融與品牌市場營銷",
+      "career": "企業管理、品牌與數碼市場、商業分析、金融服務",
+      "accreditation": "韓國綜合排名前 8–10 名門大學，首爾校區歐式建築極具名校氛圍",
+      "rank": "首爾市區名校商科 4 年僅 HK$50 萬左右，比香港自資商科更有國際化增值！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 慶熙大學商科 (~50萬，首爾名校＋韓語！)",
+      "planB": "特別適合喜愛韓國文化、想學韓文並拿正規商科學位的中游港生。",
+      "alternatives": "韓國：漢陽商科 (~53萬)、高麗 KUBS (~55萬)。",
+      "advisorTip": "慶熙語學堂 (IIE) 2026 秋季起每期微調至 KRW 1.85M（D-4 簽證須報滿 2 期 ≈ HK$2.1 萬），是中游港生最平穩的半年過渡期！"
+    },
+    {
+      "code": "KHU-MEDIA",
+      "fac": "政經學院 / 國際校區 (媒體傳播 / 環球傳播)",
+      "zh": "媒體傳播 / 環球傳播 (4年 — 韓流影視與公關名門！)",
+      "en": "Media & Communication / Global Communication [4 yrs, Seoul/Suwon]",
+      "years": 4,
+      "median": "慶熙語學堂 IIE → TOPIK 3+ 或英語能力通道（慶熙為韓國眾多頂級歌手與演員母校，傳媒口碑極佳！）",
+      "ib": "中游文創／韓流傳媒生友善！",
+      "interview": "視入學通道",
+      "tuitionNote": "2026 官方學費僅 KRW 9,954,800/年（~HK$5.5 萬/年！）→ 4 年全包約 HK$46–54 萬",
+      "salary": "韓國娛樂公司、電視台、4A 廣告公關及港韓跨境數碼內容營銷",
+      "career": "數碼媒體與公關、影視內容製作、韓國品牌亞太市場營銷",
+      "accreditation": "慶熙大學媒體與藝術娛樂領域在韓國享有極高知名度",
+      "rank": "結合低學費、友善門檻與韓流媒體氛圍，中游文科港生熱門首選！",
+      "planBShort": "英美傳媒 (~180–315萬) vs 慶熙媒體傳播 (~50萬！)",
+      "planB": "對沒打算花 200 萬去英美、又熱愛影視與數碼媒體的學生性價比極高。",
+      "alternatives": "韓國：高麗大環球娛樂 (~55萬)、漢陽傳媒 (~53萬)；台灣：政大傳播 (~20萬)。",
+      "advisorTip": "提醒申請人：慶熙分「首爾校區（商/酒店/人文）」與「國際校區（龍仁/水原：國際學院/工程/CS）」，填志願前必看清校區位置！"
+    },
+    {
+      "code": "KHU-CS",
+      "fac": "軟件融合學院 / 工學院 (國際校區 — 龍仁/水原)",
+      "zh": "計算機科學 / 軟件工程 / 電子工程 (4年 — 緊貼三星總部！)",
+      "en": "Computer Science / Software & Electronic Engineering (Global Campus) [4 yrs, Suwon/Yongin]",
+      "years": 4,
+      "median": "經慶熙語學堂 IIE → TOPIK 3+ 升讀（中游理科港生友善入口！）",
+      "ib": "中游理科生友善！",
+      "interview": "視入學通道",
+      "tuitionNote": "2026 官方工程/CS 學費【KRW 13,436,800/年（~HK$7.45 萬/年！）】＋ 龍仁/水原低於首爾市區生活費 → 4 年全包約 HK$54–62 萬！",
+      "salary": "國際校區就在 Samsung 三星電子水原總部與龍仁半導體集群旁！實習與就業地利極佳！",
+      "career": "軟件與 AI 開發、電子與半導體工程（⚠️ 回港考 HKIE 須核實當屆 ABEEK 認證軌！）",
+      "accreditation": "韓國政府重點支持軟件融合學院，緊鄰三星核心研發園區",
+      "rank": "學費比漢陽/高麗工科略平、生活費更低，適合中游理科港生透過語學堂翻身！",
+      "planBShort": "英澳 IT (~160萬) vs 慶熙語學堂+CS (~58萬，三星總部旁！)",
+      "planB": "用英澳三分之一價錢在三星電子總部旁讀電腦／電子工程。",
+      "alternatives": "韓國：漢陽工科/CS (~60萬)、KAIST (頂尖免費)；台灣：台科大/成大 (~18萬)。",
+      "advisorTip": "慶熙國際校區緊貼水原三星數碼城，科技實習與生活成本都比首爾市中心更具優勢！"
+    }
+  ]
+}
