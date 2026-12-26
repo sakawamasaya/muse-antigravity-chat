@@ -21,7 +21,21 @@
       "budget_delta_hkd": "+約 HK$32–42 萬",
       "progression_note": "IY1 開設情況待核；無額外書院學費。",
       "advisor_tip": "成績貼近直入線者可選 2 學期加速版 (£20,250)，直接慳 £6k–£8k！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "杜倫大學 官方本科招生／課程主頁",
+        "url": "https://www.durham.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

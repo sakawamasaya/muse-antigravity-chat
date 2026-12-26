@@ -11,7 +11,17 @@
     },
     "net_tuition_ref_hkd": "JSSY01 金融科技扣 SSSDP 後實繳僅 HK$34,430／年；一般自資扣 NMTSS 後實繳約 HK$44,969–$46,090／年（平過 2027/28 八大 $49,500！）",
     "updated_at": "2026-12-26",
-    "data_note": "收錄全量 3 個現役 JSSY01–03 SSSDP 課程＋9 個樹仁最核心王牌自資學士（含 HKICPA Cat 1 會計及 SWRB 認可社工）。"
+    "data_note": "收錄全量 3 個現役 JSSY01–03 SSSDP 課程＋9 個樹仁最核心王牌自資學士（含 HKICPA Cat 1 會計及 SWRB 認可社工）。",
+    "official_sources": [
+      {
+        "label": "香港樹仁大學 官方本科招生／課程主頁",
+        "url": "https://www.hksyu.edu/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      }
+    ]
   },
   "total_programmes": 12,
   "programmes": [

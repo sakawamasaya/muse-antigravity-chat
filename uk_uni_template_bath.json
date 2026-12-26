@@ -21,7 +21,29 @@
       "budget_delta_hkd": "+約 HK$37–40 萬",
       "progression_note": "IY1 開設情況待核；建築/商科配合實習年回報高。",
       "advisor_tip": "巴斯治安極佳且校園集中，適合年紀較輕預科生適應。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "巴斯大學 官方本科招生／課程主頁",
+        "url": "https://www.bath.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
   },
   "count": 7,
   "programmes": [

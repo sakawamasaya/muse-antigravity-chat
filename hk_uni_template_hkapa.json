@@ -15,7 +15,13 @@
     ],
     "grad_outcomes": "整體正面出路率長期逾 90%–98%；正規教席（加 PGDE）起薪 MPS Pt 14 約 $35,000；專業樂團約 $20,000–30,000+；TEA 幕後製作及 Arts Tech 需求強勁",
     "updated_at": "2026-12-26",
-    "data_note": "涵蓋六大學院全部學士學位主修方向；海外 Plan B 費用整理自 RADA / Guildhall / RCM / RAM / RCSSD / Juilliard / NYU Tisch / USC / AFI / NFTS 2026/27 公開收費表。"
+    "data_note": "涵蓋六大學院全部學士學位主修方向；海外 Plan B 費用整理自 RADA / Guildhall / RCM / RAM / RCSSD / Juilliard / NYU Tisch / USC / AFI / NFTS 2026/27 公開收費表。",
+    "official_sources": [
+      {
+        "label": "香港演藝學院 官方本科招生／課程主頁",
+        "url": "https://www.hkapa.edu/admission"
+      }
+    ]
   },
   "total_programmes": 18,
   "programmes": [

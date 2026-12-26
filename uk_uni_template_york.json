@@ -20,7 +20,25 @@
       "budget_delta_hkd": "+約 HK$31–35 萬",
       "progression_note": "IY1 開設情況待核；約克安全古城極適合預科適應。",
       "advisor_tip": "文商社預科僅 £20,580 起，在羅素集團中非常親民。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "約克大學 官方本科招生／課程主頁",
+        "url": "https://www.york.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

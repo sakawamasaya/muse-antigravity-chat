@@ -27,7 +27,17 @@
       "商學院獲全球僅 1% 三重國際認證 (AACSB/EQUIS/AMBA)"
     ],
     "updated_at": "2026-12-26",
-    "data_note": "收分為浸大 2025 官方 7 分制 Best 5 平均分；已依最新官方目錄修正 2027 新合併大類 JS2010（取代 JS2020+JS2610）、JS2620 體育及康樂管理、JS2370 歸屬傳理學院、JS2920/2940/2950 跨學科編號，並剔除已停辦舊代號。"
+    "data_note": "收分為浸大 2025 官方 7 分制 Best 5 平均分；已依最新官方目錄修正 2027 新合併大類 JS2010（取代 JS2020+JS2610）、JS2620 體育及康樂管理、JS2370 歸屬傳理學院、JS2920/2940/2950 跨學科編號，並剔除已停辦舊代號。",
+    "official_sources": [
+      {
+        "label": "香港浸會大學 官方本科招生／課程主頁",
+        "url": "https://admissions.hkbu.edu.hk/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      }
+    ]
   },
   "total_programmes": 22,
   "programmes": [

@@ -19,7 +19,29 @@
       "護理學（Nursing）：QS 全球第 6 位（全港第 1）"
     ],
     "updated_at": "2026-12-26",
-    "data_note": "收分以中大最新公布之 2025 入學數據整理（2026 尚未放榜）；所有代號已依中大官方清單核實勘誤，未核實者標註待核對官網 PDF。"
+    "data_note": "收分以中大最新公布之 2025 入學數據整理（2026 尚未放榜）；所有代號已依中大官方清單核實勘誤，未核實者標註待核對官網 PDF。",
+    "official_sources": [
+      {
+        "label": "香港中文大學 官方本科招生／課程主頁",
+        "url": "https://admission.cuhk.edu.hk/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      }
+    ]
   },
   "total_programmes": 67,
   "programmes": [

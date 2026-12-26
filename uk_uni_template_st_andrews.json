@@ -21,7 +21,21 @@
       "budget_delta_hkd": "+約 HK$45–52 萬",
       "progression_note": "僅設 IFY，不設 IY1；設罕有醫科預科軌道。",
       "advisor_tip": "若 DSE 5*55 其實可直接跳讀理學院 Year 2 (省 1 年)；未達直入才須走 IFP。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "聖安德魯斯大學 官方本科招生／課程主頁",
+        "url": "https://www.st-andrews.ac.uk/subjects/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

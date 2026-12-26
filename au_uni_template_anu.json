@@ -21,7 +21,21 @@
       "budget_delta_hkd": "+約 HK$28–38 萬",
       "progression_note": "ANU 直入只計 DSE 最佳 4 科且不計中文科，很多港生其實免讀預科！",
       "advisor_tip": "報預科前先用 Best 4（不計中文）計一次分，隨時省回一整年！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "澳洲國立大學 官方本科招生／課程主頁",
+        "url": "https://programsandcourses.anu.edu.au/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

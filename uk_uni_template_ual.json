@@ -21,7 +21,21 @@
       "budget_delta_hkd": "+約 HK$42–46 萬（另預創作材料費）",
       "progression_note": "港生報讀 CSM/LCF 純設計科大多先讀 1 年 FAD 打磨英國式作品集。",
       "advisor_tip": "唯 LCF 時裝管理 BSc (WN30) 屬商管導向，HKDSE 直入可行性高可省 1 年 FAD！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "倫敦藝術大學 官方本科招生／課程主頁",
+        "url": "https://www.arts.ac.uk/study-at-ual/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "count": 8,
   "programmes": [

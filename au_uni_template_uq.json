@@ -21,7 +21,29 @@
       "budget_delta_hkd": "+約 HK$24–33 萬（加速班慳逾 10 萬！）",
       "progression_note": "牙醫/獸醫/醫科等臨床科一般須達直入或競爭配額。",
       "advisor_tip": "成績只差少少者可選 4 個月加速版 ($27,490)，極省錢又省時！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "昆士蘭大學 官方本科招生／課程主頁",
+        "url": "https://study.uq.edu.au/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK) 認可名單",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 7,
   "programmes": [

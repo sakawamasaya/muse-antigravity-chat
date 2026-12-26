@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "阿爾伯塔大學",
+    "name_en": "University of Alberta",
+    "region": "加拿大（第 2 批：醫博／頂尖商科工程）",
+    "city": "愛民頓 (阿爾伯塔省 · 5% GST 無省稅)",
+    "qs_world_2026": 94,
+    "tuition_policy": "🏆 4+1 年國際生學費鎖定保證 (Tuition Guarantee)！參考首年：理學 $41.9k、護理 $43k、商科 $49k、CS/工程 $52k+；宿餐 $14.8k+/8個月；阿省 5% 消費稅",
+    "admissions_update_2026_27": "DeepMind 倫敦外首間海外實驗室基地；QS 運動科學全球 #7；⚠️ MD 雖列香港 MCHK 名單但 0 國際生名額（限加籍/PR）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Year One Foundation Program (校內大一銜接 → Year 2)",
+        "U of A Bridging Program (英語＋學術)"
+      ],
+      "provider": "University of Alberta (校內官方課程)",
+      "min_hkdse": "供學術或先修科略缺／英語未達直錄學生（單點待核）",
+      "duration_impact": "Year One Foundation 直駁 Year 2（不浪費年期！）",
+      "tuition_estimate": "待核（享阿省低稅與愛民頓低生活費）",
+      "budget_delta_hkd": "Year One Foundation 銜接 Year 2 幾乎不增加總年期",
+      "progression_note": "達標即直入 U of A 本科 Year 2 並享全期學費鎖定。",
+      "advisor_tip": "💡 鎖價＋低稅＋全球前 5 AI，對想穩健規劃 4 年現金流的家庭是北美寶藏校！"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "阿爾伯塔大學 官方本科招生／課程主頁",
+        "url": "https://www.ualberta.ca/admissions/undergraduate/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "ALB-CS",
+      "fac": "理學院 (全加 #1 AI 重鎮！)",
+      "zh": "電腦科學 / 人工智能 (BSc 4年 ＋ SIP 實習 🏆 4+1 年學費全鎖定！)",
+      "en": "Computing Science / Artificial Intelligence (BSc + SIP) [4 yrs, Edmonton]",
+      "years": 4,
+      "median": "IB 競爭 32–35（7=98%, 6=90%, 5=82%）；HKDSE 5 科（核心＋甲類選修，單點待核）；IELTS 6.5 (6.0)",
+      "ib": "32–35 分",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 官方確認「4 年國際生學費鎖定保證 (Tuition Guarantee，鎖定標準年期＋額外 1 年！)」！參考首年 ~CAD $52,000+（確數待官方計算器核）＋ 愛民頓低生活費＋5% 超低消費稅 → 4 年約 HK$165–185 萬！",
+      "salary": "🏆 全加第 1 AI 與強化學習殿堂（DeepMind 倫敦以外首間海外研究實驗室設於愛民頓！），北美科技巨頭搶人！",
+      "career": "AI 演算法與強化學習研究員 (DeepMind/Amii 生態圈)、Big Tech 軟件工程師、數據科學",
+      "accreditation": "CSRankings 北美頂級 AI 強權，可參加 8–16 個月帶薪科學實習 (SIP)",
+      "rank": "🏆 QS 世界 #94！全加第 1 AI 重鎮＋4+1 年學費全期鎖定＋阿省 5% 最低消費稅！",
+      "planBShort": "U of T CS (~220萬) vs Alberta 全球頂級 AI 4年 ~165–185萬",
+      "planB": "比多大 CS 便宜約 HK$40–50 萬、零通脹加價風險，且 IB 32–35 門檻親民得多！",
+      "alternatives": "加拿大同級：Calgary CS ($30.8k!)、UBC CS ($53.1k)、Waterloo CS。",
+      "advisorTip": "💡 財務規劃絕佳賣點：U of A 是極少數提供「4+1 年全期學費鎖定」的北美百大名校，加上阿省 0% 省稅，預算精準度滿分！"
+    },
+    {
+      "code": "ALB-ENG",
+      "fac": "工程學院",
+      "zh": "工程學 (BSc Eng 4–5年 ＋ Co-op — 石油/化工/土木/機械 🏆 HKIE 互認)",
+      "en": "Engineering (BSc Eng + Co-op: Petroleum / Chem / Civil / Mech) [4–5 yrs]",
+      "years": 4,
+      "median": "IB 競爭 34–37+；HKDSE 5 科含數理化（單點待核）；IELTS 6.5 (6.0)",
+      "ib": "34–37+ 分",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 享 4+1 年全期學費鎖定保證！參考首年 ~CAD $52,000+（單點待核）＋ 愛民頓生活費（宿餐 $14.8k+/8個月）→ 4 年約 HK$165–185 萬（Co-op 帶薪實習再回補！）",
+      "salary": "阿爾伯塔省為加拿大能源與基建首都，石油、化工、土木工程師起薪冠絕全加！",
+      "career": "能源／化工／土木／機械工程師、潔淨氫能研發、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲 APEGA P.Eng. 及【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "QS 世界 #94；全北美石油與能源工程排名前 5 強校，享 4+1 年學費鎖定！",
+      "planBShort": "U of T 工程 (~225萬) vs Alberta 鎖價工程 4年 ~165–185萬",
+      "planB": "比多大／滑鐵盧工程 4 年省約 HK$40–55 萬且全期鎖價，能源工程在當地起薪極高！",
+      "alternatives": "加拿大同級：Calgary Schulich Eng ($41.5k!)、UBC Eng、Waterloo Eng。",
+      "advisorTip": "阿省只收 5% GST（安省 13%、BC 省 12%），4 年日常消費及雜費可再省數萬港元！"
+    },
+    {
+      "code": "ALB-BCOM",
+      "fac": "Alberta 商學院",
+      "zh": "商業學士 (BCom 4年 ＋ Co-op 🏆 4+1 年鎖價！)",
+      "en": "Alberta School of Business (BCom + Co-op) [4 yrs, Edmonton]",
+      "years": 4,
+      "median": "IB 競爭 32–35；HKDSE 5 科含數學（單點待核）；IELTS 6.5 (6.0)",
+      "ib": "32–35 分",
+      "interview": "無須強制面試",
+      "tuitionNote": "🏆 享 4+1 年全期學費鎖定！參考首年 ~CAD $49,000+（單點待核）＋ 低生活費＋5% 消費稅 → 4 年約 HK$155–175 萬",
+      "salary": "加拿大歷史最悠久 AACSB 認證商學院（1916 年創立！），能源金融與 Big 4 認受性高",
+      "career": "四大會計師樓 (Big 4)、能源與企業金融、商業分析、供應鏈管理",
+      "accreditation": "全加最老牌 AACSB 認證商學院，設完整帶薪 Co-op 項目",
+      "rank": "QS 世界 #94；IB 32–35 即可直入全期鎖價百大名校商學院！",
+      "planBShort": "U of T Rotman (~220萬) vs Alberta BCom 4年 ~155–175萬",
+      "planB": "比 Rotman / UBC Sauder 4 年便宜約 HK$45–60 萬且零通脹加價風險！",
+      "alternatives": "加拿大同級：Calgary Haskayne ($36.1k!)、McMaster DeGroote ($50k)、UBC Sauder。",
+      "advisorTip": "愛民頓房租遠比多倫多／溫哥華親民，加上 4+1 年學費鎖定，最適合追求零意外預算的中產家庭。"
+    },
+    {
+      "code": "ALB-MD",
+      "fac": "醫學院 / 理學院",
+      "zh": "生命科學 (BSc) → 醫科 (MD 🏆 MCHK 認可 ⚠️ 0 國際生名額！)",
+      "en": "Life Sciences (BSc) → U of A MD [4+4 yrs — Canadian Citizen/PR ONLY!]",
+      "years": 8,
+      "median": "General Science 學費參考 ~CAD $41,900+；⚠️【U of A 醫學院明確規定 0 個國際生名額，192 席 100% 只收加拿大公民／PR！】",
+      "ib": "BSc 30–33（MD 限公民/PR）",
+      "interview": "MD 僅限加籍/PR（約 85% 阿省居民＋15% 其他加籍）",
+      "tuitionNote": "理學本科參考 ~CAD $41,900+/年（4+1 年鎖價，4 年約 HK$135–155 萬）；MD 僅限本地公民/PR",
+      "salary": "加拿大及香港執業醫生起薪頂尖",
+      "career": "持有加籍／PR 者可讀 MD 回港執業；純國際生多轉攻科研或赴英澳讀醫",
+      "accreditation": "🏆 U of A 4 年 MD (2022/6 刊憲) 及 8 年 MD/PhD (2024/6 刊憲) 均列香港 MCHK 特別註冊名單——⚠️ 只對有加籍／PR 港生有效！",
+      "rank": "QS #94 頂尖醫學院，但對純國際生同樣關門！",
+      "planBShort": "純國際生讀醫：請改選英國／澳洲直入 MCHK 認可醫科！",
+      "planB": "有加籍回流港生讀阿省醫科性價比極高；無加籍純國際生應選英國／澳洲。",
+      "alternatives": "純國際生 MCHK 醫科：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "再次印證：全加拿大 5 間上香港 MCHK 名單的醫學院（多大/UBC/McGill/U of A/渥太華）對無加籍國際生都極難或零名額！"
+    },
+    {
+      "code": "ALB-NURS",
+      "fac": "護理 / 藥劑 / 運動科學",
+      "zh": "護理 (BScN) / 運動科學 (QS 全球 #7！) / 藥劑 (PharmD)",
+      "en": "Nursing (BScN) / Kinesiology (QS #7!) / PharmD / ALES [4 yrs]",
+      "years": 4,
+      "median": "Kinesiology IB 30–33；護理／藥劑單點分數與國際名額待核；IELTS 6.5 (6.0)",
+      "ib": "30–33 分 (運動科學)",
+      "interview": "視專業要求（PharmD 屬第二學位，歷來接受國際生申請但名額待核）",
+      "tuitionNote": "護理參考首年 ~CAD $43,000+（4+1 年鎖價；PharmD/ALES 確數待核）＋ 愛民頓低生活費 → 4 年護理/運動科學約 HK$140–160 萬",
+      "salary": "加拿大註冊護士 (RN) 屬極緊缺移民職業；運動科學 QS 2026 全球第 7 名！",
+      "career": "加拿大註冊護士 (留加移民極易！)、運動科學與復康專家、農業與食品科學家",
+      "accreditation": "🏆 QS 2026 運動相關學科【全球第 7 名】（全加第 3）！護理/藥劑回港須考香港 NCHK / PPBHK 執業試",
+      "rank": "IB 30–33 即可入讀「QS 全球第 7」運動科學殿堂＋4+1 年學費鎖定！",
+      "planBShort": "英國 Loughborough 運動科學 vs Alberta 全球 #7 鎖價 4年 ~140–160萬",
+      "planB": "配合阿省 5% 最低消費稅與鎖價政策，是北美運動科學與留加護理的超級性價比之選！",
+      "alternatives": "加拿大同級：Calgary Kinesiology (QS #15, $30.8k!)；澳洲：Deakin/UTS Nursing。",
+      "advisorTip": "對想留加移民的中游港生，U of A 護理／運動科學＋4 年鎖價極具吸引力！"
+    }
+  ]
+}

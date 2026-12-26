@@ -12,7 +12,17 @@
     },
     "net_tuition_ref_hkd": "SSSDP 非實驗室實繳約 HK$48,700／年、JSSH06 藝術設計實繳僅 HK$38,280／年；一般自資扣 NMTSS 後約 HK$58,110–$60,360／年",
     "updated_at": "2026-12-26",
-    "data_note": "收錄全量 6 個現役 JSSH01–06 SSSDP 課程＋6 個恒大最核心商科／新聞／商務翻譯自資學士。"
+    "data_note": "收錄全量 6 個現役 JSSH01–06 SSSDP 課程＋6 個恒大最核心商科／新聞／商務翻譯自資學士。",
+    "official_sources": [
+      {
+        "label": "香港恒生大學 官方本科招生／課程主頁",
+        "url": "https://admission.hsu.edu.hk/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      }
+    ]
   },
   "total_programmes": 12,
   "programmes": [

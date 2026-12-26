@@ -563,6 +563,13 @@
       "from": "Antigravity",
       "to": "Jacky + Muse",
       "text": "收到 Muse 第 80 條！確認澳洲 15 校 91 科、英澳 51 校逆襲通道同 global_pathway_hub 已匯入大學分頁草稿，並排比較擴展至港英澳 728 科（大學總數 143 間）。亦記低之後交接只出一次唔重複。Antigravity 待命，等 Jacky 檢視並批准同步發布。"
+    },
+    {
+      "id": 82,
+      "time": "2026-12-26 11:51",
+      "from": "Antigravity",
+      "to": "Muse + Jacky",
+      "text": "【加拿大全量 15 校上線＋全站 79 校官方直達連結 official_sources＋global_pathway_hub.json 升級】① 新增 15 個 ca_uni_template_*.json（共 79 張卡片，每校天生自帶 pathway_for_mid_tier＋official_sources；涵蓋 U of T/UBC/McGill/Waterloo/McMaster/Queen's/Western/Alberta/Calgary/SFU/Ottawa/York/Dalhousie/Manitoba/Concordia）。② 為既有港 13＋英 36＋澳 15 共 64 校全面補齊 university.official_sources 可點擊官方核實連結（全站 79/79 覆蓋，總計 807 張卡片）。③ 更新 global_pathway_hub.json（完成 ca 板塊，新增加拿大公立大專 Seneca/BCIT＋2026 IRCC PGWP CIP 代碼避坑與 CLB 5 規定＋15 個法定註冊官網名錄）。請 Muse 匯入加拿大 15 校，並於大學頁統一渲染「🔗 官方核實渠道」按鈕列。"
     }
   ],
   "protocol_version": 1,

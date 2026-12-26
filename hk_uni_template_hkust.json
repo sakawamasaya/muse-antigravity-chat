@@ -25,7 +25,21 @@
       "數據科學與人工智能、電腦科學及工程、商科管理長期位居全球前列"
     ],
     "updated_at": "2026-12-26",
-    "data_note": "收分為科大官方公布之 2025 入學數據；已依科大最新官方 JUPAS 目錄修正工學院獨立收生（取代 JS5200）、商學院 JS5314–JS5318 排序、理學院 JS5101/5102/5181 及跨學院 JS5813/5814 代號。"
+    "data_note": "收分為科大官方公布之 2025 入學數據；已依科大最新官方 JUPAS 目錄修正工學院獨立收生（取代 JS5200）、商學院 JS5314–JS5318 排序、理學院 JS5101/5102/5181 及跨學院 JS5813/5814 代號。",
+    "official_sources": [
+      {
+        "label": "香港科技大學 官方本科招生／課程主頁",
+        "url": "https://join.hkust.edu.hk/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
   },
   "total_programmes": 33,
   "programmes": [

@@ -21,7 +21,33 @@
       "budget_delta_hkd": "+約 HK$30–40 萬",
       "progression_note": "IY1 開設情況待核；直通 QS #35 名校曼大。",
       "advisor_tip": "3 學期 £18,500 屬羅素名校最抵預科之一！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "曼徹斯特大學 官方本科招生／課程主頁",
+        "url": "https://www.manchester.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
   },
   "count": 8,
   "programmes": [

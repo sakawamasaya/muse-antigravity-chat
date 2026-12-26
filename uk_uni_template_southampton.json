@@ -20,7 +20,29 @@
       "budget_delta_hkd": "+約 HK$36–43 萬（另 £450 註冊費）",
       "progression_note": "IY1 開設情況待核；醫療專科如 Physio/OT 名額須早報名。",
       "advisor_tip": "南安普頓生活費約 £11k–£13k/年，整體負擔可控。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "南安普頓大學 官方本科招生／課程主頁",
+        "url": "https://www.southampton.ac.uk/study/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 7,
   "programmes": [

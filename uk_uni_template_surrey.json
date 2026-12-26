@@ -20,7 +20,25 @@
       "budget_delta_hkd": "+約 HK$34–36 萬",
       "progression_note": "升讀後可加選 £2,010 PTY 有薪實習年。",
       "advisor_tip": "先檢查 DSE 是否已達 332–444 直入，免花多 1 年預科錢！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "薩里大學 官方本科招生／課程主頁",
+        "url": "https://www.surrey.ac.uk/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK) 認可名單",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

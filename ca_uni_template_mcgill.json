@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "麥吉爾大學",
+    "name_en": "McGill University",
+    "region": "加拿大（第 1 批：超級四巨頭）",
+    "city": "滿地可 (魁北克省)",
+    "qs_world_2026": 27,
+    "tuition_policy": "🏆 2026 Fall 入學全期學費鎖定 (Tuition Guarantee)！BA $54k、建築 $52.7k、BSc $64.8k、BEng $65.2k、BCom/Law $71.7k；滿地可生活費 $15k–$22k/年",
+    "admissions_update_2026_27": "純學術錄取免 Essay/推薦信！IB/A-Level 最高免修 30 學分直入 U1 (3 年畢業！)；HKDSE 不獲免修須讀 4 年；MDCM 列香港 MCHK 名單",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無大學附屬預科（僅魁省 2 年 CEGEP 或他校大學轉學 Transfer）"
+      ],
+      "provider": "無官方國際預科（Quebec CEGEP / University Transfer）",
+      "min_hkdse": "純學術高分直錄（不設附屬預科）",
+      "duration_impact": "轉學須於他校修讀 1–2 年高 GPA 後申請轉入",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "—",
+      "progression_note": "McGill 以純看學術分數聞名，無官方國際預科；中游成績建議選設 UTP Stage II / 社區學院轉學的 UBC、SFU 或 Manitoba。",
+      "advisor_tip": "如果成績中上讀 IB/A-Level，McGill BA 經濟 ($54k 全鎖價) 3 年僅約 HK$125–135 萬，已經比預科路線更抵！"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "麥吉爾大學 官方本科招生／課程主頁",
+        "url": "https://www.mcgill.ca/undergraduate-admissions/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 6,
+  "programmes": [
+    {
+      "code": "MCG-BCOM",
+      "fac": "Desautels 商學院",
+      "zh": "商業學士 (Desautels BCom 3–4年 🏆 2026 全期鎖價！)",
+      "en": "Desautels Faculty of Management (BCom) [3–4 yrs, Montreal]",
+      "years": 4,
+      "median": "🏆 純學術錄取（免 Essay 免推薦信！）；IB 競爭 ~39–42/42（須 Math AA HL/SL 或 AI HL；IB/A-Level 最高免修 1 年變 3 年畢業！）；HKDSE 4 核心＋2–3 選修（不獲免修須讀 4 年）",
+      "ib": "約 39–42/42（可 3 年畢業！）",
+      "interview": "🏆 免寫 Personal Statement / Essay、免面試！純看學術成績！",
+      "tuitionNote": "🏆 2026 Fall 全期學費鎖定！官方確認 CAD $71,687/年（含雜費 ~$75.3k）＋ 滿地可平價生活費 $15k–$22k → 4 年約 HK$205–225 萬（🏆 IB/AL 3 年畢業僅約 HK$155–170 萬！）",
+      "salary": "北美及歐洲投行、MBB 顧問與跨國金融頂級 Target School",
+      "career": "投資銀行 (紐約/多倫多/香港)、管理顧問 (MBB)、私募基金、企業財務",
+      "accreditation": "QS 世界第 27（2026 加拿大第 1 名！）；Desautels 享譽北美金融界",
+      "rank": "🏆 加拿大第 1 大學！2026 全期鎖價＋IB/A-Level 3 年畢業直接省足 HK$50 萬！",
+      "planBShort": "U of T Rotman 4年 (~220萬) vs McGill IB/AL 3年 ~155–170萬",
+      "planB": "讀 IB 或 A-Level 的香港尖子揀 McGill 直接免修 1 整年（3 年畢業！），比多大省約 HK$50–65 萬兼享全期鎖價！",
+      "alternatives": "加拿大同級：U of T Rotman、UBC Sauder、Queen's Smith、Western Ivey。",
+      "advisorTip": "💡 超級學制紅利：讀 IB/A-Level 去 McGill 可 3 年畢業兼全期鎖價；但讀 HKDSE 不獲免修須讀足 4 年！"
+    },
+    {
+      "code": "MCG-CS",
+      "fac": "理學院 / 工程學院",
+      "zh": "電腦科學 / 軟件工程 (BSc / BEng 3–4年 🏆 全期鎖價！)",
+      "en": "Computer Science (BSc) / Software Engineering (BEng) [3–4 yrs, Montreal]",
+      "years": 4,
+      "median": "純學術錄取免 Essay！IB ~39–42/42（數＋2 理科；IB/AL 可免修 1 年）；HKDSE 數 (含 M1/M2)＋理化生（須讀 4 年）",
+      "ib": "約 39–42/42（可 3 年畢業！）",
+      "interview": "免 Essay、免面試！",
+      "tuitionNote": "🏆 2026 Fall 全期鎖價！BSc CAD $64,786/年、BEng $65,168/年（含雜費 ~$68.2k–$69.1k）＋ 滿地可低生活費 $15k–$22k → 4 年約 HK$190–210 萬（IB/AL 3 年僅約 HK$145–160 萬！）",
+      "salary": "滿地可為全球 AI 深度學習重鎮 (Mila 研究所 / Yoshua Bengio 陣營！) 及遊戲開發首都",
+      "career": "AI 演算法研究員、Big Tech 軟件工程師、3A 遊戲開發 (Ubisoft 等)、量化金融",
+      "accreditation": "BEng 軟件工程獲加拿大 CEAB 認證（華盛頓協議 → 銜接 HKIE）",
+      "rank": "QS 世界第 27（全加第 1！）＋ 滿地可全球 AI 首都＋全期鎖價！",
+      "planBShort": "U of T CS (~220萬) vs McGill 3–4年 ~145–210萬",
+      "planB": "滿地可生活費遠低於多倫多及溫哥華，加上全期鎖價零通脹驚嚇！",
+      "alternatives": "加拿大同級：Waterloo CS/SE、U of T CS、UBC CS。",
+      "advisorTip": "對不擅長寫冗長美加文書 (Essay) 但成績極佳的香港理科尖子，McGill「純分數錄取」最省心！"
+    },
+    {
+      "code": "MCG-ENG",
+      "fac": "工程學院",
+      "zh": "工程學 (BEng 4年 — 電機 / 機械 / 土木 🏆 全期鎖價！)",
+      "en": "Engineering (BEng — Electrical / Mechanical / Civil) [4 yrs, Montreal]",
+      "years": 4,
+      "median": "IB ~39–42/42（HL Math AA + 物理 + 化學）；HKDSE 數＋物理＋化學；純學術錄取免 Essay",
+      "ib": "約 39–42/42",
+      "interview": "免 Essay、免面試！",
+      "tuitionNote": "🏆 2026 Fall 全期鎖價！CAD $65,168/年（含雜費 ~$69.1k）＋ 滿地可低生活費 $15k–$22k → 4 年約 HK$190–210 萬",
+      "salary": "滿地可為北美航太 (Bombardier/Airbus Canada)、AI 與能源工程中心",
+      "career": "電機／機械／土木工程師、航太與潔淨能源研發、香港註冊工程師",
+      "accreditation": "🏆 加拿大 CEAB 認證（《華盛頓協議》）→ 銜接香港工程師學會 (HKIE) 互認（各分科逐年認證期待核）",
+      "rank": "QS 世界第 27（全加第 1！）＋ 全期鎖價＋低生活費！",
+      "planBShort": "U of T 工程 (~225萬) vs McGill 4年 ~190–210萬",
+      "planB": "比 U of T 工程便宜約 HK$20–30 萬且全期鎖定學費！",
+      "alternatives": "加拿大同級：Waterloo Eng、U of T Eng、UBC Eng、Alberta Eng。",
+      "advisorTip": "注意魁省雖為法語區，但 McGill 屬百年全英語大學，市中心與校園完全通行英語！"
+    },
+    {
+      "code": "MCG-MDCM",
+      "fac": "醫學院 / 生命科學",
+      "zh": "生命科學 (BSc) → 醫科 (MDCM 4+4年 🏆 MCHK 認可)",
+      "en": "Life Sciences (BSc) → MDCM [4+4 yrs, Montreal]",
+      "years": 8,
+      "median": "BSc 須數＋2 理科；MDCM 屬學士後申請，國際生名額極罕（魁省法語臨床要求細節待核）",
+      "ib": "BSc 高分（MDCM 學士後）",
+      "interview": "MDCM 須極高本科 GPA ＋ 面試（國際名額極少）",
+      "tuitionNote": "生命科學 BSc 2026 Fall 鎖價 CAD $64,786/年（4 年約 HK$190–205 萬；MDCM 國際生確數待核）",
+      "salary": "北美及香港頂級執業醫生收入",
+      "career": "持有加籍者（尤具法語能力）可衝刺 MDCM 回港執業；純國際生多轉攻生科科研或赴英澳讀醫",
+      "accreditation": "🏆 官方確認 McGill MDCM（4 年滿地可校區及 7–8 年 MDCM-PhD）列入香港醫委會 (MCHK) 特別註冊名單！(mchk.org.hk)",
+      "rank": "北美最具傳奇地位醫學院之一，但對無加籍、不懂法語的純國際生門檻極高",
+      "planBShort": "純國際生讀醫：建議優先選英國 5 年或澳洲 Monash 5 年 MCHK 醫科！",
+      "planB": "同多大／UBC 一樣，加拿大醫科對國際生極不友善，僅建議有加籍／法語背景者規劃。",
+      "alternatives": "純國際生 MCHK 認可醫科：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "提醒家長：McGill 醫科雖上香港 MCHK 名單，但國際席微乎其微兼涉魁省法語臨床環境！"
+    },
+    {
+      "code": "MCG-ECON",
+      "fac": "文學院",
+      "zh": "經濟學 / 文科 (BA 3–4年 🏆 僅 CAD $54,000 全鎖價！)",
+      "en": "Economics / Arts (BA) [3–4 yrs, Montreal]",
+      "years": 4,
+      "median": "無特定先修科！純學術錄取免 Essay；IB ~35–38/42（IB/AL 可免修 1 年變 3 年畢業！）；HKDSE 4 核心＋2–3 選修",
+      "ib": "約 35–38/42（可 3 年畢業！）",
+      "interview": "免 Essay、免面試！",
+      "tuitionNote": "🏆 2026 Fall 全期鎖價僅 CAD $54,000/年（比商科平 CAD $17.7k/年！含雜費 ~$57.5k）＋ 滿地可低生活費 → 4 年約 HK$160–178 萬（🏆 IB/AL 3 年僅約 HK$122–135 萬！）",
+      "salary": "QS 全球 27 強全加第一學府文科／經濟，投行、顧問及深造法學院認受性極高",
+      "career": "經濟分析、商業銀行、公共政策、企業管理、繼續攻讀法律 JD 或商科碩士",
+      "accreditation": "全加第一綜合名校文學院王牌",
+      "rank": "🏆 IB/A-Level 3 年僅約 HK$125–135 萬就能全期鎖價讀完「加拿大第 1、全球 #27」名校！",
+      "planBShort": "香港本地經濟 vs McGill IB/AL 3年 ~122–135萬",
+      "planB": "全北美罕見「HK$130 萬內讀完 QS 全球 30 強名校」的超級性價比神通道！",
+      "alternatives": "加拿大同級：UBC BA Economics ($51.5k)、U of T Economics ($64.1k)。",
+      "advisorTip": "💡 財務規劃超級亮點：讀 IB/A-Level 的中上文商科生選 McGill BA 經濟，3 年全期鎖價只需約 HK$125–135 萬！"
+    },
+    {
+      "code": "MCG-ARCH",
+      "fac": "建築 / 法學院",
+      "zh": "建築科學 (BScArch 僅 $52.7k!) / 雙語法律 (BCL/JD)",
+      "en": "Architecture (BScArch) [$52.7k] / Bilingual Law (BCL/JD) [$71.7k]",
+      "years": 4,
+      "median": "建築須作品集（執業須續讀 MArch）；法律須本科後／CEGEP 入讀且須【英法雙語能力】",
+      "ib": "視課程（建築須作品集）",
+      "interview": "建築須作品集；法律須英法雙語評核",
+      "tuitionNote": "🏆 2026 Fall 全期鎖價：建築僅 CAD $52,669/年（含雜費 ~$55.2k，4 年約 HK$158–175 萬！）；法律 CAD $71,687/年",
+      "salary": "建築全加頂級、法律同時授予民法 (BCL)＋普通法 (JD) 雙學位",
+      "career": "建築師（續讀 MArch）、北美及國際跨法系律師（回港須考 PCLL Conversion，細節待核）",
+      "accreditation": "全北美唯一同時頒授民法＋普通法雙學位的法學院",
+      "rank": "McGill 建築學費竟然低至 CAD $52.7k 且全期鎖價，比 U of T 建築省逾 HK$35 萬！",
+      "planBShort": "U of T 建築 (~205萬) vs McGill 建築 4年 ~158–175萬",
+      "planB": "建築系日後還要讀 2 年 MArch，本科選 McGill 鎖價 $52.7k 能幫家庭大幅減壓！",
+      "alternatives": "加拿大建築：UBC BDes ($52.4k)、Waterloo Architecture (Co-op)、U of T Daniels。",
+      "advisorTip": "留意 McGill 法律硬性要求英法雙語，不懂法文的香港學生宜選英格蘭／澳洲或加拿大其他省份 LLB/JD。"
+    }
+  ]
+}

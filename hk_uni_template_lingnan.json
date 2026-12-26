@@ -20,7 +20,17 @@
       "國際交換生比例長期名列亞洲前列；哲學與可持續發展 (THE Impact) 國際表現突出"
     ],
     "updated_at": "2026-12-26",
-    "data_note": "收分為嶺大 2025 Main Round 官方 7 分制數據；已修正 JS7503 英語、JS7305 健康及社會服務管理、JS7306 社會及公共政策、JS7307 社會數據科學等最新官方代號。"
+    "data_note": "收分為嶺大 2025 Main Round 官方 7 分制數據；已修正 JS7503 英語、JS7305 健康及社會服務管理、JS7306 社會及公共政策、JS7307 社會數據科學等最新官方代號。",
+    "official_sources": [
+      {
+        "label": "嶺南大學 官方本科招生／課程主頁",
+        "url": "https://www.ln.edu.hk/admissions/ug/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      }
+    ]
   },
   "total_programmes": 24,
   "programmes": [

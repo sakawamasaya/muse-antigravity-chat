@@ -82,15 +82,43 @@
       ]
     },
     "ca": {
-      "label": "🇨🇦 加拿大（UTP Stage II ＆ College 轉學分）",
-      "status": "planned",
+      "label": "🇨🇦 加拿大（BC 社區學院轉 UBC / FIC & ICM 國際大一 / Western 書院 / Co-op 賺學費）",
+      "status": "verified",
       "mechanisms": [
         {
-          "name": "UTP Stage II / 溫哥華・多倫多 College 轉學分",
-          "duration": "1–2 年銜接＋2–3 年名校 ＝ 4 年",
-          "typical_hkdse": "彈性收生",
-          "fee_range": "待核（預計啟動加拿大批次時補齊）",
-          "highlights": "如 Langara/Douglas 轉學分入 UBC，或 UTP Stage II 直入 Year 2。"
+          "name": "BC 省社區學院轉學分（Langara / Douglas → UBC Year 2/3）",
+          "duration": "1–2 年社區學院＋2–3 年 UBC ＝ 4 年準時畢業",
+          "typical_hkdse": "社區學院彈性收生（轉學睇最近 30 學分 GPA 3.1–3.8+）",
+          "fee_range": "2026/27：Langara ~CAD $20k–$22k / Douglas CAD $20,472",
+          "highlights": "前 1–2 年每年倒慳 CAD $30k–$45k (HK$17–25 萬)，工程更有 BC Common First-Year Engineering Transfer 直駁 UBC Year 2！"
+        },
+        {
+          "name": "UTP Stage II 國際大一（SFU FIC / Manitoba ICM → 直駁 Year 2）",
+          "duration": "1 年國際大一＋3 年本科 ＝ 4 年準時畢業",
+          "typical_hkdse": "ICM 非工程僅需 DSE 最佳 3 科總分 ≥ 7 分 (最低 Lv 2!)、英文 Lv 3；SFU FIC BA 4 科均分 Lv 3",
+          "fee_range": "2026/27：ICM CAD $23,385｜FIC ~CAD $39.2k–$40.7k",
+          "highlights": "Manitoba ICM＋U of M 4 年總預算不到 HK$100 萬即可讀 SOA 豁免 5 科精算或 HKIE 互認工程！"
+        },
+        {
+          "name": "附屬書院直入（Western King's / Huron College → Western 學位＋Ivey HBA）",
+          "duration": "4 年準時畢業（100% 拿 Western 畢業證書）",
+          "typical_hkdse": "IB 24–25（各科 ≥ 4）即可叩門！",
+          "fee_range": "與主校區相若，小班教學",
+          "highlights": "中游學生先入 King's/Huron，大學頭兩年追高 GPA 照樣衝刺華爾街 #1 神商 Ivey HBA！"
+        },
+        {
+          "name": "帶薪 Co-op / PEY 實習回補（Waterloo / U of T / UBC / Dalhousie）",
+          "duration": "工作學期免交學費並領取全職實習薪金",
+          "typical_hkdse": "各校直入或銜接後申請",
+          "fee_range": "Waterloo 每期賺 CAD $9.6k–$23.4k+；U of T PEY 年均賺 CAD $59,905；UBC 工程月薪 $4.4k–$4.9k",
+          "highlights": "直接幫中產家庭賺回 HK$30–65 萬抵銷學費與生活費！"
+        },
+        {
+          "name": "公立理工／大專文憑（Public Colleges / Polytechnics：如 Seneca、BCIT — ⚠️ 須核對 2026 IRCC PGWP 清單！）",
+          "duration": "2–3 年全日制文憑／進階文憑（類似澳洲 TAFE）",
+          "typical_hkdse": "DSE 約 8–14 分／彈性收生（非學術導向學生救星）",
+          "fee_range": "2025/26：Seneca ~CAD $15.8k–$19k/年｜BCIT ~CAD $18k–$25k+/年（2 年總預算約 HK$55–90 萬）",
+          "highlights": "⚠️ 2025/2026 IRCC 鐵腕避坑新例：2024/11/1 後申請學簽的非學士文憑生，必須修讀指定緊缺 6 位數 CIP 代碼（醫療社服/STEM/技工與運輸/農業食品/教育，傳統普通商管多不合資格！）、純公立直辦（排除 PPP 合辦）兼達 CLB/NCLC 5 語言要求，才獲發 PGWP 畢業工簽（2026 清單已凍結穩定）。"
         }
       ]
     },
@@ -107,5 +135,67 @@
         }
       ]
     }
-  }
+  },
+  "hk_statutory_regulators": [
+    {
+      "label": "香港大學聯招 JUPAS 官方網站",
+      "url": "https://www.jupas.edu.hk/"
+    },
+    {
+      "label": "英國大學聯招 UCAS 官網",
+      "url": "https://www.ucas.com/"
+    },
+    {
+      "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+      "url": "https://www.mchk.org.hk/"
+    },
+    {
+      "label": "香港牙醫管理委員會 (DCHK)",
+      "url": "https://www.dchk.org.hk/"
+    },
+    {
+      "label": "香港獸醫管理局 (VSBHK) 認可名單",
+      "url": "https://www.vsbhk.org.hk/"
+    },
+    {
+      "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+      "url": "https://www.ahp-council.org.hk/"
+    },
+    {
+      "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+      "url": "https://www.ppbhk.org.hk/"
+    },
+    {
+      "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+      "url": "https://www.hkie.org.hk/"
+    },
+    {
+      "label": "香港 PCLL 轉換試委員會 (PCEA)",
+      "url": "https://www.pcea.com.hk/"
+    },
+    {
+      "label": "香港護士管理局 (NCHK)",
+      "url": "https://www.nchk.org.hk/"
+    },
+    {
+      "label": "香港脊醫管理局 (Chiropractors Council of HK)",
+      "url": "https://www.chiro-council.org.hk/"
+    },
+    {
+      "label": "香港建築師學會 (HKIA)",
+      "url": "https://www.hkia.net/"
+    },
+    {
+      "label": "香港測量師學會 (HKIS)",
+      "url": "https://www.hkis.org.hk/"
+    },
+    {
+      "label": "香港言語治療師公會 (HKIST)",
+      "url": "https://www.hkist.org.hk/"
+    },
+    {
+      "label": "英國官方 Discover Uni 畢業出路查核",
+      "url": "https://discoveruni.gov.uk/"
+    }
+  ]
 }

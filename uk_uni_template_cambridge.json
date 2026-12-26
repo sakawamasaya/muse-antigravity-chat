@@ -18,7 +18,33 @@
       "budget_delta_hkd": "—",
       "progression_note": "劍橋不設國際預科；建議以直入他校本科後攻讀碩士作替代。",
       "advisor_tip": "可同時評估 Durham / Warwick / Edinburgh 等名校預科路徑。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "劍橋大學 官方本科招生／課程主頁",
+        "url": "https://www.undergraduate.study.cam.ac.uk/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "total_programmes": 9,
   "programmes": [

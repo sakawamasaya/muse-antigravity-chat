@@ -20,7 +20,25 @@
       "budget_delta_hkd": "IFY +約 HK$30–35 萬；IY1 可省 1 年",
       "progression_note": "涵蓋法律、工程、商科、設計等高就業科目。",
       "advisor_tip": "西倫敦最易負擔預科跳板之一。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "布魯內爾大學 官方本科招生／課程主頁",
+        "url": "https://www.brunel.ac.uk/study/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

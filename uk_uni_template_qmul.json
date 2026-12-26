@@ -21,7 +21,33 @@
       "budget_delta_hkd": "+約 HK$35–38 萬（含東倫敦較平住宿）",
       "progression_note": "法律 IFY 須近直入要求；醫牙另有專屬規定。",
       "advisor_tip": "倫敦羅素集團中最親民校內預科，總預算易控。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "倫敦瑪麗女王大學 官方本科招生／課程主頁",
+        "url": "https://www.qmul.ac.uk/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港牙醫管理委員會 (DCHK)",
+        "url": "https://www.dchk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "count": 9,
   "programmes": [

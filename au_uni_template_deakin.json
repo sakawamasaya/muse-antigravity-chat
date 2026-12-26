@@ -21,7 +21,21 @@
       "budget_delta_hkd": "Geelong 校區兼享偏遠地區 3 年 PR 紅利",
       "progression_note": "商、健康、IT、工程、傳媒設計全覆蓋。",
       "advisor_tip": "英文 Lv 3 同樣可叩門，極受中游香港家庭歡迎。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "迪肯大學 官方本科招生／課程主頁",
+        "url": "https://www.deakin.edu.au/study"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港護士管理局 (NCHK)",
+        "url": "https://www.nchk.org.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

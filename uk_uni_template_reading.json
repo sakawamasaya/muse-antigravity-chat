@@ -20,7 +20,33 @@
       "budget_delta_hkd": "+約 HK$34–38 萬",
       "progression_note": "IY1 開設情況待核；銜接 Henley 商學院／測量學。",
       "advisor_tip": "近倫敦 25 分鐘，測量與金融預科銜接極受香港家長歡迎。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "雷丁大學 官方本科招生／課程主頁",
+        "url": "https://www.reading.ac.uk/ready-to-study/study"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港測量師學會 (HKIS)",
+        "url": "https://www.hkis.org.hk/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

@@ -21,7 +21,21 @@
       "教育與培訓（Education & Training）：QS 2026 全球第 7 位、亞洲第 2 位"
     ],
     "updated_at": "2026-12-26",
-    "data_note": "已全面反映 2025/26 新制 13 個 5 年制教育＋跨學科雙學位 (JS8001–JS8013) 取代舊單一教育學位；收分為 2025 官方 7 分制數據。"
+    "data_note": "已全面反映 2025/26 新制 13 個 5 年制教育＋跨學科雙學位 (JS8001–JS8013) 取代舊單一教育學位；收分為 2025 官方 7 分制數據。",
+    "official_sources": [
+      {
+        "label": "香港教育大學 官方本科招生／課程主頁",
+        "url": "https://www.eduhk.hk/acadprog/"
+      },
+      {
+        "label": "香港大學聯招 JUPAS 官方網站",
+        "url": "https://www.jupas.edu.hk/"
+      },
+      {
+        "label": "香港言語治療師公會 (HKIST)",
+        "url": "https://www.hkist.org.hk/"
+      }
+    ]
   },
   "total_programmes": 22,
   "programmes": [

@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "達爾豪斯大學",
+    "name_en": "Dalhousie University",
+    "region": "加拿大（第 3 批：高性價比＋中游逆襲 Co-op / UTP）",
+    "city": "哈利法斯 (新斯科舍省 · 大西洋省)",
+    "qs_world_2026": 283,
+    "tuition_policy": "🏆 國際學費鎖定保證 (ITG)：2026/27 全校範圍 CAD $33,091–$51,503（基準 ~$38k）；校內宿餐僅 $9,175–$10,708/8個月",
+    "admissions_update_2026_27": "IB 最低 26 分起（HL Eng A ≥ 5 免雅思！）；Rowe BCom 強制 3 期 Co-op；工程獲 CEAB→HKIE；享大西洋省移民 (AIP) 優勢",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "中游直接錄取 (IB 26+ / 高中均分 75%)",
+        "EAP 英語銜接"
+      ],
+      "provider": "Dalhousie University (直入已極友善)",
+      "min_hkdse": "IB 26 分 / A-Level 2 AL + 3 GCSE / HKDSE 綜合評核",
+      "duration_impact": "免讀預科直接入 Year 1！",
+      "tuition_estimate": "ITG 鎖價本科 + 宿餐僅 $9.2k–$10.7k",
+      "budget_delta_hkd": "免花 1 年預科錢，且比多溫名校 4 年省逾 HK$60 萬！",
+      "progression_note": "商科/CS/工程均享強制或成熟帶薪 Co-op，無縫對接大西洋移民 AIP。",
+      "advisor_tip": "💡 中游移加家庭寶藏：IB 26 分直入 U15 醫博名校＋鎖價＋強制 Co-op＋超平宿餐！"
+    },
+    "official_sources": [
+      {
+        "label": "Dalhousie 官方主頁",
+        "url": "https://www.dal.ca"
+      },
+      {
+        "label": "Dalhousie 官方本科招生網",
+        "url": "https://www.dal.ca/admissions.html"
+      },
+      {
+        "label": "Dalhousie 官方國際學費與計算機",
+        "url": "https://www.dal.ca/admissions/cost-and-payment/tuition.html"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "DAL-ROWE",
+      "fac": "Rowe 商學院",
+      "zh": "商業學士 (Rowe BCom 4年 🏆 強制 3 期 Co-op ＋ 學費鎖定 ITG！)",
+      "en": "Rowe School of Business (BCom — Mandatory Co-op) [4 yrs, Halifax]",
+      "years": 4,
+      "median": "高中均分約 75%+（含英數）；IB 最低 26 分（HL Eng A ≥ 5 免雅思！）；A-Level 2 AL＋3 GCSE；HKDSE 認可",
+      "ib": "26+ 分起（超友善！）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 享 Dalhousie「國際學費鎖定保證 (ITG)」！全校 2026/27 範圍 CAD $33.1k–$51.5k（BCom 單點待核）＋ 哈利法斯宿餐僅 $9.2k–$10.7k/8個月 → 4 年約 HK$125–155 萬（扣 3 期強制 Co-op 收入更低！）",
+      "salary": "🏆 強制 3 個帶薪工作學期（共 12 個月實戰履歷！）＋ 大西洋省份移民計劃 (AIP / NSNP) 留加永居優勢！",
+      "career": "四大會計師樓 (Big 4)、商業銀行、企業財務、供應鏈與商業管理",
+      "accreditation": "獲 AACSB 及 CEWIL Canada 雙重認證",
+      "rank": "QS #283（加拿大 U15 醫博名校）＋ 強制 Co-op ＋ 全期鎖價 ITG ＋ 海洋省移民紅利！",
+      "planBShort": "安省/BC 商科 (~195萬) vs Dalhousie 鎖價＋強制Co-op ~125–155萬",
+      "planB": "IB 26 分就能入讀加拿大 U15 醫博名校強制 Co-op 商科，兼享全期鎖價與哈利法斯超平宿餐！",
+      "alternatives": "加拿大同級：Calgary Haskayne ($36.1k)、Manitoba Asper ($25.9k!)、Concordia JMSB ($44k)。",
+      "advisorTip": "💡 海洋省移民×理財雙贏：哈利法斯宿舍包餐僅 CAD $9.2k–$10.7k，加上 3 期強制 Co-op 與 AIP 通道，極適合中游移加家庭！"
+    },
+    {
+      "code": "DAL-CS",
+      "fac": "電腦科學院",
+      "zh": "電腦科學 / 應用電腦科學 (BCS / BACS 4年 ＋ Co-op)",
+      "en": "Computer Science / Applied CS (BCS / BACS + Co-op) [4 yrs, Halifax]",
+      "years": 4,
+      "median": "IB 最低 26 分＋數學先修；HKDSE / A-Level 認可（單點待核）",
+      "ib": "26+ 分起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 享 ITG 學費鎖定（全校範圍 $33.1k–$51.5k，單科確數待核）＋ 哈利法斯超平宿餐 $9.2k–$10.7k → 4 年約 HK$125–155 萬",
+      "salary": "哈利法斯為大西洋省最大科技與金融中心，Co-op 實習與 AIP 移民銜接順暢",
+      "career": "軟件工程師、數據分析、網絡安全、科技顧問",
+      "accreditation": "加拿大 U15 研究型大學電腦學院，設成熟 Co-op",
+      "rank": "IB 26+ 即可叩門的 U15 醫博名校 CS Co-op，兼享 ITG 鎖價！",
+      "planBShort": "U of T / Waterloo CS (~220萬) vs Dalhousie CS ~125–155萬",
+      "planB": "4 年比多溫名校省約 HK$60–80 萬，且大西洋省份對科技畢業生移民政策長期友善。",
+      "alternatives": "加拿大同級：Manitoba CS ($23.5k!)、Calgary CS ($30.8k)、SFU CS ($39.8k)。",
+      "advisorTip": "Dalhousie 實行 ITG 國際學費鎖定，避免了 4 年間每年加價 5–8% 的隱形超支！"
+    },
+    {
+      "code": "DAL-ENG",
+      "fac": "工程學院",
+      "zh": "工程學 (BEng 4–5年 ＋ Co-op 🏆 HKIE 互認)",
+      "en": "Engineering (BEng + Co-op) [4–5 yrs, Halifax]",
+      "years": 4,
+      "median": "IB 26+ 含數理化；HKDSE / A-Level 須數理化先修（單點待核）",
+      "ib": "26+ 起（含數理化）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 享 ITG 學費鎖定（單科確數待核）＋ 鄰近工學院宿舍 Gerard Hall 單人房包餐僅 CAD $10,431/8個月 → 4 年約 HK$135–165 萬",
+      "salary": "Year 3 起開展帶薪 Co-op，涵蓋海洋工程、土木、機械、化工與電機",
+      "career": "土木／機械／電機／海洋與新能源工程師、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "加拿大東岸 U15 頂尖工學院＋ITG 學費鎖定＋超平單人房宿餐！",
+      "planBShort": "U of T 工程 (~225萬) vs Dalhousie 工程 ~135–165萬",
+      "planB": "4 年省約 HK$60–75 萬，同樣手握《華盛頓協議》HKIE 互認工程學位！",
+      "alternatives": "加拿大同級：Manitoba Eng ($29.2k!)、Calgary Eng ($41.5k)、Alberta Eng。",
+      "advisorTip": "Gerard Hall 單人房連全年餐飲僅 CAD $10,431（不到 HK$6 萬/學年！），性價比極高！"
+    },
+    {
+      "code": "DAL-MAR",
+      "fac": "理學院",
+      "zh": "海洋生物 / 海洋科學 (BSc 4年 🏆 全球頂尖海洋學殿堂！)",
+      "en": "Marine Biology / Ocean Sciences (BSc) [4 yrs, Halifax]",
+      "years": 4,
+      "median": "IB 26+ 含理科；HKDSE / A-Level 認可",
+      "ib": "26+ 起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 享 ITG 學費鎖定（基準約 $37.9k 檔次，單點待核）＋ 超平宿餐 → 4 年約 HK$120–140 萬",
+      "salary": "全球海洋科研、環保顧問、水產養殖與氣候科學頂級名校",
+      "career": "海洋生物學家、環境與 ESG 顧問、海洋保育與國際科研機構",
+      "accreditation": "加拿大海洋科學研究第 1 重鎮（全球排名前列）",
+      "rank": "🏆 全球最負盛名海洋生物學府之一！IB 26+ 門檻極友善！",
+      "planBShort": "香港環境/生物科學 vs Dalhousie 全球頂尖海洋學 ~120–140萬",
+      "planB": "對熱愛海洋生態、氣候與環保科研的學生，這幾乎是北美夢幻首選！",
+      "alternatives": "澳洲同級：UQ / James Cook Marine Biology；加拿大：UBC / UVic。",
+      "advisorTip": "哈利法斯為大西洋港口城市，海洋學實地考察資源冠絕全加！"
+    },
+    {
+      "code": "DAL-NURS",
+      "fac": "健康學院",
+      "zh": "護理學 (BScN) / 醫學科學 (Medical Sciences 4年)",
+      "en": "Nursing (BScN) / Medical Sciences [4 yrs, Halifax]",
+      "years": 4,
+      "median": "須理科先修（⚠️ BScN 護理對國際生直收名額及資格限制待核）；IB 26+ 起",
+      "ib": "26+ 起",
+      "interview": "視專業要求",
+      "tuitionNote": "享 ITG 學費鎖定（單科確數待核）＋ 超平宿餐 $9.2k–$10.7k → 4 年估算約 HK$125–155 萬",
+      "salary": "大西洋省份醫護與生命科學人才極度渴市，配合 AIP 移民極具優勢",
+      "career": "醫療健康科研、公共衛生、加拿大註冊護士（須核實國際配額；回港須考香港 NCHK 試）",
+      "accreditation": "加拿大註冊護士 (RN) 培訓路徑（國際名額報名前務必核實！）",
+      "rank": "大西洋省份旗艦醫博大學健康科學重鎮",
+      "planBShort": "澳洲 3 年護理 (~105萬) vs Dalhousie 4 年健康/護理",
+      "planB": "若護理國際席受限，可選 Medical Sciences 或轉看澳洲 3 年制護理 (Deakin/UTS)！",
+      "alternatives": "澳洲 3 年護理：UTS (QS #16)、Deakin、La Trobe；加拿大：Alberta/Manitoba。",
+      "advisorTip": "報考加拿大護理前務必確認當季國際生名額，以免浪費申請機會。"
+    }
+  ]
+}

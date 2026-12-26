@@ -21,7 +21,29 @@
       "budget_delta_hkd": "+約 HK$35–37 萬",
       "progression_note": "IY1 開設情況待核；銜接 Leeds 全期鎖價本科。",
       "advisor_tip": "預科升讀後即享「全期固定學費保證」，長線預算最安心。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "利茲大學 官方本科招生／課程主頁",
+        "url": "https://courses.leeds.ac.uk/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

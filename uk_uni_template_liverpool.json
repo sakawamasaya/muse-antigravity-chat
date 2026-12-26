@@ -20,7 +20,29 @@
       "budget_delta_hkd": "+約 HK$32–35 萬（利物浦生活費超低！）",
       "progression_note": "IY1 開設情況待核；臨床醫牙獸一般不收預科。",
       "advisor_tip": "利物浦生活費僅 £8.5k–£11k/年，連預科讀 4 年仍低於倫敦 3 年！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "利物浦大學 官方本科招生／課程主頁",
+        "url": "https://www.liverpool.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK) 認可名單",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

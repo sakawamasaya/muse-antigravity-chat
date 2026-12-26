@@ -21,7 +21,29 @@
       "budget_delta_hkd": "+約 HK$35–39 萬（22 歲以下全蘇格蘭免費搭巴士）",
       "progression_note": "IY1 開設情況待核；格拉斯哥生活費親民。",
       "advisor_tip": "注意總計 5 年現金流，或同時配搭英格蘭 1+3 預科比較總價。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "格拉斯哥大學 官方本科招生／課程主頁",
+        "url": "https://www.gla.ac.uk/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK) 認可名單",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 8,
   "programmes": [

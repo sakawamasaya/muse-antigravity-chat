@@ -20,7 +20,29 @@
       "budget_delta_hkd": "IFY +約 HK$32–37 萬；IY1 總開支相若",
       "progression_note": "商科/經濟/電腦可走 IY1；臨床 Physio/OT 名額有限。",
       "advisor_tip": "善用 IY1 省 1 年時間與生活費！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "東英吉利大學 官方本科招生／課程主頁",
+        "url": "https://www.uea.ac.uk/study/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

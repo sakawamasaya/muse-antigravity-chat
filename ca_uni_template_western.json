@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "西安大略大學",
+    "name_en": "Western University",
+    "region": "加拿大（第 2 批：醫博／頂尖商科工程）",
+    "city": "倫敦市 (安大略省)",
+    "qs_world_2026": 151,
+    "tuition_policy": "2026/27 官方確認（年增上限 ≤ 4%）：MedSci $47.5k、CS $55.2k、BMOS $60.1k、工程 $64.3k、Ivey HBA (Y3–4) $75,640；宿餐 $16.5k–$21k",
+    "admissions_update_2026_27": "Ivey AEO 50% 學術＋50% 領袖才能；工程須考 Casper；⚠️ 安省醫學院 95% 本地生且非 MCHK",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "附屬書院直入 (King's / Huron College → Western 學位＋可衝 Ivey!)",
+        "WELC 英語銜接"
+      ],
+      "provider": "King's University College / Huron University College / WELC",
+      "min_hkdse": "King's / Huron 書院僅需 IB 24–25（各科 ≥ 4）！",
+      "duration_impact": "零額外年期（維持 4 年準時畢業！畢業證書 100% 寫 Western University！）",
+      "tuition_estimate": "與主校區文社/商科相若，小班教學",
+      "budget_delta_hkd": "無須多花 1 年預科錢，且保留 Year 3 衝刺 Ivey HBA 的黃金門票！",
+      "progression_note": "King's 與 Huron 學生完全享有 Western 學生資格及 Ivey HBA 申請權。",
+      "advisor_tip": "💡 全加最強中游逆襲暗門：IB 24–25 進 King's/Huron 書院照拿 Western 學位，大學頭兩年追高 GPA 照樣殺入 Ivey！"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "西安大略大學 官方本科招生／課程主頁",
+        "url": "https://welcome.uwo.ca/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "WES-IVEY",
+      "fac": "Ivey 毅偉商學院 (2+2 AEO)",
+      "zh": "毅偉商學院 HBA (2+2年 AEO 🏆 加拿大華爾街 #1 神商！)",
+      "en": "Ivey Business School (HBA — 2+2 w/ AEO) [4 yrs, London ON]",
+      "years": 4,
+      "median": "AEO 評分：50% 學術 (90% 初段＋高階數學) ＋ 50% 領袖才能 (課外活動文書＋證明人＋Kira 視像面試)！🏆 中游生亦可經 King's / Huron 書院 (IB 24–25) 照樣衝刺 Year 3 Ivey HBA！",
+      "ib": "AEO 競爭高（書院起跳 IB 24–25！）",
+      "interview": "AEO 強制領袖文書＋證明人查核＋Kira Talent 視像面試",
+      "tuitionNote": "2026/27 官方確認：Y1–2 按主修學院收費（如 BMOS $60,105 或理學 $47,493）；Y3–4 Ivey HBA 高達 CAD $75,640/年（另雜費 ~$2.6k＋案例書 $1.3k）＋ 宿餐 $16.5k–$21k → 4 年約 HK$205–235 萬！（Western 續讀年增上限 ≤ 4%！）",
+      "salary": "🏆 加拿大【華爾街 (Wall Street) 與 Bay Street 投行錄取人數第 1 名】商學院！全案例教學 (Case Method，與哈佛商學院同宗！)",
+      "career": "紐約／倫敦／多倫多／香港頂級投資銀行 (Goldman/Morgan Stanley)、私募基金、MBB 策略顧問",
+      "accreditation": "北美最具傳奇地位的 Case Method 商學院（全加投行第一 Target School）",
+      "rank": "🏆 目標華爾街／頂級投行的加拿大終極王牌！且 Y1–2 可自由讀電腦／工程／經濟再配 Ivey！",
+      "planBShort": "美國常春藤商科 (~300萬+) vs Western Ivey 4年 ~205–235萬",
+      "planB": "花約 HK$220 萬即可獲得直通紐約華爾街投行的頂級人脈，比赴美讀藤校省近 HK$80–100 萬！",
+      "alternatives": "加拿大同級：Queen's Smith、U of T Rotman、McGill Desautels；美國：Wharton/Stern。",
+      "advisorTip": "💡 超級慳錢策略：Ivey AEO 允許 Y1–2 讀學費較平的理學／社科 ($47.5k) 而非 BMOS ($60.1k)，兩年直接慳 CAD $25,000（約 HK$14 萬）！"
+    },
+    {
+      "code": "WES-BMOS",
+      "fac": "社科學院",
+      "zh": "管理與組織研究 (BMOS 4年 — 熱門 Ivey 跳板)",
+      "en": "Bachelor of Management & Organizational Studies (BMOS) [4 yrs]",
+      "years": 4,
+      "median": "主校區 IB 30–33（須數學）；🏆 附屬書院 King's / Huron 僅需 IB 24–25（各科 ≥ 4）且同樣拿 Western 學位＋可申 Ivey HBA！",
+      "ib": "主校區 30–33（書院 24–25！）",
+      "interview": "無須面試",
+      "tuitionNote": "2026/27 官方確認 CAD $60,105/年（含雜費 ~$63.1k；年增上限 ≤ 4%）＋ 倫敦市宿餐 $16.5k–$21k → 4 年約 HK$190–210 萬",
+      "salary": "會計、金融、人力資源及商業航空管理（全加罕有商業機師學位分流！）",
+      "career": "四大會計師樓 (Big 4)、企業財務、商業管理、或 Year 3 轉入 Ivey HBA",
+      "accreditation": "Western 續讀學費年增保證 ≤ 4% 上限",
+      "rank": "全加最具彈性商管本科，King's/Huron 書院更讓 IB 24–25 學生逆襲拿 Western 學位！",
+      "planBShort": "香港自資商科 vs Western (King's/Huron 書院 IB 24–25 直入!)",
+      "planB": "成績中游（IB 24–25）透過 King's 或 Huron 書院讀 BMOS，既享小班教學、拿 Western 畢業證，仲保留 Year 3 衝刺 Ivey HBA 的機會！",
+      "alternatives": "加拿大同級：McMaster DeGroote ($50k)、Calgary Haskayne ($36.1k)、Alberta BCom。",
+      "advisorTip": "💡 中游逆襲隱藏王者：King's & Huron 書院是 Western 官方附屬書院，畢業證書 100% 寫 Western University！"
+    },
+    {
+      "code": "WES-ENG",
+      "fac": "工程學院",
+      "zh": "工程科學 (BESc 4年 ＋ 帶薪實習 🏆 HKIE 互認)",
+      "en": "Engineering (BESc + Co-op / Internship) [4 yrs, London ON]",
+      "years": 4,
+      "median": "HKDSE 須數學、化學、物理 ＋ 強制 Casper 情境測驗！IB 33–35+；A-Level 基線 BBB",
+      "ib": "33–35+ 分（須 Casper）",
+      "interview": "⚠️ 強制應考 Casper 線上情境判斷測驗",
+      "tuitionNote": "2026/27 官方確認 CAD $64,310/年（含雜費 ~$67.4k；年增 ≤ 4%）＋ 宿餐 → 4 年約 HK$200–220 萬",
+      "salary": "可配搭 Ivey HBA 讀 5 年「工程＋Ivey 雙學位」（北美頂級科技金融複合人才！）",
+      "career": "土木／機械／軟件／電機／化工工程師、科技顧問、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "可配搭 Ivey HBA 雙學位＋續讀學費封頂 4%！",
+      "planBShort": "U of T / Waterloo 工程 vs Western BESc 4年 ~200–220萬",
+      "planB": "倫敦市 (London ON) 生活費比多倫多平一截，且 4 年封頂 4% 加幅極易預算。",
+      "alternatives": "加拿大同級：Queen's Eng ($59.3k)、McMaster Eng、Alberta/Calgary Eng。",
+      "advisorTip": "對既愛工程又想入商界做科技投資的尖子，Western「Engineering + Ivey HBA」雙學位是全加夢幻組合！"
+    },
+    {
+      "code": "WES-CS",
+      "fac": "理學院",
+      "zh": "電腦科學 (BSc 4年 🏆 Year 4 學費降至 $46.6k！)",
+      "en": "Computer Science (BSc) [4 yrs, London ON]",
+      "years": 4,
+      "median": "須高階數學及英文；A-Level 基線 BBB；具體 HKDSE/IB 單點待核",
+      "ib": "待核（約 30–34 級）",
+      "interview": "無須面試",
+      "tuitionNote": "2026/27 官方確認 Y1–3 CAD $55,167/年（含雜費 ~$58.2k）、Y4 降至 $46,597（年增 ≤ 4%）＋ 宿餐 → 4 年約 HK$175–192 萬！",
+      "salary": "可加選 8–16 個月帶薪實習，或配搭 Ivey HBA 雙學位成為頂級 Tech + Finance 人才",
+      "career": "軟件工程師、AI 與遊戲開發、金融科技、商業數據分析",
+      "accreditation": "Western 理學院核心電腦科學系",
+      "rank": "罕見 Year 4 學費不升反降＋可配 Ivey HBA＋年增上限 ≤ 4%！",
+      "planBShort": "U of T / Waterloo CS (~220萬) vs Western CS 4年 ~175–192萬",
+      "planB": "4 年總預算比多大／滑鐵盧省逾 HK$35–45 萬！",
+      "alternatives": "加拿大同級：UBC CS ($53.1k)、Queen's CS ($54.8k)、Calgary CS ($30.8k！)。",
+      "advisorTip": "想在安省讀 CS 又兼顧未來轉攻 Ivey 商科，Western CS 是極具彈性之選。"
+    },
+    {
+      "code": "WES-BMSC",
+      "fac": "醫學院 / 理學院",
+      "zh": "醫學科學 (BMSc 4年 ⚠️ 留意安省醫科 95% 法例)",
+      "en": "Bachelor of Medical Sciences (BMSc) [4 yrs, London ON]",
+      "years": 4,
+      "median": "IB 35–37（生、化、數 HL/SL，建議物理）；HKDSE 須理科＋數學（可能須交課程大綱）",
+      "ib": "35–37 分",
+      "interview": "無須面試",
+      "tuitionNote": "2026/27 官方確認 Y1–3 CAD $47,493/年（含雜費 ~$50.5k）、Y4 $46,597（年增 ≤ 4%）＋ 宿餐 → 4 年約 HK$155–172 萬！",
+      "salary": "生物醫學科研、藥理、毒理學及牙醫／醫科預備（限有加籍者）",
+      "career": "生物醫藥研發、臨床試驗、深造碩博或海外醫護專業",
+      "accreditation": "⚠️ 同受安省 95% 醫學院本地生法例限制，且 Western MD 不在香港 MCHK 名單內！",
+      "rank": "學費僅 CAD $47.5k/年，亦是 Ivey AEO 最省錢的 Y1–2 主修選擇之一！",
+      "planBShort": "純國際生讀醫：改選英國／澳洲；讀醫科科研則 Western 4年 ~155–172萬",
+      "planB": "對喜歡生物醫學科研（非臨床行醫）的學生，4 年約 HK$160 萬性價比極高。",
+      "alternatives": "加拿大同級：McMaster Life Sci ($47.5k)、Alberta General Science ($41.9k)。",
+      "advisorTip": "記緊區分「醫學科研 (BMSc)」與「執業醫生 (MD)」——純國際生想在海外執業行醫應選英國或澳洲！"
+    }
+  ]
+}

@@ -21,7 +21,33 @@
       "budget_delta_hkd": "+約 HK$38–42 萬",
       "progression_note": "IY1 開設情況待核；臨床醫牙獸設嚴格額外配額。",
       "advisor_tip": "完成預科後銜接鎖價本科，現金流依然非常清晰。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "布里斯托大學 官方本科招生／課程主頁",
+        "url": "https://www.bristol.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK) 認可名單",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 8,
   "programmes": [

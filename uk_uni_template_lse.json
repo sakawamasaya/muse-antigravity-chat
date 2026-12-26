@@ -18,7 +18,25 @@
       "budget_delta_hkd": "—",
       "progression_note": "LSE 不設標準國際預科。",
       "advisor_tip": "商科/經濟未達直入者可考慮 UCL UPC、Warwick IFP 或 Bath ISC。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "倫敦政治經濟學院 官方本科招生／課程主頁",
+        "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "total_programmes": 9,
   "programmes": [

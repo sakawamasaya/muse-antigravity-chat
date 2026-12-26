@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "卡加利大學",
+    "name_en": "University of Calgary",
+    "region": "加拿大（第 2 批：醫博／頂尖商科工程）",
+    "city": "卡加利 (阿爾伯塔省 · 5% GST 無省稅)",
+    "qs_world_2026": 211,
+    "tuition_policy": "🏆 2026/27 官方精確確認（10 科標準）：CS/運動科學/經濟精算 $30,782、商科 $36,104、工程 $41,487；雙人宿餐僅 $9,862–$10,512/8個月；阿省 5% 消費稅",
+    "admissions_update_2026_27": "IB HL ≥ 5 最高免修 30 學分 (省 1 整年！)；QS 運動科學全球 #15；UCalgary 3 年制 MD 於 2026/6 新入香港 MCHK 名單",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "IFP Pathways (同步修讀大一學分 → 不增年期！)",
+        "IFP Bridging (英語銜接)"
+      ],
+      "provider": "University of Calgary International Foundations Program (IFP)",
+      "min_hkdse": "學術已達標但英語略低於直錄者（CS 均分 70 尾–80 初即可直入！）",
+      "duration_impact": "IFP Pathways 同步修讀 Year 1 學分，直接進 Schulich 工程／Haskayne 商科／理學院！",
+      "tuition_estimate": "按學分收費（卡加利全校本身已屬全加最親民名校學費！）",
+      "budget_delta_hkd": "4 年總預算僅 HK$100–130 萬，比多倫多大學直省 HK$100 萬！",
+      "progression_note": "商科、工程、理學均開放 IFP Pathways 銜接。",
+      "advisor_tip": "💡 中產家庭北美性價比之王：4 年僅 HK$105–125 萬讀完研究型名校 CS／商科／工程！"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "卡加利大學 官方本科招生／課程主頁",
+        "url": "https://www.ucalgary.ca/future-students/undergraduate"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "CAL-HASK",
+      "fac": "Haskayne 商學院",
+      "zh": "商業學士 (Haskayne BCom 4年 ＋ Co-op 🏆 僅 CAD $36,104！)",
+      "en": "Haskayne School of Business (BCom + Co-op) [4 yrs, Calgary]",
+      "years": 4,
+      "median": "競爭均分約 85–88.5%（IB 7=98%, 6=90%, 5=82%；HKDSE 5 科評審，單點待核）；IB HL ≥ 5 最高免修 1 整年 (30 學分)！",
+      "ib": "約 32–35 分級（HL≥5 可免修！）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2026/27 官方精確確認僅 CAD $36,104/年（比多大 Rotman 每年平足 CAD $30k–$36k！）＋ 卡加利雙人宿餐僅 $9.9k–$10.5k/8個月 ＋ 5% 超低消費稅 → 4 年總預算低至 HK$115–130 萬！",
+      "salary": "卡加利為加拿大能源金融與企業總部重鎮，Co-op 實習與就業表現強勁",
+      "career": "四大會計師樓 (Big 4)、能源金融與投資、企業管理、供應鏈與風險管理",
+      "accreditation": "AACSB 認證商學院；享 IFP Pathways 預科直通銜接",
+      "rank": "🏆 全加拿大性價比最高名牌商學院之一！4 年僅約 HK$120 萬（比多大省足 HK$100 萬！）",
+      "planBShort": "U of T Rotman (~220萬) vs Calgary Haskayne 4年 ~115–130萬",
+      "planB": "IB 學生憑 HL ≥ 5 更可免修多達 30 學分（縮短至 3 年畢業，預算跌破 HK$95 萬！）！",
+      "alternatives": "加拿大同級：Alberta BCom ($49k)、Manitoba Asper、Dalhousie Commerce。",
+      "advisorTip": "💡 中產家長省錢奇蹟：卡加利 0% 省稅＋宿餐僅 $10k＋商科學費 $36.1k，4 年總支出比多倫多大學省足 100 萬港元！"
+    },
+    {
+      "code": "CAL-ENG",
+      "fac": "Schulich 工程學院",
+      "zh": "工程學 (BSc Eng 4–5年 ＋ 12–16 個月實習 🏆 僅 CAD $41,487！)",
+      "en": "Schulich School of Engineering (BSc Eng + Internship) [4–5 yrs, Calgary]",
+      "years": 4,
+      "median": "競爭均分約 90–92%（必含數理化；HKDSE 5 科含 M1/M2；單點待核）",
+      "ib": "約 34–37 分級",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2026/27 官方確認 10 科基準僅 CAD $41,487/年（比多大／滑鐵盧工程每年平約 CAD $30k！確認首年 10 或 12 科待核）＋ 卡加利超平宿餐 → 4 年僅約 HK$130–150 萬！",
+      "salary": "加拿大能源、基建與軟件工程師高薪基地，12–16 個月帶薪實習年薪豐厚",
+      "career": "能源／土木／機械／軟件／測繪工程師、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲 APEGA P.Eng. 及【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 同樣獲 HKIE 華盛頓協議互認，4 年預算卻比多倫多／滑鐵盧工程便宜近 HK$80–90 萬！",
+      "planBShort": "U of T / Waterloo 工程 (~225萬) vs Calgary 4年 ~130–150萬",
+      "planB": "加上 12–16 個月帶薪實習回補，4 年淨成本甚至可壓至百萬港元級！",
+      "alternatives": "加拿大同級：Alberta Eng ($52k 鎖價)、UBC Eng、Queen's Eng。",
+      "advisorTip": "對預算在 HK$130–150 萬又想拿北美《華盛頓協議》工程師學位的家庭，Calgary Schulich 幾乎無敵！"
+    },
+    {
+      "code": "CAL-CS",
+      "fac": "理學院",
+      "zh": "電腦科學 (BSc 4年 ＋ 實習 🏆 僅 CAD $30,782！)",
+      "en": "Computer Science (BSc + Internship) [4 yrs, Calgary]",
+      "years": 4,
+      "median": "競爭均分約 70 尾–80 初%+（門檻極友善！IB HL ≥ 5 可免修最多 1 年；HKDSE 單點待核）",
+      "ib": "約 28–32 分級（超友善！）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2026/27 官方精確確認僅 CAD $30,782/年（全北美名校罕見低於 CAD $31k 的 CS！）＋ 卡加利超平宿餐 $9.9k–$10.5k → 4 年總預算低至 HK$100–115 萬！",
+      "salary": "卡加利獲選北美增長最快科技中心之一（Quantum City 量子科技基地！），生活成本遠低於多溫",
+      "career": "軟件工程師、量子計算與數據科學、網絡安全、金融科技",
+      "accreditation": "設 12–16 個月帶薪實習及 IFP Pathway 銜接",
+      "rank": "🏆 均分 70 尾–80 初即可入讀＋4 年僅約 HK$105 萬（比多大 CS 平足 HK$110 萬！）",
+      "planBShort": "U of T CS (~220萬) vs Calgary CS 4年 ~100–115萬",
+      "planB": "中游理科生預算 HK$100–115 萬即可在加拿大宜居大城完成 4 年 CS 本科＋拿 3 年 PGWP 工簽！",
+      "alternatives": "加拿大同級：Manitoba CS、Alberta CS ($52k)、SFU CS。",
+      "advisorTip": "💡 Jacky 最強中產推薦：HK$105 萬讀完 4 年加拿大頂尖研究型大學 CS，月供教育基金極輕鬆！"
+    },
+    {
+      "code": "CAL-KIN",
+      "fac": "運動科學院",
+      "zh": "運動機能學 (Kinesiology BKin / BSc 4年 🏆 QS 全球第 15！僅 $30.8k！)",
+      "en": "Kinesiology (BKin / BSc) [4 yrs, Calgary]",
+      "years": 4,
+      "median": "競爭均分約 86%（IB 約 32+；HKDSE 5 科評審，單點待核）",
+      "ib": "約 32+ 分級",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2026/27 官方確認僅 CAD $30,782/年 ＋ 卡加利超平宿餐 → 4 年總預算低至 HK$100–115 萬！",
+      "salary": "北美頂級運動醫學與生物力學研究基地（1988 冬奧遺產設施！）",
+      "career": "運動科學家、體能表現分析、復康治療顧問、深造物理治療／職業治療／醫科",
+      "accreditation": "🏆 QS 2026 運動相關學科排名【全球第 15 名】！（另 UCalgary 3 年制 MD 於 2026/6 最新刊憲入香港 MCHK 名單！）",
+      "rank": "🏆 4 年僅 HK$105 萬就能讀「QS 全球第 15」運動科學王牌！",
+      "planBShort": "英國 Loughborough 3年 (~135萬) vs Calgary 全球#15 4年 ~100–115萬",
+      "planB": "4 年總價竟然比英國 3 年還便宜 HK$25–30 萬！",
+      "alternatives": "加拿大同級：Alberta Kinesiology (QS #7)；澳洲：Deakin (QS #11)；英國：Loughborough (#1)。",
+      "advisorTip": "卡加利鄰近洛磯山脈班夫國家公園，戶外運動與生活環境全球數一數二！"
+    },
+    {
+      "code": "CAL-ECON",
+      "fac": "文理學院",
+      "zh": "經濟學 / 精算科學 (BA / BSc 4年 🏆 僅 CAD $30,782！)",
+      "en": "Economics / Actuarial Science (BA / BSc) [4 yrs, Calgary]",
+      "years": 4,
+      "median": "HKDSE 5 科評審（含數學；單點分數線待核）；IB HL ≥ 5 最高免修 1 年 (30 學分)！",
+      "ib": "約 28–32 分級（HL≥5 可免修）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2026/27 官方確認僅 CAD $30,782/年 ＋ 卡加利超平宿餐 → 4 年總預算低至 HK$100–115 萬！（IB 免修 1 年更低至 HK$80 萬級！）",
+      "salary": "卡加利能源經濟、金融與保險業就業穩健（SOA/CAS 豁免明細待核）",
+      "career": "經濟分析師、精算師、商業銀行、企業財務與風險管理",
+      "accreditation": "屬「Most Faculties」超親民劃一學費檔次",
+      "rank": "全加拿大研究型大學最親民經濟／精算學費之一 (CAD $30.8k/年)！",
+      "planBShort": "香港自資院校 vs Calgary 4年 ~100–115萬",
+      "planB": "百萬港元預算即可送子女讀完 4 年北美名校經濟／精算兼拿 3 年加拿大工簽！",
+      "alternatives": "加拿大同級：Waterloo Actuarial、Manitoba Actuarial、SFU Economics。",
+      "advisorTip": "卡加利 5% 消費稅＋極親民學費，是預算 100–120 萬中產家庭的加拿大第一寶藏城！"
+    }
+  ]
+}

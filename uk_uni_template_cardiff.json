@@ -20,7 +20,33 @@
       "budget_delta_hkd": "+約 HK$33–36 萬（威爾斯首府生活費僅 £10.8k/年）",
       "progression_note": "IY1 開設情況待核；醫療專科如 Physio/OT 銜接名額須早搶位。",
       "advisor_tip": "威爾斯首府羅素名校最抵預科之一，適合 DSE 中游衝刺醫療或法律。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "卡迪夫大學 官方本科招生／課程主頁",
+        "url": "https://www.cardiff.ac.uk/study/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 7,
   "programmes": [

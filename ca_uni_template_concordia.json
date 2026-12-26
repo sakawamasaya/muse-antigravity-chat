@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "康考迪亞大學",
+    "name_en": "Concordia University",
+    "region": "加拿大（第 3 批：高性價比＋中游逆襲 Co-op / UTP）",
+    "city": "滿地可 (魁北克省)",
+    "qs_world_2026": 465,
+    "tuition_policy": "估算：藝術/電影動畫 $32,140、文理 $36,570、工程/CS $40,410、JMSB 商科 $43,950；滿地可宿舍 $5.4k–$12.9k/8個月",
+    "admissions_update_2026_27": "IB 26–29 起（HL ≥ 4 最高轉 27 學分！）；土木/機械/電機/軟工獲 CEAB→HKIE；⚠️ 魁省移民高度要求法語 B2",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "120 學分 Extended Credit Program (ECP)",
+        "Certificate 學分銜接"
+      ],
+      "provider": "Concordia University (校內直接入學)",
+      "min_hkdse": "HKDSE 4 核心＋≥2 選修 / IB 26–29 / A-Level 2 科 (C 起) 即可直接叩門！",
+      "duration_impact": "4 年標準 ECP（IB HL≥4 轉學分更可縮短至 ~3 年！）",
+      "tuition_estimate": "$32.1k–$43.95k（比同城 McGill 每年平 CAD $17k–$28k！）",
+      "budget_delta_hkd": "免讀預科＋比 McGill 4 年省逾 HK$55–65 萬！",
+      "progression_note": "JMSB 商科、Gina Cody 工程與電影動畫均設成熟帶薪 Co-op / C.Edge。",
+      "advisor_tip": "對想在北美大都市讀商科、軟工或頂級電影動畫、預算 HK$115–145 萬的中游港生極具吸引力！"
+    },
+    "official_sources": [
+      {
+        "label": "Concordia 官方主頁",
+        "url": "https://www.concordia.ca"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "CON-JMSB",
+      "fac": "John Molson 商學院",
+      "zh": "商業學士 (JMSB BComm 4年 ＋ Co-op)",
+      "en": "John Molson School of Business (JMSB BComm + Co-op) [4 yrs, Montreal]",
+      "years": 4,
+      "median": "HKDSE 4 核心＋≥2 甲/丙類選修；IB 約 26–29+（商科較高，HL ≥ 4 最高轉 27 學分）；A-Level 2 科（C–A）；2 月 1 日前建議遞交",
+      "ib": "約 28–32 分級（HL≥4 可轉學分）",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 估算 CAD $43,950/年（比同城 McGill BCom 平近 CAD $28k/年！）＋ 滿地可低生活費（宿舍 $5.4k–$12.9k）→ 4 年約 HK$138–158 萬",
+      "salary": "滿地可英語商業與金融界實戰強校，JMSB Co-op 與 Kenneth Woods 投資管理班享譽全加！",
+      "career": "商業與投資銀行、四大會計師樓 (Big 4)、企業財務、供應鏈管理",
+      "accreditation": "AACSB 認證商學院，設完整帶薪 Co-op（⚠️ 留意魁省移民高度要求法語 B2！）",
+      "rank": "比同城 McGill 商科 4 年省足 HK$60 萬，門檻亦親切得多！",
+      "planBShort": "McGill BCom (~215萬) vs Concordia JMSB 4年 ~138–158萬",
+      "planB": "適合英文授課、喜歡滿地可歐洲文化氛圍但預算在 HK$145 萬內的中上商科生。",
+      "alternatives": "加拿大同級：York Schulich ($40k–$44k)、SFU Beedie ($44.8k)、Calgary Haskayne ($36.1k)。",
+      "advisorTip": "⚠️ 魁省移民提醒：雖然 Concordia 全英語授課，但若打算畢業後走魁省移民 (PEQ/PSTQ) 須達法語 B2；打算回港或跨省就業則無影響！"
+    },
+    {
+      "code": "CON-CS",
+      "fac": "Gina Cody 工程與電腦學院",
+      "zh": "電腦科學 / 軟件工程 (BCompSc / BEng 4年 ＋ Co-op 🏆 HKIE 互認)",
+      "en": "Computer Science / Software Engineering (BCompSc / BEng + Co-op) [4 yrs]",
+      "years": 4,
+      "median": "HKDSE 4 核心＋≥2 選修（須數理）；IB 26–29+ 起（HL≥4 可轉學分）；A-Level 2 科起",
+      "ib": "約 28–32 分級",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 估算 CAD $40,410/年（比同城 McGill 每年平 CAD $25k！）＋ 滿地可平價生活費 → 4 年僅約 HK$128–148 萬！",
+      "salary": "滿地可為北美 AI 與 3A 遊戲開發之都 (Ubisoft / EA Motive / Warner Bros Games)，Co-op 實習豐富",
+      "career": "軟件工程師、遊戲開發、AI 與網絡安全、香港註冊工程師 (BEng)",
+      "accreditation": "🏆 Software Eng / Computer Eng BEng 獲加拿大 CEAB 認證 → 屬《華盛頓協議》銜接香港 HKIE！",
+      "rank": "比 McGill CS/SE 4 年省逾 HK$55 萬，享同樣滿地可 AI 與遊戲產業圈！",
+      "planBShort": "McGill CS/SE (~200萬) vs Concordia 4年 ~128–148萬",
+      "planB": "在滿地可讀 CEAB 認證軟件工程＋Co-op，4 年僅 HK$135 萬級極具性價比！",
+      "alternatives": "加拿大同級：SFU CS ($39.8k)、Calgary CS ($30.8k)、Manitoba CS ($23.5k)。",
+      "advisorTip": "滿地可地鐵學生月票僅 ~CAD $63/月、校外房租遠低於多溫，生活性價比冠絕北美大都市！"
+    },
+    {
+      "code": "CON-ANIM",
+      "fac": "藝術學院 (Mel Hoppenheim 電影學院)",
+      "zh": "電影動畫 / 數碼計算藝術 (BFA 4年 🏆 僅 CAD $32,140！北美動畫神校！)",
+      "en": "Film Animation / Computation Arts (BFA) [4 yrs, Montreal]",
+      "years": 4,
+      "median": "HKDSE 4 核心＋≥2 選修 ＋ 創意作品集（細則待核）；IB 約 26–29 分起",
+      "ib": "約 26–29 分（重作品集）",
+      "interview": "須提交藝術／動畫作品集",
+      "tuitionNote": "🏆 2025/26–26/27 官方估算僅 CAD $32,140/年（全校最平學費！）＋ 滿地可平價生活費 → 4 年僅約 HK$108–125 萬！",
+      "salary": "滿地可為全球頂級動畫、電影特效 (VFX) 與遊戲製作樞紐，設 C.Edge 行業實習機制！",
+      "career": "2D/3D 動畫師、電影特效 (VFX)、遊戲藝術與互動裝置設計師",
+      "accreditation": "北美最具傳奇地位的電影動畫與數碼藝術本科之一（Mel Hoppenheim School of Cinema）",
+      "rank": "🏆 北美頂級動畫與數碼藝術殿堂，4 年僅 HK$115 萬（比美國 CalArts / SVA 省逾 HK$180 萬！）",
+      "planBShort": "英國 UAL (~165–225萬) / 美國藝術名校 (~300萬+) vs Concordia 4年 ~108–125萬",
+      "planB": "想讀北美頂級動畫與電影藝術又精打細算，Concordia 是隱藏王者！",
+      "alternatives": "英國同級：Bournemouth NCCA (~95萬)、UAL LCC；加拿大：Sheridan / York Film。",
+      "advisorTip": "💡 創意型學生省錢神選擇：4 年僅 HK$115 萬即可在北美動畫與遊戲之都磨練世界級作品集！"
+    },
+    {
+      "code": "CON-ENG",
+      "fac": "Gina Cody 工程與電腦學院",
+      "zh": "航空航天 / 機械 / 土木 / 電機工程 (BEng 4年 ＋ Co-op 🏆 HKIE 互認)",
+      "en": "Aerospace / Mechanical / Civil / Electrical Engineering (BEng + Co-op) [4 yrs]",
+      "years": 4,
+      "median": "HKDSE 須數理化；IB 約 28–32 分級；A-Level 2 科起",
+      "ib": "約 28–32 分級",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 估算 CAD $40,410/年 ＋ 滿地可低生活費 → 4 年約 HK$128–148 萬",
+      "salary": "滿地可為全球第三大航太工業基地（Airbus Canada / Bombardier / Pratt & Whitney 總部！），Co-op 實習機會極多",
+      "career": "航空航天／機械／土木／電機工程師、香港註冊工程師",
+      "accreditation": "🏆 土木／機械／電機／化工／網絡安全 BEng 均獲 CEAB 認證 → 銜接香港 HKIE（Aerospace 單獨 CEAB 狀態待核）！",
+      "rank": "背靠全球三大航太製造中心滿地可，學費比 McGill 便宜 CAD $25k/年！",
+      "planBShort": "McGill 工程 (~200萬) vs Concordia 工程 4年 ~128–148萬",
+      "planB": "帶薪 Co-op 加上滿地可航太工業地利，對工程生就業非常有利。",
+      "alternatives": "加拿大同級：Calgary Schulich Eng ($41.5k)、Manitoba Eng ($29.2k)、Dalhousie Eng。",
+      "advisorTip": "報讀航太工程前建議上 engineerscanada.ca 核實最新單科 CEAB 認證狀態；土木/機械/電機則已完全核實！"
+    },
+    {
+      "code": "CON-ECON",
+      "fac": "文理學院",
+      "zh": "經濟學 / 精算數學 (BA / BSc 4年 🏆 僅 CAD $36,570！)",
+      "en": "Economics / Actuarial Mathematics (BA / BSc) [4 yrs, Montreal]",
+      "years": 4,
+      "median": "HKDSE 4 核心＋≥2 選修；IB 約 26–29 分（HL≥4 最高轉 27 學分！）",
+      "ib": "26–29 分（可轉學分）",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 估算 CAD $36,570/年 ＋ 滿地可低生活費 → 4 年約 HK$120–138 萬",
+      "salary": "滿地可金融、精算與經濟分析（精算是否具 SOA CAE 資格待核）",
+      "career": "經濟分析、精算與保險風險、銀行與企業財務",
+      "accreditation": "滿地可高性價比英語文理學院（設 Co-op 選項）",
+      "rank": "比 McGill BA 經濟 ($54k) 每年再省 CAD $17.4k，IB 26–29 門檻友善！",
+      "planBShort": "McGill BA 經濟 (~170萬) vs Concordia 4年 ~120–138萬",
+      "planB": "IB 學生轉移最高 27 學分後更可縮短至約 3 年畢業，總預算跌破 HK$100 萬！",
+      "alternatives": "加拿大同級：Manitoba Actuarial ($23.5k)、Calgary Economics ($30.8k)、SFU Economics。",
+      "advisorTip": "同樣提醒：若不學法語，建議以「畢業後回港或跨省赴多倫多／溫哥華就業」作長線規劃！"
+    }
+  ]
+}

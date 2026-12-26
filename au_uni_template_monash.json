@@ -22,7 +22,33 @@
       "budget_delta_hkd": "Part 2 淨成本比直讀 Year 1 更低！",
       "progression_note": "醫科/藥劑等臨床高門檻科不適用 Diploma 直駁 Year 2。",
       "advisor_tip": "商科/IT/工程中游生強烈建議善用 Monash College Part 2 直駁 Year 2！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "蒙納殊大學 官方本科招生／課程主頁",
+        "url": "https://www.monash.edu/study/courses"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 8,
   "programmes": [

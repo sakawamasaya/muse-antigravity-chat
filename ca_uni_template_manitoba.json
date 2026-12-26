@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "曼尼托巴大學",
+    "name_en": "University of Manitoba",
+    "region": "加拿大（第 3 批：高性價比＋中游逆襲 Co-op / UTP）",
+    "city": "溫尼伯 (曼尼托巴省 · MPNP 移民)",
+    "qs_world_2026": 643,
+    "tuition_policy": "🏆 全加最平 U15 醫博名校！U1 $22.5k、理學/CS/精算 $23.5k、Asper 商科 $25.9k、工程 $29.2k；溫尼伯全年總生活費 $16k–$19k",
+    "admissions_update_2026_27": "Actuarial 獲 SOA CAE＋UEC 豁免 5 科精算試！全部本科工程獲 CEAB→HKIE 互認；U1 僅需 DSE 4 科均分 Lv 3 / IB 24 分起",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "ICM UTP Stage II (國際大一 → 直駁 U of M Year 2!)",
+        "University 1 寬口徑大一 (DSE 均分 Lv 3!)"
+      ],
+      "provider": "International College of Manitoba (ICM — 校園內)",
+      "min_hkdse": "🏆 ICM 非工程僅需最佳 3 科甲類總分 ≥ 7 分 (最低 Lv 2!)；工程數化物理總分 ≥ 11 分；英文 Lv 3 可走 Mixed Entry！",
+      "duration_impact": "零額外年期（維持 4 年準時拿 U15 學位！）",
+      "tuition_estimate": "ICM UTP Stage II (30 學分) 僅 CAD $23,385！",
+      "budget_delta_hkd": "🏆 4 年總預算不到 HK$100 萬（比多倫多大學省足 HK$120 萬！）",
+      "progression_note": "達標直駁 Asper 商科／精算／CS／Price 工程 Year 2，兼享曼省 MPNP 省提名移民！",
+      "advisor_tip": "💡 中游×省錢終極天花板：DSE 322（總分 7 分）經 ICM 讀完 4 年只花不到 HK$100 萬，仲可以讀 SOA 豁免 5 科精算或 HKIE 互認工程！"
+    },
+    "official_sources": [
+      {
+        "label": "Manitoba 官方本科招生網",
+        "url": "https://umanitoba.ca/admissions"
+      },
+      {
+        "label": "Manitoba 官方宿舍費用計算機",
+        "url": "https://umanitoba.ca/housing/residence-fee-calculator"
+      },
+      {
+        "label": "ICM 國際大一官網",
+        "url": "https://www.icmanitoba.ca"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "MAN-ACT",
+      "fac": "Asper 商學院 / 理學院",
+      "zh": "精算數學 (BComm Hons / BSc 4年 🏆 僅 CAD $23.5k–$25.9k！SOA 豁免 5 科！)",
+      "en": "Actuarial Mathematics (Warren Centre — BComm Hons / BSc) [4 yrs, Winnipeg]",
+      "years": 4,
+      "median": "🏆 University 1 僅需 HKDSE 4 科均分 Lv 3（單科 ≥ Lv 2）或 IB 最低 24 分（各科 ≥ 4）！未達標可經 ICM UTP Stage II（DSE 最佳 3 科總分 ≥ 7 分！）直駁 Year 2！",
+      "ib": "24+ 分起（超親民！）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 全北美性價比宇宙王者！官方估算 Science 僅 CAD $23,455/年、Asper 商科僅 $25,860/年 ＋ 溫尼伯超低生活費 $16k–$19k/年 → 4 年總預算低至 HK$88–102 萬！！",
+      "salary": "北美歷史最悠久頂尖精算中心之一 (Warren Centre)，加拿大與香港保險精算界高度認可！",
+      "career": "北美及香港精算師 (FSA/FCIA)、再保險定價、風險管理與金融數據分析",
+      "accreditation": "🏆 官方核實：2009 年起獲【SOA Center of Actuarial Excellence (CAE)】＋【SOA UEC 大學學分抵考（豁免 FM, FAM, SRM, ALTAM, ASTAM 5 大精算考卷！）】＋ CIA 認證！",
+      "rank": "🏆 不到 HK$100 萬讀完 4 年「SOA CAE + 豁免 5 科精算試」北美殿堂級精算系！（比滑鐵盧省逾 HK$110 萬！）",
+      "planBShort": "Waterloo 精算 (~205萬) vs Manitoba SOA 精算 4年 ~88–102萬！",
+      "planB": "預算不到 100 萬港元就能在加拿大拿 SOA 5 科精算免考資格＋曼省 MPNP 移民通道，堪稱中產理財奇蹟！",
+      "alternatives": "加拿大同級：Waterloo Actuarial、SFU Actuarial ($38.9k)、Calgary Actuarial ($30.8k)。",
+      "advisorTip": "💡 Jacky 必藏核彈級賣點：作為保險理財專家，用不到 HK$100 萬幫中游學生讀 SOA CAE 豁免 5 科精算試＋留加移民，完全顛覆家長對北美留學昂貴的想像！"
+    },
+    {
+      "code": "MAN-ASPER",
+      "fac": "Asper 商學院",
+      "zh": "商業學士 (Asper BComm 4年 ＋ Co-op 🏆 僅 CAD $25,860！)",
+      "en": "Asper School of Business (BComm + Co-op) [4 yrs, Winnipeg]",
+      "years": 4,
+      "median": "University 1 僅需 HKDSE 4 科均分 Lv 3 / IB 24 分起！或經 ICM UTP Stage II（DSE 3 科總分 ≥ 7 分！）直駁 Year 2！",
+      "ib": "24+ 分起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 估算僅 CAD $25,860/年（比多大 Rotman 每年平足 CAD $45k！！）＋ 溫尼伯低生活費 → 4 年僅約 HK$92–108 萬！",
+      "salary": "曼省旗艦 AACSB 認證商學院，設完整帶薪 Co-op 並直通曼省 MPNP 省提名移民！",
+      "career": "四大會計師樓 (Big 4)、商業銀行、企業財務、供應鏈與人力資源管理",
+      "accreditation": "AACSB 認證商學院，設 Co-op 有薪實習",
+      "rank": "🏆 4 年不到 HK$105 萬讀完加拿大 U15 醫博名校商學院＋Co-op＋曼省移民！",
+      "planBShort": "香港自資商科 vs Manitoba U15 名校 4年 ~92–108萬",
+      "planB": "即使 DSE 只有 332 或 322（總分 ≥ 7），經 ICM UTP Stage II ($23,385) 依然 4 年準時拿 Manitoba 學位！",
+      "alternatives": "加拿大同級：Calgary Haskayne ($36.1k)、Dalhousie Rowe、Concordia JMSB。",
+      "advisorTip": "對預算鎖定在 HK$100 萬內、成績中游又想全家／子女留加移民的家庭，Manitoba 是全加第一首選！"
+    },
+    {
+      "code": "MAN-ENG",
+      "fac": "Price 工程學院",
+      "zh": "工程學 (BSc Eng 4–5年 ＋ Co-op 🏆 僅 $29.2k＋HKIE 互認！)",
+      "en": "Price Faculty of Engineering (BSc Eng + Co-op) [4–5 yrs, Winnipeg]",
+      "years": 4,
+      "median": "HKDSE 數理化先修（或經 ICM Engineering Stream：數＋化＋物總分 ≥ 11 分，各科 ≥ Lv 3 直駁 Year 2！）",
+      "ib": "24+ 起（含數理化）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 估算僅 CAD $29,165/年（全加拿大最平 CEAB 認可工程學費之一！）＋ 溫尼伯低生活費 → 4 年僅約 HK$100–115 萬！",
+      "salary": "涵蓋土木、機械、電機、電腦與生物系統工程，設帶薪 Co-op",
+      "career": "土木／機械／電機／電腦工程師、北美工程顧問、香港註冊工程師",
+      "accreditation": "🏆 全部本科工程獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 全加拿大最平《華盛頓協議》工程名校！4 年僅 HK$105 萬（比多大／滑鐵盧省逾 HK$110 萬！）",
+      "planBShort": "U of T / Waterloo 工程 (~225萬) vs Manitoba 工程 4年 ~100–115萬",
+      "planB": "同樣拿 HKIE 互認工程學位，預算卻直接砍半！",
+      "alternatives": "加拿大同級：Calgary Schulich Eng ($41.5k)、Dalhousie Eng、Concordia Eng ($40.4k)。",
+      "advisorTip": "DSE 數物化達 443（總分 ≥ 11）即可經 ICM 直駁工程 Year 2，不浪費任何時間！"
+    },
+    {
+      "code": "MAN-CS",
+      "fac": "理學院",
+      "zh": "電腦科學 (BSc 4年 ＋ Co-op 🏆 僅 CAD $23,455！)",
+      "en": "Computer Science (BSc + Co-op) [4 yrs, Winnipeg]",
+      "years": 4,
+      "median": "University 1 僅需 HKDSE 4 科均分 Lv 3 / IB 24 分起；或經 ICM UTP Stage II（DSE 3 科 ≥ 7 分）直駁 Year 2！",
+      "ib": "24+ 分起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 估算僅 CAD $23,455/年（全北美 U15 研究型大學最平 CS！）＋ 溫尼伯低生活費 → 4 年僅約 HK$88–102 萬！",
+      "salary": "設帶薪 Co-op 實習，溫尼伯科技與金融軟件崗位配合曼省移民極為穩妥",
+      "career": "軟件工程師、數據科學、AI 應用與網絡安全",
+      "accreditation": "加拿大 U15 醫博名校電腦系＋成熟 Co-op",
+      "rank": "🏆 4 年不到 HK$100 萬讀完加拿大 U15 名校 CS＋Co-op！",
+      "planBShort": "U of T CS (~220萬) vs Manitoba CS 4年 ~88–102萬",
+      "planB": "把省下來的 HK$120 萬留作孩子畢業後買樓首期或置業基金，財務效益驚人！",
+      "alternatives": "加拿大同級：Calgary CS ($30.8k)、SFU CS ($39.8k)、Concordia CS ($40.4k)。",
+      "advisorTip": "💡 財務規劃金句：與其透支退休金送仔女去多倫多花 220 萬，不如花 95 萬去曼尼托巴讀 U15 名校 CS，留返 120 萬做物業首期！"
+    },
+    {
+      "code": "MAN-NURS",
+      "fac": "Rady 健康科學 / 農食學院",
+      "zh": "護理 (BN) / 農業與食品科學 (4年 🏆 僅 $23k–$24k！)",
+      "en": "Nursing (BN — Rady Faculty) / Agricultural & Food Sciences [4 yrs]",
+      "years": 4,
+      "median": "University 1 入學友善（⚠️ BN 護理國際生配額及先修 U1 限制待核）；農食科學開放直入／ICM 銜接",
+      "ib": "24+ 分起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 估算僅 CAD $23,024–$23,979/年 ＋ 溫尼伯低生活費 → 4 年僅約 HK$88–102 萬！",
+      "salary": "加拿大農業食品科技中心 (溫尼伯為北美糧食與農科重鎮) 及醫療健康產業",
+      "career": "食品科學與營養專家、農業生物科技、加拿大註冊護士（須核實國際配額）",
+      "accreditation": "U15 醫博大學核心健康與農食學院",
+      "rank": "全加最親民學費 (CAD $23k/年) 之食品科學與健康本科",
+      "planBShort": "香港本地自資院校 vs Manitoba 4年 ~88–102萬",
+      "planB": "對中游學生而言，農食科學配合曼省移民極為搶手且競爭遠低於商科／CS。",
+      "alternatives": "加拿大同級：Alberta ALES、UBC Food Nutrition & Health；澳洲護理：Deakin/La Trobe。",
+      "advisorTip": "溫尼伯冬季較寒冷，但超低學費＋友善門檻＋MPNP 移民令其成為全加最務實選擇！"
+    }
+  ]
+}

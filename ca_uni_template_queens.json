@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "皇后大學",
+    "name_en": "Queen's University",
+    "region": "加拿大（第 2 批：醫博／頂尖商科工程）",
+    "city": "金斯頓 (安大略省)",
+    "qs_world_2026": 191,
+    "tuition_policy": "2025/26–26/27 估算：文理 $44.8k、CS $54.8k、工程 $59.3k、Smith 商科 $60.8k–$63.1k；2026/27 官方宿餐全包 $11.9k–$19.2k",
+    "admissions_update_2026_27": "Smith 商科須 DSE M1/M2 Lv 5＋Supp App；工程 Year 2 保證入心儀分流；⚠️ 安省醫學院 95% 限本地生且非 MCHK",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "QBridge (8週暑期加速 / 學期英語銜接)",
+        "文理學院 IB 28+ 直入"
+      ],
+      "provider": "Queen's School of English (QBridge)",
+      "min_hkdse": "QBridge 供學術已達標但英語略差者；文理學院直入基線僅 IB 28 / DSE 均分 Lv 4",
+      "duration_impact": "8 週暑期 QBridge 零額外年期！",
+      "tuition_estimate": "待核",
+      "budget_delta_hkd": "暑期 8 週 QBridge 不增學年；文理學院 4 年僅 ~HK$155 萬",
+      "progression_note": "文理學院與 QBridge 銜接順暢；Smith 商科競爭極高。",
+      "advisor_tip": "8 週暑期 QBridge 讓英文只差半級的學生準時開學，唔使白等一年！"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "皇后大學 官方本科招生／課程主頁",
+        "url": "https://www.queensu.ca/admission/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "QUE-SMITH",
+      "fac": "Smith 商學院",
+      "zh": "史密斯商業學士 (Smith Commerce BCom 4年 🏆 加拿大投行神商！)",
+      "en": "Smith School of Business (BCom) [4 yrs, Kingston]",
+      "years": 4,
+      "median": "HKDSE 須必修數＋M1 或 M2 達 Level 5 ＋ 強制 Supp App；IB 須英文及數學 ≥ 5（不收 Math AI SL！）＋ Supp App",
+      "ib": "高分競爭（不收 AI SL＋Supp App）",
+      "interview": "強制補充申請 (Supplementary Essay / Video)",
+      "tuitionNote": "2025/26–26/27 Y1–2 估算 ~CAD $60,839–$63,106/年（高年級確數待核）＋ 金斯頓宿舍包餐 $15.7k–$19.2k → 4 年約 HK$185–210 萬",
+      "salary": "🏆 與 Western Ivey 並列「加拿大華爾街／Bay Street 投行與 MBB 顧問兩大第一目標校」！",
+      "career": "紐約／多倫多／香港投資銀行 (IBD)、頂級策略顧問 (MBB)、私募基金 (PE)、四大",
+      "accreditation": "Smith School of Business 獲國際雙重認證 (AACSB/EQUIS)，校友網絡全加最緊密！",
+      "rank": "🏆 加拿大公認前 2 名本科神商（與 Ivey 齊名），學費比多大 Rotman 仲平一截！",
+      "planBShort": "U of T Rotman (~220萬) vs Queen's Smith 4年 ~185–210萬",
+      "planB": "首年直入商學院（毋須如 Ivey 等 Year 3 才進商學院！），且金斯頓宿舍包餐透明清晰。",
+      "alternatives": "加拿大同級：Western Ivey HBA、U of T Rotman、McGill Desautels、UBC Sauder。",
+      "advisorTip": "💡 投行志願者首選：Queen's Smith 4 年直入商學院＋強大校友內推，記得 DSE 數學 M1/M2 須達 Level 5！"
+    },
+    {
+      "code": "QUE-ENG",
+      "fac": "Smith 工程學院",
+      "zh": "工程與應用科學 (BASc 4年 ＋ QUIP 12–16 個月帶薪實習 🏆 HKIE 互認)",
+      "en": "Smith Engineering (BASc + QUIP Internship) [4 yrs, Kingston]",
+      "years": 4,
+      "median": "須數理化先修；HKDSE 4 核心＋≥2 甲/丙類選修；IB 28+ 基線（工程實錄更高）",
+      "ib": "競爭高（須數理化）",
+      "interview": "無須強制面試",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $59,284/年（32.2 學分，比多大/滑鐵盧工程平 CAD $11k–$15k/年！）＋ 金斯頓宿餐 $15.7k–$19.2k → 4 年約 HK$180–200 萬（扣 QUIP 實習年薪更抵！）",
+      "salary": "QUIP (Queen's Undergraduate Internship Program) 提供 12–16 個月連續帶薪企業實習，年薪普遍 CAD $45k–$60k+！",
+      "career": "機械／土木／礦業／電機／電腦工程師、北美工程顧問、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "全加最具凝聚力工程社群（Year 1 共通大一，Year 2 自由保證入讀任何工程分流！）",
+      "planBShort": "U of T 工程 (~225萬) vs Queen's 工程 4年 ~180–200萬",
+      "planB": "Queen's 承諾 Year 1 過關後 Year 2【100% 保證入讀心儀工程專科】（免爭分流！），且 4 年省約 HK$25–35 萬！",
+      "alternatives": "加拿大同級：U of T Eng、Waterloo Eng、UBC Eng、Western Eng。",
+      "advisorTip": "對不想 Year 1 結束還要拼死爭奪電腦／機械分流的工程學生，Queen's「保證分流」超有安全感！"
+    },
+    {
+      "code": "QUE-CS",
+      "fac": "電腦學院",
+      "zh": "電腦科學 (BCmp Hons 4年 ＋ QUIP 實習)",
+      "en": "Computing (BCmp Hons + QUIP) [4 yrs, Kingston]",
+      "years": 4,
+      "median": "須英文及數學先修；HKDSE 4 核心＋≥2 選修（均分約 Lv 4+ 起）；IB 28+ 基線（實錄更高）",
+      "ib": "約 32–36 分級",
+      "interview": "無須強制面試",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $54,808/年 ＋ 金斯頓宿舍包餐 → 4 年約 HK$168–188 萬（扣 QUIP 實習更抵！）",
+      "salary": "可透過 QUIP 完成 12–16 個月帶薪科技公司實習",
+      "career": "軟件工程師、AI 與生物資訊、遊戲開發、網絡安全",
+      "accreditation": "加拿大傳統名牌電腦學院",
+      "rank": "比多大／滑鐵盧 CS 便宜逾 HK$40 萬，且金斯頓湖濱大學城安全純樸",
+      "planBShort": "U of T / Waterloo CS (~220萬) vs Queen's CS 4年 ~168–188萬",
+      "planB": "收分與學費均比多大／滑鐵盧友善，適合穩健型理科生。",
+      "alternatives": "加拿大同級：UBC CS ($53.1k)、Western CS ($55.2k)、McMaster CS ($56.2k)。",
+      "advisorTip": "金斯頓位於多倫多與滿地可之間，校園安全純粹且 2026/27 宿餐定價完全透明 ($11.9k–$19.2k)。"
+    },
+    {
+      "code": "QUE-BHSC",
+      "fac": "健康科學院",
+      "zh": "健康科學 (BHSc 4年 ⚠️ 留意安省醫科 95% 本地生法例)",
+      "en": "Bachelor of Health Sciences (BHSc) [4 yrs, Kingston]",
+      "years": 4,
+      "median": "IB 完整文憑（英、生、化、數均須 ≥ 4）；HKDSE 4 核心＋≥2 選修",
+      "ib": "28+ 起（生/化/數 ≥ 4）",
+      "interview": "視申請須補充材料",
+      "tuitionNote": "⚠️ 參考學費 ~CAD $35,768/年（次級來源，面授 vs 網課費率待上 queensu.ca 核實！）＋ 宿餐 → 估算約 HK$125–155 萬",
+      "salary": "生物醫學研究、公共衛生、醫療管理（有加籍者可衝刺醫科）",
+      "career": "醫療政策與管理、生物醫藥科研、或赴英澳讀學士後醫科／物理治療",
+      "accreditation": "⚠️ 同受安省 95% 醫學院本地生法例限制，且 Queen's MD 不在香港 MCHK 名單內！",
+      "rank": "翻轉課堂互動式健康科學本科，深受本地及國際學生歡迎",
+      "planBShort": "純國際生讀醫：建議優先選英國／澳洲直入醫科！",
+      "planB": "如確認面授學費在 $36k–$45k 區間，屬安省高性價比生命健康本科。",
+      "alternatives": "加拿大同級：McMaster BHSc / Life Sci、Western BMSc。",
+      "advisorTip": "報讀前務必上 queensu.ca 核實面授版與網上版 BHSc 的準確國際學費！"
+    },
+    {
+      "code": "QUE-ECON",
+      "fac": "文理學院",
+      "zh": "經濟學 / 文理學士 (BA / BSc 4年 🏆 僅 CAD $44.8k！)",
+      "en": "Economics / Arts & Science (BA / BSc) [4 yrs, Kingston]",
+      "years": 4,
+      "median": "HKDSE 4 核心＋≥2 甲/丙類選修（一般均分 Lv 4 級）；IB 最低 28（不含加分）",
+      "ib": "28+ 分起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2025/26–26/27 官方確認僅 CAD $44,810/年（含雜費 ~$47.3k）＋ 金斯頓宿餐 → 4 年約 HK$145–165 萬！",
+      "salary": "Queen's 經濟系歷史悠久（加拿大央行多位高層母校），金融與政府政策口碑極佳",
+      "career": "銀行與金融分析、經濟研究、公共政策、企業管理、繼續攻讀法律 JD",
+      "accreditation": "加拿大最傳統頂尖文理學院之一",
+      "rank": "IB 28+ / DSE Lv 4 級即可直入加拿大百年名校經濟系！",
+      "planBShort": "U of T 經濟 (~205萬) vs Queen's 經濟 4年 ~145–165萬",
+      "planB": "比多大文理學院 4 年省逾 HK$45–50 萬，是預算控管極佳的安省名校之選！",
+      "alternatives": "加拿大同級：Alberta/Calgary Economics ($30.8k)、UBC BA Economics ($51.5k)。",
+      "advisorTip": "對於成績中上（DSE Lv 4 / IB 28–32）的文商科港生，Queen's 文理學院既體面又省錢！"
+    }
+  ]
+}

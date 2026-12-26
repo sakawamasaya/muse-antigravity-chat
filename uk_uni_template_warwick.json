@@ -21,7 +21,25 @@
       "budget_delta_hkd": "+約 HK$37–42 萬",
       "progression_note": "僅設 IFY，不設 IY1；達標銜接華威商經、法、數理等本科。",
       "advisor_tip": "非倫敦生活費較省，適合穩步衝刺華威商學院與經濟系。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "華威大學 官方本科招生／課程主頁",
+        "url": "https://warwick.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "count": 8,
   "programmes": [

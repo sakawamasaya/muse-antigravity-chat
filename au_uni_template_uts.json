@@ -21,7 +21,25 @@
       "budget_delta_hkd": "Diploma 比直讀 UTS Year 1 省逾 HK$6–9 萬！",
       "progression_note": "涵蓋商科、IT、工程、設計直駁 UTS Year 2。",
       "advisor_tip": "對想在雪梨市中心讀書但差少少直入的中游生，UTS College 是最強捷徑。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "雪梨科技大學 官方本科招生／課程主頁",
+        "url": "https://www.uts.edu.au/study"
+      },
+      {
+        "label": "香港護士管理局 (NCHK)",
+        "url": "https://www.nchk.org.hk/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

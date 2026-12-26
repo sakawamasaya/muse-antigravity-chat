@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "麥克馬斯特大學",
+    "name_en": "McMaster University",
+    "region": "加拿大（第 2 批：醫博／頂尖商科工程）",
+    "city": "漢密爾頓 (安大略省)",
+    "qs_world_2026": 173,
+    "tuition_policy": "2025/26–26/27 估算：Life Sci $47.5k、商科 $50k、BHSc $54k、CS $56.2k、工程 $69.4k；膳食 $7.3k–$8k",
+    "admissions_update_2026_27": "⚠️ 2025/7 起安省醫學院 ≥95% 限本地居民且 McMaster MD 不在香港 MCHK 名單；工程獲 HKIE 互認",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "MELD (英語銜接條件錄取)",
+        "大學轉學 (Transfer)"
+      ],
+      "provider": "McMaster English Language Development (MELD)",
+      "min_hkdse": "學術已達標但英語未達直錄要求者（轉學 GPA 待核）",
+      "duration_impact": "MELD 8 個月英語銜接＋4 年本科",
+      "tuition_estimate": "待核",
+      "budget_delta_hkd": "+約 1 學年英語預備開支",
+      "progression_note": "完成 MELD 後銜接文理／商科等本科（BHSc 等高競爭科不適用）。",
+      "advisor_tip": "漢密爾頓生活費比多倫多平一大截，且獲香港高才通認可。"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "麥克馬斯特大學 官方本科招生／課程主頁",
+        "url": "https://future.mcmaster.ca/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "MAC-BHSC",
+      "fac": "健康科學院",
+      "zh": "健康科學學士 (BHSc Hons ⚠️ 加拿大 #1 醫預科但國際生難升安省醫科！)",
+      "en": "Bachelor of Health Sciences (Hons) [4 yrs, Hamilton]",
+      "years": 4,
+      "median": "必含英文、生物、化學 ＋ 極高權重補充申請 (Supp App)；IB 競爭 30–38+（單點待核）；HKDSE 個別評審",
+      "ib": "高分競爭（重 Supp App）",
+      "interview": "極重書面補充申請 (Supplementary Application)",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $54,017/年（單點官方 PDF 待核）＋ 強制膳食 $7.3k–$8k ＋ 住宿 → 4 年約 HK$165–185 萬",
+      "salary": "加拿大最高醫學院升學率醫預科（對有加籍／PR 學生而言！）",
+      "career": "持有加籍／安省居民身分者衝刺醫學院；純國際生多轉攻公共衛生、生物醫藥科研或赴英澳讀學士後醫科",
+      "accreditation": "⚠️ 雙重避坑：① 2025/7/1 起安省法例規定醫學院 ≥95% 限安省居民、≤5% 限其他加籍/PR（純國際生基本無法報讀）；② McMaster MD 不在香港 MCHK 特別註冊名單內！",
+      "rank": "加拿大最神級健康科學本科，且 McMaster 獲香港高才通 (TTPS) 認可",
+      "planBShort": "純國際生讀醫：請改選英國 5 年或澳洲 Monash 5 年 MCHK 認可醫科！",
+      "planB": "如果子女沒有加拿大公民／PR，勿將 BHSc 當作讀醫直通車；改報英國／澳洲醫科更直接省錢！",
+      "alternatives": "純國際生讀醫：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "💡 2025/7 安省新法例避坑：安省全部公立醫學院 95%+ 留給本地生，無加籍港生報 Pre-Med 前必先看清出路！"
+    },
+    {
+      "code": "MAC-ENG",
+      "fac": "工程學院",
+      "zh": "榮譽工程學士 (BEng 4–5年 ＋ Co-op 🏆 HKIE 互認！)",
+      "en": "Engineering (BEng / iBioMed) [4–5 yrs + Co-op, Hamilton]",
+      "years": 4,
+      "median": "必含英文、微積分、化學、物理（iBioMed 須生物＋Supp App）；IB 30–38+；HKDSE 4 核心＋2 選修",
+      "ib": "30–38+ 區間",
+      "interview": "視分流須補充申請",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $69,354/年（37 學分；iBioMed ~$73,284）＋ 漢密爾頓生活費 → 4 年約 HK$205–230 萬（可加 12–16 個月帶薪 Co-op 回補！）",
+      "salary": "安省第二大工程 Co-op 項目（僅次滑鐵盧！），就業與實習薪金表現亮麗",
+      "career": "生物醫學工程 (iBioMed)、機械／電機／土木／軟件工程師、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "QS #173；加拿大工程 Co-op 強權，且入選香港高才通 (TTPS) 名單",
+      "planBShort": "U of T / Waterloo 工程 vs McMaster 工程 Co-op",
+      "planB": "漢密爾頓生活費比多倫多平一大截，且距多倫多僅 1 小時車程，實習與求職資源共享。",
+      "alternatives": "加拿大同級：Waterloo Eng、U of T Eng、Queen's Eng、Calgary Eng ($41.5k！)。",
+      "advisorTip": "McMaster 的 iBioMed（工程＋健康科學雙跨界）屬全北美罕見王牌，對愛生物又愛工程的學生極具吸引力！"
+    },
+    {
+      "code": "MAC-CS",
+      "fac": "工程學院 / 電腦",
+      "zh": "電腦科學 (BASc 4年 ＋ Co-op)",
+      "en": "Computer Science (BASc) [4 yrs + Co-op, Hamilton]",
+      "years": 4,
+      "median": "須英文＋高階數學/微積分（競爭門檻約 90 中段%；具體 HKDSE/IB 單點待核）",
+      "ib": "高分競爭",
+      "interview": "視年度須補充申請",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $56,233/年（比多大 CS 平逾 CAD $15k/年！）＋ 生活費 → 4 年約 HK$170–190 萬（可扣 Co-op 收入！）",
+      "salary": "安省科技走廊 (多倫多–漢密爾頓–滑鐵盧) 實習與軟件就業便利",
+      "career": "軟件工程師、AI 與數據開發、金融科技、網絡安全",
+      "accreditation": "隸屬工程學院，重視實戰項目與 Co-op 帶薪實習",
+      "rank": "比多大／滑鐵盧 CS 學費每年省逾 HK$8–10 萬，性價比甚高",
+      "planBShort": "U of T / Waterloo CS (~220萬) vs McMaster CS 4年 ~170–190萬",
+      "planB": "4 年總開支省約 HK$35–50 萬，同時享安省科技黃金走廊 Co-op 機會。",
+      "alternatives": "加拿大同級：UBC CS ($53.1k)、Western CS ($55.2k)、Calgary CS ($30.8k！)。",
+      "advisorTip": "對預算在 HK$170–185 萬、目標留安省做 IT 的理科生，McMaster CS 是極務實的選擇。"
+    },
+    {
+      "code": "MAC-BCOM",
+      "fac": "DeGroote 商學院",
+      "zh": "商業學士 (DeGroote Commerce BCom 4年 ＋ 實習)",
+      "en": "DeGroote School of Business (BCom) [4 yrs + Internship]",
+      "years": 4,
+      "median": "須英文＋微積分/高階函數（具體 HKDSE/IB 單點待核）",
+      "ib": "約 30–34 分級",
+      "interview": "可選補充申請",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $50,003/年（比 Rotman / Smith 平 CAD $12k–$22k/年！）＋ 漢密爾頓生活費 → 4 年約 HK$155–175 萬",
+      "salary": "可選 12–16 個月帶薪企業實習年 (Commerce Internship Program)，多倫多 Big 4 與銀行認受性佳",
+      "career": "四大會計師樓 (Big 4)、商業銀行、企業財務、市場營銷與人力資源",
+      "accreditation": "AACSB 認證商學院，CPA Canada 路徑",
+      "rank": "安省性價比極高的名校商科，比多大 Rotman 4 年省逾 HK$50 萬！",
+      "planBShort": "U of T Rotman (~220萬) vs McMaster DeGroote 4年 ~155–175萬",
+      "planB": "適合中上商科生，兼享香港高才通 (TTPS) 認證校名！",
+      "alternatives": "加拿大同級：Alberta BCom、Calgary Haskayne ($36.1k)、Western BMOS ($60.1k)。",
+      "advisorTip": "想在安省讀商科又不想花逾 200 萬，DeGroote 是非常穩健的財務選擇。"
+    },
+    {
+      "code": "MAC-SCI",
+      "fac": "理學院",
+      "zh": "生命科學 (Life Sciences BSc 4年)",
+      "en": "Life Sciences (BSc) [4 yrs, Hamilton]",
+      "years": 4,
+      "median": "須英文、數學及生/化/物（IB 30+ 起；HKDSE 4 核心＋2 選修）",
+      "ib": "30+ 起",
+      "interview": "無須補充申請",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $47,535/年 ＋ 生活費 → 4 年約 HK$148–165 萬",
+      "salary": "生命科學科研、藥廠與健康產業基礎學位（Year 2 分流至神經科學／生物化學等）",
+      "career": "生物科技研發、臨床試驗、藥企、深造碩博或海外醫護專業",
+      "accreditation": "McMaster 生命與醫學科研長期穩居全加前 3",
+      "rank": "門檻遠較 BHSc 親民（免 Supp App），4 年約 HK$155 萬",
+      "planBShort": "香港本地理學 vs McMaster 4年 ~148–165萬",
+      "planB": "Year 1 通才打底，Year 2 自由分流專攻方向，適合探索型理科生。",
+      "alternatives": "加拿大同級：UBC Life Sciences、Alberta General Science ($41.9k)。",
+      "advisorTip": "若純為興趣讀生物科研十分合適；若為讀醫則記緊安省 95% 本地生法例限制！"
+    }
+  ]
+}

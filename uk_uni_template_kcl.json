@@ -21,7 +21,37 @@
       "budget_delta_hkd": "+約 HK$42–46 萬（1 年學費＋倫敦生活費）",
       "progression_note": "僅設 IFY，不設 IY1；達標銜接 KCL Year 1。",
       "advisor_tip": "規劃 KCL 預科記得將 4 年總預算拉高約 45 萬港元。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "倫敦國王學院 官方本科招生／課程主頁",
+        "url": "https://www.kcl.ac.uk/study/undergraduate/courses"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港牙醫管理委員會 (DCHK)",
+        "url": "https://www.dchk.org.hk/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "count": 9,
   "programmes": [

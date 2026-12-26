@@ -20,7 +20,25 @@
       "budget_delta_hkd": "IFY +約 HK$30–36 萬；IY1 淨增極少",
       "progression_note": "商業/管理/心理等熱門科門檻友善。",
       "advisor_tip": "Exeter ISC 學費親民，但記得預留較高的實際租屋生活費。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "埃克塞特大學 官方本科招生／課程主頁",
+        "url": "https://www.exeter.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 7,
   "programmes": [

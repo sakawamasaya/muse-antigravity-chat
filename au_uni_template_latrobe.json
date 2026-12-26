@@ -21,7 +21,25 @@
       "budget_delta_hkd": "+約 HK$25–30 萬（Bendigo Cat 3 超低生活費）",
       "progression_note": "升讀大學本科後可申高達 25% High Achiever 獎學金。",
       "advisor_tip": "Bendigo 屬偏遠地區 Cat 3，留澳 PR 優勢最大！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "拉籌伯大學 官方本科招生／課程主頁",
+        "url": "https://www.latrobe.edu.au/study"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港言語治療師公會 (HKIST)",
+        "url": "https://www.hkist.org.hk/"
+      },
+      {
+        "label": "香港牙醫管理委員會 (DCHK)",
+        "url": "https://www.dchk.org.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

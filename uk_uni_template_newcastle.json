@@ -20,7 +20,29 @@
       "budget_delta_hkd": "+約 HK$34–38 萬",
       "progression_note": "IY1 開設情況待核；房租比倫敦平高達 65%。",
       "advisor_tip": "低生活費令預科總開支極度可控。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "紐卡素大學 官方本科招生／課程主頁",
+        "url": "https://www.ncl.ac.uk/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港言語治療師公會 (HKIST)",
+        "url": "https://www.hkist.org.hk/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 6,
   "programmes": [

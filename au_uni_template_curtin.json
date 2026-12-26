@@ -20,7 +20,21 @@
       "budget_delta_hkd": "比直讀 Year 1 更省，且零時差！",
       "progression_note": "涵蓋商科、建築、IT、工程及健康科學銜接。",
       "advisor_tip": "英文只有 DSE Lv 3 的學生可經 Curtin College 順暢升讀澳洲名校！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "科廷大學 官方本科招生／課程主頁",
+        "url": "https://www.curtin.edu.au/study/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

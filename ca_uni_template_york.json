@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "約克大學",
+    "name_en": "York University",
+    "region": "加拿大（第 3 批：高性價比＋中游逆襲 Co-op / UTP）",
+    "city": "多倫多 / 萬錦 (安大略省)",
+    "tuition_policy": "估算：運動科學 ~$35k–$40k、CS/電影/經濟 ~$37k–$40k、Schulich BBA ~$40k–$44k、工程 ~$47k；多倫多生活費 $15k–$25k",
+    "admissions_update_2026_27": "Schulich BBA 50/50 重成績＋領袖文書；Lassonde 工程獲 CEAB→HKIE 互認；Osgoode JD 須本科後報讀",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "YUELI Integrated Year One (IYO, IELTS 5.5–6.0)",
+        "YUELI Academic Program / Destination York"
+      ],
+      "provider": "York University English Language Institute (YUELI)",
+      "min_hkdse": "學術達標但英語 IELTS 5.5–6.0 可入 IYO（注意 Schulich BBA 須直接達全英語標準）",
+      "duration_impact": "IYO 同步修讀大一學分，維持 4 年畢業！",
+      "tuition_estimate": "待核（本科本身已屬多倫多最平名校檔次！）",
+      "budget_delta_hkd": "IYO 零額外年期，Schulich 比多大 Rotman 4 年更省足 HK$65–80 萬！",
+      "progression_note": "Lassonde 工程／CS／文理／商經均支援 YUELI 銜接。",
+      "advisor_tip": "💡 多倫多最強性價比：Schulich BBA 名氣享譽全球，學費卻只需 Rotman 六折！"
+    },
+    "official_sources": [
+      {
+        "label": "York 官方未來學生招生網",
+        "url": "https://futurestudents.yorku.ca"
+      },
+      {
+        "label": "York 官方課程與學費表",
+        "url": "https://students.yorku.ca/course-and-program-fees"
+      },
+      {
+        "label": "Schulich 商學院 BBA 官網",
+        "url": "https://schulich.yorku.ca/programs/bba"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "YRK-SCHULICH",
+      "fac": "Schulich 商學院",
+      "zh": "舒立克商業學士 (Schulich BBA / iBBA 4年 🏆 僅 $40k–$44k！)",
+      "en": "Schulich School of Business (BBA / iBBA) [4 yrs, Toronto]",
+      "years": 4,
+      "median": "競爭均分約 90 初–中段% ＋ 強制 50/50 補充申請（領袖履歷＋視像面試＋限時寫作）；須英文＋數學；英文須直接達標（一般不經 YUELI）",
+      "ib": "高分競爭（50/50 重領袖文書）",
+      "interview": "強制領袖申請表 ＋ 視像面試 ＋ 限時寫作",
+      "tuitionNote": "🏆 2025/26–26/27 估算僅 ~CAD $40,000–$44,000/年（比同城多大 Rotman 每年平足 CAD $25k–$30k！！）＋ 多倫多生活費 $15k–$25k → 4 年僅約 HK$140–165 萬！",
+      "salary": "🏆 加拿大極具全球知名度的頂級商學院（MBA/BBA 雙王牌），多倫多 Bay Street 與 Big 4 頂級目標校！",
+      "career": "投資銀行、四大會計師樓 (Big 4)、管理顧問、跨國企業管培生與國際商務 (iBBA)",
+      "accreditation": "Schulich 商學院為加拿大頂級國際商學院品牌（設 Keele 及萬錦 Markham 新校區！）",
+      "rank": "🏆 多倫多「半價讀頂級神商」！比 Rotman 4 年省足 HK$65–80 萬，名氣卻享譽全球！",
+      "planBShort": "U of T Rotman (~220萬) vs York Schulich 4年 ~140–165萬",
+      "planB": "對想留在多倫多讀一線名牌商學院、又不想花逾 200 萬的中產家庭，Schulich 是無可爭議的性價比之王！",
+      "alternatives": "加拿大同級：U of T Rotman、Queen's Smith、Western Ivey、UBC Sauder。",
+      "advisorTip": "💡 多倫多最強性價比神商：Schulich 學費僅 Rotman 約 6 折，而且萬錦 (Markham) 華人社區極便利！"
+    },
+    {
+      "code": "YRK-LASS",
+      "fac": "Lassonde 工程學院",
+      "zh": "工程學 (BEng) / 電腦科學 (BSc 4年 ＋ Co-op 🏆 CS 僅 $38k！)",
+      "en": "Lassonde School of Engineering (BEng / CS BSc + Co-op) [4 yrs, Toronto]",
+      "years": 4,
+      "median": "競爭均分 80 初%+（門檻親切！）；工程須數理化（IB HL Math AA + 物理 + 化學）；DSE 均分約 Lv 4+",
+      "ib": "約 28–32 分級（工程須 HL 數物化）",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2025/26–26/27 估算：CS 僅 ~CAD $38,000/年、工程 ~CAD $47,000/年（比多大工程平 CAD $25k/年！）＋ 生活費 → 4 年 CS 約 HK$130–150 萬、工程約 HK$150–170 萬！",
+      "salary": "多倫多及萬錦科技園區 Co-op 實習便利，極重項目實作 (Project-based learning)",
+      "career": "軟件工程師、太空與測繪工程、土木／機械／電機工程師、香港註冊工程師",
+      "accreditation": "🏆 Lassonde BEng 獲加拿大 CEAB 認證 → 屬《華盛頓協議》銜接香港 HKIE（具體年期表待核）！",
+      "rank": "多倫多區內最親民學費的 CEAB 認可工程與 CS Co-op 學院！",
+      "planBShort": "U of T 工程/CS (~225萬) vs York Lassonde 4年 ~130–170萬",
+      "planB": "比多大省逾 HK$55–80 萬，且可經 YUELI Integrated Year One (IELTS 5.5–6.0) 銜接！",
+      "alternatives": "加拿大同級：McMaster Eng/CS、SFU CS ($39.8k)、Calgary CS ($30.8k)。",
+      "advisorTip": "成績 80 分出頭、預算約 HK$140–160 萬又想留多倫多讀 CS/工程的港生，Lassonde 極適合！"
+    },
+    {
+      "code": "YRK-FILM",
+      "fac": "藝術媒體學院 (AMPD)",
+      "zh": "電影製作 / 數碼媒體 (BFA / BA 4年 🏆 全加頂級電影學院)",
+      "en": "Film Production / Digital Media (AMPD — BFA / BA) [4 yrs, Toronto]",
+      "years": 4,
+      "median": "一般 IB 24–28+ / DSE Lv 4 級；BFA 電影製作須作品集／甄選（細則待核）",
+      "ib": "24–28+ 起（重作品集）",
+      "interview": "BFA 須提交創意作品集／評核",
+      "tuitionNote": "2025/26–26/27 估算 ~CAD $38k–$40k+/年（另計拍片製作費）＋ 多倫多生活費 → 4 年約 HK$135–155 萬",
+      "salary": "多倫多為北美第三大影視拍攝基地（僅次荷里活與紐約，被稱「北方荷里活」！）",
+      "career": "電影導演／製片／剪接、串流平台 (Netflix Canada) 製作、數碼視覺互動設計",
+      "accreditation": "加拿大歷史最悠久及最著名大學電影學院之一",
+      "rank": "北美頂尖電影製作名校，4 年預算遠低於美國 NYU/USC 電影系（省逾 HK$150 萬！）",
+      "planBShort": "美國電影名校 (~300萬+) vs York 電影 4年 ~135–155萬",
+      "planB": "比美國電影系便宜一半以上，同時身處北美核心影視拍攝市場！",
+      "alternatives": "加拿大同級：Concordia Film Animation ($32.1k)、TMU (Ryerson) Film；英國：Bournemouth。",
+      "advisorTip": "熱愛拍片影視但不想赴美花 300 萬，多倫多 York 電影系是北美性價比極佳的選擇！"
+    },
+    {
+      "code": "YRK-KIN",
+      "fac": "健康學院",
+      "zh": "運動機能與健康科學 (Kinesiology & Health Science 4年)",
+      "en": "Kinesiology & Health Science (BSc / BA) [4 yrs, Toronto]",
+      "years": 4,
+      "median": "IB 24–28+ / DSE Lv 4 級（BSc 須理科先修，單點待核）",
+      "ib": "24–28+ 起",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 估算僅 ~CAD $35k–$40k/年 ＋ 多倫多生活費 → 4 年約 HK$125–148 萬",
+      "salary": "全加規模最大、口碑極佳之運動機能學系，內設專業實習 (Practicum)",
+      "career": "運動復康治療師、體能與健康管理、深造物理治療／職業治療／脊醫碩士",
+      "accreditation": "加拿大運動科學與復康領域老牌強校",
+      "rank": "多倫多區內學費最親民 (CAD $35k–$40k) 之大型健康與運動科學系",
+      "planBShort": "香港體育/健康科學 vs York 4年 ~125–148萬",
+      "planB": "門檻友善，非常適合中游學生留多倫多讀健康科學並鋪路未來醫療復康碩士。",
+      "alternatives": "加拿大同級：Calgary Kinesiology ($30.8k, QS #15)、Alberta Kinesiology (QS #7)。",
+      "advisorTip": "同樣可利用 YUELI 英語銜接課程過渡，對英文稍弱的港生極友善。"
+    },
+    {
+      "code": "YRK-ECON",
+      "fac": "文理與專業研究學院",
+      "zh": "金融與商業經濟 (BA 4年) · Osgoode 法學院 (JD 學士後備註)",
+      "en": "Financial & Business Economics (BA) [4 yrs] · Osgoode Hall Law (JD Note)",
+      "years": 4,
+      "median": "IB 24–28+ / DSE Lv 4 級（須數學）；Osgoode 法學院為學士後 JD（須本科學位＋LSAT，非高中直錄）",
+      "ib": "24–28+ 起",
+      "interview": "本科免面試",
+      "tuitionNote": "2025/26–26/27 本科估算僅 ~CAD $37k–$40k/年（Osgoode JD 2026/27 確數待核）＋ 多倫多生活費 → 4 年本科約 HK$130–148 萬",
+      "salary": "商經與金融分析，並鄰近全加頂級普通法殿堂 Osgoode Hall Law School",
+      "career": "金融與經濟分析、企業財務、銀行業、日後衝刺 Osgoode 法學院 JD (普通法可轉考香港 PCLL)",
+      "accreditation": "Osgoode Hall Law School 屬加拿大頂尖普通法法學院（回港須考 PCLL Conversion）",
+      "rank": "多倫多極友善門檻之商經本科，4 年僅約 HK$135–148 萬！",
+      "planBShort": "U of T 經濟 (~205萬) vs York 金融經濟 4年 ~130–148萬",
+      "planB": "比多大文理學院 4 年省逾 HK$60 萬，且可經 YUELI Integrated Year One 入學！",
+      "alternatives": "加拿大同級：Calgary Economics ($30.8k)、Concordia Economics ($36.6k)、SFU Economics。",
+      "advisorTip": "對成績中游、目標留多倫多讀商經並長線進修法學院的學生，York 門檻與預算都極親民！"
+    }
+  ]
+}

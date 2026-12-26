@@ -20,7 +20,21 @@
       "budget_delta_hkd": "+約 HK$34–38 萬",
       "progression_note": "IY1 開設情況待核；達標銜接全球 #1 發展研究、商法及 AI。",
       "advisor_tip": "DSE 443 學生可穩陣透過 Sussex ISC 進入 QS 全球第一專科！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "薩塞克斯大學 官方本科招生／課程主頁",
+        "url": "https://www.sussex.ac.uk/study/undergraduate"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "西門菲沙大學",
+    "name_en": "Simon Fraser University (SFU)",
+    "region": "加拿大（第 3 批：高性價比＋中游逆襲 Co-op / UTP）",
+    "city": "本拿比 / 溫哥華 (卑詩省)",
+    "tuition_policy": "按學分計費：標準 ~$38.9k、CS ~$39.8k、工程 ~$40.4k+、Beedie ~$44.8k/年（上限調整 ≤ 6%）；宿餐 ~$15k/年",
+    "admissions_update_2026_27": "HKDSE 3 核心＋2 選修均分約 Lv 4；Co-op 工作期免學費（僅收 $932 實習費）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "FIC UTP Stage II (國際大一 → 直駁 SFU Year 2!)"
+      ],
+      "provider": "Fraser International College (FIC — 校園內)",
+      "min_hkdse": "英文 Lv 4 直入 / Lv 3 整合班；BA 文科 4 科均分僅 Lv 3 (最低 Lv 2)！",
+      "duration_impact": "零額外年期（維持 4 年準時畢業！）",
+      "tuition_estimate": "CAD $1,305–$1,357/學分 → 30 學分 ~CAD $39.2k–$40.7k",
+      "budget_delta_hkd": "與直讀 Year 1 學費幾乎相同，免多花 1 年預科錢！",
+      "progression_note": "達標直接升讀 SFU Beedie / CS / 工程 / 文理 Year 2。",
+      "advisor_tip": "💡 溫哥華中游首選：DSE 均分 Lv 3＋英文 Lv 3 即可經 FIC 無縫入讀溫哥華名校 SFU！"
+    },
+    "official_sources": [
+      {
+        "label": "SFU 官方本科招生主頁",
+        "url": "https://www.sfu.ca/students/admission"
+      },
+      {
+        "label": "SFU 官方學費與行事曆",
+        "url": "https://www.sfu.ca/students/calendar/"
+      },
+      {
+        "label": "FIC 國際大一官方入學要求",
+        "url": "https://www.fraseric.ca/admission-requirements/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "SFU-BEEDIE",
+      "fac": "Beedie 商學院",
+      "zh": "比迪商學士 (Beedie BBA 4年 ＋ Co-op)",
+      "en": "Beedie School of Business (BBA + Co-op) [4 yrs, Burnaby/Vancouver]",
+      "years": 4,
+      "median": "HKDSE 3 核心＋2 甲類選修（均分約 Lv 4，須數學＋強制 Supp App）；IB 須 Math AA HL/SL 或 AI HL；IELTS 6.5 (6.0)",
+      "ib": "完整文憑（須 Math AA 或 AI HL）",
+      "interview": "強制補充申請 (Supplemental Application)",
+      "tuitionNote": "2025/26–26/27：低年級 $1,263/學分、高年級 $1,492/學分 → ~CAD $39k–$44.8k/年（比 UBC Sauder 平逾 CAD $22k/年！）＋ 溫哥華宿餐 ~$15k → 4 年約 HK$135–155 萬",
+      "salary": "溫哥華頂尖商科 Co-op 網絡，Big 4、銀行與亞太貿易企業認受性高",
+      "career": "四大會計師樓 (Big 4)、商業銀行、市場營銷、商業分析與企業管理",
+      "accreditation": "AACSB & EQUIS 雙重認證商學院；全加最強綜合大學 Co-op 體系之一",
+      "rank": "🏆 比同城 UBC Sauder 4 年省足 HK$50 萬！且可經 FIC 國際大一直駁 Year 2！",
+      "planBShort": "UBC Sauder (~205萬) vs SFU Beedie 4年 ~135–155萬",
+      "planB": "在溫哥華同樣享 3 年 PGWP 工簽與大溫就業圈，預算卻親民得多！",
+      "alternatives": "加拿大同級：UBC Sauder、York Schulich ($40k–$44k)、Calgary Haskayne ($36.1k)。",
+      "advisorTip": "💡 溫哥華中游首選：Beedie 學費遠低於 UBC Sauder，未達直入亦可透過校園內 FIC (UTP Stage II) 直駁 Year 2！"
+    },
+    {
+      "code": "SFU-CS",
+      "fac": "應用科學院",
+      "zh": "電腦科學 (BSc 4年 ＋ Co-op 🏆 僅 CAD $39.8k！)",
+      "en": "Computing Science (BSc + Co-op) [4 yrs, Burnaby/Vancouver]",
+      "years": 4,
+      "median": "須數學（IB 不收 Math AI SL！）＋ 1 科理科；HKDSE 5 科均分約 Lv 4；IELTS 6.5 (6.0)",
+      "ib": "完整文憑（不收 AI SL）",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27：低年級 $1,263/學分、高年級 $1,328/學分 → ~CAD $38.9k–$39.8k/年 ＋ 宿餐 ~$15k → 4 年僅約 HK$125–142 萬！",
+      "salary": "溫哥華科技圈 (Amazon/Microsoft/EA Games) 核心 Co-op 招募校，實習薪金可觀",
+      "career": "軟件工程師、AI 與電腦視覺、3A 遊戲開發 (EA Burnaby 總部就在隔壁！)",
+      "accreditation": "全北美電腦視覺與多媒體計算科研強校",
+      "rank": "比 UBC CS 4 年省約 HK$35 萬，且鄰近溫哥華遊戲與科技大廠！",
+      "planBShort": "UBC CS (~170萬) vs SFU CS 4年 ~125–142萬",
+      "planB": "未達直入者可經 FIC UTP Stage II 讀完直接升讀 SFU 電腦科學 Year 2！",
+      "alternatives": "加拿大同級：UBC CS、Calgary CS ($30.8k)、Concordia CS ($40.4k)。",
+      "advisorTip": "SFU 電腦系 Co-op 實戰極強，是預算 HK$130–140 萬留溫哥華讀 IT 的絕佳選擇！"
+    },
+    {
+      "code": "SFU-ENG",
+      "fac": "應用科學院",
+      "zh": "工程科學 / 機電一體化 (BASc 4–5年 強制 Co-op 🏆 HKIE 互認)",
+      "en": "Engineering Science / Mechatronics (BASc, Mandatory Co-op) [4–5 yrs]",
+      "years": 4,
+      "median": "須數學＋物理＋化學（HKDSE/IB/A-Level）；IELTS 6.5 (6.0)",
+      "ib": "須數物化",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27：$1,348/學分 → ~CAD $40.4k+/年（工程學分較重）＋ 宿餐 → 4 年約 HK$135–155 萬（扣強制帶薪 Co-op 更抵！）",
+      "salary": "強制 Co-op 確保畢業生手握北美科技／機械／晶片大廠工作經驗",
+      "career": "機械人與機電工程師、晶片與電子系統、軟件工程、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】（具體年期表待核）！",
+      "rank": "全加極少數「強制 Co-op」機電與電子工程強校，學費遠低於 UBC/多大！",
+      "planBShort": "UBC 工程 (~190萬) vs SFU 強制 Co-op 工程 ~135–155萬",
+      "planB": "比 UBC 工程省約 HK$40 萬，且可經 FIC UTP Stage II 銜接！",
+      "alternatives": "加拿大同級：UBC Engineering、Calgary Schulich Eng ($41.5k)、Concordia Eng。",
+      "advisorTip": "SFU Co-op 實習費僅 CAD $932/工作學期（免正價學費），期間賺取的薪金足以覆蓋生活費！"
+    },
+    {
+      "code": "SFU-ACT",
+      "fac": "理學院",
+      "zh": "精算學 / 數學 (BSc 4年 ＋ Co-op)",
+      "en": "Actuarial Science / Mathematics (BSc + Co-op) [4 yrs]",
+      "years": 4,
+      "median": "須高階數學；HKDSE 5 科均分約 Lv 4（單點待核）",
+      "ib": "待核（強數學）",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 標準檔 $1,263/學分 → ~CAD $38,944/年（含雜費；高年級差額待核）＋ 宿餐 → 4 年約 HK$125–140 萬",
+      "salary": "加拿大西岸領先精算學位之一，可配搭 Co-op 進入保險與金融精算界",
+      "career": "保險精算師、風險管理、統計與數據分析師",
+      "accreditation": "SFU 獲 SOA Center of Actuarial Excellence (CAE) 背景",
+      "rank": "溫哥華唯一頂級精算本科，4 年僅約 HK$130 萬！",
+      "planBShort": "Waterloo 精算 (~205萬) vs SFU 精算 4年 ~125–140萬",
+      "planB": "比滑鐵盧省逾 HK$65 萬，且享溫哥華溫和氣候與華人生活圈！",
+      "alternatives": "加拿大同級：Manitoba Actuarial ($23.5k!)、Calgary Actuarial ($30.8k)、Waterloo Actuarial。",
+      "advisorTip": "想在溫哥華讀精算但預算在 HK$135 萬內，SFU 是不二之選！"
+    },
+    {
+      "code": "SFU-SIAT",
+      "fac": "傳媒與創意科技",
+      "zh": "傳播學 / 互動藝術與科技 (SIAT 4年 ＋ Co-op)",
+      "en": "Communication / Interactive Arts & Technology (SIAT + Co-op) [4 yrs]",
+      "years": 4,
+      "median": "SFU 一般入學門檻（HKDSE 5 科均分約 Lv 4；單點待核）；經 FIC 文科僅需 4 科均分 Lv 3！",
+      "ib": "門檻友善",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 標準檔 ~CAD $38,944/年（含雜費）＋ 宿餐 → 4 年約 HK$125–140 萬",
+      "salary": "UX/UI 設計、互動數碼媒體、遊戲設計與科技產品設計極具口碑",
+      "career": "UX/UI 設計師、數碼產品經理、新媒體與廣告傳訊、互動視覺設計",
+      "accreditation": "SIAT 結合設計、編程與人機互動 (HCI)，全加獨樹一幟",
+      "rank": "溫哥華創意科技與 UX 設計王牌，經 FIC 僅需 DSE Lv 3 均分即可叩門！",
+      "planBShort": "香港數碼媒體 vs SFU SIAT 4年 ~125–140萬",
+      "planB": "適合文理兼修、對 UX 設計／新媒體有熱誠的中游港生！",
+      "alternatives": "加拿大同級：Concordia Computation Arts ($32.1k)、York Digital Media ($38k)。",
+      "advisorTip": "SIAT 畢業生在北美科技大廠做 UX/UI 設計師極受歡迎，而且入學門檻遠較純 CS 友善！"
+    }
+  ]
+}

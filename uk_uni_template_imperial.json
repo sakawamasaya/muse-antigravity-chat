@@ -18,7 +18,29 @@
       "budget_delta_hkd": "—",
       "progression_note": "Imperial 不設標準國際預科。",
       "advisor_tip": "理工未達標可轉報 UCL UPC (Science & Eng) 或 Bath / Bristol IFP。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "帝國理工學院 官方本科招生／課程主頁",
+        "url": "https://www.imperial.ac.uk/study/courses/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "total_programmes": 10,
   "programmes": [

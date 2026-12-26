@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "渥太華大學",
+    "name_en": "University of Ottawa (uOttawa)",
+    "region": "加拿大（第 3 批：高性價比＋中游逆襲 Co-op / UTP）",
+    "city": "渥太華 (安大略省 · 首都)",
+    "tuition_policy": "英語班：社科/健康 ~$43.3k、Telfer ~$53.2k、工程/CS $55.7k–$63.2k；🏆 法語沉浸每學期直減 $16k–$18k (年省高達 $36k!)；宿餐 $14k–$22.6k",
+    "admissions_update_2026_27": "4 年英語 MD 列香港 MCHK 名單，但 2026 秋季起安省法例 (O. Reg. 130/25) 規定 ≥95% 限安省居民＋≤5% 其他加籍/PR",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "英語密集預備 (EIP) / 安省學院轉學",
+        "法語沉浸獎學金省錢路徑"
+      ],
+      "provider": "uOttawa Official Languages / Ontario College Transfer",
+      "min_hkdse": "IB 一般 31+ 起（HKDSE 各學院單點待核）",
+      "duration_impact": "視英語銜接年期（轉學視學分）",
+      "tuition_estimate": "社科/健康本身僅 ~$43.3k（法語沉浸更直減逾半！）",
+      "budget_delta_hkd": "具法文基礎者選 French Immersion 4 年可倒慳逾 HK$70 萬！",
+      "progression_note": "首都聯邦政府與科技園 Co-op 實習機會全加名列前茅。",
+      "advisor_tip": "對讀國際學校有法文底子的學生，uOttawa 是全北美最神奇的「半價名校」！"
+    },
+    "official_sources": [
+      {
+        "label": "uOttawa 官方本科招生與先修要求",
+        "url": "https://www.uottawa.ca/study/undergraduate-studies/program-prerequisites-undergraduate-admission"
+      },
+      {
+        "label": "uOttawa 官方學費查詢",
+        "url": "https://www.uottawa.ca/study/fees-financial-support/university-fees"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "OTT-TELFER",
+      "fac": "Telfer 商學院",
+      "zh": "商業學士 (Telfer BCom 4年 ＋ Co-op 🏆 法語沉浸省 $32k/年！)",
+      "en": "Telfer School of Management (BCom + Co-op) [4 yrs, Ottawa]",
+      "years": 4,
+      "median": "IB 一般 31+ 起；A-Level 2 AL + 3 AS/GCSE；HKDSE 認可（各學院單點待核）",
+      "ib": "約 31+ 分起",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 英語班 ~CAD $53,184/年（🏆 選法語沉浸每學期直減 $16,000 ＝ 每年省足 $32,000！）＋ 渥太華宿餐 $14k–$22.6k → 英語班 4 年約 HK$160–185 萬（法語沉浸更低至 HK$85 萬級！）",
+      "salary": "加拿大首都聯邦政府、金融機構與 Big 4 Co-op 資源豐富",
+      "career": "四大會計師樓 (Big 4)、政府與公共金融、企業管理、商業分析",
+      "accreditation": "Telfer 商學院享國際三重認證背景（最新續期細節待核）",
+      "rank": "全北美罕見「法語沉浸自動減免 CAD $32k–$36k/年」超級獎學金機制！",
+      "planBShort": "U of T Rotman (~220萬) vs uOttawa Telfer 4年 ~160–185萬",
+      "planB": "若子女有修法文（如 IB French B），選 French Immersion 直接令 4 年學費砍半以上！",
+      "alternatives": "加拿大同級：McMaster DeGroote ($50k)、York Schulich ($40k–$44k)、Calgary Haskayne ($36.1k)。",
+      "advisorTip": "💡 語言變現神器：家裡孩子如果讀國際學校有法文底子，uOttawa French Immersion 每年直接省 HK$18–20 萬！"
+    },
+    {
+      "code": "OTT-CS",
+      "fac": "工程學院",
+      "zh": "電腦科學 / 軟件工程 (BSc / BASc 4年 ＋ Co-op 🏆 HKIE 互認)",
+      "en": "Computer Science / Software Engineering (BSc / BASc + Co-op) [4 yrs]",
+      "years": 4,
+      "median": "IB 31+ 起（部分數理軌不收 Math AI SL）；HKDSE / A-Level 須數理先修",
+      "ib": "31+ 起",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 英語班 CAD $55.7k–$63.2k/年（🏆 法語沉浸每年直減高達 $36,000！）＋ 宿餐 → 英語班 4 年約 HK$170–200 萬",
+      "salary": "渥太華為「北方矽谷 (Kanata North 科技園，Shopify 總部所在地！)」，Co-op 實習率極高",
+      "career": "軟件工程師 (Shopify/Nokia/聯邦科技部門)、網絡安全、AI 開發、香港註冊工程師",
+      "accreditation": "🏆 軟件工程 BASc 獲加拿大 CEAB 認證 → 屬《華盛頓協議》銜接香港 HKIE（確切年份表待核）！",
+      "rank": "背靠 Shopify 總部與加拿大國防／政府科技圈，Co-op 就業極穩陣！",
+      "planBShort": "Waterloo / U of T CS (~220萬) vs uOttawa 4年 ~170–200萬",
+      "planB": "在加拿大首都享受全國最大規模政府＋科技 Co-op 體系！",
+      "alternatives": "加拿大同級：Carleton CS、SFU CS ($39.8k)、Calgary CS ($30.8k)。",
+      "advisorTip": "渥太華生活節奏舒適安全、科技與政府職位極穩定，非常適合重視穩健留加就業的家庭。"
+    },
+    {
+      "code": "OTT-POL",
+      "fac": "社科 / 法學院",
+      "zh": "政治科學 / 國際發展 / 雙語普通法 (4年 ＋ 首都 Co-op)",
+      "en": "Political Science / Int'l Development / Bilingual Law [4 yrs, Ottawa]",
+      "years": 4,
+      "median": "IB 31+ 起；HKDSE / A-Level 認可（單點待核）",
+      "ib": "31+ 起",
+      "interview": "無須面試",
+      "tuitionNote": "🏆 2025/26–26/27 社科學費僅 ~CAD $43,335/年（雙語法律確數待核）＋ 宿餐 $14k–$22.6k → 4 年約 HK$140–165 萬！",
+      "salary": "步行即達加拿大國會山莊、聯邦政府部門及各國大使館，全加第一政經 Co-op 基地！",
+      "career": "聯邦政府政策分析、國際組織與外交、智庫研究、公關與法律深造",
+      "accreditation": "加拿大首都聯邦政府最高 Co-op 招募量大學",
+      "rank": "全加政政與國際發展最實戰名校，學費僅 CAD $43.3k/年！",
+      "planBShort": "香港政政 vs uOttawa 首都 4年 ~140–165萬",
+      "planB": "4 年總預算約 HK$145–165 萬，即可在加拿大首都累積聯邦機構實習履歷。",
+      "alternatives": "澳洲同級：ANU International Relations (QS #14, ~115萬)；英國：LSE/KCL。",
+      "advisorTip": "對想走公共政策、國際關係或聯邦公務員路線（特別是有加籍港生），uOttawa 地利無敵！"
+    },
+    {
+      "code": "OTT-MD",
+      "fac": "醫學院 / 健康科學",
+      "zh": "生命／健康科學 → 醫科 (MD 🏆 MCHK 認可 ⚠️ 受安省 95% 法例限制！)",
+      "en": "Life / Health Sciences → uOttawa MD [4+4 yrs — Ontario 95% Rule!]",
+      "years": 8,
+      "median": "Health Sci ~CAD $43.3k/年；⚠️ 2026 秋季起安省法例 (O. Reg. 130/25) 規定公立醫學院 ≥95% 限安省居民、≤5% 限其他加籍/PR，無 PR 國際生基本無法報讀！",
+      "ib": "BSc 31+ 起（MD 限加籍/PR）",
+      "interview": "MD 僅限加籍/PR 申請",
+      "tuitionNote": "健康科學本科 ~CAD $43,335/年、理學 $43.3k–$55.7k/年（4 年約 HK$140–175 萬）；MD 限本地生",
+      "salary": "加拿大及香港執業醫生起薪頂尖",
+      "career": "有加籍／安省居民身分者可讀 uOttawa 英語 MD 回港執業；純國際生多轉科研或赴英澳讀醫",
+      "accreditation": "🏆 官方確認 uOttawa 4 年英語 MD 列入香港醫委會 (MCHK) 特別註冊名單 (mchk.org.hk)——⚠️ 但受 2026 安省 95% 法例鎖死，只對有加籍／PR 港生有效！",
+      "rank": "全加 5 間上香港 MCHK 名單的醫學院之一，但純國際生同樣關門！",
+      "planBShort": "純國際生讀醫：請改選英國 5 年或澳洲 Monash 5 年 MCHK 認可醫科！",
+      "planB": "有加籍回流港生讀安省醫科超抵；純國際生切勿誤當跳板！",
+      "alternatives": "純國際生 MCHK 醫科：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "截至目前全加拿大已核實：凡無加籍/PR 國際生想讀醫，一律建議改攻英國或澳洲！"
+    },
+    {
+      "code": "OTT-NURS",
+      "fac": "健康科學院",
+      "zh": "護理學 (BScN) / 生物醫學科學 (4年)",
+      "en": "Nursing (BScN) / Biomedical Sciences [4 yrs, Ottawa]",
+      "years": 4,
+      "median": "須數理化生先修；IB 31+ 起（護理確切國際配額待核）",
+      "ib": "31+ 起",
+      "interview": "無須面試",
+      "tuitionNote": "2025/26–26/27 健康科學基線 ~CAD $43,335/年（生物醫學 $43.3k–$55.7k；護理單點待核）＋ 宿餐 → 4 年約 HK$140–170 萬",
+      "salary": "加拿大註冊護士 (RN) 留加就業與移民極穩陣（尤其雙語護士極搶手！）",
+      "career": "加拿大註冊護士、醫療科研、臨床試驗協調（回港做護士須經香港 NCHK 執業試）",
+      "accreditation": "安省註冊護士 (CNO) 培訓路徑；香港護士管理局須另行評審考牌",
+      "rank": "首都大型教學醫院實習網絡，法語沉浸再享學費巨額減免！",
+      "planBShort": "香港本地護理 vs uOttawa 4年 ~140–170萬",
+      "planB": "若想 3 年畢業省 1 年，可比較澳洲 Deakin/UTS 3 年護理 (~105–135萬)！",
+      "alternatives": "澳洲 3 年護理：UTS (QS #16)、Deakin、La Trobe；加拿大：Alberta/Dalhousie。",
+      "advisorTip": "留意加拿大護理為 4 年制，而澳洲護理為 3 年制，做預算對比時這 1 年差距可省約 HK$35–40 萬。"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0-edu-finance-ca",
+  "university": {
+    "name_zh": "多倫多大學",
+    "name_en": "University of Toronto (U of T)",
+    "region": "加拿大（第 1 批：超級四巨頭）",
+    "city": "多倫多 (安大略省)",
+    "qs_world_2026": 29,
+    "tuition_policy": "2026/27 CAD $64,110–$75,150+/年（年增 ~4%；Rotman/CS 於 Y2–4 跳升為 deregulated 費率）；多倫多宿舍 $14.9k–$27.1k/8個月",
+    "admissions_update_2026_27": "HKDSE 英文不免雅思；數理商必含 M1/M2；⚠️ Temerty 醫學院 MD 雖列香港 MCHK 名單但【0 個國際生名額，僅收加籍/PR】",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "U of T IFP (僅補英語)",
+        "安省大學/學院轉學 (Transfer)"
+      ],
+      "provider": "U of T International Foundation Program (IFP) / Ontario Transfer",
+      "min_hkdse": "IFP 須學術已達多大直入標準（僅英語未達標）；轉學須 CGPA ≥ 3.0 (B) 起",
+      "duration_impact": "IFP 同步修讀學分銜接；轉學視承認學分 (1.0–5.0 學分) 維持 4 年",
+      "tuition_estimate": "IFP 2026/27 確數待核（參考多大國際學費檔次）",
+      "budget_delta_hkd": "安省轉學遠不如 BC 省社區學院順暢；若想大幅省錢宜比較 BC 省轉 UBC",
+      "progression_note": "IFP 保證升讀文理學院／建築／音樂；Rotman 與 CS 轉學競爭極高。",
+      "advisor_tip": "中游成績想進加拿大前二名校又省 HK$40 萬，走「Langara/Douglas → UBC」比轉學進多大容易且划算得多！"
+    },
+    "updated_at": "2026-12-26",
+    "official_sources": [
+      {
+        "label": "多倫多大學 官方本科招生／課程主頁",
+        "url": "https://future.utoronto.ca/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ]
+  },
+  "count": 6,
+  "programmes": [
+    {
+      "code": "UOT-ROTMAN",
+      "fac": "Rotman 商學院",
+      "zh": "羅特曼商學士 (Rotman Commerce BCom 4年)",
+      "en": "Rotman Commerce (BCom) [4 yrs, St. George]",
+      "years": 4,
+      "median": "HKDSE 須 4 核心＋≥2 科甲/丙類選修＋必含 M1/M2（⚠️ DSE 英文不可豁免雅思！）；IB 須 Math AA HL/SL 或 AI HL（實錄高分待核）",
+      "ib": "高分競爭（須 Math AA 或 AI HL）",
+      "interview": "強制網上限時視像＋書面補充申請 (Supplemental Application)",
+      "tuitionNote": "⚠️ 注意高年級跳價！2026/27 Y1 ~CAD $66,110，Y2–4 deregulated 跳升至 ~CAD $72,000+/年（年增 ~4%）＋ 雜費 $2.8k–$3.6k ＋ 多倫多生活費 $14.9k–$27.1k → 4 年總預算約 HK$205–235 萬",
+      "salary": "加拿大金融中心多倫多 Bay Street 頭號目標校，投行、四大與管理顧問起薪強勁",
+      "career": "投資銀行、四大會計師樓 (Big 4)、管理顧問、資產管理與企業財務",
+      "accreditation": "加拿大最具國際聲譽商學院之一，銜接 CPA Canada / HKICPA / CFA 路徑",
+      "rank": "QS 世界第 29；多倫多金融核心區 Bay Street 零距離人脈",
+      "planBShort": "香港三大商科 ~19.8萬 vs U of T 4年 ~205–235萬",
+      "planB": "比美國頂尖商學院 (HK$270–310萬+) 省約 HK$60–80 萬，且畢業享加拿大 3 年 PGWP 工簽！",
+      "alternatives": "加拿大同級：UBC Sauder、McGill Desautels、Western Ivey、Queen's Smith；英國：LSE/Warwick。",
+      "advisorTip": "💡 財務規劃必睇：Rotman 與 U of T CS 在 Year 2 起學費會跳升（Deregulated Fee）兼每年加約 4%，4 年預算切勿只用首年學費乘 4！"
+    },
+    {
+      "code": "UOT-CS",
+      "fac": "文理學院 / 電腦科學",
+      "zh": "電腦科學 (BSc 4年 — St. George / UTSC Co-op / UTM)",
+      "en": "Computer Science (BSc) [4 yrs + PEY / Co-op]",
+      "years": 4,
+      "median": "HKDSE 必含 M1 或 M2（DSE 英文不免雅思！）；IB 須 Math AA HL/SL 或 AI HL（實錄極高待核）",
+      "ib": "高分競爭（須 Math AA 或 AI HL）",
+      "interview": "視校區須補充申請",
+      "tuitionNote": "2026/27 Y1 ~CAD $66,110、Y2–4 跳升至 ~CAD $66.1k–$75.15k+/年 ＋ 生活費 → 4 年約 HK$205–240 萬（🏆 PEY Co-op 實習年均賺 ~CAD $52k–$56k ≈ HK$30 萬直接補貼！）",
+      "salary": "🏆 PEY Co-op 12–16 個月實習平均年薪 CAD $52,000–$56,000；畢業入職北美 Big Tech 起薪極高",
+      "career": "AI 深度學習研發（圖靈獎 AI 教父 Geoffrey Hinton 陣營！）、Big Tech 軟件工程、量化科技",
+      "accreditation": "全球 AI 科研殿堂級學系；UTSC 分校更設傳統 4 個月輪換 Co-op",
+      "rank": "QS 世界第 29；AI 深度學習發源重鎮，北美科技巨頭核心目標校",
+      "planBShort": "香港三大 CS ~19.8萬 vs U of T 4年 ~205–240萬（扣實習淨 ~175–210萬）",
+      "planB": "PEY 12–16 個月連續實習收入可幫家庭抵銷約 HK$30 萬，兼大幅提高留加取工簽／PR 機會！",
+      "alternatives": "加拿大同級：Waterloo CS (Co-op)、UBC CS (Co-op)、McGill CS；英國：Imperial/UCL。",
+      "advisorTip": "如果想在學期間賺取最多實習薪金，除了 St. George PEY 亦可同時報 UTSC Co-op 及 Waterloo CS！"
+    },
+    {
+      "code": "UOT-ENG",
+      "fac": "工程學院",
+      "zh": "應用科學與工程 (BASc 4年 — EngSci / ECE / 土木 / 機械 ＋ PEY Co-op)",
+      "en": "Engineering (BASc: EngSci / ECE / Civil / Mech) [4 yrs + PEY]",
+      "years": 4,
+      "median": "HKDSE 必含 M1/M2 ＋ 物理 ＋ 化學（重獨立純理科，DSE 英文不免雅思）；IB 須 Math AA/AI HL + 物理 + 化學",
+      "ib": "高分競爭（HL 數物化）",
+      "interview": "強制網上補充申請及視像面試",
+      "tuitionNote": "2026/27 ~CAD $70,060–$72,860/年（4 年鎖級專業費）＋ 雜費與多倫多生活費 → 4 年約 HK$210–240 萬（🏆 PEY 實習年均賺 CAD $59,905 ≈ HK$33.5 萬！）",
+      "salary": "🏆 官方 PEY Co-op 工程實習年薪平均 CAD $59,905（電腦工程 $65,180、電機 $63,720、頂尖達 $96k–$120k+！）",
+      "career": "半導體與晶片工程、AI 系統架構、土木基建、北美大廠工程師、香港註冊工程師",
+      "accreditation": "🏆 獲加拿大 CEAB 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "加拿大第 1 工程學院！EngSci 屬北美最頂尖跨學科工程榮譽課程之一",
+      "planBShort": "香港本地工程 4年 ~19.8萬 vs U of T 4年 ~210–240萬（扣 PEY ~175–205萬）",
+      "planB": "PEY 有薪實習年平均賺近 HK$33.5 萬，直接令家庭 4 年淨開支大幅下降！",
+      "alternatives": "加拿大同級：Waterloo Engineering (6期 Co-op)、UBC Engineering、McGill Engineering。",
+      "advisorTip": "💡 財務亮點：U of T 工程 PEY 實習收入透明且極高（平均近 CAD $60k），規劃現金流時可把實習年收入納入回補！"
+    },
+    {
+      "code": "UOT-MD",
+      "fac": "醫學院 / 生命科學",
+      "zh": "生命科學 (BSc) → 醫科 (MD 4+4年 ⚠️ 國際生 0 名額！)",
+      "en": "Life Sciences (BSc) → Temerty MD [4+4 yrs — Canadian Citizen/PR ONLY!]",
+      "years": 8,
+      "median": "生命科學直入要求相對友善；⚠️ 加拿大醫科屬學士後 (4+4)，且【U of T 醫學院完全不收國際留學生 (0 名額)，只收加拿大公民／PR】！",
+      "ib": "BSc 30+ 起（MD 限公民/PR）",
+      "interview": "MD 須考 MCAT ＋ 面試（僅限加拿大公民／PR 申請）",
+      "tuitionNote": "生命科學本科 2026/27 ~CAD $64.1k–$66.1k/年（4 年約 HK$190–215 萬）；MD 本地生學費僅 CAD $23,550/年（⚠️ 無國際生收費類別！）",
+      "salary": "北美及香港執業醫生收入頂尖",
+      "career": "持有加籍／PR 者可讀 MD 回港執業；純國際生讀生命科學多轉攻科研、藥廠或轉赴澳英讀學士後醫科",
+      "accreditation": "🏆 U of T 4 年 MD 已列入香港醫委會 (MCHK) 特別註冊名單（2022/4 刊憲）——⚠️ 但【只對持有加拿大護照／楓葉卡的回流港生有效】！",
+      "rank": "QS 世界第 29 頂尖醫學院，但國際留學生無法入讀 MD！",
+      "planBShort": "純國際生讀醫：⚠️ U of T 醫科 0 國際生名額！請改選英國／澳洲！",
+      "planB": "如果子女【沒有】加拿大護照或 PR，切勿誤以為去多倫多讀 Life Sciences 就能原校升醫科——想讀醫應直接報英國 5 年制或澳洲 Monash 5 年制！",
+      "alternatives": "有加籍回流港生：U of T / UBC / McGill MD（本地價超抵！）；純國際生讀醫：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "💡 顧問最強避坑價值：幫無加籍家長避開「以為去加拿大讀 Pre-Med 可以讀醫」的天價大坑；同時提醒【有加籍】家長：本地生讀 U of T MD 每年僅 CAD $23.5k（~HK$13 萬），比去英國讀醫慳足 300 萬！"
+    },
+    {
+      "code": "UOT-ARCH",
+      "fac": "Daniels 建築學院",
+      "zh": "建築研究學士 (BA Architectural Studies 4年)",
+      "en": "BA Architectural Studies (Daniels Faculty) [4 yrs]",
+      "years": 4,
+      "median": "HKDSE 4 核心＋≥2 選修（DSE 英文不免雅思）；須提交 Daniels One Idea 補充申請（作品集細則待核）",
+      "ib": "30+ 起（視申請）",
+      "interview": "須提交 One Idea 補充材料",
+      "tuitionNote": "🏆 2026/27 官方確認固定平價檔 CAD $66,110/年（無 Rotman/CS 式高年級大跳價！2027 計劃 $68,750）＋ 生活費 → 4 年約 HK$195–220 萬",
+      "salary": "多倫多及北美大型建築設計事務所與城市規劃",
+      "career": "建築設計助理、城市設計、繼續攻讀 MArch 考取 CACB / HKIA 建築師牌照",
+      "accreditation": "屬建築學前專業本科，執業須續讀 MArch 銜接北美 CACB 或香港 HKIA",
+      "rank": "北美著名現代建築設計學院，4 年無高年級跳價陷阱",
+      "planBShort": "香港本地建築 vs U of T 4年 ~195–220萬",
+      "planB": "記得按 4 年本科 + 2–3 年 MArch 估算全期建築師培養預算。",
+      "alternatives": "加拿大同級：Waterloo Architecture (Co-op)、UBC BDes、McGill BScArch；英國：UCL/Bath/Manchester。",
+      "advisorTip": "相比 Rotman/CS 的高年級加價，Daniels 建築採平穩收費較易估算 4 年現金流。"
+    },
+    {
+      "code": "UOT-ECON",
+      "fac": "文理學院",
+      "zh": "經濟學 / 數理科學 (BA / BSc 4年)",
+      "en": "Economics / Mathematical & Physical Sciences [4 yrs]",
+      "years": 4,
+      "median": "HKDSE 須 M1/M2（數理/經濟方向，DSE 英文不免雅思）；IB 須 Math AA/AI HL",
+      "ib": "30+ 起（具體競爭分待核）",
+      "interview": "無須補充面試",
+      "tuitionNote": "2026/27 ~CAD $64,110–$66,110/年 ＋ 雜費與生活費 → 4 年約 HK$190–215 萬",
+      "salary": "多倫多金融、經濟研究、數據分析及精算路徑（可參與 ASIP 有薪實習）",
+      "career": "金融分析、經濟研究、精算、數據科學、繼續攻讀碩士／法律 JD",
+      "accreditation": "可透過校內 ASIP (Arts & Science Internship Program) 累積北美職場經驗",
+      "rank": "QS 世界第 29；門檻較 Rotman 友善，適合中上數理生直入多大核心校區",
+      "planBShort": "香港本地經濟/數學 vs U of T 4年 ~190–215萬",
+      "planB": "相比 Rotman 4 年可省逾 HK$15–20 萬學費，同樣擁有 U of T St. George 金字招牌！",
+      "alternatives": "加拿大同級：UBC BA Economics ($51.5k)、McGill BA Economics ($54k 鎖價！)。",
+      "advisorTip": "想拿多大文憑又不想付 Rotman 天價 deregulated 學費，讀文理學院經濟／統計＋ASIP 實習是聰明替代！"
+    }
+  ]
+}

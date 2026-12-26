@@ -20,7 +20,21 @@
       "budget_delta_hkd": "+約 HK$32–36 萬",
       "progression_note": "IY1 開設情況待核；銜接三重認證 LUMS 商學院。",
       "advisor_tip": "書院制＋超低生活費，預科＋本科預算非常健康。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "蘭卡斯特大學 官方本科招生／課程主頁",
+        "url": "https://www.lancaster.ac.uk/study/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

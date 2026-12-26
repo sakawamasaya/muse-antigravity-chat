@@ -20,7 +20,25 @@
       "budget_delta_hkd": "+約 HK$25–30 萬",
       "progression_note": "IY1 覆蓋科數待核；臨床視光/放射/Physio 配額緊俏。",
       "advisor_tip": "即使多讀 1 年預科，總預算仍比不少名校 3 年直入更平！"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "布拉德福德大學 官方本科招生／課程主頁",
+        "url": "https://www.bradford.ac.uk/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港輔助醫療業管理局 (物理/職業治療/視光/放射)",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      }
+    ]
   },
   "count": 5,
   "programmes": [

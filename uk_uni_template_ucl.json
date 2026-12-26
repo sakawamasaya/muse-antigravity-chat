@@ -21,7 +21,37 @@
       "budget_delta_hkd": "+約 HK$42–47 萬（1 年學費＋倫敦生活費）",
       "progression_note": "僅設 IFY，不設 IY1；達標可升讀 UCL 大部分本科（醫科競爭極高）。",
       "advisor_tip": "G5 罕有官方校內預科，是衝刺 QS #9 的黃金備案。"
-    }
+    },
+    "official_sources": [
+      {
+        "label": "倫敦大學學院 官方本科招生／課程主頁",
+        "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/"
+      },
+      {
+        "label": "英國大學聯招 UCAS 官網",
+        "url": "https://www.ucas.com/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港藥劑業及毒藥管理局 (PPBHK)",
+        "url": "https://www.ppbhk.org.hk/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港 PCLL 轉換試委員會 (PCEA)",
+        "url": "https://www.pcea.com.hk/"
+      },
+      {
+        "label": "英國官方 Discover Uni 畢業出路查核",
+        "url": "https://discoveruni.gov.uk/"
+      }
+    ]
   },
   "count": 10,
   "programmes": [
