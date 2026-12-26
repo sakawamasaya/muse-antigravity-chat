@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "坎特伯雷大學",
+    "name_en": "University of Canterbury (UC)",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "基督城 (Christchurch)",
+    "tuition_policy": "2026 官方學費：商科 NZ$37,920/年、理科/CS NZ$43,080/年、BE(Hons) Yr1 NZ$47,450 / Yr2–4 NZ$51,900/年",
+    "admissions_update_2026_27": "Engineering NZ→HKIE 華盛頓協議互認；三重認證商院；UCIC (Navitas) 預科收香港中五生！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "UCIC (Navitas) Certificate in Foundation Studies (中五起！學費僅 NZ$28,842！)"
+      ],
+      "provider": "UCIC (Navitas)",
+      "min_hkdse": "中五離校生＋英文 Lv 3 / IELTS 5.5 即可入讀！",
+      "duration_impact": "預科 2 學期＋3 年商/理（工程 4 年）",
+      "tuition_estimate": "UCIC 預科 ~NZ$28,842（~HK$13.4 萬）；商科 NZ$37,920/年",
+      "budget_delta_hkd": "3 年商科全包僅 ~HK$85 萬，工程全包 ~HK$135 萬！",
+      "progression_note": "基督城為南島最大經濟及基建中心，生活費遠低於奧克蘭。",
+      "advisor_tip": "中五就想離港擺脫 DSE 壓力？UCIC 預科＋坎特伯雷 HKIE 工程／三重認證商科係穩陣王牌！"
+    },
+    "official_sources": [
+      {
+        "label": "坎特伯雷大學官網",
+        "url": "https://www.canterbury.ac.nz/"
+      },
+      {
+        "label": "UCIC 校內銜接學院",
+        "url": "https://www.ucic.ac.nz/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UC-ENG",
+      "fac": "工學院 (Engineering NZ → HKIE — 紐西蘭工程老字號！)",
+      "zh": "土木 / 機械 / 電機 / 軟件工程 (BE(Hons) 4年 🏆 基督城低物價＋HKIE！)",
+      "en": "Civil / Mechanical / Electrical / Software Engineering (BE(Hons), HKIE) [4 yrs, Christchurch]",
+      "years": 4,
+      "median": "DSE 直入；未達標可由校內【UCIC (Navitas)】讀中五起預科（學費約 NZ$28,842，英文 Lv 3 / IELTS 5.5！）升讀本科！",
+      "ib": "中游至中上理科生友善（中五可讀 UCIC！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費：Year 1【NZ$47,450】、Year 2–4【NZ$51,900/年】＋ 基督城較低生活費 → 4 年全包約【HK$130–142 萬】！",
+      "salary": "紐西蘭南島重建與基建中心（土木工程享譽全球！）及香港大型工程顧問",
+      "career": "香港註冊工程師 (HKIE 華盛頓協議互認)、土木／結構／機械／軟件工程師",
+      "accreditation": "🏆 獲 Engineering NZ 認可 → 透過《華盛頓協議》與【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 紐西蘭歷史最悠久工程名校，4 年全包 HK$135 萬兼送 3 年開放工簽！",
+      "planBShort": "澳洲八大工程 (~180–220萬) vs UC 坎特伯雷工程 (~135萬，HKIE 互認！)",
+      "planB": "中五離校生或 DSE 偏低者可直接報 UCIC 預科 (~HK$13.4 萬學費)，穩陣銜接坎特伯雷！",
+      "alternatives": "紐西蘭 HKIE 工程：VUW (~128萬)、Waikato、AUT、UoA (~150萬)。",
+      "advisorTip": "💡 南島性價比王牌：基督城生活費明顯低於奧克蘭，UC 更是紐西蘭土木與結構工程老牌霸主！"
+    },
+    {
+      "code": "UC-CS",
+      "fac": "理學院 (電腦科學 / 數據科學)",
+      "zh": "電腦科學 / 數據科學 (BSc 3年 — 全包僅 ~HK$88–98 萬！)",
+      "en": "Computer Science / Data Science (BSc) [3 yrs, Christchurch]",
+      "years": 3,
+      "median": "DSE 直入或經 UCIC (Navitas) 銜接",
+      "ib": "中游理科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費【NZ$43,080/年】× 3 年 ＋ 基督城低生活費 → 3 年全包僅約【HK$88–98 萬】！",
+      "salary": "基督城創科生態圈、紐澳及香港科技開發與數據科學",
+      "career": "軟件工程師、數據科學家、AI 應用開發（享 3 年開放工簽 PSWV）",
+      "accreditation": "紐西蘭頂尖理工大學，理學院實作資源充沛",
+      "rank": "3 年全包不到 HK$98 萬，中游理科生低壓力留學英語國家首選！",
+      "planBShort": "英澳 CS (~150–200萬) vs UC 3年 CS (~93萬！)",
+      "planB": "預算控制極輕鬆，畢業享 3 年開放工簽。",
+      "alternatives": "紐西蘭：VUW (~90萬)、Waikato (~88萬)、AUT。",
+      "advisorTip": "UCIC 校內學院收中五離校生，適合唔想在香港捱 DSE 壓力的中游學生！"
+    },
+    {
+      "code": "UC-COM",
+      "fac": "商學院 (BCom — 會計 / 金融 / 經濟)",
+      "zh": "商學 / 會計 / 金融 (BCom 3年 🏆 全包僅 ~HK$82–90 萬！)",
+      "en": "Commerce / Accounting / Finance (BCom) [3 yrs, Christchurch]",
+      "years": 3,
+      "median": "DSE 直入或經 UCIC 銜接",
+      "ib": "中游商科生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費僅【NZ$37,920/年】× 3 年 ＋ 基督城低生活費 → 3 年全包僅約【HK$80–90 萬】！",
+      "salary": "紐西蘭會計金融、Big 4 審計及企業管理",
+      "career": "會計師、金融與商業分析師（享 3 年開放工簽 PSWV）",
+      "accreditation": "獲 AACSB/EQUIS/AMBA 三重認證的頂尖商學院！",
+      "rank": "🏆 3 年全包僅 HK$85 萬讀三重認證商學院，性價比冠絕紐澳！",
+      "planBShort": "香港自資商科 (~40–50萬) vs 紐西蘭 UC 三重認證商科 3年全包 (~85萬，送3年工簽！)",
+      "planB": "比澳洲八大省足 HK$50 萬以上，更享有寬鬆的 3 年開放工作簽證。",
+      "alternatives": "紐西蘭三重認證商科：Waikato、VUW、UoA。",
+      "advisorTip": "紐西蘭商學院（UoA/VUW/UC/Waikato）竟全數坐擁三重認證，且學費僅為澳洲三分之二！"
+    },
+    {
+      "code": "UC-FOR",
+      "fac": "林業與環境科學學院",
+      "zh": "林業科學 / 環境科學 (3–4年 — 全紐唯一林業科學！)",
+      "en": "Forestry Science / Environmental Science [3–4 yrs, Christchurch]",
+      "years": 4,
+      "median": "DSE 直入或 UCIC 銜接",
+      "ib": "中游理科/環保愛好者友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 單獨學費待核（參考同校 BSc 約 NZ$43,080/年）",
+      "salary": "紐西蘭國家級林業資源管理、ESG 碳匯與環境顧問高就業率行業",
+      "career": "環境與 ESG 顧問、可持續資源管理、林業工程師",
+      "accreditation": "全紐西蘭唯一林業科學大學學位，就業率與移民友善度極高",
+      "rank": "冷門高就業特色科，極適合喜歡大自然與環保的香港學生！",
+      "planBShort": "傳統商科內卷 vs 紐西蘭唯一林業/ESG 環境專業",
+      "planB": "畢業後在紐西蘭當地綠色產業就業前景明朗。",
+      "alternatives": "紐西蘭環保/農林：Lincoln 農業與環境。",
+      "advisorTip": "全球 ESG 與碳中和大趨勢下，紐西蘭環境與林業科學極具差異化競爭力！"
+    },
+    {
+      "code": "UC-SLP",
+      "fac": "健康與教育 / 航空領域",
+      "zh": "言語治療 / 航空管理 (Speech-Language Pathology / Aviation)",
+      "en": "Speech-Language Pathology / Aviation [4 yrs, Christchurch]",
+      "years": 4,
+      "median": "言語治療競爭較高且須良好英語能力",
+      "ib": "中上英語佳學生",
+      "interview": "視專業評審",
+      "tuitionNote": "2026 單獨學費待核（請核對 UC 官方費用計算器）",
+      "salary": "紐西蘭醫療與教育界極度緊缺高薪專業",
+      "career": "言語治療師／航空營運管理（回港言語治療認可須另核 HKIST 名單）",
+      "accreditation": "紐西蘭頂尖言語治療訓練基地（享 3 年開放工簽）",
+      "rank": "緊缺醫療輔助專業，當地就業需求強勁！",
+      "planBShort": "香港言語治療 (競爭極烈) vs UC 言語治療",
+      "planB": "如目標回港執業，報讀前必查香港言語治療師公會最新學歷審核準則。",
+      "alternatives": "澳洲言語治療：UQ/Sydney/Curtin；紐西蘭航空：Massey。",
+      "advisorTip": "言語治療對英文聽說極度重視，建議提前達 IELTS 7.0 級別！"
+    }
+  ]
+}

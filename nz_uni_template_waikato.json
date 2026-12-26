@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "懷卡托大學",
+    "name_en": "University of Waikato",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "漢密爾頓 (Hamilton)",
+    "tuition_policy": "2026 學費：商科 NZ$38.3k–40.2k、CS NZ$41.9k–44k、環境 NZ$42.2k–44.3k、工程 NZ$48.3k–50.8k ＋ 生活費 NZ$20k–21.5k/年",
+    "admissions_update_2026_27": "🏆 DSE 最佳 5 科 ≥15 分直入！三重認證管理學院；Engineering NZ→HKIE 互認；Waikato College 國際大一直駁 Year 2！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Waikato College 國際大一文憑 (IELTS 5.5 → 直駁 Year 2！)",
+        "CAFS 預科 (8–12 個月)"
+      ],
+      "provider": "Waikato College",
+      "min_hkdse": "直入最佳 5 科 15 分；國際大一 IELTS 5.5 友善中游生！",
+      "duration_impact": "國際大一＋2 年本科 ＝ 3 年準時畢業！",
+      "tuition_estimate": "商科 NZ$38.3k–40.2k/年",
+      "budget_delta_hkd": "3 年商科全包僅 ~HK$82–88 萬！",
+      "progression_note": "漢密爾頓物價明顯低於奧克蘭，距奧克蘭僅 1.5 小時車程。",
+      "advisor_tip": "中游生讀國際大一文憑直駁 Year 2，零浪費時間直取三重認證學士！"
+    },
+    "official_sources": [
+      {
+        "label": "懷卡托大學官網",
+        "url": "https://www.waikato.ac.nz/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "紐西蘭移民局 (PSWV)",
+        "url": "https://www.immigration.govt.nz/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "WAI-BIZ",
+      "fac": "懷卡托管理學院 (三重認證 AACSB/EQUIS/AMBA！)",
+      "zh": "管理 / 金融 / 金融科技 (BBus/BBFinTech 3年 🏆 全球 1% 三重認證！)",
+      "en": "Management / Finance / FinTech (Triple Crown!) [3 yrs, Hamilton]",
+      "years": 3,
+      "median": "🏆 官方核實：DSE 最佳 5 科【≥15 分】（平均 Lv 3！）＋ IELTS 6.0 即可直入！未達標可讀【Waikato College 國際大一文憑 (IELTS 5.5) 直駁 Year 2！】",
+      "ib": "中游港生極友善（DSE 15 分直入！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費僅【NZ$38,252–40,165/年（~HK$18 萬/年！）】＋ 漢密爾頓低物價 (NZ$20k–21.5k/年) → 3 年全包僅約【HK$82–88 萬】！",
+      "salary": "紐西蘭與亞太金融科技、銀行業、會計及跨國企業管理",
+      "career": "金融分析、FinTech、會計審計、市場營銷（享 3 年開放工簽）",
+      "accreditation": "🏆 官方核實：全球僅約 1% 商學院獲得的【AACSB ＋ EQUIS ＋ AMBA 三重國際皇冠認證】！",
+      "rank": "🏆 3 年全包僅 HK$85 萬讀全球前 1% 三重認證商學院，性價比無敵！",
+      "planBShort": "澳洲八大商科 (~140萬) vs 懷卡托三重認證 3年 (~85萬，直省 HK$55萬！)",
+      "planB": "未達 15 分者可讀 Waikato College 國際大一文憑直升 Year 2，同樣 3 年準時畢業！",
+      "alternatives": "紐西蘭三重認證商科：VUW (~85萬)、UC (~85萬)、UoA (~100萬)。",
+      "advisorTip": "💡 隱藏寶藏：漢密爾頓生活費比奧克蘭平一大截，懷卡托管理學院更手握三重認證！"
+    },
+    {
+      "code": "WAI-CS",
+      "fac": "計算與數理科學院",
+      "zh": "電腦科學 / AI / 網絡安全 (BCompSc 3年 — 全包僅 ~HK$88–95 萬！)",
+      "en": "Computer Science / AI / Cybersecurity (BCompSc) [3 yrs, Hamilton]",
+      "years": 3,
+      "median": "DSE 最佳 5 科 ≥15 分直入；或讀【Waikato College CS 國際大一文憑 (IELTS 5.5) 直駁 Year 2！】",
+      "ib": "中游理科生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費僅【NZ$41,910–44,006/年】× 3 年 → 3 年全包僅約【HK$88–95 萬】！",
+      "salary": "紐西蘭網絡安全（懷卡托以網安著稱！）、軟件開發與 AI 產業",
+      "career": "網絡安全專家、軟件與 AI 工程師、數據分析（享 3 年開放工簽）",
+      "accreditation": "紐西蘭首個設立網絡安全碩士與研究中心的頂尖資安強校",
+      "rank": "🏆 國際大一文憑直駁 Year 2，3 年全包 HK$90 萬拿紐西蘭頂尖網安／CS 學位！",
+      "planBShort": "英澳 CS (~150–200萬) vs 懷卡托 3年 CS (~90萬！)",
+      "planB": "適合中游成績、追求低生活壓力及高性價比海外科技學位的港生。",
+      "alternatives": "紐西蘭：UC (~93萬)、VUW (~90萬)、AUT。",
+      "advisorTip": "Waikato College 國際大一文憑直駁大二，幫中游生省去多讀 1 年預科的時間與學費！"
+    },
+    {
+      "code": "WAI-ENG",
+      "fac": "工學院 (Engineering NZ → HKIE)",
+      "zh": "土木 / 機械 / 機電 / 電機 / 軟件工程 (BE(Hons) 4年 🏆 HKIE 互認！)",
+      "en": "BE(Hons) Civil / Mech / Mechatronics / EEE / Software (HKIE) [4 yrs, Hamilton]",
+      "years": 4,
+      "median": "DSE 最佳 5 科 ≥15 分直入（含數理）；或經預科銜接",
+      "ib": "中游至中上理科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費約【NZ$48,345–50,762/年】（Year 4 按 PG 費率計）＋ 漢密爾頓低物價 → 4 年全包約 HK$128–138 萬！",
+      "salary": "紐西蘭北島基建、農業科技、機械人與軟件工程高需求行業",
+      "career": "香港註冊工程師 (HKIE 華盛頓協議互認)、土木／機械／電機工程師",
+      "accreditation": "🏆 官方核實：獲 Engineering NZ 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "DSE 15 分即可直入獲 HKIE 互認的 4 年榮譽工程學位，仲送 3 年開放工簽！",
+      "planBShort": "澳洲八大工程 (~180–220萬) vs 懷卡托 HKIE 工程 (~133萬！)",
+      "planB": "比奧克蘭大學省約 HK$17 萬，生活環境寧靜純樸。",
+      "alternatives": "紐西蘭 HKIE 工程：VUW (~128萬)、UC (~135萬)、AUT。",
+      "advisorTip": "漢密爾頓為紐西蘭北島重要內陸城市，距奧克蘭僅 1.5 小時車程，生活成本親民！"
+    },
+    {
+      "code": "WAI-ENV",
+      "fac": "科學與環境規劃學院",
+      "zh": "環境規劃 / 氣候變化 / 海洋科學 (3年)",
+      "en": "Environmental Planning / Climate Change / Marine Science [3 yrs]",
+      "years": 3,
+      "median": "DSE 最佳 5 科 ≥15 分直入（或預科銜接）",
+      "ib": "中游環保愛好者友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費約 NZ$42,231–44,343/年（海洋科學確數待核）→ 3 年全包約 HK$88–95 萬",
+      "salary": "全球 ESG、可持續城市規劃、氣候風險顧問",
+      "career": "環境規劃師、ESG 顧問、生態保育與研究",
+      "accreditation": "紐西蘭最具特色的氣候變化與環境規劃本科之一",
+      "rank": "切合全球綠色轉型趨勢，享 3 年開放工簽！",
+      "planBShort": "英澳環境 (~150萬) vs 懷卡托 3年 (~90萬)",
+      "planB": "適合希望在純淨自然環境學習可持續發展的學生。",
+      "alternatives": "紐西蘭：Lincoln 環境管理、UC 林業。",
+      "advisorTip": "懷卡托緊貼紐西蘭農業科技與生態保育核心區，戶外田野實習機會極豐富！"
+    },
+    {
+      "code": "WAI-LAW",
+      "fac": "法學院 / 心理學院",
+      "zh": "法學士 (LLB 4年) / 心理學 (3年)",
+      "en": "Law (LLB, 4 yrs) / Psychology (3 yrs) [Hamilton]",
+      "years": 4,
+      "median": "DSE 最佳 5 科 ≥15 分直入（心理學單項學費待核）",
+      "ib": "中游文科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 法律學費約 NZ$38,000–43,000+/年 → 4 年全包約 HK$110–122 萬",
+      "salary": "紐西蘭法律界、政府政策及企業合規",
+      "career": "紐西蘭律師（普通法系）／心理輔導／人力資源",
+      "accreditation": "紐西蘭知名法學院（同屬普通法系；回港 PCLL 轉換須依 PCEA）",
+      "rank": "比英國 LLB (~160萬+) 便宜足足 HK$40 萬，中游文科生友善！",
+      "planBShort": "英國 LLB (~160萬) vs 懷卡托 LLB (~115萬！)",
+      "planB": "可同步比較首都威靈頓維多利亞法學院 (~120萬)。",
+      "alternatives": "紐西蘭：VUW LLB (~120萬)、UoA LLB。",
+      "advisorTip": "懷卡托對 DSE 15 分學生直入極友善，兼有國際大一文憑作保底！"
+    }
+  ]
+}

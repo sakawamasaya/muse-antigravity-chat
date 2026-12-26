@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "林肯大學",
+    "name_en": "Lincoln University",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "林肯 (基督城近郊)",
+    "tuition_policy": "2026 學費：商科/運動/旅遊僅 NZ$31,500–32,500/年、農業/釀酒/景觀建築 NZ$35,000–36,000/年 ＋ 低物價 ~NZ$20k/年",
+    "admissions_update_2026_27": "DSE 最佳 4–5 科 Lv 2+ 起直入一般組；設預科及大一商科文憑 (Diploma in Commerce) 直駁 Year 2！送 3 年開放工簽！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Diploma in Commerce 國際大一文憑 (直駁 Year 2！)",
+        "Pathway Certificate 預科"
+      ],
+      "provider": "Lincoln University Pathway",
+      "min_hkdse": "最佳 4–5 科 Lv 2+（極度友善中游港生！）",
+      "duration_impact": "3 年準時畢業！",
+      "tuition_estimate": "商科/運動僅 NZ$31,500/年（~HK$14.6 萬/年！）",
+      "budget_delta_hkd": "🏆 3 年連食宿全包僅【HK$72–80 萬】，英美澳加紐五國最低成本公立大學！",
+      "progression_note": "緊鄰基督城，社區純樸安全，葡萄釀酒與農業全球聞名。",
+      "advisor_tip": "預算 75–80 萬又想讓子女讀英語公立大學拿 3 年開放工簽？林肯大學係五國性價比冠軍！"
+    },
+    "official_sources": [
+      {
+        "label": "林肯大學官方網站",
+        "url": "https://www.lincoln.ac.nz/"
+      },
+      {
+        "label": "紐西蘭移民局 (PSWV 3年工簽)",
+        "url": "https://www.immigration.govt.nz/"
+      },
+      {
+        "label": "香港教育局",
+        "url": "https://www.edb.gov.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "LIN-COM",
+      "fac": "商學院 (全紐學費最低公立大學！)",
+      "zh": "商學 / 農企與食品營銷 (BCom 3年 🏆 全紐最平！全包僅 ~HK$72–80 萬！)",
+      "en": "Commerce / Agribusiness & Food Marketing (BCom) [3 yrs, Lincoln]",
+      "years": 3,
+      "median": "中游極友善！最佳 4–5 科 Lv 2+ 可直入一般組；未達標設【Foundation 預科】及【Diploma in Commerce 大一文憑直駁 Year 2！】",
+      "ib": "中游港生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "🏆【全紐西蘭 8 大公立大學學費最低！】2026 商科學費僅【NZ$31,500–32,500/年（~HK$14.6–15.1 萬/年！）】× 3 年 ＋ 基督城近郊低物價 → 3 年全包僅約【HK$72–80 萬】！",
+      "salary": "紐西蘭支柱農食貿易、出口營銷及一般商業管理（享 3 年開放工簽）",
+      "career": "農企與食品品牌營銷、進出口貿易、商業管理、物業估價",
+      "accreditation": "紐西蘭歷史最悠久農業與土地專科公立大學（QS 農林排名前列）",
+      "rank": "🏆 3 年全包僅 HK$75 萬即可在英語發達國家拿公立大學學士＋3 年開放工簽！",
+      "planBShort": "澳洲/英國商科 (~140–180萬) vs 林肯大學 3年全包 (~75萬！)",
+      "planB": "堪稱「英美澳加紐五大英語留學國中，成本最低的公立大學本科」，比香港留讀 4 年多出唔到幾多！",
+      "alternatives": "紐西蘭：Waikato (~85萬)、VUW (~85萬)；加拿大：Manitoba (~100萬)。",
+      "advisorTip": "💡 破紀錄低價英語留學：林肯大學 3 年全包只需 HK$75 萬兼送 3 年開放工簽，最適合預算緊但想子女出國練英文的中產家庭！"
+    },
+    {
+      "code": "LIN-AGRI",
+      "fac": "農業與生命科學院",
+      "zh": "農業科學 / 農業管理 (3–4年 — 紐西蘭支柱高需求！)",
+      "en": "Agriculture / Agricultural Science [3–4 yrs, Lincoln]",
+      "years": 3,
+      "median": "DSE 最佳 4–5 科 Lv 2+ 起（或預科銜接）",
+      "ib": "中游港生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費僅【NZ$35,000–36,000/年】→ 3 年全包僅約 HK$78–86 萬！",
+      "salary": "紐西蘭農業出口龍頭產業，當地畢業即搶人兼利技術移民！",
+      "career": "農業科技顧問、食品供應鏈管理、可持續農場與環境管理",
+      "accreditation": "南半球歷史最悠久農業大學，全球農林學科享負盛名",
+      "rank": "紐西蘭最有特色的國家級緊缺產業本科，畢業就業率極高！",
+      "planBShort": "普通海外商科 vs 林肯農業科學 (~82萬，緊缺就業！)",
+      "planB": "對不喜歡傳統寫字樓、想在紐西蘭紮根自然與綠色產業的學生極對口。",
+      "alternatives": "紐西蘭：Massey 食品科技；澳洲：UQ 農業。",
+      "advisorTip": "林肯位於基督城近郊，治安極佳、社區單純，父母非常放心！"
+    },
+    {
+      "code": "LIN-WINE",
+      "fac": "葡萄栽培與釀酒學院 (全紐最著名葡萄酒科！)",
+      "zh": "葡萄栽培與釀酒學 (Wine Science 3年 🏆 全球獨特特色科！)",
+      "en": "Viticulture and Oenology (Wine Science) [3 yrs, Lincoln]",
+      "years": 3,
+      "median": "DSE 最佳 4–5 科 Lv 2+ 起（含基本理科較佳）",
+      "ib": "中游特色興趣生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費僅【NZ$35,000–36,000/年】→ 3 年全包僅約 HK$78–86 萬！",
+      "salary": "紐西蘭、澳洲、法國酒莊及香港高端餐飲／洋酒貿易 (HK 酒業免稅樞紐！)",
+      "career": "釀酒師、葡萄園管理、國際葡萄酒貿易與品酒顧問、酒店餐飲總監",
+      "accreditation": "南半球最具權威葡萄酒科學學位之一",
+      "rank": "🏆 興趣與高回報結合的罕見專科，香港作為全球葡萄酒拍賣中心極具銜接空間！",
+      "planBShort": "傳統商科競爭大 vs 葡萄酒科學 (~82萬，差異化高壁壘技能！)",
+      "planB": "香港是免酒稅國際葡萄酒樞紐，畢業無論留紐澳或回港做酒業／酒店都很吃香！",
+      "alternatives": "澳洲：Adelaide 葡萄酒科學；法國：波爾多相關課程。",
+      "advisorTip": "極適合對餐飲款待、品味生活與國際貿易有興趣的中游港生！"
+    },
+    {
+      "code": "LIN-LA",
+      "fac": "環境、社會與設計學院",
+      "zh": "景觀建築 / 環境管理 (3–4年)",
+      "en": "Landscape Architecture / Environmental Management [3–4 yrs, Lincoln]",
+      "years": 4,
+      "median": "DSE Lv 2+ 起或預科銜接",
+      "ib": "中游設計與環保生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費約【NZ$36,000/年】→ 4 年全包約 HK$105–115 萬",
+      "salary": "紐西蘭城市規劃、生態公園、環保顧問與地產開發",
+      "career": "景觀設計師、環境與生態規劃師（享 3 年開放工簽）",
+      "accreditation": "紐西蘭最具歷史的景觀建築學院之一",
+      "rank": "預算親民的建築與環境設計切入點！",
+      "planBShort": "英澳建築 (~200萬+) vs 林肯景觀建築 (~110萬)",
+      "planB": "對喜歡戶外空間設計與環保的中游港生相當友善。",
+      "alternatives": "紐西蘭：VUW 建築設計；澳洲：RMIT。",
+      "advisorTip": "林肯大學為純淨小班制校園，國際生支援度高！"
+    },
+    {
+      "code": "LIN-SPORT",
+      "fac": "體育與休閒管理學院",
+      "zh": "體育與休閒管理 / 旅遊管理 (3年 — 全包僅 ~HK$72–80 萬！)",
+      "en": "Sport & Recreation Management / Tourism Management [3 yrs, Lincoln]",
+      "years": 3,
+      "median": "DSE 最佳 4–5 科 Lv 2+ 起；或經 Diploma in Commerce/Pathway Certificate 銜接",
+      "ib": "中游運動／戶外愛好者極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費僅【NZ$31,500/年】× 3 年 → 3 年全包僅約【HK$72–80 萬】！",
+      "salary": "紐西蘭戶外旅遊、運動管理、健身與大型賽事機構",
+      "career": "運動與休閒管理、旅遊策劃、活動營運（享 3 年開放工簽）",
+      "accreditation": "紐西蘭公立大學最低學費檔位之一",
+      "rank": "熱愛運動、學業非頂尖的香港中游生最無壓力的英語大學跳板！",
+      "planBShort": "英國運動科學 (~150萬) vs 林肯 3年運動管理 (~75萬！)",
+      "planB": "用英國一半價錢完成 3 年公立大學學位＋3 年開放工簽，極度適合運動型學生！",
+      "alternatives": "英國：Loughborough；澳洲：Deakin/Griffith 運動科學。",
+      "advisorTip": "💡 Jacky 鐵人／運動人共鳴科：熱愛運動的孩子不用死磕書本，來紐西蘭讀 3 年運動管理兼練出流利英語！"
+    }
+  ]
+}

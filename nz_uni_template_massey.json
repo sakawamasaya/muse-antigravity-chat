@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "梅西大學",
+    "name_en": "Massey University",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "北帕默斯頓 / 威靈頓 / 奧克蘭",
+    "tuition_policy": "2026 學費：商科/航空管理 NZ$39,230/年、設計 NZ$43.4k–47k/年、獸醫專業年 NZ$86,750/年、飛行員 BAv NZ$117,780/年（包飛行訓練！）",
+    "admissions_update_2026_27": "🏆 梅西 BVSc 獲 AVMA 及【香港獸醫管理局 VSBHK】認可！Kaplan 預科低至 DSE 2,2,1（英文 Lv 1–2）！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Massey University College (Kaplan) 預科 — 低至 HKDSE 2,2,1！"
+      ],
+      "provider": "Massey University College (Kaplan)",
+      "min_hkdse": "標準預科僅需 DSE 2,2,1（英文 Lv 1–2！）",
+      "duration_impact": "預科 1 年＋3 年商/航空管理（獸醫 5 年）",
+      "tuition_estimate": "商科 NZ$39,230/年；獸醫專業年 NZ$86,750/年",
+      "budget_delta_hkd": "獸醫 5 年全包 ~HK$240 萬，比英澳便宜 HK$50–100 萬！",
+      "progression_note": "獸醫須先經 Sem 1 Pre-selection 篩選，無法由預科直接保證進入專業年級。",
+      "advisor_tip": "台大獸醫已過香港 VSBHK 截止線，梅西 BVSc 係中產讀獸醫回港最抵選擇！"
+    },
+    "official_sources": [
+      {
+        "label": "梅西大學官網",
+        "url": "https://www.massey.ac.nz/"
+      },
+      {
+        "label": "香港獸醫管理局 (VSBHK)",
+        "url": "https://www.vsbhk.org.hk/"
+      },
+      {
+        "label": "紐西蘭移民局 (PSWV)",
+        "url": "https://www.immigration.govt.nz/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "MAS-VET",
+      "fac": "獸醫學院 (BVSc 5年 — 全紐唯一獸醫！VSBHK 認可！)",
+      "zh": "獸醫學士 (BVSc 5年 🏆 全紐唯一！獲香港 VSBHK 認可！)",
+      "en": "Bachelor of Veterinary Science (BVSc — AVMA & HK VSBHK Recognised!) [5 yrs, Palmerston North]",
+      "years": 5,
+      "median": "須先讀 Sem 1 Pre-selection 篩選（NZ$21,785）再競爭升入專業年級（競爭極激烈，須豐富動物實習履歷！）",
+      "ib": "頂尖理科生＋動物護理實習",
+      "interview": "須獸醫選拔評核",
+      "tuitionNote": "2026 官方學費：首學期 Pre-selection【NZ$21,785】、專業年級【NZ$86,750/年】＋ 北帕默斯頓低生活費 (~NZ$22k+/年) → 5 年總計約【HK$230–255 萬】！（遠平過澳洲／英國獸醫！）",
+      "salary": "全球頂級獸醫執照（同時獲美國 AVMA 認證！），紐澳、北美、香港極度搶手！",
+      "career": "香港註冊獸醫 (VSBHK 認可！)、紐澳／美國執業獸醫、動物醫院合夥人",
+      "accreditation": "🏆 官方核實：梅西大學 BVSc 獲美國 AVMA 認證並獲【香港獸醫管理局 (VSBHK) 認可註冊】！(註：台大獸醫香港認可已於 2023/12/31 截止！)",
+      "rank": "🏆 全紐西蘭唯一獸醫學院！比台大穩陣（VSBHK 認可）、比英澳便宜 HK$50–100 萬，兼享 3 年開放工簽！",
+      "planBShort": "澳洲/英國獸醫 (~300–380萬) vs 梅西大學 BVSc (~240萬，VSBHK＋AVMA！)",
+      "planB": "想讀獸醫回港執業的香港家庭，在 CityUHK 以外最抵讀的全球認可選擇就是梅西大學！",
+      "alternatives": "VSBHK 認可獸醫：香港 CityUHK、澳洲 UQ/Sydney/Melbourne、英國 Edinburgh/Bristol。",
+      "advisorTip": "💡 震撼價值情報：台大獸醫香港 VSBHK 認可已截止，梅西大學 BVSc 成為香港中產「海外讀獸醫回港」性價比第 1 選擇！"
+    },
+    {
+      "code": "MAS-AV",
+      "fac": "航空學院 (School of Aviation — 全球知名！)",
+      "zh": "航空飛行員 (BAv) / 航空管理 (BAvMan 3年)",
+      "en": "Air Transport Pilot (BAv) / Aviation Management (BAvMan) [3 yrs]",
+      "years": 3,
+      "median": "DSE 直入；或讀 Massey University College (Kaplan) 預科（HKDSE 2,2,1 起！）",
+      "ib": "熱愛航空與飛行學生",
+      "interview": "飛行員須體檢與能力測試",
+      "tuitionNote": "2026 官方學費：航空管理 BAvMan 僅【NZ$39,230/年】（3年全包 ~HK$85 萬！）；專業飛行員 BAv【NZ$117,780/年】（已包綜合飛行訓練與租機費！）",
+      "salary": "國際航空公司（紐航/國泰/卡塔爾）副機師及航空機場營運管理",
+      "career": "民航機師 (BAv)／機場與航空公司營運經理 (BAvMan)",
+      "accreditation": "紐西蘭最具規模大學級航空學院，擁有自有飛行訓練機隊",
+      "rank": "比美國 Purdue 專業飛行費用透明清晰，全包價一次過算清！",
+      "planBShort": "美國飛行訓練 (另計不確定油費) vs 梅西 BAv (NZ$117.8k 全包價！)",
+      "planB": "如不想做機師只想進航空管理業，BAvMan 3 年全包僅 HK$85 萬極具性價比。",
+      "alternatives": "澳洲：UNSW Aviation；美國：Purdue Flight。",
+      "advisorTip": "BAvMan 航空管理門檻親民且 3 年畢業即享 3 年開放工簽！"
+    },
+    {
+      "code": "MAS-BUS",
+      "fac": "商學院 (BBus — 3年制！)",
+      "zh": "商學 / 金融 / 會計 (BBus 3年 — 全包僅 ~HK$85–95 萬！)",
+      "en": "Business / Finance / Accountancy (BBus) [3 yrs]",
+      "years": 3,
+      "median": "中游友善！Massey University College (Kaplan) 預科僅需【HKDSE 2, 2, 1】（英文 Lv 1–2！）即可保送大部分學士！",
+      "ib": "中游港生極友善（預科 2,2,1 起！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費僅【NZ$39,230/年】× 3 年 ＋ 生活費 → 3 年全包僅約【HK$85–95 萬】！",
+      "salary": "紐西蘭商業銀行、會計審計與跨國商貿",
+      "career": "會計師、金融分析、商業管理（享 3 年開放工簽）",
+      "accreditation": "AACSB 認證商學院，另設極成熟遠距與彈性學習支援",
+      "rank": "中游港生（DSE 2,2,1 起）零壓力穩陣翻身讀正規英語大學商科！",
+      "planBShort": "香港副學士+Top-up (~35–45萬) vs 梅西商科 (~90萬，送 3 年開放工簽！)",
+      "planB": "極適合想讓子女去安全英語環境建立獨立與英語自信的中游家庭。",
+      "alternatives": "紐西蘭低價商科：Lincoln (~75萬)、Waikato (~85萬)、VUW (~85萬)。",
+      "advisorTip": "梅西預科門檻低至 DSE 2,2,1（英文 Lv 1–2），是最友善的紐西蘭救生艇之一！"
+    },
+    {
+      "code": "MAS-DES",
+      "fac": "設計學院 (威靈頓 — 紅點排名常客！)",
+      "zh": "設計學 (工業 / 時裝 / 空間 / 視覺傳達 BDes 4年)",
+      "en": "Bachelor of Design (Fashion / Industrial / Spatial / Visual Comm) [4 yrs, Wellington]",
+      "years": 4,
+      "median": "須提交設計作品集（或經預科銜接）",
+      "ib": "中游設計創意生友善",
+      "interview": "作品集評審",
+      "tuitionNote": "2026 官方學費【NZ$43,380–46,950/年】→ 4 年全包約 HK$118–130 萬",
+      "salary": "紐西蘭影視特效、品牌設計、時裝與遊戲視覺創意圈",
+      "career": "工業／時裝／平面設計師、UX 互動設計、動畫與概念藝術",
+      "accreditation": "紐西蘭與亞太區知名頂級藝術設計學院（紅點設計排名前列！）",
+      "rank": "比英國 UAL (~180萬+) 便宜足足 HK$50–60 萬，仲送 3 年開放工簽！",
+      "planBShort": "英國 UAL 設計 (~180萬) vs 梅西 BDes (~124萬，平足 55萬！)",
+      "planB": "創意設計學生可同步對比紐西蘭 AUT 設計及台灣台科大設計 (~20萬)。",
+      "alternatives": "紐西蘭：AUT 設計；英國：UAL/Loughborough；台灣：台科大設計 (~20萬)。",
+      "advisorTip": "梅西設計學院位於紐西蘭創意之都威靈頓，作品集導向友善港生！"
+    },
+    {
+      "code": "MAS-FOOD",
+      "fac": "工程與食品科技學院",
+      "zh": "食品科技 / 工程學 (4年 — 紐西蘭乳業與食品龍頭！)",
+      "en": "Food Technology / Engineering [4 yrs]",
+      "years": 4,
+      "median": "DSE 直入或經 Massey 預科銜接",
+      "ib": "中游理科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 單獨確切學費待核（請查梅西官方計算器）",
+      "salary": "紐西蘭最大出口產業（恆天然 Fonterra 等全球食品乳業巨頭）核心研發人才",
+      "career": "食品科技研發工程師、品質與安全總監、農企管理",
+      "accreditation": "紐西蘭公認第 1 食品科技王牌（工程認證年份待核）",
+      "rank": "高度緊貼紐西蘭國家核心出口產業，當地就業極穩！",
+      "planBShort": "普通商科競爭激烈 vs 梅西食品科技 (當地龍頭產業！)",
+      "planB": "適合對化學／生物／食品營養感興趣的中游理科生。",
+      "alternatives": "紐西蘭農林食品：Lincoln 林肯大學 (~80萬)。",
+      "advisorTip": "紐西蘭以優質乳業與食品科技聞名全球，當地僱主對梅西食品科技畢業生極度青睞！"
+    }
+  ]
+}

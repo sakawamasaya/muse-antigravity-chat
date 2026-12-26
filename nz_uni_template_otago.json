@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "奧塔哥大學",
+    "name_en": "University of Otago",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "達尼丁 (Dunedin)",
+    "tuition_policy": "2026 學費：BCom NZ$42.8k–46.2k、HSFY NZ$45.4k、藥劑/物理治療 NZ$50.8k–53.5k、MBChB Yr4–6 NZ$116.1k、BDS 牙科 NZ$120.6k",
+    "admissions_update_2026_27": "🚨 MBChB【未上香港 MCHK 名單】；全紐唯一牙醫 BDS (DCHK 待核)；Otago Foundation 僅需英文 Lv 2！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Otago Foundation Studies Certificate (學費 NZ$32,341，英文僅需 Lv 2！)"
+      ],
+      "provider": "Otago University Language Centre & Foundation Year",
+      "min_hkdse": "直入最佳 4 科僅 8–10 分；預科英語僅需 DSE Lv 2！",
+      "duration_impact": "預科 1 年＋3 年本科",
+      "tuition_estimate": "預科 NZ$32,341；BCom NZ$42.8k–46.2k/年",
+      "budget_delta_hkd": "3 年商科全包僅 HK$88–98 萬（達尼丁物價低！）",
+      "progression_note": "完成預科直升大部分文商理本科。",
+      "advisor_tip": "想讀醫科回港免試務必選奧克蘭大學，而非未上 MCHK 的奧塔哥！"
+    },
+    "official_sources": [
+      {
+        "label": "奧塔哥大學官網",
+        "url": "https://www.otago.ac.nz/"
+      },
+      {
+        "label": "紐西蘭移民局 (PSWV)",
+        "url": "https://www.immigration.govt.nz/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "OTAGO-MED",
+      "fac": "醫學院 (MBChB 6年 — 達尼丁低生活費)",
+      "zh": "內外全科醫學士 (MBChB 6年 ⚠️ 未上香港 MCHK 特別註冊名單！)",
+      "en": "Medicine (MBChB, 6 yrs — ⚠️ NOT on HK MCHK Special Registration List!)",
+      "years": 6,
+      "median": "Year 1 須讀 HSFY (Health Sciences First Year, NZ$45,415) 再競爭升入 Year 2；DSE 最佳 4 科 8–10 分起可直入一般學位",
+      "ib": "高分理科生（HSFY 競爭極激烈）",
+      "interview": "醫科選拔評核",
+      "tuitionNote": "2026 學費：HSFY NZ$45,415、Year 2–3 NZ$101,567/年、Year 4–6 NZ$116,080/年（比奧克蘭大學貴一截！）；達尼丁物價低",
+      "salary": "紐西蘭醫院高薪執業；⚠️ 回港執業須考取香港 LMCHK 執業試！",
+      "career": "紐西蘭執業醫師／考取香港 LMCHK 試回港行醫",
+      "accreditation": "🚨【官方核實】：奧塔哥大學 MBChB【未列入】香港醫委會 (MCHK) 特別註冊名單！全紐只有奧克蘭大學上榜！",
+      "rank": "紐西蘭歷史最悠久醫學院，但目標免試回港行醫必須選【奧克蘭大學】！",
+      "planBShort": "奧克蘭大學 MBChB (上 MCHK＋較平！) vs 奧塔哥 MBChB (未上 MCHK＋較貴！)",
+      "planB": "兩者皆在紐西蘭，無論從 MCHK 認可或學費性價比睇，目標回港的醫科生都應首選奧克蘭大學！",
+      "alternatives": "免試 MCHK 醫科：奧克蘭大學 (~280萬)、澳洲 Monash/UNSW、內地中山/復旦。",
+      "advisorTip": "🚨 價值百萬的對比：全紐西蘭兩間醫學院中，奧克蘭大學既平又上 MCHK；奧塔哥既貴又未上 MCHK！"
+    },
+    {
+      "code": "OTAGO-DENT",
+      "fac": "牙醫學院 (BDS 5年 — 全紐唯一牙醫學院！)",
+      "zh": "牙醫學士 (BDS 5年 — 全紐唯一牙科！DCHK 認可待核)",
+      "en": "Bachelor of Dental Surgery (BDS) [5 yrs, Dunedin]",
+      "years": 5,
+      "median": "經 HSFY 首年競爭升讀 Year 2 牙科",
+      "ib": "頂尖理科生",
+      "interview": "牙醫選拔評核",
+      "tuitionNote": "2026 學費：Year 2 NZ$114,535、Year 3–5【NZ$120,587/年】＋ 達尼丁低生活費 → 5 年總計約 HK$290–310 萬",
+      "salary": "紐西蘭與澳洲高薪緊缺牙科專業",
+      "career": "紐西蘭註冊牙醫（⚠️ 香港牙醫管理委員會 DCHK 認可狀態待核，回港執業前必先查詢！）",
+      "accreditation": "全紐西蘭唯一牙醫學院，於全球牙科學排名前列",
+      "rank": "極高就業率與起薪的稀缺牙醫專業（享 3 年開放工簽！）",
+      "planBShort": "香港牙科 (極難入) vs 奧塔哥全紐唯一牙科 (~300萬)",
+      "planB": "報讀前務必上香港 DCHK 官網確認最新海外牙科執業試／註冊政策。",
+      "alternatives": "澳洲牙科：UQ/Sydney/Melbourne/Adelaide；英國：KCL/Manchester。",
+      "advisorTip": "奧塔哥為全紐西蘭唯一開設牙科的大學，如計劃留紐執業極具優勢！"
+    },
+    {
+      "code": "OTAGO-PT",
+      "fac": "物理治療 / 藥劑學院 (BPhty / BPharm 4年)",
+      "zh": "物理治療 / 藥劑學 (4年 — 2026 學費 NZ$50.8k–53.5k/年！)",
+      "en": "Physiotherapy (BPhty) / Pharmacy (BPharm) [4 yrs, Dunedin]",
+      "years": 4,
+      "median": "經 HSFY 首年升讀 Year 2 專業學年（比奧克蘭/澳洲學費親民！）",
+      "ib": "中上理科生",
+      "interview": "視專業評審",
+      "tuitionNote": "2026 學費：Year 2 NZ$50,825、Year 3–4 NZ$53,505/年 ＋ 達尼丁低物價 → 4 年全包約 HK$130–145 萬！",
+      "salary": "紐西蘭醫療緊缺名單高薪職業（享 3 年開放工簽！）",
+      "career": "紐西蘭註冊物理治療師／藥劑師（香港 AHP Council / PPBHK 個別認可狀態待核）",
+      "accreditation": "紐西蘭歷史最悠久物理治療與藥劑學院（回港註冊前須個別查核認可清單）",
+      "rank": "比澳洲物理治療（約 160–200 萬）便宜一截，且達尼丁生活費極低！",
+      "planBShort": "澳洲物理治療 (~170萬) vs 奧塔哥物理治療 (~138萬！)",
+      "planB": "中游理科生亦可對比【AUT 奧克蘭理工物理治療】（1,000 小時臨床實習高於香港 800 小時門檻！）。",
+      "alternatives": "紐西蘭：AUT 物理治療；英國：Bradford/Keele；澳洲：Curtin/Adelaide。",
+      "advisorTip": "達尼丁為純淨大學城，生活費遠低於奧克蘭與悉尼墨爾本！"
+    },
+    {
+      "code": "OTAGO-COM",
+      "fac": "商學院 (BCom — 3年制！)",
+      "zh": "商學士 (會計 / 金融 / 經濟 3年 — 全包 ~HK$88–98 萬！)",
+      "en": "Bachelor of Commerce (Accountancy / Finance / Economics) [3 yrs, Dunedin]",
+      "years": 3,
+      "median": "DSE 最佳 4 科僅 8–10 分即可直入！未達標可讀 Otago Foundation (NZ$32,341，英文僅需 Lv 2！)",
+      "ib": "中游港生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 學費僅 NZ$42,840–46,200/年 × 3 年 ＋ 達尼丁低生活費 → 3 年全包僅約【HK$88–98 萬】！",
+      "salary": "紐西蘭與大中華金融、會計及企業管理",
+      "career": "會計師、金融分析、商業管理（享 3 年開放工簽 PSWV）",
+      "accreditation": "奧塔哥商學院獲 AACSB & EQUIS 國際認證",
+      "rank": "🏆 3 年全包不到 HK$100 萬，英文只需 DSE Lv 2 即可讀預科銜接！",
+      "planBShort": "澳洲八大商科 (~140萬) vs 奧塔哥 3年商科 (~93萬！)",
+      "planB": "極適合想遠離大城市喧囂、專心讀書且預算約 HK$90 萬的中游港生。",
+      "alternatives": "紐西蘭低價商科：Lincoln (~75萬)、VUW (~85萬)、Waikato (~85萬)。",
+      "advisorTip": "Otago Foundation 英語門檻僅 DSE Level 2，對英文稍遜但踏實的港生非常友善！"
+    },
+    {
+      "code": "OTAGO-SURV",
+      "fac": "測量與應用科學學院",
+      "zh": "測量學 / 應用科學 (BSurv 4年 — 全紐唯一測量專業！)",
+      "en": "Surveying (BSurv) / Applied Science [4 yrs, Dunedin]",
+      "years": 4,
+      "median": "DSE 最佳 4 科 8–10 分起",
+      "ib": "中游理科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 單獨學費待核（參考理科/工程區間約 NZ$42k–50k/年）",
+      "salary": "紐西蘭與澳洲基建、土地規劃及房地產開發高薪緊缺專業",
+      "career": "註冊測量師、城市與土地規劃顧問（回港 HKIS 互認細則待核）",
+      "accreditation": "全紐西蘭唯一大學測量學位，於澳紐基建界認可度極高",
+      "rank": "稀缺專業、就業率高，畢業享 3 年開放工簽！",
+      "planBShort": "香港測量 (競爭激烈) vs 奧塔哥全紐唯一測量專業",
+      "planB": "若立志回港做特許測量師，報讀前建議先核實 HKIS 最新認可名單。",
+      "alternatives": "香港：HKU/PolyU/CityUHK 測量；澳洲：RMIT/UNSW。",
+      "advisorTip": "冷門但高薪的測量學，在紐澳人口增長與基建開發下極具就業優勢！"
+    }
+  ]
+}

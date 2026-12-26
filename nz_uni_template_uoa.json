@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "奧克蘭大學",
+    "name_en": "University of Auckland (UoA)",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "奧克蘭",
+    "tuition_policy": "2026 官方學費（含 15% GST）：BA NZ$40.2k、BCom NZ$48.1k、BSc NZ$47.2k–58k、BE(Hons) NZ$58k、MBChB Yr2+ NZ$86.6k ＋ SSF NZ$1,133 ＋ 生活費證明 NZ$20k/年",
+    "admissions_update_2026_27": "🏆 全紐唯一上榜香港 MCHK 醫科 (MBChB 6年)；Engineering NZ→HKIE 互認；畢業享 3 年開放工簽 (PSWV)",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "UP Education / Taylors Auckland Foundation Year（不直入 MBChB/視光/藥劑）"
+      ],
+      "provider": "UP Education / Taylors College",
+      "min_hkdse": "Foundation 友善中游港生（直入 Health Sci 須 17–20+）",
+      "duration_impact": "約 1 年預科＋3 年商/理（工程 4 年）",
+      "tuition_estimate": "預科另核；本科 NZ$40.2k–58k/年",
+      "budget_delta_hkd": "3 年商科/CS 全包約 HK$95–115 萬（平過澳洲八大 HK$30–50 萬！）",
+      "progression_note": "完成 Foundation 升讀一般本科；醫科須先經 Year 1 競爭。",
+      "advisor_tip": "全紐唯一 MCHK 認可醫學院兼三重認證商院，3 年制＋3 年工簽性價比極高！"
+    },
+    "official_sources": [
+      {
+        "label": "奧克蘭大學官網",
+        "url": "https://www.auckland.ac.nz/"
+      },
+      {
+        "label": "紐西蘭移民局 (PSWV 3年工簽)",
+        "url": "https://www.immigration.govt.nz/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UOA-MED",
+      "fac": "醫學院 (MBChB 6年 — 全紐西蘭唯一上榜香港 MCHK！)",
+      "zh": "內外全科醫學士 (MBChB 6年 🏆 全紐唯一上榜香港 MCHK！)",
+      "en": "Bachelor of Medicine & Bachelor of Surgery (MBChB) [6 yrs, Auckland]",
+      "years": 6,
+      "median": "Year 1 須先讀 Health Sciences 或 Biomedical Science（DSE 最佳 4–5 科約 17–20+），再競爭升入 Year 2 醫科！（Foundation 不可直入 MBChB，須經 Year 1 競爭）",
+      "ib": "高分理科生（直入 Year 1 穩陣）",
+      "interview": "醫科選拔設 MMI 多站面試＋UCAT",
+      "tuitionNote": "2026 官方學費（含 15% GST）：Year 1 約 NZ$44,959–47,270、Year 2–6【NZ$86,561/年】＋ SSF NZ$1,133/年 ＋ 生活費證明 NZ$20,000/年 → 6 年全包約【HK$275–290 萬】（平過澳洲 Monash/Melbourne！無工作合約！）",
+      "salary": "紐西蘭公立醫院及香港醫管局特別註冊醫生高薪執業",
+      "career": "紐西蘭執業醫生／香港公營醫院特別註冊醫生（免考執業試！）",
+      "accreditation": "🏆 官方核實：奧克蘭大學 MBChB（6年制，2022/12/30 刊憲）為【全紐西蘭唯一】列入香港醫委會 (MCHK) 特別註冊名單之醫學院！",
+      "rank": "🏆 比澳洲 5–7 年 MCHK 醫科 (~345–500 萬) 更親民，且畢業享 3 年開放工簽 (PSWV)！",
+      "planBShort": "澳洲醫科 (~345–500萬) vs 奧克蘭大學 MCHK 醫科 (~280萬！)",
+      "planB": "⚠️ 提醒家長：全紐西蘭只有奧克蘭大學 MBChB 在香港 MCHK 名單內，奧塔哥大學 (Otago) 並未上榜！",
+      "alternatives": "紐西蘭其他醫療：Massey 獸醫 (VSBHK)、AUT 物理治療/護理；澳洲：Monash/UNSW/Adelaide。",
+      "advisorTip": "💡 紐澳讀醫關鍵差別：奧克蘭大學 MBChB 上了香港 MCHK 名單，6 年總計 ~HK$280 萬，比英國/澳洲更抵讀！"
+    },
+    {
+      "code": "UOA-ENG",
+      "fac": "工程學院 (Engineering NZ → HKIE)",
+      "zh": "榮譽工程學士 (BE(Hons) 4年 🏆 華盛頓協議→HKIE 互認！)",
+      "en": "Bachelor of Engineering (Honours) [BE(Hons), 4 yrs, Auckland]",
+      "years": 4,
+      "median": "DSE 最佳 4–5 科直入；未達標可讀 UP Education / Taylors Auckland Foundation Year 銜接 Year 1",
+      "ib": "中上至高分理科生",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費【NZ$58,009/年】（含 15% GST）＋ SSF NZ$1,133 ＋ 生活費 ~NZ$20k+/年 → 4 年全包約【HK$145–155 萬】！",
+      "salary": "奧克蘭與香港大型工程顧問、基建、軟件及能源高薪就業（畢業享 3 年 PSWV 工簽！）",
+      "career": "香港註冊工程師 (HKIE Scheme 'A' 互認)、土木／電機／機械／軟件工程師",
+      "accreditation": "🏆 官方核實：Engineering NZ（華盛頓協議）認可 → 與香港工程師學會 (HKIE) 學術互認！",
+      "rank": "全紐西蘭排名第 1 工程殿堂，4 年全包僅 HK$150 萬（平過英國羅素大學一截！）",
+      "planBShort": "澳洲八大工程 (~180–220萬) vs 奧克蘭大學工程 (~150萬，HKIE 互認！)",
+      "planB": "論性價比，威靈頓維多利亞 (NZ$46.5k) 與坎特伯雷 (NZ$47.5k–51.9k) 工程學費更親民。",
+      "alternatives": "紐西蘭 HKIE 工程：UC 坎特伯雷、VUW、Waikato、AUT。",
+      "advisorTip": "紐西蘭畢業即自動享 3 年開放工作簽證 (PSWV)，毋須先搵僱主擔保！"
+    },
+    {
+      "code": "UOA-OPT",
+      "fac": "醫學與健康科學院 (視光 / 藥劑)",
+      "zh": "視光學 (BOptom) / 藥劑學 (BPharm 4年)",
+      "en": "Optometry (BOptom) / Pharmacy (BPharm) [4 yrs, Auckland]",
+      "years": 4,
+      "median": "須先讀 Year 1 Health Sciences / Biomed 再競爭升讀專業學年",
+      "ib": "高分理科生",
+      "interview": "視專業評審",
+      "tuitionNote": "2026 官方學費：視光 NZ$72,158/年、藥劑 NZ$57,974/年（未計生活費；4 年藥劑全包約 HK$145–155 萬）",
+      "salary": "紐西蘭高需求醫療專業，畢業獲 3 年開放工簽",
+      "career": "視光師／藥劑師（⚠️ 香港 AHP Council / PPBHK 個別認可清單待核，回港註冊前須先確認！）",
+      "accreditation": "紐西蘭註冊視光／藥劑專業資格（香港最新免試互認名單待核）",
+      "rank": "奧克蘭大學醫療專業在紐澳就業市場極具公信力！",
+      "planBShort": "澳洲/英國視光藥劑 vs 奧克蘭大學（須核香港最新清單）",
+      "planB": "如目標 100% 穩陣回港做視光／藥劑，可同步對比香港理大／港大／英國 Bradford。",
+      "alternatives": "紐西蘭：Otago 藥劑/物理治療；英國：Bradford 視光/放射。",
+      "advisorTip": "所有海外輔助醫療課程，簽約報讀前必帶家長上香港官方管理局網站核對當屆認可清單！"
+    },
+    {
+      "code": "UOA-COM",
+      "fac": "商學院 (BCom — 商科 / 金融 / 精算)",
+      "zh": "商學士 (BCom 3年 🏆 3 年準時畢業！全包僅 ~HK$95–105 萬！)",
+      "en": "Bachelor of Commerce (Finance / Accounting / Actuarial) [3 yrs, Auckland]",
+      "years": 3,
+      "median": "DSE 直入；或讀 UP Education / Taylors Foundation 銜接",
+      "ib": "中上商科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "🏆 3 年制超省時間！2026 官方學費【NZ$48,133/年】× 3 年 ＋ 生活費 ~NZ$20k+/年 → 3 年全包僅約【HK$95–105 萬】！",
+      "salary": "奧克蘭與香港金融、Big 4 會計師行、精算及企業財務核心目標校",
+      "career": "會計師、金融分析師、精算與風險管理、企業諮詢",
+      "accreditation": "紐西蘭第 1 大學三重認證 (AACSB/EQUIS/AMBA) 頂級商學院！",
+      "rank": "🏆 3 年全包不到 HK$105 萬讀全球排名前 70 三重認證商學院，仲送 3 年開放工簽！",
+      "planBShort": "澳洲八大商科 (~130–160萬) vs 奧克蘭大學 3年三重認證商科 (~100萬！)",
+      "planB": "對預算約 HK$100 萬想留學英語國家的中產家庭，紐西蘭 3 年制商科性價比完勝英澳！",
+      "alternatives": "紐西蘭 3 年制商科：Waikato (三重認證更平！)、VUW、UC。",
+      "advisorTip": "💡 財務規劃絕佳賣點：紐西蘭本科只須 3 年＋送 3 年開放工簽，總成本比澳洲八大便宜 HK$30–50 萬！"
+    },
+    {
+      "code": "UOA-CS",
+      "fac": "理學院 (BSc — 電腦科學 / 數據科學)",
+      "zh": "電腦科學 / 數據科學 (BSc 3年 — 全包 ~HK$100–115 萬！)",
+      "en": "Computer Science / Data Science (BSc) [3 yrs, Auckland]",
+      "years": 3,
+      "median": "DSE 直入或經 Foundation 銜接",
+      "ib": "中上理科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 BSc 學費 NZ$47,221–58,009/年 × 3 年 ＋ 生活費 → 3 年全包約 HK$95–115 萬！",
+      "salary": "紐西蘭科技業、澳洲及香港 IT / AI 開發與數據分析",
+      "career": "軟件工程師、數據科學家、雲端與 AI 開發",
+      "accreditation": "全紐西蘭最強科研大學電腦科學系（享 3 年開放工簽 PSWV）",
+      "rank": "預算約 HK$100–110 萬即可在英語名校 3 年拿 QS 前 70 電腦科學學位！",
+      "planBShort": "英澳 CS (~150–200萬) vs 奧克蘭大學 3年 CS (~105萬！)",
+      "planB": "中游學生亦可選擇坎特伯雷大學 (UC) 或奧克蘭理工大學 (AUT) 降低門檻。",
+      "alternatives": "紐西蘭：UC、Waikato、AUT；加拿大：Manitoba/Calgary。",
+      "advisorTip": "提醒家長：奧克蘭大學 2026 簽證生活費證明只需 NZ$20,000/年（~HK$9.3 萬），遠低於澳洲及英國倫敦！"
+    }
+  ]
+}

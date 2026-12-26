@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "威靈頓維多利亞大學",
+    "name_en": "Victoria University of Wellington (VUW)",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "威靈頓 (首都)",
+    "tuition_policy": "2026 按學分計 (含 GST)：商科 NZ$37,546/年、CS/理科 NZ$40,464/年、法律 NZ$41,323/年、工程 NZ$46,451/年",
+    "admissions_update_2026_27": "DSE 最佳 5 科 ≥15 分＋英文 Lv 3 直入！三重認證商學院；Engineering NZ→HKIE 架構；送 3 年開放工簽",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "DSE 15 分免預科直入！",
+        "UP Education Foundation (未達 15 分保底)"
+      ],
+      "provider": "UP Education / VUW 直入",
+      "min_hkdse": "最佳 5 科 ≥15 分 (平均 Lv 3)＋英文 Lv 3",
+      "duration_impact": "3 年商/理（4 年工程/法律）",
+      "tuition_estimate": "商科 NZ$37,546/年；工程 NZ$46,451/年",
+      "budget_delta_hkd": "🏆 3 年商科全包僅 ~HK$85 萬，工程比奧克蘭平足 HK$22 萬！",
+      "progression_note": "首都政治司法核心，實習與創意特效 (Weta FX) 資源極豐富。",
+      "advisor_tip": "科科 3 (15分) 直入首都三重認證商學院兼享 3 年開放工簽！"
+    },
+    "official_sources": [
+      {
+        "label": "威靈頓維多利亞大學官網",
+        "url": "https://www.wgtn.ac.nz/"
+      },
+      {
+        "label": "UP Education 預科",
+        "url": "https://www.up.education/"
+      },
+      {
+        "label": "紐西蘭移民局 (PSWV)",
+        "url": "https://www.immigration.govt.nz/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "VUW-LAW",
+      "fac": "法學院 (威靈頓首都核心！)",
+      "zh": "法學士 (LLB 4年 — 紐西蘭首都頂尖法學院！)",
+      "en": "Bachelor of Laws (LLB) [4 yrs, Wellington]",
+      "years": 4,
+      "median": "DSE 最佳 5 科 15 分＋英文 Lv 3（或 IELTS 6.0）；未達標可讀 UP Education Foundation",
+      "ib": "中游至中上文科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費【NZ$41,323/年】（按學分計，含 GST）＋ 生活費 → 4 年全包約【HK$115–125 萬】！",
+      "salary": "緊貼紐西蘭國會、最高法院與政府總部，為紐西蘭最強公法與商業法學院！",
+      "career": "紐西蘭執業律師（同屬普通法系！回港 PCLL 轉換須依 PCEA 評估）",
+      "accreditation": "紐西蘭首都第 1 法學院（QS 全球法律排名前列，同屬普通法系！）",
+      "rank": "4 年僅 HK$120 萬讀首都頂級普通法法學院（英國 LLB 要 HK$160 萬+）！",
+      "planBShort": "英國 LLB (~160萬) vs 威靈頓維多利亞 LLB (~120萬，送 3 年工簽！)",
+      "planB": "對想讀普通法法律又不想負擔英澳高昂學費的港生性價比極佳。",
+      "alternatives": "紐西蘭：奧克蘭大學 LLB；英國：Bristol/Sheffield/Leeds LLB。",
+      "advisorTip": "威靈頓為紐西蘭政治與司法首都，實習與政府部門就業地利無敵！"
+    },
+    {
+      "code": "VUW-COM",
+      "fac": "商學院 (BCom — 3年制！)",
+      "zh": "商學 / 金融 / 精算 (3年 🏆 學費僅 NZ$37.5k/年！)",
+      "en": "Commerce / Finance / Actuarial Science (BCom) [3 yrs, Wellington]",
+      "years": 3,
+      "median": "DSE 最佳 5 科 15 分（平均 Lv 3！）＋ 英文 Lv 3",
+      "ib": "中游商科生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費僅【NZ$37,546/年（~HK$17.5 萬/年！）】× 3 年 → 3 年全包僅約【HK$80–90 萬】！",
+      "salary": "紐西蘭央行、金融監管機構、Big 4 會計師行與企業財務",
+      "career": "會計師、金融分析、精算與風險管理（享 3 年開放工簽 PSWV）",
+      "accreditation": "三重認證 (AACSB/EQUIS/AMBA) 首都頂尖商學院！",
+      "rank": "🏆 3 年全包僅 HK$85 萬讀全球僅 1% 的三重認證商學院，中游港生超值首選！",
+      "planBShort": "澳洲八大商科 (~140萬) vs VUW 3年三重認證商科 (~85萬！)",
+      "planB": "平過奧克蘭大學 3 年總開支約 HK$15 萬，一樣享受三重國際商院認證！",
+      "alternatives": "紐西蘭：Waikato (三重認證)、UC、Lincoln (~75萬)。",
+      "advisorTip": "DSE 15 分（科科 3）即可直入紐西蘭首都三重認證商學院，完全免讀預科！"
+    },
+    {
+      "code": "VUW-ENG",
+      "fac": "工學院 (Engineering NZ → HKIE)",
+      "zh": "軟件 / 網絡安全 / 電子工程 (BE(Hons) 4年 🏆 學費僅 NZ$46.5k！)",
+      "en": "Software / Cybersecurity / Electronic Engineering (BE(Hons), HKIE Framework) [4 yrs]",
+      "years": 4,
+      "median": "DSE 最佳 5 科 15 分＋英文 Lv 3",
+      "ib": "中游至中上理科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費僅【NZ$46,451/年】（比奧克蘭大學 NZ$58k 平足 20%！）→ 4 年全包約【HK$123–133 萬】！",
+      "salary": "威靈頓科技與電影數碼特效中心 (Weta Digital 魔戒特效公司就在威靈頓！)",
+      "career": "軟件／網絡安全工程師、香港註冊工程師 (HKIE，個別主修年份須於 Engineering NZ 核實)",
+      "accreditation": "🏆 處於 Engineering NZ →《華盛頓協議》→ HKIE 互認架構！",
+      "rank": "全紐西蘭首都性價比最高工程與軟件學院，比奧克蘭大學 4 年平足 HK$21 萬！",
+      "planBShort": "奧克蘭大學工程 (~150萬) vs VUW 工程 (~128萬，平足 HK$22萬！)",
+      "planB": "極適合想走軟件開發、網安與科技創意產業的中游理科港生。",
+      "alternatives": "紐西蘭：UC 坎特伯雷工程、Waikato 工程。",
+      "advisorTip": "威靈頓是《魔戒》Weta FX 數碼特效大本營，對遊戲與電腦圖像感興趣的學生極對口！"
+    },
+    {
+      "code": "VUW-CS",
+      "fac": "理學院 (BSc — Computer Science)",
+      "zh": "電腦科學 (BSc 3年 — 全包僅 ~HK$85–95 萬！)",
+      "en": "Computer Science (BSc) [3 yrs, Wellington]",
+      "years": 3,
+      "median": "DSE 最佳 5 科 15 分＋英文 Lv 3",
+      "ib": "中游理科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費【NZ$40,464/年】× 3 年 → 3 年全包僅約【HK$85–95 萬】！",
+      "salary": "紐西蘭政府數碼部門、科技公司及跨國軟件顧問",
+      "career": "軟件開發、數據分析、雲端架構（享 3 年開放工簽 PSWV）",
+      "accreditation": "全紐最實務友善的 3 年制電腦科學學位之一",
+      "rank": "3 年全包不到 HK$95 萬，平過澳洲一大截！",
+      "planBShort": "澳洲 IT (~140萬) vs VUW 3年 CS (~90萬！)",
+      "planB": "預算控制極輕鬆，畢業再留紐工作 3 年累積海外履歷。",
+      "alternatives": "紐西蘭：UC、Waikato、AUT。",
+      "advisorTip": "VUW 學費按學分 (point) 透明計算，無隱藏大額加費！"
+    },
+    {
+      "code": "VUW-ARCH",
+      "fac": "建築與設計學院 / 心理與國際關係",
+      "zh": "建築與設計 / 心理學 / 國際關係 (3年)",
+      "en": "Architecture & Design / Psychology / International Relations [3 yrs, Wellington]",
+      "years": 3,
+      "median": "DSE 最佳 5 科 15 分＋英文 Lv 3",
+      "ib": "中游文創／社科生友善",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 單獨學費待核（參考同校 BCom/BSc 約 NZ$37k–41k/年）",
+      "salary": "紐西蘭設計、建築事務所、政府外交及國際政策機構",
+      "career": "數碼與建築設計、心理輔導、國際政策研究",
+      "accreditation": "威靈頓為紐西蘭文化與創意首都，設計與國際關係口碑極佳",
+      "rank": "結合低預算與高創意氛圍，適合喜歡人文設計的中游港生！",
+      "planBShort": "英澳文創設計 (~150–180萬) vs VUW (~90–100萬)",
+      "planB": "可配合 UP Education Foundation 作成績稍遜學生的穩陣保底。",
+      "alternatives": "紐西蘭：AUT 設計、Lincoln 景觀建築。",
+      "advisorTip": "提醒家長：威靈頓設計學院與首都創意生態緊密結合，實習選擇多！"
+    }
+  ]
+}

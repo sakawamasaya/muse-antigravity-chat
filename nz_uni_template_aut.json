@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-nz",
+  "university": {
+    "name_zh": "奧克蘭理工大學",
+    "name_en": "Auckland University of Technology (AUT)",
+    "region": "紐西蘭（全 8 間公立大學）",
+    "city": "奧克蘭 (市中心)",
+    "tuition_policy": "2026 官方學費（已包 SSF NZ$1,260！）：酒店 NZ$41.5k、護理 NZ$45k、CS NZ$45.2k、設計 NZ$45.7k、物理治療 NZ$46k、工程 NZ$51.4k",
+    "admissions_update_2026_27": "🏆 物理治療含 1,000 小時臨床（高於香港 800 小時規定！）；3 年護理符合 NCHK；Engineering NZ→HKIE；UP 預科低至 DSE 2,1,1！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "UP Education AUT Foundation (HKDSE 2,1,1 起！)"
+      ],
+      "provider": "UP Education (aut.up.education)",
+      "min_hkdse": "Standard / Fast-track 僅需 DSE 2,1,1！",
+      "duration_impact": "預科 1 年＋3 年護理/酒店/設計（物理治療/工程 4 年）",
+      "tuition_estimate": "護理/設計/物理治療 NZ$45k–46k/年 (包 SSF)",
+      "budget_delta_hkd": "3 年護理全包僅 ~HK$95 萬，物理治療 4 年 ~HK$128 萬（比澳洲平 40–60 萬！）",
+      "progression_note": "物理治療須達 IELTS 7.0 (單項 ≥6.5)；護理留紐做 1 年可循 NCHK 特別註冊返港！",
+      "advisor_tip": "奧克蘭市中心實務大學，係香港中游生讀醫療、護理、酒店、工程的絕佳跳板！"
+    },
+    "official_sources": [
+      {
+        "label": "AUT 官方網站",
+        "url": "https://www.aut.ac.nz/"
+      },
+      {
+        "label": "UP Education AUT 預科",
+        "url": "https://aut.up.education/"
+      },
+      {
+        "label": "香港輔助醫療業管理局",
+        "url": "https://www.ahp-council.org.hk/"
+      },
+      {
+        "label": "香港護士管理局 (NCHK)",
+        "url": "https://www.nchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "AUT-PT",
+      "fac": "健康與環境科學院 (全紐最大醫療人才庫之一！)",
+      "zh": "物理治療 (BHSc 4年 🏆 1,000 小時臨床高於香港 800 小時門檻！)",
+      "en": "Physiotherapy (BHSc — 1,000 Clinical Hrs!) [4 yrs, Auckland]",
+      "years": 4,
+      "median": "競爭較高且須【IELTS 7.0 (單項 ≥6.5)】！未達直入者可經【UP Education AUT Foundation (HKDSE 2,1,1 起！)】銜接基礎後再競逐！",
+      "ib": "中上理科生（須強英文 IELTS 7.0！）",
+      "interview": "視專業評審",
+      "tuitionNote": "2026 官方學費（已包 SSF NZ$1,260！）：【NZ$45,960/年】→ 4 年連奧克蘭生活費全包約【HK$123–133 萬】！（比澳洲八大物理治療平足 HK$40–60 萬！）",
+      "salary": "紐西蘭與香港物理治療師長期嚴重短缺，起薪高兼享 3 年開放工簽！",
+      "career": "紐西蘭註冊物理治療師／申請香港 AHP Council 註冊（須個案評核，必要時考註冊試）",
+      "accreditation": "🏆 官方核實：含約 1,000 小時臨床實習（超越香港輔助醫療管理局 800 小時規定！）；回港註冊須個案課程對等審核 (ahp-council.org.hk)",
+      "rank": "🏆 4 年全包 HK$128 萬讀 1,000 小時臨床實戰物理治療，比澳洲平近半百萬！",
+      "planBShort": "澳洲物理治療 (~170–200萬) vs AUT 物理治療 (~128萬，1,000 小時臨床！)",
+      "planB": "留意物理治療對英文要求達 IELTS 7.0 (單項≥6.5)，英文一般的學生應提早備考！",
+      "alternatives": "紐西蘭：Otago 物理治療 (~138萬)；英國：Bradford/Brunel/Keele；澳洲：Curtin/Adelaide。",
+      "advisorTip": "💡 實習時數核實：AUT 物理治療提供 1,000 小時臨床實習，穩穩高於香港法定 800 小時門檻！"
+    },
+    {
+      "code": "AUT-NURS",
+      "fac": "健康與環境科學院 (護理學)",
+      "zh": "護理學 (BHSc 3年 🏆 符合香港 NCHK 3 年制要求！)",
+      "en": "Nursing (BHSc — 1,000 Clinical Hrs, 3 yrs) [Auckland]",
+      "years": 3,
+      "median": "DSE 直入或經 UP Education AUT Foundation (HKDSE 2,1,1 起！) 銜接",
+      "ib": "中游理科/護理生友善！",
+      "interview": "視專業評審",
+      "tuitionNote": "2026 官方學費（已包 SSF）：【NZ$44,960/年】× 3 年 → 3 年全包僅約【HK$90–100 萬】！",
+      "salary": "紐西蘭與香港護士嚴重短缺，畢業即享 3 年開放工簽極易留紐獲聘！",
+      "career": "紐西蘭註冊護士 (RN)／回港考 NCHK 執業試或憑 1 年以上執業經驗申請【特別／有限度註冊】！",
+      "accreditation": "🏆 官方核實：3 年制逾 1,000 小時臨床，完全符合香港護士管理局 (NCHK) 基本學歷要求！",
+      "rank": "🏆 3 年全包不到 HK$100 萬拿到高移民與高就業含金量的註冊護士學位！",
+      "planBShort": "澳洲護理 (~130萬) vs AUT 3年護理 (~95萬，平足 35萬！)",
+      "planB": "如果計劃留紐拿工簽累積 1 年以上護士經驗，回港更可走 NCHK 特別註冊通道免考筆試！",
+      "alternatives": "香港：SSSDP 護理 (HKMU/SFU 更平！)；澳洲：UTS/Deakin 護理。",
+      "advisorTip": "💡 雙向靈活出路：讀完 AUT 3 年護理直接用 3 年開放工簽在紐西蘭做滿 1 年，無論留紐或回港 NCHK 特別註冊都極吃香！"
+    },
+    {
+      "code": "AUT-ENG",
+      "fac": "工程與電腦數學學院 (Engineering NZ → HKIE)",
+      "zh": "工程學 (BE(Hons) 4年 🏆 華盛頓協議→HKIE 互認！)",
+      "en": "Bachelor of Engineering (Honours) [BE(Hons), HKIE] [4 yrs, Auckland]",
+      "years": 4,
+      "median": "DSE 直入；或經 UP Education AUT Foundation (HKDSE 2,1,1 起！) 銜接",
+      "ib": "中游理科生友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費（已包 SSF）：【NZ$51,360/年】→ 4 年全包約 HK$133–143 萬",
+      "salary": "奧克蘭市中心實務工程與科技企業高度認可（畢業享 3 年開放工簽）",
+      "career": "香港註冊工程師 (HKIE 華盛頓協議互認)、電機／機械／建築／軟件工程師",
+      "accreditation": "🏆 官方核實：AUT BE(Hons) 獲 Engineering NZ 認證 → 與【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "奧克蘭市中心實作型名校，中游港生（DSE 2,1,1 起讀預科）也能拿到香港 HKIE 互認！",
+      "planBShort": "奧克蘭大學工程 (~150萬) vs AUT 工程 (~138萬，預科門檻友善！)",
+      "planB": "若偏好實作與小班教學，AUT 比研究型奧克蘭大學更貼近香港中游生學習節奏。",
+      "alternatives": "紐西蘭 HKIE 工程：VUW (~128萬)、UC (~135萬)、Waikato (~133萬)。",
+      "advisorTip": "AUT 位於奧克蘭市中心，實習與兼職機會豐富，加上 UP Education 預科 2,1,1 門檻極親民！"
+    },
+    {
+      "code": "AUT-DES",
+      "fac": "藝術與設計學院 (全紐最具規模設計學院之一)",
+      "zh": "設計 / 藝術與傳播 (BDes 3年 — 全包 ~HK$92–100 萬！)",
+      "en": "Design / Art & Communication (BDes) [3 yrs, Auckland]",
+      "years": 3,
+      "median": "DSE 直入或經 UP Education 預科 (HKDSE 2,1,1 起！)＋作品集",
+      "ib": "中游設計創意生極友善！",
+      "interview": "作品集評審",
+      "tuitionNote": "2026 官方學費（已包 SSF）：【NZ$45,660/年】× 3 年 → 3 年全包約 HK$92–100 萬！",
+      "salary": "奧克蘭數碼媒體、廣告創意、UX/UI 設計及影視遊戲產業",
+      "career": "UX/UI 設計師、數碼與平面設計、廣告創意（享 3 年開放工簽）",
+      "accreditation": "紐西蘭與亞太區口碑極佳的現代化數碼設計與傳媒學院",
+      "rank": "比英國 UAL (~180萬) 便宜近一半，3 年準時畢業！",
+      "planBShort": "英國 UAL 設計 (~180萬) vs AUT 3年設計 (~96萬！)",
+      "planB": "對中游設計生而言，AUT 與台灣台科大 (~20萬) 分屬英語區與華語區性價比雙冠王。",
+      "alternatives": "紐西蘭：Massey 設計；英國：Bournemouth；台灣：台科大設計。",
+      "advisorTip": "UP Education 預科提供 Standard / Fast-track / Accelerated 三檔節奏，彈性配合不同分數學生！"
+    },
+    {
+      "code": "AUT-HTM",
+      "fac": "酒店與旅遊學院 (全球排名前列！)",
+      "zh": "國際酒店管理 (BIHM 3年 🏆 學費僅 NZ$41.5k/年！)",
+      "en": "Bachelor of International Hospitality Management [3 yrs, Auckland]",
+      "years": 3,
+      "median": "DSE 直入或 UP Education 預科 (2,1,1 起！)",
+      "ib": "中游港生極友善！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026 官方學費（已包 SSF）：【NZ$41,460/年】× 3 年 → 3 年全包僅約【HK$85–93 萬】！",
+      "salary": "紐西蘭旅遊業為國家支柱產業，五星酒店及國際會展就業極旺！",
+      "career": "國際酒店與旅遊管理、活動策劃、航空服務（享 3 年開放工簽）",
+      "accreditation": "全球酒店與旅遊學排名前列，實習網絡遍及奧克蘭頂級酒店",
+      "rank": "3 年全包不到 HK$93 萬讀全紐最強酒店管理之一，送 3 年開放工簽！",
+      "planBShort": "瑞士酒管 (~200–250萬) vs AUT 3年酒管 (~88萬！)",
+      "planB": "比英國 Surrey 與瑞士酒管便宜一大截，且英語環境純淨安全。",
+      "alternatives": "英國：Surrey (DSE 332)；韓國：慶熙 (~52萬)；日本：APU (~46萬)。",
+      "advisorTip": "AUT 是香港中游學生去奧克蘭讀醫療、設計、酒店與工程的最佳實務跳板！"
+    }
+  ]
+}

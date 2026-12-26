@@ -151,15 +151,43 @@
       ]
     },
     "hk": {
-      "label": "🇭🇰 香港（副學士 AD / 高級文憑 HD → Non-JUPAS 八大 Year 3）",
-      "status": "planned",
+      "label": "🇭🇰 香港本地（副學士 Asso · 高級文憑 HD · SSSDP 資助 · NMTSS 自資學士 · 應用教育文憑 DAE）",
+      "status": "verified",
       "mechanisms": [
         {
-          "name": "AD / HD 轉讀八大高年級（Year 3）",
-          "duration": "2 年＋2 年 ＝ 4 年",
-          "typical_hkdse": "Best 5 10–18 分",
-          "fee_range": "待核（本地自資學費約 HK$5–7 萬/年）",
-          "highlights": "全港最省錢逆襲路徑。"
+          "name": "副學士（Associate Degree, Asso — 目標駁回八大 Year 3！）",
+          "duration": "2 年副學士 ＋ 2 年大學 Year 3–4 ＝ 4 年準時畢業",
+          "typical_hkdse": "一般 DSE 5 科 2 級或以上（含中英文；部分熱門商/理科競爭較高）",
+          "fee_range": "2025/26–2026/27：每年約 HK.5–7.2 萬（2 年約 HK–14.5 萬）",
+          "highlights": "主流院校：HKU SPACE CC、PolyU HKCC、CUHK CUSCS、CityU CCCU/UOWCHK、BU CIE。高 GPA (一般 3.4–3.7+) 經 Non-JUPAS 駁回八大 Year 3（亦可外跳台灣台科大「二技」僅 ~HK 萬或英澳 Final Year！）。"
+        },
+        {
+          "name": "高級文憑（Higher Diploma, HD — 職業專才＋升讀 UGC/Top-up！）",
+          "duration": "2 年高級文憑 ＋ 2 年大學（或 1–2 年 Top-up）",
+          "typical_hkdse": "DSE 5 科 2 級或以上（含中英文；VTC IVE / 港大保良 / HKCC / HKUSPACE）",
+          "fee_range": "每年約 HK.5–6.8 萬（VTC 資助 HD 較平！）",
+          "highlights": "側重實務與專業技能（工程、醫療化驗、幼兒教育、航空、設計、IT），可直接就業或銜接八大高年級學位／英澳澳亞 Top-up。"
+        },
+        {
+          "name": "SSSDP（指定專業／界別課程資助計劃 — 讀緊缺專業省幾十萬！）",
+          "duration": "4 年（護理／物理治療等部分 4–5 年）經 JUPAS 直申！",
+          "typical_hkdse": "332A+22 起（視熱門專業如物理治療/護理而定，較八大 UGC 友善！）",
+          "fee_range": "2025/26–2026/27 實驗室為本年度資助最高 ~HKk+/年、非實驗室 ~HKk+/年（詳見 jupas.edu.hk / sssdp.edu.hk 待核當屆確數）",
+          "highlights": "涵蓋聖方濟各 SFU（護理/物理治療）、都會 HKMU（護理/化驗/動畫）、恒大 HSUHK、樹仁 HKSYU、高科院 THEi 等——讀註冊護士／物理治療等發牌神科性價比爆棚！"
+        },
+        {
+          "name": "NMTSS（內地/香港免入息審查資助計劃 — 自資學士直接扣減！）",
+          "duration": "4 年全日制香港自資學士學位",
+          "typical_hkdse": "332A+22（部分院校設彈性面試／條件取錄）",
+          "fee_range": "年度免入息審查資助扣減約 HKk–35k/年（詳見 csdi / edb / eapp 官方最新調整待核）",
+          "highlights": "適用於 HSUHK、HKSYU、HKMU、SFU、珠海學院等合資格香港自資學士，讓中游學生留港讀大學大幅減輕學費壓力（註：毋須入息審查！）。"
+        },
+        {
+          "name": "應用教育文憑（DAE）＆ 職專文憑（DVE — DSE 失手救生艇！）",
+          "duration": "1 年全日制（取得等同 DSE 5 科 2 級包括中英文之資歷！）",
+          "typical_hkdse": "中六離校生／DSE 未達 5 科 2 級（彈性收生）",
+          "fee_range": "每年約 HK.8–4.5 萬（合資格學生可申政府學費發還 30%/100%！）",
+          "highlights": "修畢後等同 DSE 5 科 2 級（含中英文），可無縫升讀副學士／高級文憑，或投考香港公務員／紀律部隊（警隊/消防/海關/入境處）！"
         }
       ]
     },
@@ -249,6 +277,33 @@
           "typical_hkdse": "APU 僅需 DSE 4 核心＋1 選修（接受預測成績、零日文！）；漢陽/慶熙語學堂→TOPIK 3–4 級對 DSE 10–16 分港生極友善！",
           "fee_range": "2026/27：APU 獲 50–80% 減免後 4 年全包僅 HK$38–52 萬；慶熙/漢陽人文商科僅 KRW 9.95M–10.56M/年（4 年 ~HK$45–58 萬；語學堂每期 KRW 1.85M）",
           "highlights": "🏆 日本 APU（AACSB 商科＋UN Tourism 永續觀光，免考 EJU）、韓國慶熙（全球前 15 酒店觀光＋CIS 前 50% 免首期學費）、漢陽（免入學金＋HIEA 30–70% 減免＋韓國前 3 工科）——徹底補齊日韓中游市場！"
+        }
+      ]
+    },
+    "nz": {
+      "label": "🇳🇿 紐西蘭（8 大全覆蓋：中五預科 · 國際大一直駁 Year 2 · 3 年商科 ~HK$75 萬 · 3 年開放工簽 PSWV）",
+      "status": "verified",
+      "mechanisms": [
+        {
+          "name": "中五／低分預科銜接（UP Education / UCIC Navitas / Kaplan / Otago Foundation）",
+          "duration": "約 8–12 個月預科 ＋ 3 年本科（工程 4 年）",
+          "typical_hkdse": "AUT/UP 預科低至 DSE 2,1,1；梅西/Kaplan 2,2,1（英文 Lv 1–2！）；Otago 英文 Lv 2；UCIC 收香港中五生！",
+          "fee_range": "2026：UCIC 預科 ~NZ$28,842（~HK$13.4 萬）；Otago 預科 NZ$32,341",
+          "highlights": "紐西蘭 8 間公立大學全數設有極友善預科通道，但注意 UoA 醫科／Massey 獸醫須經 Year 1 競爭篩選！"
+        },
+        {
+          "name": "國際大一文憑（Waikato College / Lincoln Diploma → 直駁 Year 2！）",
+          "duration": "1 年文憑 ＋ 2 年本科 ＝ 3 年準時畢業！",
+          "typical_hkdse": "IELTS 5.5（彈性收生友善中游港生）",
+          "fee_range": "2026：林肯商科 3 年全包僅 HK$72–80 萬；懷卡托三重認證商科 3 年全包 ~HK$82–88 萬！",
+          "highlights": "零浪費時間直駁大二，且英美澳加紐五國中成本最低！"
+        },
+        {
+          "name": "畢業即送 3 年開放工作簽證 (PSWV) ＋ 紐西蘭醫療/獸醫/HKIE 專業牌照",
+          "duration": "學士畢業自動合資格申請最長 3 年 Open Work Visa（毋須僱主擔保！）",
+          "typical_hkdse": "2026 學生簽證生活費證明僅 NZ$20,000/年（~HK$9.3 萬）",
+          "fee_range": "Massey 獸醫 5 年 ~HK$240 萬（VSBHK 認可）；UoA 醫科 6 年 ~HK$280 萬（全紐唯一 MCHK！）",
+          "highlights": "AUT 物理治療 1,000 小時臨床（高於香港 800 小時）、3 年護理符合 NCHK；UoA/VUW/UC/Waikato/AUT 工程獲 Engineering NZ→HKIE 互認！"
         }
       ]
     }
