@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "密歇根大學安娜堡分校",
+    "name_en": "University of Michigan (Ann Arbor)",
+    "region": "美國（第 3 批：公立神校、凍費王牌與 2+2 逆襲）",
+    "city": "安娜堡 (密歇根州)",
+    "tuition_policy": "⚠️ 2026/27 分段收費（LSA 基準）：大一大二 Lower COA $88,394/年 → 大三大四 Upper 跳至 $93,096/年（+$4,702！另收國際生費 $500/學期）；無國際生 Need-Based 助學",
+    "admissions_update_2026_27": "2026/27 維持 Test-Optional 免考 SAT；工學院獲 ABET→HKIE；🏆 U-M Medical School MD 上榜香港 MCHK 且【明確接受國際生】（須至少 60 美/加大學學分）！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "高勝率大學／社區學院轉學制 (~35% 整體轉學率，歷史 ~34–41%)"
+      ],
+      "provider": "美國社區學院／四年制大學修畢先修課後轉入 LSA / 工程 / Ross",
+      "min_hkdse": "免考 SAT！看重大學階段高 GPA 及微積分／經濟／寫作先修課匹配",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年 UMich！）",
+      "tuition_estimate": "社大 2 年 COA ~$27k–$34k/年 ＋ UMich Upper Division 2 年 $93,096/年",
+      "budget_delta_hkd": "走 2+2 轉入 UMich LSA 4 年總開支約 HK$195–210 萬（比直入 ~285 萬省 HK$75–85 萬！）",
+      "progression_note": "LSA 轉學率最友善；Ross BBA 及工學院另設嚴格先修課及較高 GPA 要求，且轉入大三須直接付 Upper Division 較高學費。",
+      "advisor_tip": "💡 精算提醒：UMich 大三學費會自動跳升近 US$5,000/年，切記做 4 年現金流表時分段計算！"
+    },
+    "official_sources": [
+      {
+        "label": "UMich 官方本科招生網",
+        "url": "https://admissions.umich.edu/"
+      },
+      {
+        "label": "UMich 官方生活費與助學網 (COA)",
+        "url": "https://finaid.umich.edu/"
+      },
+      {
+        "label": "UMich 教務處學費表",
+        "url": "https://ro.umich.edu/"
+      },
+      {
+        "label": "Ross 商學院",
+        "url": "https://michiganross.umich.edu/"
+      },
+      {
+        "label": "UMich 工學院",
+        "url": "https://engin.umich.edu/"
+      },
+      {
+        "label": "UMich 醫學院 (接受國際生)",
+        "url": "https://medicine.umich.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UMICH-ROSS",
+      "fac": "羅斯商學院 (Ross School of Business)",
+      "zh": "工商管理學士 (Ross BBA 4年 🏆 全美前 4 公立神商＋免 SAT！)",
+      "en": "Ross School of Business (BBA — Direct & Transfer Admit) [4 yrs]",
+      "years": 4,
+      "median": "🏆 2026/27 維持【Test-Optional 免考 SAT】！設高中直申 (Direct Admit) 及大學跨院／外部轉入（須先修微積分、微觀經濟與寫作）；全校整體轉學率高達 ~35%！",
+      "ib": "直申極高分（免 SAT！）",
+      "interview": "Ross 須提交商業案例作品集 (Ross Portfolio)",
+      "tuitionNote": "⚠️ 2026/27 國際生學費分段跳漲（以 LSA 基準：大一大二 Lower Division 學費 $67,096、Total COA $88,394/年；大三大四 Upper Division 學費跳至 $71,798、Total COA $93,096/年！另收國際生費 $500/學期；Ross 差異學費待核）→ 4 年全額自費約 HK$285–305 萬！（⚠️ 無國際生 Need-Based 助學！）",
+      "salary": "全美本科商學院前 4 強（緊貼 Wharton/MIT/Berkeley），華爾街投行、MBB 顧問與科技巨頭核心目標校",
+      "career": "投資銀行、管理顧問 (McKinsey/BCG/Bain)、私募創投、跨國企業戰略與財務",
+      "accreditation": "全美頂級公立商學院，實戰導向教學 (MAP 專案) 與龐大全球校友網絡",
+      "rank": "🏆 免 SAT 即可衝刺的全美 Top 4 商學院，4 年預算約 HK$290–305 萬，比 NYU/USC 略省少許但依然屬高階投資！",
+      "planBShort": "UPenn Wharton (~315萬) vs UMich Ross (~290–305萬，免 SAT!)",
+      "planB": "留意 UMich 大三起學費跳升 $4,702/年且對國際生無助學金，預算須按「2 年 Lower + 2 年 Upper」精準計算！",
+      "alternatives": "美國公立神商：UC Berkeley Haas (2+2 省近百萬)、UIUC Gies (~200–220萬較平！)。",
+      "advisorTip": "💡 預算精算細節：UMich 大三大四（55 學分起）學費會自動跳升近 US$5,000/年，切勿只拿大一數字乘以 4！"
+    },
+    {
+      "code": "UMICH-ENG",
+      "fac": "工學院 (College of Engineering)",
+      "zh": "工程學 (B.S.E. 4年 🏆 全美前 5 公立工學院＋ABET→HKIE！)",
+      "en": "Engineering (MechE / Aero / ECE / Civil / ChemE / BME — B.S.E.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 維持 Test-Optional 免考 SAT；全校整體轉學錄取率約 ~35%（工學院轉學須修齊數理先修課）",
+      "ib": "頂尖數理背景（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 基準 Total COA：Lower $88,394/年 → Upper $93,096/年（工學院差異學費待核；國際生費 $500/學期）→ 4 年約 HK$285–305 萬",
+      "salary": "美國汽車／電動車、航太國防、機械人與矽谷硬件頂尖起薪",
+      "career": "香港註冊工程師 (HKIE)、電動車與機械人研發、航太與電機工程師、管理顧問",
+      "accreditation": "🏆 UMich 工學院核心 B.S.E. 學位獲 ABET EAC 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】（具體分流以 abet.org 核對為準）",
+      "rank": "全美公認 Top 5–6 工學院，機械、航太與自動駕駛實力稱霸北美！",
+      "planBShort": "UMich 工程 (~295萬) vs Purdue 凍費工程 (~165萬，平足 HK$130萬！)",
+      "planB": "同樣是全美 Top 10 公立工學院＋HKIE 互認，Purdue 4 年比 UMich 平足 HK$120–130 萬（但 Purdue 強制 SAT，UMich 免 SAT）！",
+      "alternatives": "美國公立頂級工程：Purdue (~165萬)、UIUC (~220萬)、UC Berkeley (2+2 ~200萬)。",
+      "advisorTip": "對不想考 SAT 又追求全美前 6 工學院的富裕家庭選 UMich；追求極致性價比則優先比較 Purdue 與 UIUC！"
+    },
+    {
+      "code": "UMICH-CS",
+      "fac": "工學院 (B.S.E.) / 文理學院 (LSA B.S.)",
+      "zh": "電腦科學 (CS 4年 — 工程與文理雙軌，免 SAT！)",
+      "en": "Computer Science (Engineering B.S.E. / LSA B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional 免考 SAT；直申 CS 競爭激烈（進校後跨院轉入 CS 設嚴格名額管制，建議直報 CS Advance Selection）",
+      "ib": "頂尖數理背景（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 Total COA：Lower $88,394 → Upper $93,096/年 → 4 年自費約 HK$285–305 萬",
+      "salary": "矽谷 Big Tech、AI、自動駕駛及華爾街量化開發頂級起薪",
+      "career": "AI 與軟件工程師、系統架構師、量化開發、科技創業",
+      "accreditation": "全美 CS 排名前 10 強校，校友遍布矽谷與華爾街（Google 聯合創辦人 Larry Page 母校！）",
+      "rank": "免 SAT 衝刺全美前 10 CS 名校，校友網絡 (Go Blue) 凝聚力冠絕美國公立大學！",
+      "planBShort": "UMich CS (~295萬) vs UIUC Grainger CS (~225萬，平 HK$70萬！)",
+      "planB": "預算若想控制在 HK$200–225 萬內，UIUC CS 排名更高兼 4 年平足 HK$70 萬！",
+      "alternatives": "美國公立 CS：UIUC (~225萬)、UC Berkeley (2+2 ~200萬)、UW Seattle (2+2 ~160萬)。",
+      "advisorTip": "提醒申請人：UMich 已收緊校內隨意轉入 CS 的通道，想讀 CS 必須在申請表直接勾選 CS Advance Selection！"
+    },
+    {
+      "code": "UMICH-ECON",
+      "fac": "文理學院 (LSA)",
+      "zh": "經濟學 / 數據科學 (B.A./B.S. 4年 🏆 轉學率 ~35%！)",
+      "en": "Economics / Data Science (LSA B.A. / B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional 免考 SAT！LSA 為全校最大學院，整體轉學率高達 ~35%（歷史 ~34–41%）",
+      "ib": "中上至頂尖成績（轉學友善！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 LSA 官方 Total COA：Lower $88,394 → Upper $93,096/年 → 4 年直入約 HK$283 萬；走 2+2 轉學前兩年可省 HK$70–85 萬！",
+      "salary": "全美頂級公立經濟系，投行、商業分析與數據科學出路極佳",
+      "career": "金融與經濟分析師、數據科學家、商業顧問、日後申請 Ross MBA／頂尖法學院",
+      "accreditation": "LSA 經濟與數據科學獲北美金融與科技大廠廣泛認可",
+      "rank": "若未能直入 Ross 商學院，讀 LSA 經濟＋數據科學（或透過 ~35% 轉學率進場）是高性價比切入點！",
+      "planBShort": "4 年直入 (~283萬) vs 社大 2+2 轉 UMich LSA (~195–210萬)",
+      "planB": "注意轉入 UMich 後即達 Upper Division（55+ 學分），最後兩年須按 $93,096/年預算！",
+      "alternatives": "美國高轉學率名校：UCSD (~50%)、UW Seattle (~70% WA CC)、USC (~21–27%)。",
+      "advisorTip": "💡 轉學精算提醒：社大 2+2 轉入 UMich 大三時會直接計 Upper Division 較高學費（$93k/年），但頭兩年社大仍淨省約 HK$80 萬！"
+    },
+    {
+      "code": "UMICH-MED",
+      "fac": "醫學院預科 (Pre-Med → U-M Medical School MD)",
+      "zh": "醫學預科 → 密歇根醫學院 (MD 4+4年 🏆 MCHK 認可＋接受國際生！)",
+      "en": "Pre-Med Track → University of Michigan Medical School (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "🏆 官方核實：密歇根醫學院【接受國際生申請】！要求修滿至少 90 大學學分（其中至少 60 學分於美／加認可大學完成）＋頂尖 MCAT！",
+      "ib": "本科須美/加學位＋頂尖 MCAT",
+      "interview": "醫學院高強度面試",
+      "tuitionNote": "本科 4 年約 HK$285 萬 ＋ 醫學院 4 年另計（無聯邦貸款，國際生須自費／私人融資，8 年逾 HK$580 萬）",
+      "salary": "全美排名前 15 頂尖醫學院，美國臨床及香港特別註冊醫師薪酬優厚",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／醫學科研",
+      "accreditation": "🏆 官方核實：University of Michigan 4 年 MD（2022/4/29 刊憲）列香港醫委會 (MCHK) 特別註冊名單，且與 UCSD/UW 不同，【明確接受國際生申請】！",
+      "rank": "極少數「上榜香港 MCHK ＋ 接受國際生申請」的美國公立頂尖醫學院！",
+      "planBShort": "UCSD/UW MD (拒收 F-1!) vs UMich MD (接受國際生＋MCHK!)",
+      "planB": "對沒有美籍／綠卡、又打算在美國讀完本科後衝刺美國 MD 的香港學生，UMich、Yale、NYU Grossman 是少數真正對國際生開門的 MCHK 名單學校！",
+      "alternatives": "美國接受國際生 MCHK 醫科：NYU Grossman (免費)、Yale YSM (100% 助學)；英澳 5 年制：Monash/Bristol。",
+      "advisorTip": "💡 差異化專業情報：同為美國公立名校 MCHK 醫學院，UCSD 與 UW 拒收 F-1 國際生，但 UMich 明確接受（須至少 60 美/加大學學分）！"
+    }
+  ]
+}

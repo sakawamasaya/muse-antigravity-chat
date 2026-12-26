@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "康奈爾大學",
+    "name_en": "Cornell University",
+    "region": "美國（第 2 批：常春藤名校與紐約/加州強校）",
+    "city": "伊薩卡 (紐約州)",
+    "tuition_policy": "2026/27 國際生一律付 USD $73,946/年（含合約學院 Dyson/CALS）、Total COA ~$99,734+/年（4 年約 HK$311–325 萬）；國際生 Need-Aware（無 Merit 獎學金）",
+    "admissions_update_2026_27": "2026 秋季起新生強制 SAT/ACT（🏆 轉學免 SAT/ACT！）；工學院獲 ABET→HKIE；5 年 B.Arch 獲 NAAB→HKIA/ARB；Weill Cornell MD/MD-PhD 列香港 MCHK",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Transfer Option (TO) 保證大二轉學通道",
+        "常春藤最高常規轉學率 (~9.3–14%，免考 SAT/ACT！)"
+      ],
+      "provider": "任何認可大學完成 1 年全日制課程後轉入對應學院",
+      "min_hkdse": "大一轉學完全免交 SAT/ACT！看重外校大一高 GPA 及先修課匹配",
+      "duration_impact": "維持 4 年準時畢業（1 年外校 ＋ 3 年康奈爾；建築為 5 年制）",
+      "tuition_estimate": "頭 1 年若在公立大學／社大就讀可省 ~$30k–$50k USD",
+      "budget_delta_hkd": "轉學首年可省 HK$25–45 萬，且避開大一強制 SAT 門檻！",
+      "progression_note": "部分大一直申未錄取但條件優秀的學生會獲發 Transfer Option (TO)，在外校讀 1 年達標即可保證大二入讀 Cornell！",
+      "advisor_tip": "💡 藤校逆襲窗口：Cornell 是常春藤中轉學最友善（~9–14%）且轉學免 SAT 的名校，務必善用 TO 與大二轉學通道！"
+    },
+    "official_sources": [
+      {
+        "label": "Cornell 官方本科招生網",
+        "url": "https://admissions.cornell.edu/"
+      },
+      {
+        "label": "Cornell 本科助學金辦公室",
+        "url": "https://finaid.cornell.edu/"
+      },
+      {
+        "label": "Cornell 工程學院",
+        "url": "https://www.engineering.cornell.edu/"
+      },
+      {
+        "label": "Cornell 建築學院 (AAP B.Arch)",
+        "url": "https://aap.cornell.edu/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "COR-BIZ",
+      "fac": "SC Johnson 商學院 (Dyson / Nolan)",
+      "zh": "應用經濟與管理 (Dyson AEM) / 酒店管理 (Nolan — 🏆 全球 #1 藤校酒店！)",
+      "en": "Dyson AEM (B.S.) / Nolan School of Hotel Administration (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "⚠️ 2026 秋季起新生【恢復強制要求 SAT 或 ACT】！（🏆 但轉學生 Transfer 完全不要求 SAT/ACT！）；Cornell 整體轉學率高達 ~9.3–14%（常春藤最高！）且設 Transfer Option (TO) 保證轉學通道！",
+      "ib": "直申極高分（轉學免 SAT！）",
+      "interview": "Nolan 酒店管理重面試與服務業熱誠",
+      "tuitionNote": "2026/27 官方學費 USD $73,946（⚠️ 注意：即使 Dyson AEM 屬紐約州合約學院，國際生依然須付同額 $73,946！）、帳單小計 $96,318、Total COA ~$99,734+/年 → 4 年全額自費約 HK$311–325 萬！（國際生屬 Need-Aware，獲錄後 100% 滿足；無獎學金）",
+      "salary": "華爾街投行、房地產私募基金 (REPE)、頂級酒店集團高管與策略顧問",
+      "career": "投資銀行、房地產金融與資產管理、奢華酒店集團管理、管理顧問",
+      "accreditation": "Nolan 酒店學院長期穩居全球第 1；Dyson AEM 為常春藤少數本科商科學位之一",
+      "rank": "🏆 常春藤轉學最友善大學（整體轉學率 ~9.3–14% 且轉學免 SAT！），另設 Transfer Option (TO) 大二保底轉入！",
+      "planBShort": "香港三大商科/酒管 vs Cornell 4年 ~315–325萬",
+      "planB": "若中學直申落選但收到 Cornell【Transfer Option (TO)】邀請，只需在外校讀 1 年達標 GPA 即可保證大二轉入康奈爾——千萬別錯過這張神級復活卡！",
+      "alternatives": "美國同級：UPenn Wharton、NYU Stern、USC Marshall；香港：PolyU 酒店管理 (全球前列)。",
+      "advisorTip": "💡 避坑提醒：別以為 Cornell 合約學院 (CALS/Dyson) 學費較平——那是紐約州本地生價，香港國際生一律付足 $73,946/年！"
+    },
+    {
+      "code": "COR-CS",
+      "fac": "工程學院 / 文理學院",
+      "zh": "電腦科學 (Engineering B.S. vs A&S B.A. 4年)",
+      "en": "Computer Science (Engineering B.S. / Arts & Sciences B.A.) [4 yrs]",
+      "years": 4,
+      "median": "2026 秋季起新生強制 SAT/ACT（轉學免 SAT/ACT）；全美 CS 排名前 6 強校",
+      "ib": "頂尖數理背景",
+      "interview": "視學院安排",
+      "tuitionNote": "2026/27 官方 Total COA ~$99,734+/年 → 4 年全額自費約 HK$311–325 萬（國際生 Need-Aware，不申助學 4 年內一般不可補申）",
+      "salary": "矽谷 Big Tech、紐約華爾街量化及 AI 研究機構頂尖起薪",
+      "career": "AI 與系統架構師、軟件工程師、量化研究員、科技創業",
+      "accreditation": "全美頂尖 CS 重鎮（Cornell Tech 紐約校區延伸研究生生態極強）",
+      "rank": "工學院與文理學院雙軌提供 CS，科研實力穩居常春藤第 1 梯隊！",
+      "planBShort": "香港三大 CS vs Cornell CS 4年 ~315–325萬",
+      "planB": "對中上成績港生而言，Cornell 是常春藤中唯一擁有實質可規劃轉學率（~9–14%）與 TO 通道的頂尖 CS 名校。",
+      "alternatives": "美國同級：MIT、Stanford、UC Berkeley、CMU、UIUC。",
+      "advisorTip": "提醒申請人：Cornell 對國際生屬 Need-Aware 且入學後一般不可補申助學，務必提前規劃 HK$320 萬預算！"
+    },
+    {
+      "code": "COR-ENG",
+      "fac": "工程學院 (College of Engineering)",
+      "zh": "工程學 (B.S. 4年 🏆 全面 ABET→HKIE 華盛頓協議互認！)",
+      "en": "Engineering (ECE / MechE / Civil / ChemE / BME — B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026 秋季起新生強制 SAT/ACT（轉學免 SAT/ACT）＋ 頂尖數理背景",
+      "ib": "頂尖數理背景",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方 Total COA ~$99,734+/年 → 4 年全額自費約 HK$311–325 萬",
+      "salary": "全美工程與科技大廠頂尖起薪，常春藤工程實力稱霸之首",
+      "career": "香港註冊工程師 (HKIE)、矽谷硬件／軟件研發、基建與生科工程師",
+      "accreditation": "🏆 Cornell 工學院核心工程 B.S. 學位均獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "常春藤盟校公認「最強工學院」，ABET→HKIE 專業認證完備！",
+      "planBShort": "香港本地工程 vs Cornell 4年 ~315–325萬",
+      "planB": "如預算需壓低至 HK$200 萬左右，可改走加州社區學院 2+2 轉 UC Berkeley / UCLA ABET 工程。",
+      "alternatives": "美國 ABET 工程：MIT、Columbia SEAS、UC Berkeley、UIUC/Purdue。",
+      "advisorTip": "Cornell 轉學不需要交 SAT/ACT，對中學時期沒考好 SAT 但大學一年級成績優異的工科生是一大窗口！"
+    },
+    {
+      "code": "COR-ARCH",
+      "fac": "建築藝術規劃學院 (AAP)",
+      "zh": "建築學 (B.Arch 5年專業學位 🏆 全美 #1！NAAB→HKIA 認可直通！)",
+      "en": "Bachelor of Architecture (B.Arch, AAP) [5 yrs Professional]",
+      "years": 5,
+      "median": "2026 秋季起新生強制 SAT/ACT ＋ 極高水準建築／藝術作品集 (Portfolio) 與面試",
+      "ib": "極重作品集與空間創作實力",
+      "interview": "強制建築作品集與面試",
+      "tuitionNote": "2026/27 官方 Total COA ~$99,734+/年 × 5 年 → 5 年全額自費約 HK$389–405 萬！（比 4 年制多 1 年，但省卻 2–3 年 M.Arch 碩士！）",
+      "salary": "全球頂級建築事務所（Foster + Partners / SOM / Zaha Hadid 等）最優先錄用神科",
+      "career": "香港註冊建築師 (HKIA/ARB)、美國註冊建築師 (AIA)、城市規劃與地產設計總監",
+      "accreditation": "🏆 官方核實：5 年專業【B.Arch】獲美國 NAAB 認證 → 透過《坎培拉協議 (Canberra Accord)》獲【香港建築師學會 (HKIA) / 建築師註冊管理局 (ARB)】學術認可（累積實務經驗後可直接考專業試！）",
+      "rank": "🏆 長年稱霸全美本科建築第 1 名！5 年直取專業建築資格，比「4 年 BA + 3 年 M.Arch」慳足 2 年！",
+      "planBShort": "Yale BA+M.Arch (7年 ~550萬) vs Cornell B.Arch (5年 ~395萬直取 HKIA 資格！)",
+      "planB": "雖然 5 年總計約 HK$395 萬，但省下 2 年時間與逾 150 萬碩士學費，對立志做香港／國際註冊建築師的家庭其實更划算！",
+      "alternatives": "美國 5 年 NAAB→HKIA：USC B.Arch；英國 RIBA 建築：UCL Bartlett / Bath；香港：HKU/CUHK。",
+      "advisorTip": "💡 建築家庭必懂結構：只有 5 年制 B.Arch 才直接獲 NAAB→HKIA 學術認可，比讀完 4 年 BA 再考碩士快 2 年入行！"
+    },
+    {
+      "code": "COR-MED",
+      "fac": "醫學院預科 (Pre-Med → Weill Cornell MD)",
+      "zh": "醫學預科 → 威爾康奈爾醫學院 (MD 4+4年 🏆 MCHK 認可)",
+      "en": "Pre-Med Track → Weill Cornell Medicine (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "須先讀 4 年美/加本科＋MCAT 再考 Weill Cornell Medicine（位於紐約曼哈頓上東區）；國際生錄取競爭極高（國際生醫科資助細則待核）",
+      "ib": "本科須頂尖＋大學後考 MCAT",
+      "interview": "醫學院高強度面試",
+      "tuitionNote": "本科 4 年 ~$100k/年（~HK$315 萬）＋ 醫學院 4 年另計（共 8 年全額自費逾 HK$600 萬）",
+      "salary": "紐約頂尖醫療中心及香港公營醫院特別註冊醫生薪酬",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／生物醫藥研究",
+      "accreditation": "🏆 官方核實：Weill Cornell Medicine 4 年 MD（2022/12/30 刊憲）及 7 年 MD-PhD（2024/6/28 刊憲）均列香港醫委會 (MCHK) 特別註冊名單！",
+      "rank": "康奈爾本科醫預科支援極強，醫學院坐落紐約且上榜 HK MCHK，但 8 年成本與國際生錄取門檻依然高昂",
+      "planBShort": "英澳 5 年 MCHK 醫科 (~300–350萬) vs 美國 8 年 MD (~600萬+)",
+      "planB": "如目標穩陣回港執業行醫，英澳 5 年制（如 Monash / Bristol / UCL）性價比與勝率遠高於美國 8 年 MD。",
+      "alternatives": "美國同級：NYU Grossman (免學費 MD!)、Yale YSM；英澳 5 年制：Monash/UNSW/Bristol。",
+      "advisorTip": "💡 雙軌備案：若子女在 Cornell 讀本科生物／化學並想行醫，大四可同時報美國 MD 及澳洲 4 年制 MCHK 醫科雙保險！"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "賓夕法尼亞大學",
+    "name_en": "University of Pennsylvania (UPenn)",
+    "region": "美國（第 1 批：超級神校與 UC 雙雄）",
+    "city": "費城 (賓州)",
+    "tuition_policy": "2026/27 學費＋雜費 USD $73,978、Total COA 高達 $99,082/年（4 年約 HK$309–320 萬）；⚠️ 對香港學生採 Need-Aware（美/加/墨才 Need-Blind）",
+    "admissions_update_2026_27": "強制 SAT/ACT（須中學直選四大本科院之一）；SEAS BSE 工程獲 ABET→HKIE；Perelman MD & MD-PhD 均列香港 MCHK 名單",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無官方預科（僅極少數大學轉學）"
+      ],
+      "provider": "不設預科（Wharton 轉學極難）",
+      "min_hkdse": "不適用",
+      "duration_impact": "轉學錄取極罕",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "想讀商科又預算較緊，可改選 UC Berkeley Haas 2+2（省 HK$110 萬！）或加拿大 York Schulich（~150 萬！）",
+      "progression_note": "若立志入 Wharton，日後累積 3–5 年工作經驗衝刺 Wharton MBA 反而較常見。",
+      "advisor_tip": "Wharton 本科對香港生屬 Need-Aware 且年費近 80 萬港元，屬標準高淨值家庭教育基金規劃案例！"
+    },
+    "official_sources": [
+      {
+        "label": "UPenn 官方本科招生網",
+        "url": "https://admissions.upenn.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "PENN-WHARTON",
+      "fac": "Wharton 沃頓商學院",
+      "zh": "經濟理學士 — 沃頓商學院 (BS in Economics 4年 🏆 全美第 1 本科商學院！)",
+      "en": "The Wharton School (BS in Economics: Finance / Real Estate / Analytics) [4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT（除非困難豁免）；須中學直選 Wharton（不可選 Undecided！）；競爭錄取率 <3%（競爭 IB ~42–44/45 級，官網無硬線）",
+      "ib": "競爭約 42–44 級（直選 Wharton）",
+      "interview": "校友面試",
+      "tuitionNote": "⚠️ 全美最高學費常春藤之一！2026/27 官方確認學費＋雜費 $73,978/年，Total COA 高達 USD $99,082/年！→ 4 年全額自費約 HK$309–320 萬！（⚠️ 對香港學生採 Need-Aware 看財力審批！）",
+      "salary": "🏆 全美本科商學院毫無爭議第 1 名！華爾街投行 (Goldman/Morgan Stanley)、私募基金 (Blackstone/KKR) 頭號搖籃",
+      "career": "投資銀行、私募股權 (PE)、對沖基金、地產私募基金 (Real Estate)、頂級策略顧問 (MBB)",
+      "accreditation": "Wharton 商學院本科學位全球金融界品牌認知度第一（實地產金融全美數一數二）",
+      "rank": "🏆 全美 #1 本科商學院！但 4 年全額總帳單逾 HK$310 萬且對香港學生屬 Need-Aware",
+      "planBShort": "香港三大神商 ~19.8萬 vs Wharton 4年 ~309–320萬",
+      "planB": "申請助學金會影響香港學生的錄取機率 (Need-Aware)，適合具備強大財政實力、能全額自費 HK$310 萬+ 的高淨值商科家庭！",
+      "alternatives": "美國同級：MIT Sloan (Need-Blind!)、UC Berkeley Haas、NYU Stern、Michigan Ross。",
+      "advisorTip": "💡 財務把關重點：UPenn 僅對美/加/墨學生採 Need-Blind，香港學生申請助學金屬【Need-Aware】——這也是區分 Need-Blind 與 Need-Aware 家庭籌資策略的核心！"
+    },
+    {
+      "code": "PENN-MT",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "工程科學 / 電腦科學 / 頂尖 M&T 雙學位 (BSE / Jerome Fisher M&T 4年)",
+      "en": "SEAS Engineering (CS / BioEng) & Jerome Fisher M&T Dual Degree [4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT；Jerome Fisher M&T (Wharton + 工程雙學位) 每年僅收 ~50–55 人（錄取率估計 <3%）！",
+      "ib": "頂尖高分（M&T 難度極高）",
+      "interview": "校友面試（M&T 須額外補充申請）",
+      "tuitionNote": "2026/27 官方 Total COA USD $99,082/年 → 4 年全額自費約 HK$309–320 萬",
+      "salary": "M&T 雙學位畢業生堪稱矽谷與華爾街搶人神話（科技創業＋私募科技投資頂配）",
+      "career": "AI 與軟件工程師、生物工程師、科技創投 (VC)、科技投行 (TMT IBD)、香港註冊工程師",
+      "accreditation": "🏆 SEAS 旗下【BSE】工程學位獲 ABET 認證 → 屬《華盛頓協議》獲香港 HKIE 學術互認（選讀 BAS 分流須單獨核實 ABET 狀態）",
+      "rank": "Jerome Fisher M&T 與 Huntsman 國際雙學位並列全美最頂級跨界本科！",
+      "planBShort": "香港本地工程 vs UPenn M&T / SEAS 4年 ~309–320萬",
+      "planB": "同樣提醒：SEAS 要拿 ABET→HKIE 互認必須報讀 BSE 而非 BAS！",
+      "alternatives": "美國同級：UC Berkeley MET (Management, Entrepreneurship & Tech)、MIT EECS、Stanford。",
+      "advisorTip": "M&T 競爭極慘烈但允許將「未能直入 M&T 時改入單學院 (Wharton 或 SEAS)」作為備選，排志願策略極關鍵！"
+    },
+    {
+      "code": "PENN-NURS",
+      "fac": "護理學院 (Penn Nursing)",
+      "zh": "護理學 (BSN 4年 🏆 全美頂尖護理學院！)",
+      "en": "Penn Nursing (BSN) [4 yrs, Philadelphia]",
+      "years": 4,
+      "median": "強制 SAT / ACT ＋ 高中理科背景（須中學直選 Penn Nursing）",
+      "ib": "高分競爭",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $99,082/年 → 4 年全額自費約 HK$309–320 萬",
+      "salary": "全美護理界科研與臨床領導地位，亦可直通美國高薪執業護理師 (NP) 碩博路徑",
+      "career": "美國註冊護士／專科護理師 (NP)、醫療行政與護理科研（回港須考香港護士管理局 NCHK 執業試）",
+      "accreditation": "全美最頂級大學本科護理學院之一（回港執業試須依 NCHK 海外評審規定）",
+      "rank": "🏆 長年獲評全美第 1 護理學院！提供中學直入 4 年制 BSN",
+      "planBShort": "澳洲 UTS 護理 3年 (~135萬) vs UPenn 護理 4年 ~309–320萬",
+      "planB": "若是純為回港／留澳做註冊護士兼控預算，澳洲 UTS / Deakin 3 年護理便宜逾 HK$170 萬；Penn Nursing 適合立志留美做高端醫療管理／NP 的家庭。",
+      "alternatives": "美國同級：UCLA Nursing；性價比護理：澳洲 UTS (QS #16, ~135萬) / Deakin (~105萬)。",
+      "advisorTip": "同樣提醒：4 年逾 310 萬讀護理的投資回報只適合目標在美國本土高薪醫療體系長期發展者！"
+    },
+    {
+      "code": "PENN-PPE",
+      "fac": "文理學院 (CAS)",
+      "zh": "哲學、政治與經濟 (PPE B.A.) / 經濟學 (4年)",
+      "en": "Philosophy, Politics & Economics (PPE) / Economics (CAS B.A.) [4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT；申請文理學院 CAS 後完成基礎課再申報 PPE 主修",
+      "ib": "高分競爭",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $99,082/年 → 4 年全額自費約 HK$309–320 萬",
+      "salary": "美國最著名大型本科 PPE 之一，法學院 (Law School) 與顧問界認受性極高",
+      "career": "管理顧問、投資銀行、公共政策、法律博士 (JD) 預備、企業策略",
+      "accreditation": "賓大文理學院旗艦跨學科政經本科",
+      "rank": "全美最早效法牛津建立大型 PPE 體系的常春藤名校",
+      "planBShort": "英國牛津/LSE PPE (~165–190萬) vs UPenn PPE 4年 ~309–320萬",
+      "planB": "比牛津／LSE 3 年制多花約 HK$120–140 萬，最大價值在於美國 4 年寬口徑教育及留美職場圈。",
+      "alternatives": "英國同級：Oxford PPE、LSE PPE、Warwick PPE；美國：Yale/Harvard/Chicago。",
+      "advisorTip": "若預算在 200 萬以內，英國 LSE / Warwick PPE 與澳洲 ANU PPE 是超高性價比替代！"
+    },
+    {
+      "code": "PENN-MED",
+      "fac": "醫學院預科 (Pre-Med → Perelman MD)",
+      "zh": "醫學預科 → 佩雷爾曼醫學院 (Perelman MD 4+4年 🏆 MCHK 認可)",
+      "en": "Pre-Med → Perelman School of Medicine (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "美國無高中直入醫科！須 4 年美國本科＋MCAT＋極高 GPA（國際生錄取極罕）",
+      "ib": "本科＋MCAT",
+      "interview": "醫學院高難度面試",
+      "tuitionNote": "本科 4 年 ~$99.1k/年（~HK$309 萬）＋ 醫學院 4 年另計（總計 8 年逾 HK$600 萬）",
+      "salary": "全美前 5 強頂尖醫學院，醫師與研究起薪極高",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生",
+      "accreditation": "🏆 官方確認 UPenn Perelman 4 年 MD (2022/4 刊憲) 及 8 年 MD-PhD (2025/6 刊憲) 均列香港 MCHK 特別註冊名單！(mchk.org.hk)",
+      "rank": "全美最頂尖醫學院之一，同樣受限於美國 8 年制學制及極少國際席",
+      "planBShort": "英國/澳洲 5 年 MCHK 醫科 (~300–350萬) vs 美國 8 年 MD (~600萬+)",
+      "planB": "除非已有美國身分或立志長留美國行醫，回港執業應優先選英國 5 年或澳洲 Monash 5 年直入醫科。",
+      "alternatives": "高勝率 MCHK 醫科：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "佩雷爾曼 MD-PhD 剛於 2025/6 新獲確認納入香港 MCHK 名單，對留美醫科科研尖子是一大利好。"
+    }
+  ]
+}

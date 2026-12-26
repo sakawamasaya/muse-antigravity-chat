@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "普渡大學",
+    "name_en": "Purdue University (West Lafayette)",
+    "region": "美國（第 3 批：公立神校、凍費王牌與 2+2 逆襲）",
+    "city": "西拉法葉 (印第安納州)",
+    "tuition_policy": "🏆 連續 14 年凍費奇蹟！2026/27 基礎國際學費＋雜費僅 $32,104/年（帳單基線 $48,838/年；2026 秋季起工程/CS/商科新生另加 +$2,000/年差異費）→ 4 年總預算僅約【HK$160–172 萬】！",
+    "admissions_update_2026_27": "⚠️ 強制要求標化考試 (Test Expected — SAT/ACT/CLT，>98% 提交)！College of Engineering 獲 ABET EAC→HKIE；⚠️ Polytechnic 屬 ETAC（非 HKIE 特許工程師！）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Purdue Polytechnic 實作導向本科（門檻較工學院親民且歡迎轉學）",
+        "直接 4 年半價凍費入讀（毋須 2+2 已僅 ~HK$165 萬！）"
+      ],
+      "provider": "Purdue West Lafayette 主校區 / Indiana TSAP 社大轉學",
+      "min_hkdse": "必須提交 SAT/ACT/CLT！Polytechnic 實作學位與 Daniels 商科收生門檻較 CS/工程親民",
+      "duration_impact": "4 年準時畢業（無轉校銜接風險！）",
+      "tuition_estimate": "2026/27 基礎國際學費 $32,104/年，預估 Total COA ~$51k–$55k/年",
+      "budget_delta_hkd": "🏆 4 年總計 ~HK$165 萬，比 NYU/USC/BU (~315 萬) 直接省足【HK$150 萬】——幾乎平一半！",
+      "progression_note": "外部轉學不收大一通識工程 (FYE)，須修滿 24 學分＋GPA 3.0+ 直轉具體工程主修；切記區分 EAC (HKIE) 與 ETAC (技術員)。",
+      "advisor_tip": "💡 全美性價比第一皇牌：只要子女肯考 SAT，Purdue 用英國大學的價錢（~HK$165 萬）換全美 Top 6 工學院與 HKIE 互認！"
+    },
+    "official_sources": [
+      {
+        "label": "Purdue 2026/27 官方學費表 (Bursar)",
+        "url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/"
+      },
+      {
+        "label": "Purdue 官方主頁",
+        "url": "https://www.purdue.edu/"
+      },
+      {
+        "label": "ABET 官方工程認證查詢",
+        "url": "https://www.abet.org/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "PUR-ENG",
+      "fac": "工學院 (College of Engineering)",
+      "zh": "工程學 (B.S. 4年 🏆 14年凍費半價神校！4年總計僅 ~HK$165萬＋ABET→HKIE！)",
+      "en": "First-Year Engineering → MechE / Aero / ECE / Civil / ChemE (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "⚠️【強制要求標化考試 (Test Expected)】！接受 SAT、ACT 或 CLT（>98% 錄取生提交；支援 Super-scoring）；大一統一讀 FYE 再分流（⚠️ 外部轉學不收 FYE，須修滿 24 學分＋GPA 3.0+ 直轉具體主修）",
+      "ib": "中上至頂尖數理（必須考 SAT/ACT！）",
+      "interview": "無面試",
+      "tuitionNote": "🏆【全美奇蹟：連續 14 年凍結學費！】2026/27 官方基礎國際學費＋雜費僅【USD $32,104/年】＋校內食宿 $16,734 ＝ 直接帳單基線僅 $48,838/年！（註：2026 秋季起工程/CS/商科國際新生加收 +$2,000/年差異費，連同書雜預估 Total COA 約 $51k–$55k/年，確切差異費細項待核）→ 4 年全額總計僅約【HK$160–172 萬】——平過常春藤／BU／USC 一半！！",
+      "salary": "全美工學院長期穩居前 6–8 名（航太與機械更居前 4！），波音、SpaceX、Intel、Tesla 頭號招人校",
+      "career": "香港註冊工程師 (HKIE)、航太與國防工程師、機械／晶片／電機研發、科技顧問",
+      "accreditation": "🏆 官方核實：Purdue【College of Engineering】各主修獲 ABET EAC 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！⚠️ 切勿與 Polytechnic（ETAC 技術員認證）混淆！",
+      "rank": "🏆 全美性價比第一神校！4 年連食宿僅 HK$165 萬（仲平過英國羅素大學！）就讀全美 Top 6 工學院＋HKIE 認證！",
+      "planBShort": "私校/UMich 工程 (~300萬) vs Purdue 凍費工程 (~165萬，直慳 HK$135萬！)",
+      "planB": "唯一硬門檻是要考 SAT/ACT！只要願意考 SAT，Purdue 能幫香港中產家庭直接省下 HK$135 萬以上（仲免去 2+2 轉學折騰）！",
+      "alternatives": "美國公立工程：UIUC (~225萬，免 SAT)、UW Seattle (2+2 ~160萬，免 SAT)；加拿大：Waterloo / UBC。",
+      "advisorTip": "💡 鎮店之寶級性價比推薦：Purdue 連續 14 年凍費，4 年總開支僅 ~HK$165 萬（幾乎係 BU/USC 一半！），讀全美前 6 工程兼拿 HKIE！"
+    },
+    {
+      "code": "PUR-CS",
+      "fac": "理學院 (Computer Science / AI / DS)",
+      "zh": "電腦科學 / 人工智能 / 數據科學 (B.S. 4年 🏆 4年總計僅 ~HK$165萬！)",
+      "en": "Computer Science / Artificial Intelligence / Data Science (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "⚠️ 強制要求 SAT / ACT / CLT（>98% 提交）；Purdue 為全美首創電腦科學系的元老強校，直申 CS 競爭激烈",
+      "ib": "頂尖數理（必須考 SAT/ACT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 基礎國際學費 $32,104 ＋ 食宿 $16,734 ＋ 2026 秋季起 CS/DS/AI 差異費加幅 (+$2,000/年) → 預估 Total COA 約 $51k–$55k/年 → 4 年全額僅約【HK$160–172 萬】！",
+      "salary": "矽谷 Big Tech、Amazon/Microsoft/Google 龐大校園招聘基地，回報率 (ROI) 冠絕全美！",
+      "career": "AI 與機器學習工程師、軟件與雲端架構師、網絡安全、數據科學家",
+      "accreditation": "全美第一個設立 Computer Science 學系（1962 年），CS 與網絡安全長期穩居全美前 15–20",
+      "rank": "🏆 4 年 HK$165 萬讀全美頂尖 CS/AI，投入產出比 (ROI) 吊打逾 300 萬的私立名校！",
+      "planBShort": "NYU/USC/BU CS (~315萬) vs Purdue CS/AI (~165萬，直慳 HK$150萬！)",
+      "planB": "若怕 CS 直申太擠，可同步評估 Purdue Data Science 或 AI 分支；唯必須提前考好 SAT/ACT。",
+      "alternatives": "美國高性價比 CS：UIUC (~225萬，免 SAT)、UW Seattle (2+2 ~160萬)；加拿大：Calgary (~130萬)。",
+      "advisorTip": "💡 財務顧問最強 ROI 案例：花 HK$165 萬在 Purdue 讀 CS，畢業入矽谷大廠第一年人工已幾乎回本！"
+    },
+    {
+      "code": "PUR-AERO",
+      "fac": "工學院 (AeroAstro) / 理工學院 (Aviation Flight)",
+      "zh": "航空航天工程 (B.S.) / 專業飛行員 (Professional Flight — ⚠️ 另計高昂飛行費！)",
+      "en": "Aeronautical & Astronautical Eng (B.S.) / Professional Flight (Polytechnic) [4 yrs]",
+      "years": 4,
+      "median": "強制要求 SAT / ACT / CLT；「太空人搖籃」（阿姆斯特朗母校！），航太工程與專業飛行均為全美第一梯隊",
+      "ib": "頂尖數理（必須考 SAT/ACT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "航太工程 (AeroAstro)：4 年凍費總計約 HK$165 萬；⚠️【專業飛行 (Professional Flight)】除 Polytechnic 學費外，另須支付高昂 FAA 飛行訓練、租機及燃油費（2026/27 確切飛行費表待核，一般另加數萬美元！）",
+      "salary": "波音、SpaceX、NASA 及國際民航機師（國泰／北美航空）頂尖搖籃",
+      "career": "航太火箭工程師 (HKIE 互認)、民航機師 (FAA 商業執照)、航空管理",
+      "accreditation": "🏆 航太工程 (AeroAstro) 屬 College of Engineering 獲【ABET EAC → HKIE 互認】；⚠️ Polytechnic 工程技術學位屬【ABET ETAC（雪梨協議技術員，非 HKIE 特許工程師！）】",
+      "rank": "全美航太工程前 4 強，自有大學機場，航空發燒友夢想學府！",
+      "planBShort": "航太工程 (~165萬，HKIE 互認) vs 專業飛行 (另計高昂飛行實操費！)",
+      "planB": "幫家長分清兩大專業：想做設計火箭的註冊工程師選【College of Engineering (EAC)】；想開飛機選【Professional Flight】並預留額外飛行費！",
+      "alternatives": "美國航太：MIT、UMich、UIUC、USC；澳洲航空：UNSW Aviation。",
+      "advisorTip": "💡 專業認證避坑：Purdue Polytechnic 工程技術雖收分較親民，但屬 ETAC（技術員）而非 EAC（特許工程師），回港考 HKIE 牌照必選 College of Engineering！"
+    },
+    {
+      "code": "PUR-BIZ",
+      "fac": "丹尼爾斯商學院 (Daniels School of Business)",
+      "zh": "商業分析 / 金融 / 供應鏈管理 (B.S. 4年 🏆 4年僅 ~HK$165萬！)",
+      "en": "Integrated Business & Engineering / Finance / Supply Chain (Daniels B.S.) [4 yrs]",
+      "years": 4,
+      "median": "強制要求 SAT / ACT / CLT；結合 Purdue 理工基因，商業分析、供應鏈與金融工程極具實戰優勢",
+      "ib": "中上成績友善（須考 SAT/ACT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 基礎國際學費 $32,104 ＋ 食宿 $16,734 ＋ 2026 秋季商科差異費加幅 (+$2,000/年) → 4 年總預算約【HK$160–172 萬】！",
+      "salary": "芝加哥及全美科技大廠、供應鏈巨頭 (Amazon/Apple) 與金融企業高性價比招聘",
+      "career": "商業分析師、供應鏈與營運管理、企業金融、科技顧問",
+      "accreditation": "全美知名科技導向商學院，供應鏈與商業分析排名前列",
+      "rank": "🏆 4 年連食宿約 HK$165 萬即可讀美國頂級公立大學商科，中游家庭無痛承擔！",
+      "planBShort": "BU/NYU/USC 商科 (~315萬) vs Purdue Daniels (~165萬，平一半！)",
+      "planB": "預算有限（HK$160–180 萬）又想讓子女讀足 4 年美國名牌大學（不想走社大 2+2），Purdue 是全美首選！",
+      "alternatives": "美國低預算名校：UIUC Gies (~210萬，免 SAT)、UW Foster (2+2 ~160萬)；加拿大：Alberta/Calgary (~130萬)。",
+      "advisorTip": "💡 預算不到 180 萬如何讀足 4 年美國名校？答案就是連續 14 年凍費的 Purdue！"
+    },
+    {
+      "code": "PUR-POLY",
+      "fac": "理工學院 (Purdue Polytechnic) / 藥劑 (PharmD)",
+      "zh": "工程技術 / 資訊科技 / 藥劑學 (Polytechnic B.S. / PharmD — 中游務實通道)",
+      "en": "Engineering Technology / Cybersecurity (Polytechnic) / Pharmacy (PharmD) [4–6 yrs]",
+      "years": 4,
+      "median": "強制要求 SAT / ACT / CLT；Polytechnic 強調實作導向，收生門檻較工學院親民且歡迎社區學院／轉學分（PharmD 確切直入與學費細節待核）",
+      "ib": "中游動手型學生友善（須 SAT/ACT）",
+      "interview": "無常規面試（PharmD 專業階段設面試）",
+      "tuitionNote": "Polytechnic 4 年凍費總計約 HK$158–168 萬（PharmD 6 年專業學費另核）",
+      "salary": "北美製造業、網絡安全、IT 基建與醫藥行業實務高薪就業",
+      "career": "工程技術師、網絡安全工程師、製造業管理、美國註冊藥劑師 (PharmD)",
+      "accreditation": "⚠️ 重要核查：Polytechnic 工程技術獲【ETAC of ABET（雪梨協議）】而非 EAC（華盛頓協議）；回港考 HKIE 特許工程師須走 College of Engineering！",
+      "rank": "對中游成績、偏重動手實操的學生而言，是低成本直入 Purdue 主校區拿學位的務實選擇！",
+      "planBShort": "Purdue Polytechnic (~160萬，動手實作) vs 英國/澳洲一般大學 (~150–180萬)",
+      "planB": "清楚向家長說明 EAC vs ETAC 的認證分別：若目標留在北美做 IT／網安／製造業完全無問題，若目標回港考 HKIE 特許工程師則改報工學院。",
+      "alternatives": "美國實務路徑：UW 華盛頓州 2+2、BU CGS；加拿大：BCIT / Seneca 理工。",
+      "advisorTip": "💡 誠實專業把關：能主動講清「Purdue 工學院 (EAC→HKIE) vs Polytechnic (ETAC 非特許)」的顧問，瞬間展現碾壓級專業權威！"
+    }
+  ]
+}

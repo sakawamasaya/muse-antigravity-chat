@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "加州大學洛杉磯分校",
+    "name_en": "University of California, Los Angeles (UCLA)",
+    "region": "美國（第 1 批：超級神校與 UC 雙雄）",
+    "city": "洛杉磯 (加州)",
+    "tuition_policy": "2026/27 官方精確確認：學費＋雜費 $55,700（另可豁免醫療保 $3,885），校內 Total COA $84,770/年（NRST $39,270 鎖定最多 6 年！）",
+    "admissions_update_2026_27": "Test-Blind 免 SAT/ACT；Samueli 工程/CS 獲 ABET→HKIE；David Geffen MD 列香港 MCHK 名單（⚠️ 排除 UCLA/Drew 分流）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "SMC Honors TAP 優先轉學 (文理學院 L&S 專屬!)",
+        "加州社區學院 2+2 轉學制 (整體轉學率 ~23%，社大 ~26%!)"
+      ],
+      "provider": "Santa Monica College (SMC Honors TAP) / De Anza College",
+      "min_hkdse": "社區學院彈性收生免 SAT！92% UCLA 轉學生來自加州社大（TAP 涵蓋經濟、應用數學、心理生物等 L&S 科，⚠️ 不含工程/護理/TFT）",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年 UCLA！）",
+      "tuition_estimate": "SMC 2026 $416/學分（COA ~$34k/年）；轉入 UCLA 後 $84,770/年",
+      "budget_delta_hkd": "🏆 4 年總開支由直入 ~HK$264 萬降至 ~HK$175–188 萬——【實質倒慳逾 HK$80–90 萬！】",
+      "progression_note": "TAP 榮譽計劃容許「主選經濟＋備選應用數學／統計」雙保險審批，大幅推高上岸率！",
+      "advisor_tip": "💡 距 UCLA 僅 15 分鐘車程的 SMC 是港生轉入 UCLA 的傳奇跳板，既有備選科保底又慳近百萬！"
+    },
+    "official_sources": [
+      {
+        "label": "UCLA 官方網站",
+        "url": "https://www.ucla.edu/"
+      },
+      {
+        "label": "Santa Monica College (SMC) 官網",
+        "url": "https://www.smc.edu/"
+      },
+      {
+        "label": "加州轉學課程對應官網 (ASSIST)",
+        "url": "https://assist.org/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UCLA-CS",
+      "fac": "Henry Samueli 工程學院",
+      "zh": "電腦科學 / 工程 (B.S. 4年 🏆 ABET→HKIE！)",
+      "en": "Computer Science / Engineering (Henry Samueli School) [B.S., 4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 永久免考 SAT/ACT！新生直入競爭極高；社區學院 2+2 整體工程轉學錄取率 ~11%（CS 約 5–7.3%，⚠️ 工程排除於 TAP 優先計劃外！）",
+      "ib": "直入極高分 / 2+2 轉學",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 官方精確確認：非居民學費＋雜費 $55,700（另可豁免醫療保 $3,885），校內 Total COA USD $84,770/年！（走讀僅 $75,977）→ 4 年直入約 HK$264 萬；🏆 走 Santa Monica College (SMC) 2+2 僅 ~HK$175–190 萬（省逾 HK$85 萬！）",
+      "salary": "洛杉磯「矽灘 (Silicon Beach)」科技與遊戲產業核心，SpaceX/Google LA/Snap 搶人校",
+      "career": "軟件工程師、AI 與電腦圖形研發、航太與電機工程師、香港註冊工程師",
+      "accreditation": "🏆 Henry Samueli 工程學院各專業獲 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 全美申請人數第 1 名校！Total COA ($84.8k) 竟然比常春藤 ($99k) 便宜約 USD $14k/年！",
+      "planBShort": "UPenn/Stanford (~310萬) vs UCLA 4年 ~264萬（2+2 僅 ~180萬！）",
+      "planB": "經 Santa Monica College (距 UCLA 僅 15 分鐘車程！) 讀完頭兩年追高 GPA 轉入 UCLA，總開支直接砍至 HK$180 萬級！",
+      "alternatives": "美國同級：UC Berkeley EECS、UCSD CS (有 TAG 其他科)、USC Viterbi。",
+      "advisorTip": "💡 實測比價：UCLA 2026/27 官方 Total COA ($84,770) 比 UCB 與私校便宜一截，加上 SMC 2+2 是全美最受港生歡迎轉學跳板！"
+    },
+    {
+      "code": "UCLA-ECON",
+      "fac": "文理學院 (L&S)",
+      "zh": "商業經濟學 / 經濟學 (B.A. 4年 🏆 適用 TAP 榮譽轉學優先！)",
+      "en": "Business Economics / Economics (B.A., L&S) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT！🏆 屬文理學院，適用社區學院 Honors【UCLA TAP 優先＋備選科審批！】（商業經濟轉學錄取率 ~10%，中位 GPA 3.89–4.00）",
+      "ib": "直入高分 / SMC TAP 轉學極熱門！",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $84,770/年 → 4 年直入約 HK$264 萬；🏆 走 SMC/De Anza TAP 轉學 4 年總預算約 HK$175–190 萬（省 HK$85–100 萬！）",
+      "salary": "洛杉磯及加州四大會計師樓 (Big 4)、娛樂媒體金融與投資銀行最愛本科",
+      "career": "四大會計師樓、投資銀行、企業財務、管理顧問與商業分析",
+      "accreditation": "UCLA 不設獨立本科商學院，Business Economics 就是最正宗的 UCLA 商科王牌！",
+      "rank": "🏆 SMC Honors TAP 轉入 UCLA 商經／經濟，是全美最著名中游港生逆襲公式！",
+      "planBShort": "4 年直入 (~264萬) vs SMC TAP 2+2 轉 UCLA ~175–190萬",
+      "planB": "即使商經 GPA 競爭高 (3.89–4.00)，TAP 資格會自動讓學生多獲一個較易入的文理學院備選科 (Alternate Major) 審批，安全網極大！",
+      "alternatives": "美國同級：UC Berkeley Haas/Econ、UCSD Econ (有 TAG!)、USC Marshall。",
+      "advisorTip": "💡 轉學實戰策略：報 UCLA TAP 必選 SMC (Santa Monica College) Honors Program，轉學輔導配套全美最齊！"
+    },
+    {
+      "code": "UCLA-TFT",
+      "fac": "戲劇影視學院 (TFT)",
+      "zh": "電影與電視 (B.A. 4年 🏆 全美第 1–2 電影學院！)",
+      "en": "Film and Television (TFT B.A.) [4 yrs, Los Angeles]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT；須極具實力作品集／面試（TFT 整體轉學率僅 ~3.2%，Film & TV ~1.3–2.7%，⚠️ 排除於 TAP 外！）",
+      "ib": "重作品集與創作才華",
+      "interview": "強制影視作品集與甄選評核",
+      "tuitionNote": "2026/27 官方 Total COA USD $84,770/年 → 4 年直入約 HK$264 萬（2+2 若成功轉入約 HK$180 萬）",
+      "salary": "背靠荷里活 (Hollywood) 核心影視圈，校友囊括奧斯卡級導演與編劇",
+      "career": "電影導演、編劇、製片人、荷里活及串流平台 (Netflix/Disney) 創作高管",
+      "accreditation": "全球荷里活影視產業最高殿堂級本科（與 USC、NYU 並列三巨頭）",
+      "rank": "全美預算比 NYU / USC 私校電影系 (~300 萬+) 更親民的公立影視霸主！",
+      "planBShort": "NYU/USC 電影 (~300萬+) vs UCLA 電影 4年 ~264萬",
+      "planB": "但留意 TFT 轉學極難 (~1.3–3.2%) 且不設 TAP，若靠 2+2 轉電影必須有非常強的作品集並準備其他保底。",
+      "alternatives": "美國同級：USC Cinematic Arts、NYU Tisch；加拿大：York Film / Concordia ($32.1k)。",
+      "advisorTip": "對立志入荷里活影視圈的中產家庭，UCLA 比私立名校 4 年省約 HK$40–50 萬！"
+    },
+    {
+      "code": "UCLA-MED",
+      "fac": "生命科學 / 醫學院 (Geffen MD)",
+      "zh": "生物／心理生物學 → UCLA 醫科 (MD 🏆 MCHK 認可 ⚠️ 排除 Drew 分流)",
+      "en": "Biology / Psychobiology → David Geffen MD [4+4 yrs]",
+      "years": 8,
+      "median": "文理學院生物/心理生物適用 TAP 轉學！⚠️ 美國醫科須 4 年本科＋MCAT 再考 Geffen MD（國際生極難進，每年僅極少席）",
+      "ib": "本科適用 TAP / 醫科須 MCAT",
+      "interview": "醫學院高難度面試",
+      "tuitionNote": "本科 4 年 Total COA $84,770/年（2+2 轉學 ~HK$180 萬）；醫學院 4 年另計",
+      "salary": "加州頂尖醫療中心及香港執業醫師薪酬",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／神經與生物科研",
+      "accreditation": "🏆 UCLA David Geffen 4 年 MD 列香港醫委會 (MCHK) 特別註冊名單 (2022/4 刊憲)——⚠️ Note 5 明文【排除 UCLA / Charles R. Drew 合作課程】！",
+      "rank": "生物／心理生物為 UCLA 最受歡迎醫預科＋可走 TAP 轉學，但讀 MD 國際名額依然極罕",
+      "planBShort": "英國/澳洲 5 年 MCHK 醫科 (~300–350萬) vs 美國 8 年 MD",
+      "planB": "純國際生讀生物可透過 SMC TAP 低成本入 UCLA；若一心行醫應優先報英澳 5 年制。",
+      "alternatives": "高確定性 MCHK 醫科：英國 Bristol/Sheffield/UCL、澳洲 Monash/UNSW。",
+      "advisorTip": "💡 專業核查：MCHK 名單明確排除 UCLA/Charles R. Drew 分流，與 UQ 排除 Ochsner 同屬家長必知細節！"
+    },
+    {
+      "code": "UCLA-NURS",
+      "fac": "護理 / 應用數學",
+      "zh": "護理學 (B.S. 4年) / 應用數學 (B.S. 適用 TAP!)",
+      "en": "Nursing (B.S. Prelicensure) / Applied Mathematics (B.S., L&S) [4 yrs]",
+      "years": 4,
+      "median": "護理名額極微（轉學率僅 ~0.5–7%，排除於 TAP 外！）；應用數學屬 L&S，完全適用 SMC TAP 優先轉學！",
+      "ib": "應用數學適用 TAP / 護理極競爭",
+      "interview": "護理須額外補充材料",
+      "tuitionNote": "2026/27 官方 Total COA USD $84,770/年 → 4 年直入約 HK$264 萬；應用數學走 2+2 僅 ~HK$175–190 萬！",
+      "salary": "應用數學可銜接金融、量化、精算與 AI 數據科學；護理為加州高薪 RN（年薪常逾 USD $10 萬+！）",
+      "career": "量化金融與數據分析師 (Applied Math)、美國加州註冊護士 (RN，回港須考 NCHK 試)",
+      "accreditation": "加州註冊護士起薪全美最高；應用數學為 L&S 高回報數理王牌",
+      "rank": "應用數學結合 SMC TAP，是入讀 UCLA 轉攻金融／數據科學的高勝率秘密捷徑！",
+      "planBShort": "UCLA Business Econ (極擠) vs UCLA Applied Math (TAP 勝率更高!)",
+      "planB": "想讀 UCLA 又想做量化金融／數據分析，報 Applied Math 避開商經白熱化競爭，上岸率高一截！",
+      "alternatives": "美國同級：UC Berkeley Data Sci / Econ、UCSD Math-Econ；澳洲護理：UTS/Deakin。",
+      "advisorTip": "💡 轉學選科暗招：在 L&S 內選 Applied Math / Statistics 配 TAP，入 UCLA 機會遠大於硬碰 Business Econ！"
+    }
+  ]
+}

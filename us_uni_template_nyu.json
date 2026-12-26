@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "紐約大學",
+    "name_en": "New York University (NYU)",
+    "region": "美國（第 2 批：常春藤名校與紐約/加州強校）",
+    "city": "紐約市曼哈頓／布魯克林 (紐約州)",
+    "tuition_policy": "2026/27 標準學費 $68,576（Stern ~$70,464 待核、Tisch ~$75,326+）、Total COA ~$97k–$101k+/年；🏆 NYU Promise (<$100k 免學費) 涵蓋紐約國際新生（Need-Aware；轉學生不適用）",
+    "admissions_update_2026_27": "至 2027–28 維持 Test-Optional／Test-Flexible（IB/AP/HKDSE 可選）；Tandon 工程獲 ABET→HKIE；🏆 Grossman MD 對國際 F-1 也 100% 免學費且列香港 MCHK！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "高勝率大學／社區學院轉學制 (~30–38% 轉學錄取率，為新生 4 倍！)",
+        "Liberal Studies Core 2 年通識銜接通道"
+      ],
+      "provider": "美國社區學院／四年制大學轉入（GPA ~3.5–3.6+ 具競爭力）",
+      "min_hkdse": "免考 SAT！新生可用 HKDSE/IB 靈活申請；中游生讀 2 年社大追高 GPA 轉入勝率暴增！",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年 NYU！）",
+      "tuition_estimate": "社大 2 年 COA ~$27k–$34k/年 ＋ NYU 2 年 ~$98k/年",
+      "budget_delta_hkd": "🏆 走 2+2 社大轉 NYU 4 年總預算由 ~HK$310 萬降至 ~HK$205–215 萬（倒慳逾 HK$95 萬！⚠️ 留意轉學生不適用 NYU Promise）",
+      "progression_note": "NYU 新生錄取率 <8%，但近年轉學錄取率高達 ~30.3–38.6%（視學院而定）；Liberal Studies Core 可於大三直轉 CAS 等學院。",
+      "advisor_tip": "💡 中游港生進駐紐約王牌：NYU 轉學錄取率高達 ~30–38%，走 2+2 既避開 <8% 獨木橋又實省近百萬港元！"
+    },
+    "official_sources": [
+      {
+        "label": "NYU 官方網站與招生",
+        "url": "https://www.nyu.edu/"
+      },
+      {
+        "label": "NYU Stern 商學院",
+        "url": "https://www.stern.nyu.edu/"
+      },
+      {
+        "label": "NYU Tandon 工學院",
+        "url": "https://engineering.nyu.edu/"
+      },
+      {
+        "label": "NYU Tisch 藝術學院",
+        "url": "https://tisch.nyu.edu/"
+      },
+      {
+        "label": "NYU Grossman 醫學院 (免學費 MD)",
+        "url": "https://med.nyu.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "NYU-STERN",
+      "fac": "史登商學院 (Stern School of Business)",
+      "zh": "商學 / 金融 / 商政經 (Stern B.S. 4年 🏆 華爾街輸送大戶＋免 SAT＋$10萬免學費！)",
+      "en": "Stern Business / Finance / BPE (B.S.) [4 yrs, Manhattan NYC]",
+      "years": 4,
+      "median": "🏆 至 2027–28 申請季維持【Test-Optional ＋ Test-Flexible】（可提交 IB Diploma / 3 科 IB HL / 3 科 AP［Stern 須含數學］或 HKDSE 整體評估！）；新生直申極競爭（全校 <8%），⚠️ 但 NYU 整體轉學率高達 ~30–38%！",
+      "ib": "IB 預測/實分或 3 科 HL 可選交（免 SAT！）",
+      "interview": "無常規面試（重文書與商科實績）",
+      "tuitionNote": "2026/27 標準本科學費 $68,576（Stern 預估 ~$70,464 待核官方 Bursar 終表）、Total COA ~$97,000–$101,000+/年 → 4 年全額自費約 HK$305–325 萬；🏆【NYU Promise】明確涵蓋紐約校區國際新生：家庭年薪 <$100k 免全額學費！（⚠️ 國際生錄取屬 Need-Aware，且轉學生不適用 NYU Promise！）",
+      "salary": "全美華爾街投行 (Goldman/JPM/Morgan Stanley) 招聘人數最龐大的本科商學院之一！",
+      "career": "華爾街／香港投資銀行、私募基金、資產管理、策略顧問、跨國企業金融",
+      "accreditation": "位處紐約曼哈頓華盛頓廣場，緊貼華爾街，本科商學與金融全美穩居前 5",
+      "rank": "🏆 罕有支持 IB/AP/HKDSE 靈活免 SAT 申請的華爾街頂級商學院，兼設 NYU Promise（<$10萬免學費）！",
+      "planBShort": "香港三大金融 ~19.8萬 vs NYU Stern 4年 ~310–325萬",
+      "planB": "⚠️ 必須注意兩大條件：(1) NYU 國際生屬 Need-Aware；(2) 若透過 ~30–38% 高轉學率轉入 NYU，轉學生【不享有】NYU Promise 免費學費！",
+      "alternatives": "美國同級：UPenn Wharton、Columbia Econ、USC Marshall、UC Berkeley Haas。",
+      "advisorTip": "💡 顧問實操亮點：NYU 容許用 IB/AP/HKDSE 免 SAT 申請，對沒時間備戰 SAT 的香港國際學校／DSE 學生極具吸引力！"
+    },
+    {
+      "code": "NYU-CS",
+      "fac": "文理學院 (CAS) / Tandon 工學院",
+      "zh": "電腦科學 / 數據科學 (B.A. / B.S. 4年 🏆 轉學率 ~30–38%！)",
+      "en": "Computer Science / Data Science (CAS B.A. / Tandon B.S.) [4 yrs]",
+      "years": 4,
+      "median": "至 2027–28 維持 Test-Optional / Test-Flexible（Tandon 交 AP 須含數學）；全校整體轉學錄取率高達 ~30–38%（競爭 GPA ~3.5–3.6+！）",
+      "ib": "IB/AP/HKDSE 靈活評估（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方標準學費 USD $68,576/年、Total COA ~$97,000–$100,000+/年 → 4 年自費約 HK$303–315 萬（新生適用 NYU Promise，轉學不適用）",
+      "salary": "紐約矽巷 AI（Courant 數學與 AI 研究所享譽全球）、Big Tech 及華爾街量化高薪",
+      "career": "AI 與機器學習工程師、數據科學家、軟件工程師、華爾街量化開發",
+      "accreditation": "NYU Courant 應用數學與 AI 全球頂尖（深度學習之父 Yann LeCun 任教陣地）",
+      "rank": "🏆 轉學率高達 ~30–38%！中游學生透過美國社區學院／外校追到 GPA 3.5–3.6+ 即可強勢逆襲入讀紐約名校！",
+      "planBShort": "4 年直入 (~310萬) vs 社大 2+2 轉 NYU (~205–215萬，省逾 HK$95 萬！)",
+      "planB": "透過社區學院 2+2 轉入 NYU CS，雖然沒有 NYU Promise，但頭兩年社大已實打實省下近百萬港元兼享 4 倍錄取率！",
+      "alternatives": "美國高轉學率名校：USC Viterbi (~21–27%)、UC Berkeley/UCLA (~23–24%)。",
+      "advisorTip": "💡 中游家庭反殺劇本：NYU 新生錄取 <8%，但轉學錄取高達 ~30–38%——先讀 2 年社大再轉 NYU 既高勝率又慳近百萬！"
+    },
+    {
+      "code": "NYU-ENG",
+      "fac": "坦登工學院 (Tandon School of Engineering)",
+      "zh": "工程學 (Tandon B.S. 4年 🏆 ABET→HKIE 互認＋轉學友善！)",
+      "en": "Computer / Electrical / Mechanical / Civil / Biomolecular Eng (Tandon B.S.) [4 yrs, Brooklyn]",
+      "years": 4,
+      "median": "至 2027–28 維持 Test-Optional / Test-Flexible；支持 ~30–38% 全校高轉學通道",
+      "ib": "IB/AP/HKDSE 靈活評估（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方學費 USD $68,576/年、Total COA ~$97,000–$100,000+/年 → 4 年自費約 HK$303–315 萬",
+      "salary": "紐約科技大廠、金融基建、硬件與生科工程高薪就業",
+      "career": "香港註冊工程師 (HKIE)、軟件與電機工程師、土木與基建顧問、科技創業",
+      "accreditation": "🏆 官方核實：NYU Tandon 核心工程 B.S. 學位均獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "坐落紐約布魯克林科技三角區，兼享免 SAT、高轉學率與 HKIE 專業互認！",
+      "planBShort": "香港本地工程 vs 社大 2+2 轉 NYU Tandon (~205–215萬)",
+      "planB": "對想在紐約發展同時保留回港考 HKIE 資格的工程學生，Tandon 是比哥大 SEAS 門檻更親民的優質選擇。",
+      "alternatives": "美國 ABET 工程：USC Viterbi、Columbia SEAS、Cornell Engineering、UIUC/Purdue。",
+      "advisorTip": "留意語言要求：除非中學最後連續 3 年全英語授課，否則即使讀 IB English 亦可能須提交 TOEFL/IELTS！"
+    },
+    {
+      "code": "NYU-TISCH",
+      "fac": "帝勢藝術學院 (Tisch School of the Arts)",
+      "zh": "電影與電視 / 互動媒體 (Tisch B.F.A. 4年 🏆 全球頂級影視神殿！)",
+      "en": "Film & Television / Interactive Media Arts (Tisch B.F.A.) [4 yrs, NYC]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！極度看重創意作品集 (Creative Portfolio) 與個人視覺敘事才華",
+      "ib": "重電影／藝術作品集（免 SAT！）",
+      "interview": "視專業設作品集評審／面試",
+      "tuitionNote": "⚠️ 2026/27 Tisch 官方學費較高：~$37,663/學期（~$75,326/年）＋強制拍片/器材實驗室費 → Total COA 破 USD $101,000+/年！4 年自費約 HK$318–335 萬！",
+      "salary": "奧斯卡與荷里活／紐約獨立電影搖籃（李安、馬田史高西斯母校），影視及串流平台人脈頂級",
+      "career": "電影導演、編劇、製片、遊戲與互動媒體總監、國際廣告與媒體高管",
+      "accreditation": "與 USC SCA、UCLA TFT 並列「美國三大影視神殿」，紐約實拍資源無敵",
+      "rank": "全球藝術電影與創作人脈天花板，但必須預備逾 HK$320 萬教育基金！",
+      "planBShort": "UCLA 電影 (~264萬) vs NYU Tisch (~325萬+，另計拍片費！)",
+      "planB": "提醒家長：Tisch 不僅學費比 NYU 普通學院高近 $7k/年，學生高年級拍攝畢業作品亦常需自備額外製作預算！",
+      "alternatives": "美國同級：USC SCA (洛杉磯 #1)、UCLA TFT (~264萬較平)；香港：HKAPA / HKBU 電影。",
+      "advisorTip": "💡 預算預警：讀 NYU Tisch 或 USC 電影，必須在官方 COA 之外額外預留 HK$10–20 萬拍片製作儲備！"
+    },
+    {
+      "code": "NYU-MED",
+      "fac": "醫學院預科 (Pre-Med → Grossman MD)",
+      "zh": "醫學預科 → NYU 醫學院 (Grossman MD 4+4年 🏆 國際生也 100% 免學費＋MCHK！)",
+      "en": "Pre-Med Track → NYU Grossman School of Medicine (Tuition-Free MD) [4+4 yrs]",
+      "years": 8,
+      "median": "⚠️ 嚴格前提：必須先在【美國或加拿大認可大學】取得學士學位＋極頂尖 MCAT/GPA！🏆 官方核實：Grossman 明確接受國際生並擔保 F-1 簽證！",
+      "ib": "本科須美/加學位＋頂尖 MCAT",
+      "interview": "全美最激烈醫學院面試之一",
+      "tuitionNote": "本科 4 年 ~$98k/年（~HK$305 萬）＋ 🏆【Grossman MD 4 年 100% 全額免學費 ($0 Tuition)！】（連國際 F-1 學生均享免學費，只需自付 4 年紐約生活費＋醫保約 HK$100–120 萬！）",
+      "salary": "美國頂尖臨床醫師與香港公營醫院特別註冊醫生最高梯隊薪酬",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／臨床研究領袖",
+      "accreditation": "🏆 雙重震撼核實：(1) NYU Grossman 4 年 MD（2022/4/29 首批刊憲）列香港醫委會 (MCHK) 特別註冊名單；(2) 所有錄取生（含國際 F-1！）享 $0 學費獎學金！",
+      "rank": "🏆 全球極罕見「國際生免學費＋上榜香港 MCHK」神級醫學院！但必須先讀美/加本科且競爭白熱化！",
+      "planBShort": "其他美國 8 年 MD (~600萬+) vs 美/加本科＋NYU 免費 MD (~400–420萬)",
+      "planB": "雖然錄取極難不能作為唯一押注，但對已在美/加讀本科的頂尖港生而言，NYU Grossman 直接砍掉 HK$200 萬醫科學費！",
+      "alternatives": "美國對國際生友善 MD：Yale YSM (100% 助學)；高勝率 5 年 MCHK：英國 Bristol/UCL、澳洲 Monash。",
+      "advisorTip": "💡 核實級獨家情報：很多人誤以為 NYU 免費醫學院只給美國人——官方白紙黑字確認國際 F-1 生只要持美/加本科學位即可申請兼享 $0 學費，且已上香港 MCHK！"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "哥倫比亞大學",
+    "name_en": "Columbia University",
+    "region": "美國（第 2 批：常春藤名校與紐約/加州強校）",
+    "city": "紐約市曼哈頓 (紐約州)",
+    "tuition_policy": "2026/27 學費 USD $72,800、Total COA $99,774/年（4 年約 HK$311–325 萬）；⚠️ 國際生屬 Need-Aware（自費入學 4 年內不可補申助學；GS/Dual BA 不保證 100% 滿足！）",
+    "admissions_update_2026_27": "⚠️ 撤回永久免試！2026–27 維持 Test-Optional，2028 秋季入學起 CC/SEAS 恢復強制 SAT/ACT（Dual BA 維持免試）；SEAS 7 個 B.S. 獲 ABET→HKIE；VP&S MD 列 MCHK（排除 Bassett）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "Dual BA 歐美雙學位 (Sciences Po 法國巴政 / Trinity College Dublin 愛爾蘭聖三一 — 維持免 SAT！)",
+        "3-2 Engineering Combined Plan (工科 3+2 聯合培養)"
+      ],
+      "provider": "Columbia School of General Studies (GS) / 合作文理學院",
+      "min_hkdse": "中上至頂尖國際視野背景（Dual BA 維持 Test-Optional 免考 SAT，獨立申請池）",
+      "duration_impact": "Dual BA 維持 4 年拿雙學位（2 年歐洲＋2 年紐約）；3-2 工程共 5 年拿雙學位",
+      "tuition_estimate": "Dual BA 前兩年按歐洲學費（大幅低於美國），後兩年按 Columbia GS 學分收費",
+      "budget_delta_hkd": "Dual BA 4 年約 HK$230–270 萬（比 CC 直讀省 HK$50–80 萬），⚠️ 但 GS 無 100% 助學保證！",
+      "progression_note": "CC/SEAS 整體轉學率 ~9.0%（純轉 ~5.9%）；Dual BA 須以新生途徑申請，不接受中途常規轉學。",
+      "advisor_tip": "💡 曲線入藤策略：對沒考 SAT 且現金流充裕的家庭，Columbia Dual BA（Sciences Po / Trinity）是極具含金量的歐美藤校雙學位捷徑！"
+    },
+    "official_sources": [
+      {
+        "label": "Columbia 本科招生網 (CC & SEAS)",
+        "url": "https://undergrad.admissions.columbia.edu/"
+      },
+      {
+        "label": "Columbia 本科助學金辦公室",
+        "url": "https://cc-seas.financialaid.columbia.edu/"
+      },
+      {
+        "label": "Columbia 通識學院 (GS & Dual BA)",
+        "url": "https://www.gs.columbia.edu/"
+      },
+      {
+        "label": "Columbia 工程學院 (SEAS)",
+        "url": "https://www.engineering.columbia.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "COL-ECON",
+      "fac": "哥倫比亞學院 (Columbia College)",
+      "zh": "金融經濟學 / 經濟學 (B.A. 4年 — 紐約曼哈頓華爾街地利！)",
+      "en": "Financial Economics / Economics (Columbia College B.A.) [4 yrs, NYC]",
+      "years": 4,
+      "median": "⚠️ 重大反轉：已撤回「永久免試」！2026–27 申請季維持 Test-Optional，但【2027–28 申請季（2028 秋季入學）起恢復強制 SAT/ACT】！",
+      "ib": "脈絡式頂尖高分（2028 秋季起強制 SAT/ACT）",
+      "interview": "校友面試（視地區安排）",
+      "tuitionNote": "2026/27 官方學費 USD $72,800、Total COA 高達 USD $99,774/年（連迎新/機票醫保實破 $10萬！）→ 4 年全額自費約 HK$311–325 萬！⚠️ 國際生屬【Need-Aware（看財力審批）】；若以自費入學，本科 4 年均不可再補申助學金！",
+      "salary": "坐擁紐約曼哈頓華爾街零距離地利，投行、對沖基金與私募實習機會全美無出其右",
+      "career": "華爾街／香港投資銀行、私募股權 (PE)、對沖基金、金融監管與頂尖策略顧問",
+      "accreditation": "常春藤唯一位處紐約市核心（曼哈頓），獨有 Core Curriculum 核心人文通識訓練",
+      "rank": "華爾街人脈與實習密度冠絕藤校，但 4 年自費總成本高達 HK$315–325 萬！",
+      "planBShort": "香港三大金融 ~19.8萬 vs Columbia 4年自費 ~315–325萬（Need-Aware!）",
+      "planB": "⚠️ 與 Yale/Princeton 不同，Columbia 對香港生屬 Need-Aware：申請助學金會增加錄取難度；一旦獲錄取則享 100% 免貸滿足（<$150k 免學費）。",
+      "alternatives": "美國同級：NYU Stern (同在紐約)、UPenn Wharton、Yale/Princeton (Need-Blind)。",
+      "advisorTip": "💡 財務規劃鐵律：Columbia 國際生如不於入學時申報助學金，4 年內絕不能中途補申——必須一早做足 HK$320 萬美元儲備！"
+    },
+    {
+      "code": "COL-CS",
+      "fac": "工程學院 (SEAS) / 哥倫比亞學院 (CC)",
+      "zh": "電腦科學 (SEAS B.S. vs CC B.A. 4年)",
+      "en": "Computer Science (SEAS B.S. / Columbia College B.A.) [4 yrs]",
+      "years": 4,
+      "median": "2026–27 維持 Test-Optional（2028 秋季起強制 SAT/ACT）；SEAS 偏重工程數理、CC 須修讀較多人文核心課",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $99,774/年 → 4 年全額自費約 HK$311–325 萬（國際生 Need-Aware）",
+      "salary": "紐約矽巷 (Silicon Alley)、華爾街金融科技 (FinTech) 及量化交易頂尖起薪",
+      "career": "金融科技與量化開發、AI 與軟件工程師、大廠數據科學、科技創業",
+      "accreditation": "⚠️ 留意：SEAS 與 CC 的電腦科學均【非 EAC-ABET 工程認證】，若目標 HKIE 工程師牌照請選 SEAS Computer Engineering (B.S.)！",
+      "rank": "紐約 FinTech 與 AI 數據核心跳板，實習與求職地理優勢極強",
+      "planBShort": "香港三大 CS vs Columbia CS 4年 ~315–325萬",
+      "planB": "想同時兼顧紐約科技資源與較高轉學／迂迴入學機會，亦可研究 Columbia 3-2 Engineering Combined Plan！",
+      "alternatives": "美國同級：NYU Courant/Tandon、Cornell CS、MIT/Stanford。",
+      "advisorTip": "提醒工程取向學生：想在 Columbia 讀電腦同時拿 HKIE 互認，報 SEAS Computer Engineering (B.S.) 而不是純 CS！"
+    },
+    {
+      "code": "COL-ENG",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "工程學 (SEAS B.S. 4年 🏆 7 大主修獲 ABET→HKIE 互認！)",
+      "en": "BME / ChemE / Civil / CompE / Earth & Env / EE / MechE (SEAS B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026–27 Test-Optional（2028 秋季起強制 SAT/ACT）；另有 3-2 工程聯合培養計劃推高整體轉學率至 ~9.0%！",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $99,774/年 → 4 年全額自費約 HK$311–325 萬",
+      "salary": "紐約基建、金融工程、生物醫療及全球頂尖工程顧問高薪出路",
+      "career": "香港註冊工程師 (HKIE)、土木／電機／機械／電腦工程師、量化與金融顧問",
+      "accreditation": "🏆 官方核實：Columbia SEAS【BME / ChemE / Civil / Computer Eng / Earth & Env / EE / MechE】7 大 B.S. 主修獲 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！（⚠️ IEOR 通常不在 EAC-ABET 名單內）",
+      "rank": "藤校中 ABET 工程認證最齊全之一（多達 7 個主修），另設 3-2 Combined Plan 迂迴通道！",
+      "planBShort": "香港本地工程 vs Columbia SEAS 4年 ~315–325萬",
+      "planB": "對中學未能直入藤校但數理紮實的學生，先讀美國合作文理學院 3 年再走「3-2 Combined Plan」入讀 Columbia SEAS 是經典迂迴策略（但須付 5 年費用）。",
+      "alternatives": "美國 ABET 工程：Cornell Engineering、MIT、Princeton BSE、NYU Tandon。",
+      "advisorTip": "💡 迂迴入藤暗招：Columbia 整體轉學率 ~9.0%（純轉 ~5.9%）高於哈耶普，正因包含 3-2 工程聯合培養計劃！"
+    },
+    {
+      "code": "COL-MED",
+      "fac": "醫學院預科 (Pre-Med → VP&S MD)",
+      "zh": "醫學預科 → 哥大醫學院 (VP&S MD 4+4年 🏆 MCHK 認可 ⚠️ 排除 Bassett)",
+      "en": "Pre-Med Track → Vagelos College of Physicians & Surgeons (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "須先完成美/加本科 Pre-Med ＋ MCAT；⚠️ VP&S 對非美國公民／綠卡錄取極為罕見 (Rare)，且國際生無聯邦貸款",
+      "ib": "本科須極頂尖＋大學後考 MCAT",
+      "interview": "極高難度醫學院面試",
+      "tuitionNote": "本科 4 年 ~$100k/年（~HK$315 萬）＋ 醫學院 4 年另計（總計 8 年逾 HK$600 萬；國際生醫學院資助門檻須直接向 VP&S 核實）",
+      "salary": "紐約頂尖教學醫院及香港公營醫院特別註冊醫生薪酬",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／臨床醫學科研",
+      "accreditation": "🏆 哥大 VP&S 4 年 MD（2022/4/29 刊憲）列香港醫委會 (MCHK) 特別註冊名單——⚠️ 官方名單明文【排除 Columbia-Bassett Doctor of Medicine Programme】！",
+      "rank": "醫學研究頂尖，但對香港 F-1 國際生錄取極罕見且排除 Bassett 分流",
+      "planBShort": "英國/澳洲 5 年 MCHK 醫科 (~300–350萬) vs 美國 8 年 MD (國際生極罕)",
+      "planB": "純想行醫回港，英澳 5 年制勝率與性價比遠高於哥大 8 年 MD；如在美國讀 Pre-Med 應同步看 Yale YSM 或 NYU Grossman。",
+      "alternatives": "美國對國際生較友善 MD：Yale YSM、NYU Grossman (免學費)；英澳 5 年制：Monash/Bristol。",
+      "advisorTip": "💡 專業細節把關：MCHK 名單明確排除 Columbia-Bassett MD 分流，千萬別看錯課程名稱！"
+    },
+    {
+      "code": "COL-DUAL",
+      "fac": "通識學院 (GS — Dual BA 歐洲雙學位)",
+      "zh": "哥大 × 巴政 / 聖三一雙學位 (Dual BA 4年 🏆 免 SAT 迂迴入常春藤！)",
+      "en": "Dual BA with Sciences Po (France) / Trinity College Dublin (Ireland) [4 yrs]",
+      "years": 4,
+      "median": "🏆 隸屬 School of General Studies (GS)，獨立申請池且【維持 Test-Optional 免考 SAT】！（非英語母語須交 TOEFL/IELTS）；頭 2 年在歐洲、後 2 年入讀紐約哥大拿雙學位！",
+      "ib": "中上至頂尖國際視野背景（免 SAT！）",
+      "interview": "聯合招生委員會面試",
+      "tuitionNote": "頭 2 年按歐洲合作校收費（比美國平一截！）＋ 後 2 年按 Columbia GS 學分制收費；⚠️ 關鍵避坑：GS 【不保證】滿足國際生 100% 經濟需求，助學金遠不及 CC/SEAS 充裕，須預留較高自費預算（4 年約 HK$230–270 萬視歐洲校而定）！",
+      "salary": "國際政商、歐美投行、策略顧問與跨國企業搶手雙語背景",
+      "career": "跨國企業管理、投資銀行、策略顧問、外交／公共政策、法學院 JD",
+      "accreditation": "畢業獲頒法國巴政 (Sciences Po) 或愛爾蘭聖三一 (TCD) ＋ 美國哥倫比亞大學雙學士學位！",
+      "rank": "🏆 成績中上但具國際視野的港生「免 SAT 迂迴入讀常春藤」秘密武器，比 CC 直申容易一截且前兩年省歐美價差！",
+      "planBShort": "Columbia CC 4年 (~320萬) vs Dual BA 歐美 2+2 (~230–270萬，免 SAT!)",
+      "planB": "⚠️ 必須提醒家長：Dual BA 由 GS 管理，不接受中途常規轉學且無 100% 助學保證，適合家庭現金流充裕的中產／富裕家庭！",
+      "alternatives": "美國迂迴名校：USC Marshall WBB (香港科大×USC×Bocconi)、加州 2+2 轉 UC Berkeley/UCLA。",
+      "advisorTip": "💡 升學顧問壓箱寶：Columbia Dual BA（Sciences Po / Trinity）維持 Test-Optional 且前兩年在歐洲讀，幫中上成績港生曲線拿藤校學位！"
+    }
+  ]
+}

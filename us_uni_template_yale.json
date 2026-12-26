@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "耶魯大學",
+    "name_en": "Yale University",
+    "region": "美國（第 2 批：常春藤名校與紐約/加州強校）",
+    "city": "紐黑文 (康乃狄克州)",
+    "tuition_policy": "2026/27 學費 USD $72,500、直接帳單 $94,285、Total COA ~$98,000+/年；🏆 國際生享 Need-Blind＋100% 無貸款助學（年薪 <$100k 家長零負擔、<$200k 免全額學費！）",
+    "admissions_update_2026_27": "⚠️ 2026–27 申請季起正式結束 Test-Flexible，恢復強制 SAT/ACT！BME/ChemE/EE/MechE 四個 B.S. 獲 ABET→HKIE；YSM MD 列香港 MCHK 名單且歡迎國際生＋100% 助學",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無官方預科（轉學率僅 ~1.2–2.6%，建議碩博兩步走）"
+      ],
+      "provider": "不設預科／轉學錄取極窄",
+      "min_hkdse": "不適用（強制 SAT/ACT＋頂尖全人履歷）",
+      "duration_impact": "建議本科先在香港三大或美國 Top 30–50 衝高 GPA，再衝刺 Yale 碩博（SOM/Jackson/YLS）！",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "年薪 <US$20 萬家庭直入可免全額學費；中游生改走碩博兩步走可省本科 150 萬+",
+      "progression_note": "CDS 最新轉學率約 2.6%（1,747 份申請僅錄取 45 人），比大一直申更難。",
+      "advisor_tip": "💡 財務規劃重點：Yale 年薪 <HK$156 萬免全額學費，尖子家庭切記如實申報資產爭取 Need-Blind 助學！"
+    },
+    "official_sources": [
+      {
+        "label": "Yale 官方本科招生網",
+        "url": "https://admissions.yale.edu/"
+      },
+      {
+        "label": "Yale 本科助學金辦公室",
+        "url": "https://finaid.yale.edu/"
+      },
+      {
+        "label": "Yale 工程與應用科學學院 (SEAS)",
+        "url": "https://seas.yale.edu/"
+      },
+      {
+        "label": "Yale 醫學院 (YSM)",
+        "url": "https://medicine.yale.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "YALE-ECON",
+      "fac": "耶魯學院 (Yale College)",
+      "zh": "經濟學 / 環球事務 (B.A. 4年 🏆 國際生 Need-Blind ＋ 年薪 <$20萬免學費！)",
+      "en": "Economics / Global Affairs (Jackson School) [B.A., 4 yrs]",
+      "years": 4,
+      "median": "⚠️ 重大更新：2026–27 申請季起正式取消 Test-Flexible，恢復【強制要求 SAT 或 ACT】！（AP/IB 僅作補充材料）；支持 Super-scoring；整體錄取率 ~4–5%",
+      "ib": "脈絡式頂尖高分（不再替代 SAT/ACT）",
+      "interview": "校友面試（視地區安排）",
+      "tuitionNote": "2026/27 官方學費 USD $72,500、直接帳單 $94,285、Total COA ~$98,000+/年 → 4 年全額自費約 HK$306–315 萬；🏆 但國際生享【Need-Blind＋100% 滿足＋免貸款】：年薪 <$100k 家長零負擔（附 $2k 津貼＋醫保）、年薪 <$200k（約 HK$156 萬！）至少免全額學費！",
+      "salary": "華爾街投行、管理顧問 MBB、國際組織與外交政策頂尖起薪（單科中位數待核）",
+      "career": "投資銀行、私募與對沖基金、策略顧問、國際組織／智庫、日後攻讀耶魯法學院 (YLS)／商學院 (SOM)",
+      "accreditation": "Jackson School of Global Affairs 為全美頂級跨學科國際事務與經濟本科殿堂",
+      "rank": "🏆 全美極少數對香港學生【Need-Blind＋<$20萬免學費】神校！香港中產受薪家庭讀耶魯隨時平過讀英國自費！",
+      "planBShort": "香港三大經濟 ~19.8萬 vs Yale 自費 ~310萬（年薪 <HK$156萬免學費！）",
+      "planB": "對家庭年薪介乎 HK$78–156 萬的香港中產家庭而言，Yale 新版 Need-Blind 助學金可大幅砍掉逾 200 萬學費，切勿因標價嚇退！",
+      "alternatives": "美國 Need-Blind 同級：Harvard、Princeton、MIT；英國：Oxford PPE / LSE。",
+      "advisorTip": "💡 財務規劃超級亮點：Yale 年薪 <US$20 萬（約 HK$156 萬）免全額學費、<US$10 萬全額零負擔，對香港受薪中產極度友善！"
+    },
+    {
+      "code": "YALE-CS",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "電腦科學 (B.S. vs B.A. 4年 — 跨學科 CS + Econ 熱門)",
+      "en": "Computer Science (B.S. / B.A. / CS & Economics) [4 yrs]",
+      "years": 4,
+      "median": "2026–27 起強制 SAT 或 ACT；結合數理競賽與科研項目整體評核",
+      "ib": "脈絡式頂尖高分（須另考 SAT/ACT）",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA ~$98,000+/年 → 4 年全額自費約 HK$306–315 萬（適用國際生 Need-Blind 100% 無貸款助學！）",
+      "salary": "矽谷 Big Tech、AI 初創、量化金融與科技創業頂尖起薪",
+      "career": "軟件與 AI 工程師、量化研究員、科技產品經理、金融科技創業",
+      "accreditation": "⚠️ 留意：Yale 電腦科學 (B.S./B.A.) 均【非 ABET 工程認證】，但科技及金融界看重實戰能力而非 HKIE 牌照",
+      "rank": "B.S. 偏重硬核技術深度；B.A. 適合雙主修 CS + Economics，兼具耶魯人脈與矽谷出路",
+      "planBShort": "香港三大 CS vs Yale CS 4年 ~310萬（符合助學大幅減免）",
+      "planB": "若必須回港拿 HKIE 工程師牌照，須改選 Yale ABET 認證的 4 個工程 B.S. 主修（如 EE / MechE）。",
+      "alternatives": "美國同級：Harvard CS、Princeton CS、MIT EECS (ABET)、Stanford CS。",
+      "advisorTip": "提醒 2027 秋季入學學生：Yale 已取消用 IB/AP 代替 SAT 的 Test-Flexible，必須及早備考 SAT/ACT！"
+    },
+    {
+      "code": "YALE-ENG",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "工程學 (B.S. 4年 🏆 4 大主修獲 ABET→HKIE 互認！)",
+      "en": "Biomedical / Chemical / Electrical / Mechanical Engineering (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026–27 起強制 SAT 或 ACT ＋ 高階數理化表現",
+      "ib": "頂尖數理背景（須另考 SAT/ACT）",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA ~$98,000+/年 → 4 年全額自費約 HK$306–315 萬（適用 Need-Blind＋<$20萬免學費）",
+      "salary": "全球科技研發、生物醫療工程、能源與頂尖顧問高薪出路",
+      "career": "香港註冊工程師 (HKIE)、生物醫學／電機／機械研發、科技創業、管理顧問",
+      "accreditation": "🏆 官方核實：Yale【Biomedical / Chemical / Electrical / Mechanical Engineering (B.S.)】4 個主修獲 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！⚠️ *Engineering Sciences* (B.S./B.A.) 不獲 ABET 認證！",
+      "rank": "避開非 ABET 的 Engineering Sciences，選對這 4 個 B.S. 即可直通 HKIE 專業資格！",
+      "planBShort": "香港本地工程 vs Yale ABET 工程（Need-Blind 助學！）",
+      "planB": "報讀時務必認清 BME/ChemE/EE/MechE 四大 ABET B.S. 軌道，避免回港面臨學歷重估。",
+      "alternatives": "美國 ABET 工程：MIT、Princeton BSE、Columbia SEAS、Cornell Engineering。",
+      "advisorTip": "💡 專業把關細節：Yale 只有 BME、ChemE、EE、MechE 四個 B.S. 獲 ABET 認證，Engineering Sciences 並無 ABET！"
+    },
+    {
+      "code": "YALE-MED",
+      "fac": "醫學院預科 (Pre-Med → YSM MD)",
+      "zh": "醫學預科 → 耶魯醫學院 (MD 4+4年 🏆 MCHK 認可＋國際生 100% 助學！)",
+      "en": "Pre-Med Track → Yale School of Medicine (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "美國無高中直入醫科！須先讀 4 年本科＋MCAT；🏆 耶魯醫學院 (YSM) 明確歡迎國際生申請並採同等審核，且提供 100% 經濟需求資助（助學金＋校內校友貸款）",
+      "ib": "本科須頂尖＋大學後考 MCAT",
+      "interview": "醫學院高強度面試",
+      "tuitionNote": "本科 4 年 ~$98k/年（Need-Blind 助學）＋ 醫學院 4 年另計（YSM 對國際生亦提供 100% 經濟需求資助；全額自費 8 年逾 HK$600 萬）",
+      "salary": "美國頂尖臨床醫師、醫學科研領袖及香港公營醫院特別註冊醫生",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／臨床醫學科學家",
+      "accreditation": "🏆 耶魯醫學院 4 年 MD（2022/4/29 刊憲）正式列入香港醫委會 (MCHK) 特別註冊名單 (mchk.org.hk)！",
+      "rank": "全美對國際生最友善的頂級 MCHK 醫學院之一（接受國際生＋提供 100% 需資助），但整體錄取依然極度競爭",
+      "planBShort": "英國/澳洲 5 年醫科 (~300–350萬) vs 美國 8 年 MD (~600萬+)",
+      "planB": "純想高勝率回港行醫仍以英澳 5 年制最穩；但若目標美國頂尖科研行醫，Yale 是極少數對國際生有實質資助的殿堂。",
+      "alternatives": "美國同級：NYU Grossman (免學費 MD!)、Harvard HMS；英澳 5 年制：Monash/Bristol/UCL。",
+      "advisorTip": "💡 稀有情報：大部分美國醫學院拒收國際生或無助學，Yale YSM 是極少數明確歡迎國際生＋100% 需資助兼上榜 HK MCHK 的神級醫學院！"
+    },
+    {
+      "code": "YALE-ARCH",
+      "fac": "耶魯學院 (Yale College)",
+      "zh": "建築學 (B.A. 4年 — 非專業建築學位，回港須讀 M.Arch)",
+      "en": "Architecture (B.A. Pre-Professional) [4 yrs]",
+      "years": 4,
+      "median": "2026–27 起強制 SAT 或 ACT；申請可提交藝術／建築作品集作補充",
+      "ib": "脈絡式頂尖高分（須另考 SAT/ACT）",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA ~$98,000+/年 → 4 年全額自費約 HK$306–315 萬（適用 Need-Blind 助學）",
+      "salary": "全球頂級建築事務所、城市設計與地產開發領袖跳板",
+      "career": "升讀 NAAB 認證 M.Arch 考取建築師牌照、房地產投資開發、藝術策展",
+      "accreditation": "⚠️ 留意：Yale 本科建築屬【B.A. 非專業預科學位】，不可直接回港考 HKIA 牌照，須再修讀 NAAB 認證 M.Arch（2–3 年）",
+      "rank": "全球最具學術聲望建築學院體系之一，但想 5 年本科直取專業建築資格請看 Cornell / USC B.Arch！",
+      "planBShort": "Yale BA 4年 + M.Arch 3年 (7年) vs Cornell/USC B.Arch (5年直取 NAAB!)",
+      "planB": "預算有限且一心想最快考建築師牌，Cornell / USC 的 5 年制 NAAB B.Arch 可省足 2 年時間與學費。",
+      "alternatives": "美國 5 年 NAAB→HKIA 直通車：Cornell B.Arch、USC B.Arch；香港：HKU/CUHK 建築。",
+      "advisorTip": "幫家長算清年期帳：Yale 建築本科是 4 年非專業 B.A.（考牌要 4+3=7 年），與 Cornell 5 年 B.Arch 截然不同！"
+    }
+  ]
+}

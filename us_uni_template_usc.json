@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "南加州大學",
+    "name_en": "University of Southern California (USC)",
+    "region": "美國（第 2 批：常春藤名校與紐約/加州強校）",
+    "city": "洛杉磯 (加州)",
+    "tuition_policy": "⚠️ 2026/27 學費 USD $75,384、官方 Total COA 達 $103,162/年（4 年約 HK$322–332 萬）；無國際生 Need-Based 助學，但開放 Trustee 全額／Presidential 半額 Merit 獎學金（須趕 11/1 死線！）",
+    "admissions_update_2026_27": "Test-Optional 免考 SAT（連獎學金亦免！）；Marshall WBB 聯手香港科大 HKUST＋Bocconi；Viterbi 獲 ABET→HKIE；5 年 B.Arch 獲 NAAB→HKIA/ARB",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "加州社區學院 2+2 轉學制 (SMC / De Anza → USC，轉學率高達 ~21–27%！)",
+        "Trojan Transfer Plan (TTP) 受邀大二高機率轉學計劃"
+      ],
+      "provider": "Santa Monica College (SMC) / Pasadena City College / De Anza College",
+      "min_hkdse": "免考 SAT！社大彈性收生，轉學中位 GPA ~3.76–4.00（Marshall/Viterbi 建議 3.8+）；TTP 讀 1 年 ~30 學分 GPA 3.6+ 極高機率轉入！",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年 USC，或 TTP 1+3！）",
+      "tuition_estimate": "社大 2 年 COA ~$27k–$34k/年 ＋ USC 2 年 $103,162/年",
+      "budget_delta_hkd": "🏆 4 年總開支由直入 ~HK$325 萬急降至 ~HK$205–218 萬——【實質倒慳 HK$105–120 萬！】",
+      "progression_note": "USC 是全美對加州社區學院轉學最友善的頂級私校之一（~21–27% 轉學率，為新生率兩倍以上），可與 UCLA/UCB 同步申報！",
+      "advisor_tip": "💡 加州私校逆襲王牌：在 SMC 讀兩年同時申報 UCLA、UC Berkeley 與 USC，省逾 HK$110 萬兼享三重名校保障！"
+    },
+    "official_sources": [
+      {
+        "label": "USC 官方本科招生網",
+        "url": "https://admission.usc.edu/"
+      },
+      {
+        "label": "USC Marshall 商學院 & WBB",
+        "url": "https://www.marshall.usc.edu/"
+      },
+      {
+        "label": "USC Viterbi 工學院",
+        "url": "https://viterbischool.usc.edu/"
+      },
+      {
+        "label": "USC 電影藝術學院 (SCA)",
+        "url": "https://cinema.usc.edu/"
+      },
+      {
+        "label": "USC 建築學院 (5年 B.Arch)",
+        "url": "https://arch.usc.edu/"
+      },
+      {
+        "label": "香港建築師學會 (HKIA)",
+        "url": "https://www.hkia.net/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "USC-WBB",
+      "fac": "馬歇爾商學院 (Marshall School of Business)",
+      "zh": "商業管理 / 環球商業學士 (WBB 🏆 USC × 香港科大 HKUST × Bocconi 三校聯頒！)",
+      "en": "Marshall Business Admin (B.S.) / World Bachelor in Business (WBB — USC × HKUST × Bocconi) [4 yrs]",
+      "years": 4,
+      "median": "🏆【Test-Optional 免考 SAT】（連 Merit 獎學金評審亦免 SAT！）；⚠️ 報獎學金必須趕 11 月 1 日 (EA/ED) 死線！WBB 僅限大一經 USC Common App 直申（極高競爭），常規 Marshall 可走加州社大 2+2 轉學！",
+      "ib": "頂尖全人履歷（免 SAT！）",
+      "interview": "Merit 獎學金 (Trustee/Presidential) 須面試",
+      "tuitionNote": "⚠️ 2026/27 官方學費 USD $75,384、Total COA 正式突破十萬大關達【USD $103,162/年】（首學期另加 $450）→ 4 年全額自費約 HK$322–332 萬！⚠️ 國際生【無 Need-Based 助學】，但可競逐【Trustee 全額免學費／Presidential 半額免學費／Dean's 1/4 免學費】Merit 獎學金！",
+      "salary": "洛杉磯、香港、米蘭三大金融與商業樞紐無縫對接，WBB 校友橫掃全球投行與 MBB 顧問",
+      "career": "跨國投資銀行、管理顧問、奢侈品與科技品牌管理、家族企業接班人",
+      "accreditation": "🏆 WBB 獨創「Year 1 美國 USC → Year 2 香港科大 HKUST → Year 3 意大利 Bocconi → Year 4 三校任選」，畢業獲三所頂尖大學聯頒學位！",
+      "rank": "🏆 香港家庭最夢幻的全球商科神位：大二直接回香港科大就讀，一張沙紙集齊美、港、歐三大頂級商學院人脈！",
+      "planBShort": "USC 4年直入 (~325萬) vs 加州社大 2+2 轉 Marshall (~210萬，省 HK$115萬！)",
+      "planB": "WBB 必須大一直申且預算逾 300 萬；但若報常規 Marshall 商科，走【SMC/De Anza 加州社大 2+2 轉學】可狂省逾 HK$110 萬兼享 ~21–27% 高轉學率！",
+      "alternatives": "歐美雙學位：Columbia Dual BA；美國商科：NYU Stern、UC Berkeley Haas (2+2)、UPenn Wharton。",
+      "advisorTip": "💡 財務規劃黃金死線：USC 國際生雖無窮人助學，但成績尖子可搶全額/半額 Merit 獎學金（值 HK$115–235 萬！）——切記必須 11 月 1 日前遞交申請！"
+    },
+    {
+      "code": "USC-ENG",
+      "fac": "維特比工學院 (Viterbi School of Engineering)",
+      "zh": "電腦科學與工程 / 電機 / 機械 / 航太 (Viterbi B.S. 4年 🏆 ABET→HKIE + 社大轉學！)",
+      "en": "CS / Aerospace / MechE / ECE / BME / Civil Engineering (Viterbi B.S.) [4 yrs, LA]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！直入競爭高（~11–12%），🏆 但 USC 整體轉學率高達 ~21–27%（加州社大 SMC/De Anza 銜接極成熟，Viterbi 建議 GPA ~3.8+）！",
+      "ib": "中上至頂尖數理背景（免 SAT！）",
+      "interview": "獎學金入圍者須面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $103,162/年 → 4 年直入約 HK$322–332 萬；🏆【加州社大 2+2 轉 USC】頭兩年社大僅 ~$27k–$34k/年 → 4 年總開支急降至 ~HK$205–218 萬（倒慳逾 HK$105–120 萬！）",
+      "salary": "洛杉磯矽灘 (Silicon Beach)、SpaceX／航太國防及遊戲引擎科技高薪起薪",
+      "career": "香港註冊工程師 (HKIE)、遊戲與 AI 軟件工程師、航太與機器人研發、科技創業",
+      "accreditation": "🏆 官方核實：Viterbi 核心工程 B.S. 獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "全美遊戲工程、航太與 AI 重鎮，兼備「免 SAT ＋ 社大 2+2 省過百萬 ＋ HKIE 互認」三重優勢！",
+      "planBShort": "4 年直入 (~325萬) vs 加州社大 2+2 轉 USC (~210萬，省 HK$115 萬！)",
+      "planB": "對沒考 SAT 又預算約 200 萬的香港家庭，「SMC → USC Viterbi / UCLA」雙線申報是極高勝率的加州名校組合拳！",
+      "alternatives": "美國加州 2+2 組合：UC Berkeley EECS、UCLA Samueli、UCSD Engineering。",
+      "advisorTip": "💡 加州轉學王牌：讀 Santa Monica College (SMC) 兩年可同時申報 UCLA、UC Berkeley 及 USC 三大名校，大幅降低單一落空風險！"
+    },
+    {
+      "code": "USC-SCA",
+      "fac": "電影藝術學院 (School of Cinematic Arts)",
+      "zh": "電影與電視製作 / 動畫 / 遊戲設計 (SCA B.A./B.F.A. 4年 🏆 全球 #1 電影學院！)",
+      "en": "Film & TV Production / Animation / Interactive Media & Games (SCA) [4 yrs, LA]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！須 12 月 1 日前交作品集與補充申請（全球競爭最激烈的電影本科之一）",
+      "ib": "極重創意作品集與敘事才華",
+      "interview": "部分專業設面試／作品集審查",
+      "tuitionNote": "2026/27 官方 Total COA USD $103,162/年（另須預留個人拍片/製作開支）→ 4 年全額自費約 HK$325–340 萬",
+      "salary": "荷里活 6 大製片廠、Netflix、Disney/Pixar 與頂級遊戲公司直通車（佐治魯卡斯、史提芬史匹堡深度支持）",
+      "career": "荷里活電影導演／監製、3A 遊戲設計師、動畫與視覺特效總監、串流媒體高管",
+      "accreditation": "長期公認【全球排名第 1】電影與互動遊戲學院，校園即荷里活核心人脈網",
+      "rank": "🏆 全球影視與遊戲創作最高殿堂，校友網絡（Trojan Family）在洛杉磯娛樂圈無可匹敵！",
+      "planBShort": "UCLA TFT (~264萬) vs USC SCA (~330萬+，全球 #1 電影學院)",
+      "planB": "預算逾 330 萬且志在荷里活／頂級遊戲開發選 USC SCA；預算想省 60–70 萬可同步報 UCLA TFT。",
+      "alternatives": "美國同級：NYU Tisch (~325萬+)、UCLA TFT (~264萬)；英國：UAL / Bournemouth 動畫。",
+      "advisorTip": "💡 死線提醒：USC SCA 電影／遊戲及藝術類課程通常設 12 月 1 日專屬截止日，比常規 1 月 15 日早一個半月！"
+    },
+    {
+      "code": "USC-ARCH",
+      "fac": "建築學院 (School of Architecture)",
+      "zh": "建築學 (B.Arch 5年專業學位 🏆 NAAB→HKIA 認可＋IPAL 加速考牌！)",
+      "en": "Bachelor of Architecture (B.Arch — 5-yr NAAB / IPAL) [5 yrs, LA]",
+      "years": 5,
+      "median": "Test-Optional 免考 SAT！須提交建築設計作品集 (Portfolio)；可透過社大轉學但須配合 5 年設計 Studio 進度",
+      "ib": "重空間美感與作品集（免 SAT！）",
+      "interview": "作品集評審",
+      "tuitionNote": "2026/27 官方 Total COA USD $103,162/年 × 5 年 → 5 年全額自費約 HK$402–415 萬！（但直取專業建築資格，免再讀 2–3 年 M.Arch！）",
+      "salary": "美國西岸及香港大型建築設計事務所、房地產發展商核心設計師",
+      "career": "香港註冊建築師 (HKIA/ARB)、美國註冊建築師 (AIA)、可持續建築與地產開發",
+      "accreditation": "🏆 官方核實：5 年【B.Arch】獲美國 NAAB 認證 → 透過《坎培拉協議》獲【香港建築師學會 (HKIA) / ARB】學術認可！更參與 IPAL 計劃讓學生在學期間同步累積考牌經驗！",
+      "rank": "🏆 免 SAT 即可申請的 5 年專業建築直通車，兼設 IPAL 加速美國執照通道！",
+      "planBShort": "Yale BA+M.Arch (7年 ~550萬) vs USC B.Arch (5年 ~405萬，免 SAT!)",
+      "planB": "若想在 5 年內直取 NAAB→HKIA 專業資格又不想考 SAT，USC B.Arch 是對比 Cornell（須 SAT）的極佳選擇。",
+      "alternatives": "美國 5 年 NAAB→HKIA：Cornell B.Arch（須 SAT）；英國 RIBA：UCL / Bath / Sheffield。",
+      "advisorTip": "幫建築學生家長算帳：USC 5 年總額約 HK$405 萬，務必提早規劃分期美元現金流並衝刺 11/1 或 12/1 獎學金死線！"
+    },
+    {
+      "code": "USC-ACCT",
+      "fac": "萊文索爾會計學院 (Leventhal / Marshall)",
+      "zh": "會計學 / 經濟學 (Leventhal B.S. 4年 🏆 社大 2+2 轉學＋Trojan 校友網！)",
+      "en": "Accounting (Leventhal B.S.) / Economics (Dornsife B.A.) [4 yrs]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！🏆 極適合走加州社大 (SMC/De Anza) 2+2 轉學（全校轉學率 ~21–27%！）或受邀進入【Trojan Transfer Plan (TTP)】讀 1 年後大二高機率轉入！",
+      "ib": "中上成績可走 2+2 / TTP 逆襲！",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $103,162/年 → 4 年直入約 HK$322–332 萬；走加州社大 2+2 轉學 4 年總開支降至 ~HK$205–218 萬（倒慳逾 HK$105–120 萬！）",
+      "salary": "全美頂尖會計學院，四大會計師行 (Big 4)、投行交易諮詢及加州金融企業高度搶人",
+      "career": "美國加州 CPA 會計師、Big 4 審計／併購諮詢、企業財務總監 (CFO)、金融分析",
+      "accreditation": "Leventhal 會計學院常年位居全美本科會計前 5，課程精準對接美國加州 CPA 學分要求",
+      "rank": "🏆 結合全美最強校友互助網 (Trojan Family) 與 ~21–27% 高轉學率，是中游港生殺入美國名校商會的王牌路徑！",
+      "planBShort": "4 年直入 (~325萬) vs 加州社大 2+2 轉 USC (~210萬，省 HK$115 萬！)",
+      "planB": "即使大一直申未被直接錄取，部分申請人會獲邀【Trojan Transfer Plan (TTP)】，在外校或社大讀滿 1 年（~30 學分、建議 GPA 3.6+）即可極高機率大二轉入 USC！",
+      "alternatives": "美國 2+2 組合：UCLA Business Econ (TAP)、UC Berkeley Econ；加拿大：York Schulich / Waterloo AFM。",
+      "advisorTip": "💡 逆襲雙保險：提醒家長，USC 的 2+2 社大轉學＋TTP 計劃能令中游港生免考 SAT、省逾百萬港元直入美國頂尖私校！"
+    }
+  ]
+}

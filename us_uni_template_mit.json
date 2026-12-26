@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "麻省理工學院",
+    "name_en": "Massachusetts Institute of Technology (MIT)",
+    "region": "美國（第 1 批：超級神校與 UC 雙雄）",
+    "city": "劍橋 / 波士頓 (麻省)",
+    "qs_world_2026": 1,
+    "tuition_policy": "2026/27 學費 USD $66,720、Total COA $92,760/年（4 年約 HK$289–300 萬）；🏆 國際生享 Need-Blind（年收 <$20 萬通常免學費、<$10 萬父母零供款！）",
+    "admissions_update_2026_27": "強制 SAT/ACT（IB HL 7 可換學分，HKDSE 無學分免修）；畢業平均起薪 $145,820/年；Course 6-2/6-3/2/16 均獲 ABET→HKIE",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無官方預科（轉學率 ~1–4%，最多轉 5 學期）"
+      ],
+      "provider": "不設預科（轉學生須通過 MIT 校內 Advanced Standing Exam）",
+      "min_hkdse": "不適用",
+      "duration_impact": "轉學極難且須考校內能力試",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "數理中上生可先選 UC Berkeley / UIUC / Purdue / Waterloo Co-op，再攻 MIT 碩博",
+      "progression_note": "MIT 錄取高度依賴頂尖數理競賽與科研實績。",
+      "advisor_tip": "數理未達全球 Top 1% 但想衝刺北美頂尖 CS/工程，Purdue / UIUC / Waterloo / Berkeley 2+2 是更務實路線。"
+    },
+    "official_sources": [
+      {
+        "label": "MIT 官方本科招生網",
+        "url": "https://mitadmissions.org/"
+      },
+      {
+        "label": "MIT 官方學生財務與 COA 網",
+        "url": "https://sfs.mit.edu/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議",
+        "url": "https://www.hkie.org.hk/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "MIT-EECS",
+      "fac": "電機與電腦科學 (Course 6)",
+      "zh": "電機與電腦科學 / AI 決策 (EECS S.B. 4年 🏆 全球 #1！平均起薪 $145.8k！)",
+      "en": "EECS / AI & Decision Making (Course 6-2 / 6-3 / 6-4) [S.B., 4 yrs]",
+      "years": 4,
+      "median": "⚠️ 強制要求 SAT 或 ACT（絕不接受 Test-Optional）；IB HL 數學 7／物理 7 可獲大學學分免修 (SL 不給分)；HKDSE 認可申請但無學分免修",
+      "ib": "頂尖數理（HL 數/物 7 可免修！）",
+      "interview": "校友面試（看重科技實作與數學競賽如 IMO/Euclid/AMC）",
+      "tuitionNote": "2026/27 官方確認學費 USD $66,720 ＋ Total COA USD $92,760/年 → 4 年全額自費約 HK$289–300 萬；🏆 但 MIT 對國際生採【Need-Blind 不看財力錄取＋100% 助學】（年收 <$20 萬家庭通常免學費、< $10 萬父母零供款！）",
+      "salary": "🏆 MIT 官方畢業調查：平均起薪高達 USD $145,820/年（約 HK$114 萬/年！88% 畢業生零負債！）",
+      "career": "AI 頂尖科學家、矽谷／OpenAI／Nvidia 核心架構師、量化對沖基金 (Jane Street/HRT)、科技創業",
+      "accreditation": "🏆 Course 6-2 (EE & CS) 與 6-3 (CS & Eng) 獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！（Course 6-4 AI 單科 ABET 待核）",
+      "rank": "🏆 QS 2026 & 2027 連續稱霸全球第 1！畢業平均起薪 HK$114 萬＋國際生 Need-Blind！",
+      "planBShort": "香港三大 CS vs MIT 全球 #1（畢業起薪 HK$114 萬/年！）",
+      "planB": "MIT 全校極度慷慨的 Need-Blind 助學金令全球中產家庭實際平均淨支出僅 ~USD $11,432/年！",
+      "alternatives": "美國同級：Stanford CS、UC Berkeley EECS、CMU CS；英國：Imperial/Cambridge。",
+      "advisorTip": "💡 顧問最強數據：MIT 本科畢業平均起薪 USD $145,820，幾乎兩年人工就賺回 4 年全額自費學費！"
+    },
+    {
+      "code": "MIT-MECH",
+      "fac": "工程學院 (Course 2 / 16)",
+      "zh": "機械工程 / 航空航天工程 (S.B. 4年 🏆 ABET→HKIE 互認)",
+      "en": "Mechanical Eng (Course 2) / AeroAstro (Course 16) [S.B., 4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT ＋ 極頂尖數理物理表現（IB HL 數/物 7 可換學分）",
+      "ib": "頂尖數理（HL 7 可換分）",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $92,760/年（適用 Need-Blind＋100% 助學）→ 4 年全額自費約 HK$289–300 萬",
+      "salary": "SpaceX、波音、機械人 (Boston Dynamics 源自 MIT！) 與先進製造頂級起薪（全校平均起薪 $145.8k）",
+      "career": "機器人與航太工程師、新能源研發、科技創業、香港註冊工程師",
+      "accreditation": "🏆 獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "QS 全球第 1 大學工程王牌，且極重視本科生科研 (UROP)",
+      "planBShort": "香港本地工程 vs MIT 4年 ~289萬（Need-Blind 助學視家庭收入）",
+      "planB": "若獲 MIT 錄取兼合資格拿 Need-Blind 助學，家庭年收入低於 USD $20 萬往往只需付住宿生活費！",
+      "alternatives": "美國同級：Stanford MechE、UC Berkeley Eng、Caltech。",
+      "advisorTip": "MIT 的 UROP 本科科研計劃讓大一生已能跟隨諾貝爾獎／圖靈獎級教授做研究！"
+    },
+    {
+      "code": "MIT-SLOAN",
+      "fac": "Sloan 管理學院 (Course 15)",
+      "zh": "金融學 / 商業分析 (Sloan Course 15 S.B. 4年)",
+      "en": "Finance / Business Analytics (MIT Sloan Course 15) [S.B., 4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT ＋ 極強數理分析能力",
+      "ib": "頂尖數理商背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $92,760/年（適用 Need-Blind＋100% 助學）→ 4 年全額自費約 HK$289–300 萬",
+      "salary": "華爾街量化對沖基金 (Quant)、投行、私募與頂尖數據策略顧問頭號目標商學院",
+      "career": "量化金融、投資銀行、商業分析與科技產品策略、創投",
+      "accreditation": "MIT Sloan 管理學院把數理統計與商業決策深度結合，屬量化商科世界最高殿堂",
+      "rank": "QS 全球第 1 大學旗下量化金融與商業分析皇牌",
+      "planBShort": "UPenn Wharton vs MIT Sloan 4年（Need-Blind 優勢！）",
+      "planB": "相比 Wharton 對香港生採 Need-Aware，MIT 對國際生全校採 Need-Blind，申請助學不影響錄取！",
+      "alternatives": "美國同級：UPenn Wharton (M&T)、UC Berkeley Haas、NYU Stern。",
+      "advisorTip": "對想讀金融又擅長數理的香港家庭，MIT Sloan 比 Wharton 多了「Need-Blind 不看財力錄取」保護傘！"
+    },
+    {
+      "code": "MIT-MATH",
+      "fac": "理學院 (Course 18 / 8)",
+      "zh": "數學 / 物理學 (Course 18 / 8 S.B. 4年)",
+      "en": "Mathematics (Course 18) / Physics (Course 8) [S.B., 4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT ＋ 奧數／物理競賽或頂尖數理實證",
+      "ib": "頂尖數理",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $92,760/年（適用 Need-Blind 助學）→ 4 年全額自費約 HK$289–300 萬",
+      "salary": "量化對沖基金 (Jane Street/Two Sigma) 頭號搶人科系、頂尖博士深造",
+      "career": "量化交易研究員、理論物理與量子計算科研、AI 基礎數學研究",
+      "accreditation": "全球數學與物理奧林匹克金牌選手最集中學府",
+      "rank": "QS 全球第 1 名校最硬核基礎數理殿堂",
+      "planBShort": "英國 Cambridge Maths vs MIT 4年 ~289萬",
+      "planB": "MIT 數學系允許高度自由跨修 Sloan 金融與 Course 6 AI 課程，出路極廣。",
+      "alternatives": "美國同級：Harvard Applied Math、Princeton Math；英國：Cambridge/Oxford/Warwick。",
+      "advisorTip": "MIT 轉學率僅 ~1–4%（最多轉入 5 學期＋須通過校內 Advanced Standing Exam），高三直衝仍是主流。"
+    },
+    {
+      "code": "MIT-BIO",
+      "fac": "工程 / 腦與認知科學 (Course 20 / 9)",
+      "zh": "生物工程 / 腦與認知科學 (Course 20 / 9 S.B. 4年)",
+      "en": "Biological Engineering (Course 20) / Brain & Cognitive Sciences (Course 9) [S.B.]",
+      "years": 4,
+      "median": "強制 SAT / ACT ＋ 數理化生背景",
+      "ib": "頂尖理科",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $92,760/年（適用 Need-Blind 助學）→ 4 年全額自費約 HK$289–300 萬",
+      "salary": "波士頓 (Kendall Square) 全球第一生物醫藥與腦機介面中心，科研與藥廠研發起薪極高",
+      "career": "合成生物學與基因工程研發、腦機介面 AI、醫藥創投、銜接 Harvard-MIT 聯合醫學 MD-PhD",
+      "accreditation": "Harvard-MIT 聯合醫學資格已列入香港 MCHK 特別註冊名單（Course 20 ABET-EAC 狀態待核）",
+      "rank": "緊鄰全球最大生科聚落波士頓 Kendall Square（Moderna 等總部所在地！）",
+      "planBShort": "香港生物醫學 vs MIT 4年 ~289萬",
+      "planB": "全球生物科技與神經科學最高科研平台，結合 Need-Blind 助學極具性價比。",
+      "alternatives": "美國同級：Johns Hopkins Biomed Eng、Stanford Human Bio、UC Berkeley BioE。",
+      "advisorTip": "波士頓同時擁有哈佛與 MIT 兩大 Need-Blind 神校，是數理生科尖子必爭之地！"
+    }
+  ]
+}

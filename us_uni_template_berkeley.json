@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "加州大學柏克萊分校",
+    "name_en": "University of California, Berkeley",
+    "region": "美國（第 1 批：超級神校與 UC 雙雄）",
+    "city": "柏克萊 (加州三藩市灣區)",
+    "tuition_policy": "2026/27 非居民學費＋NRST ($39,270) 共 ~$63,050/年，Total COA ~$90k–$95k+/年（NRST 鎖定最多 6 年）；F-1 不享 UC 助學",
+    "admissions_update_2026_27": "🏆 UC 全系統 Test-Blind（永久不看 SAT/ACT！）；BS EECS/Mech/Civil 獲 ABET→HKIE（BA CS 非 ABET）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "加州社區學院 2+2 轉學制 (De Anza / Santa Monica College → UCB Year 3!)"
+      ],
+      "provider": "De Anza College / Santa Monica College (CCC System — 無 TAG，靠高 GPA 競逐)",
+      "min_hkdse": "社區學院彈性收生（免高分直入！免考 SAT！）；UCB 整體轉學錄取率達 ~24.2%（>93–95% 來自社大，為直入率 ~2.5 倍！）",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年柏克萊！）",
+      "tuition_estimate": "SMC 2026 學費 $416/學分（COA ~$34k/年）；De Anza ~$9.7k–$10k/年（COA ~$27k–$32k/年）",
+      "budget_delta_hkd": "🏆 4 年總開支由直入 ~HK$290 萬直降至 ~HK$195–205 萬——【實質倒慳 USD $110k–$130k ≈ HK$85–100 萬！】",
+      "progression_note": "須嚴格依 assist.org 完成先修課並維持高 GPA (3.7–3.9+)；留意 Year 3–4 轉入後 F-1 仍須付 NRST ($39,270/年)。",
+      "advisor_tip": "💡 美國升學最殺手級中產方案：免考 SAT、錄取率翻倍兼省足 HK$90 萬入讀全球第一公立大學 UC Berkeley！"
+    },
+    "official_sources": [
+      {
+        "label": "UC Berkeley 官網",
+        "url": "https://www.berkeley.edu/"
+      },
+      {
+        "label": "UC 加州大學轉學官方系統",
+        "url": "https://admission.universityofcalifornia.edu/admission-requirements/transfer-requirements/"
+      },
+      {
+        "label": "加州轉學課程對應官網 (ASSIST)",
+        "url": "https://assist.org/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UCB-EECS",
+      "fac": "工程學院 / CDSS",
+      "zh": "電機工程與電腦科學 (EECS BS / CDSS CS 🏆 Test-Blind 免考 SAT！)",
+      "en": "EECS (B.S., College of Engineering) / CS (B.A., CDSS) [4 yrs]",
+      "years": 4,
+      "median": "🏆 UC 全系統【Test-Blind 永久不看 SAT/ACT！】；直入競爭激烈（新生錄取率 ~9–11%）；🏆 可走加州社區學院 (De Anza / SMC) 2+2 轉學（UCB 整體轉學錄取率高達 ~24.2%，逾 93% 來自社大！）",
+      "ib": "直入極高分（或 2+2 社大轉學 ~24.2%！）",
+      "interview": "無面試（看重 UC Personal Insight Questions 文書）",
+      "tuitionNote": "2026/27 非居民學費＋NRST ($39,270) 共 ~$63,050/年 ＋ 宿餐雜費 → Total COA 約 USD $90k–$95k+/年（4 年直入約 HK$280–298 萬；🏆 學費 stabilty plan 鎖定非居民附加費最多 6 年！）｜💡【2+2 社大轉學前兩年僅 ~$27k–$34k/年 → 4 年總省 HK$85–100 萬！】",
+      "salary": "矽谷 Big Tech 與 AI 頭號公立人才庫，EECS 起薪直逼 MIT 與史丹福！",
+      "career": "AI 與大語言模型工程師、矽谷軟件架構師、半導體晶片設計、香港註冊工程師",
+      "accreditation": "🏆 工程學院【BS in EECS】獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！（留意 CDSS BA in CS 非 ABET 認證）",
+      "rank": "🏆 全球公立大學第 1 名校電腦工程！免考 SAT 且可走 2+2 社區大學逆襲轉入！",
+      "planBShort": "4 年直入 (~290萬) vs 加州社大 2+2 轉 UCB (~200萬，倒慳 HK$90 萬！)",
+      "planB": "中游成績（或沒考 SAT！）的港生讀 De Anza / Santa Monica College 兩年追高 GPA（無 TAG，須靠高 GPA 競逐），即可用 2.5 倍錄取率＋慳近百萬入柏克萊！",
+      "alternatives": "美國同級：UCLA CS/Eng (2+2)、UCSD CS (2+2)、MIT/Stanford；加拿大：Waterloo CS。",
+      "advisorTip": "💡 美國中游逆襲最強皇牌：Berkeley 永久不看 SAT，且 >93% 轉學生來自加州社區學院——這就是你用來震撼香港家長的「HK$90 萬省錢＋升名校」王牌方案！"
+    },
+    {
+      "code": "UCB-HAAS",
+      "fac": "Haas 哈斯商學院",
+      "zh": "商業管理理學士 (Haas BS — 4年直入 Spieker vs 2+2 轉學)",
+      "en": "Haas School of Business (B.S. — Spieker 4-yr / GMP / 2-yr Transfer) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT！可選 4 年直入 Spieker / GMP 或加州社大 2+2 轉入 Year 3",
+      "ib": "直入競爭極高（可走 2+2 轉入）",
+      "interview": "Haas 設補充申請／視像問題",
+      "tuitionNote": "2026/27 標準本科學費＋NRST ~$63,050/年（不收研究生 PDST 附加費！）→ 4 年直入 COA 約 HK$280–298 萬；走 2+2 社大轉學總計可省 HK$85–100 萬！",
+      "salary": "全美公立第 1 商學院，矽谷科技金融、投行與創投搶人熱點",
+      "career": "投資銀行、私募創投、管理顧問、科技產品管理與企業財務",
+      "accreditation": "全美頂級公立商學院，本科不設高額商學院額外專業學費 (PDST)",
+      "rank": "全美排名緊貼 Wharton / MIT Sloan 的頂級公立商學院，免 SAT！",
+      "planBShort": "Wharton 4年 (~315萬) vs Berkeley Haas 2+2 轉學 (~200萬!)",
+      "planB": "走「De Anza / SMC → Haas」路線總費用比 Wharton 便宜逾 HK$110 萬，畢業證書同樣是 UC Berkeley Haas！",
+      "alternatives": "美國同級：UCLA Business Econ (2+2)、UPenn Wharton、Michigan Ross。",
+      "advisorTip": "留意 F-1 國際生經社區學院轉入 UC 後，Year 3–4 仍須繳付非居民學費 NRST ($39,270/年，不可轉為加州本地生)，但前兩年已省近 HK$90 萬！"
+    },
+    {
+      "code": "UCB-ENG",
+      "fac": "工程學院 (College of Engineering)",
+      "zh": "機械 / 土木 / 生物工程 (B.S. 4年 🏆 ABET→HKIE + 2+2 轉學)",
+      "en": "Mechanical / Civil / Bioengineering (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT；直入重數理化；可透過加州社區學院完成工程先修課後轉入 Year 3",
+      "ib": "直入高分 / 2+2 社大轉學",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 COA 約 USD $90k–$95k+/年（4 年直入約 HK$280–298 萬；2+2 社大轉學總預算約 HK$195–215 萬！）",
+      "salary": "全美排名前 3 工程學院，矽谷與全球基建、生科與能源工程起薪極高",
+      "career": "機械／土木／生物工程師、AI 與自動化研發、香港註冊工程師",
+      "accreditation": "🏆 獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】（具體分流以 ABET 名錄為準）",
+      "rank": "全美公立第 1 工程殿堂，與 MIT、史丹福齊名",
+      "planBShort": "香港本地工程 vs UCB 2+2 工程 ~195–215萬",
+      "planB": "在美國公立名校拿 ABET→HKIE 互認工程學位，2+2 路徑比常春藤省足逾百萬港元。",
+      "alternatives": "美國同級：UCLA Engineering (2+2)、UCSD/UIUC/Purdue Engineering。",
+      "advisorTip": "走 2+2 社區學院轉 UC 工程必須嚴格對照 assist.org 選齊物理、微積分與化學先修學分！"
+    },
+    {
+      "code": "UCB-ECON",
+      "fac": "文理與數據科學學院",
+      "zh": "經濟學 / 數據科學 (B.A. 4年 🏆 2+2 轉學主力！)",
+      "en": "Economics / Data Science (B.A.) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT；經濟／數據科學為加州社區學院 2+2 轉入 UCB 最成熟主流路徑之一！",
+      "ib": "直入高分 / 2+2 轉學主力",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 COA 約 USD $90k–$95k+/年（4 年直入約 HK$280–298 萬；2+2 社大轉學約 HK$190–210 萬！）",
+      "salary": "柏克萊全球知名數據科學與計量經濟重鎮，科技與金融大廠廣泛招募",
+      "career": "數據科學家、商業分析師、金融與經濟分析、管理顧問",
+      "accreditation": "CDSS 數據科學與計算學院為全美首創大型數據科學獨立學院之一",
+      "rank": "免 SAT＋社區學院轉學門檻相對友善的全球頂尖經濟／數據科",
+      "planBShort": "香港本地經濟/DS vs UCB 2+2 轉學 ~190–210萬",
+      "planB": "對中游數理學生而言，先讀 De Anza / SMC 再轉 UCB Data Science / Economics 是進入全球前 15 名校的最佳戰術。",
+      "alternatives": "美國同級：UCLA Business Econ / Applied Math (2+2)、UCSD Data Science。",
+      "advisorTip": "記得先跟家長算清「4 年直入 ~290 萬 vs 2+2 轉學 ~200 萬」的 HK$90 萬差距！"
+    },
+    {
+      "code": "UCB-ARCH",
+      "fac": "環境設計學院 (CED)",
+      "zh": "環境設計 / 建築學 (BA Environmental Design 4年)",
+      "en": "Architecture / Environmental Design (B.A.) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT（直入一般免作品集，轉學須交作品集）；執業須續讀 MArch",
+      "ib": "直入或社大轉學",
+      "interview": "轉學入讀建築分流須作品集",
+      "tuitionNote": "2026/27 COA 約 USD $90k–$95k+/年（4 年直入約 HK$280–298 萬；2+2 轉學約 HK$195–215 萬）",
+      "salary": "全美頂尖可持續城市與建築設計學院，矽谷與國際建築事務所口碑極高",
+      "career": "建築設計、城市規劃、景觀設計、繼續攻讀 MArch 考取建築師牌",
+      "accreditation": "前專業建築設計本科，執業須續讀 MArch (NAAB / HKIA 銜接細節待核)",
+      "rank": "全美公立第 1 建築與環境設計學院",
+      "planBShort": "英國 UCL/Manchester 建築 (~145–175萬) vs UCB 2+2 ~195–215萬",
+      "planB": "若純為性價比及 3 年快速完成 Part 1，英國 Manchester/Sheffield/Bath 更省時；目標留美發展則選 UCB 2+2。",
+      "alternatives": "美國同級：UCLA/USC/Cornell Architecture；英國：UCL Bartlett/Manchester MSA。",
+      "advisorTip": "建築系須預算研究生 MArch 費用，因此用 2+2 省下本科前兩年 HK$90 萬尤其划算！"
+    }
+  ]
+}

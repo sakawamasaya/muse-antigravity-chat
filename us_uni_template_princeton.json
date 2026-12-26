@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "普林斯頓大學",
+    "name_en": "Princeton University",
+    "region": "美國（第 2 批：常春藤名校與紐約/加州強校）",
+    "city": "普林斯頓 (新澤西州)",
+    "tuition_policy": "2026/27 學費 USD $71,200、Total COA $98,698/年；🏆 全美最慷慨國際生 Need-Blind＋100% 無貸款助學（年薪 ≤$150k 全額 $0 負擔、≤$250k 免全額學費！）",
+    "admissions_update_2026_27": "2026/27（2027 秋季入學）維持 Test-Optional，2027–28 申請季（2028 秋季入學）起恢復強制 SAT/ACT！5 個 B.S.E. 工程獲 ABET→HKIE（ORFE/CS 非 ABET）；不設醫學院",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無官方預科（轉學幾乎封閉，每年僅 ~32–35 人，建議碩博兩步走）"
+      ],
+      "provider": "轉學重點傾斜美國社區學院低收入生及退伍美軍",
+      "min_hkdse": "不適用（極限全人競爭）",
+      "duration_impact": "建議本科先讀港/英/澳或美國 Top 30，再衝刺 Princeton MFin / SPIA MPA / PhD！",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "年薪 ≤HK$117 萬受薪中產直入近 $0 全免！中游生留彈藥攻讀 MFin 碩士性價比更高",
+      "progression_note": "每年僅招收約 32–35 名轉學生，對一般香港中產轉學路徑幾乎封閉。",
+      "advisor_tip": "💡 震撼中產家長數據：Princeton 對國際生年薪 ≤HK$195 萬免學費，甚至 >$25 萬若有兩名子女讀大學仍可獲助學！"
+    },
+    "official_sources": [
+      {
+        "label": "Princeton 本科招生與助學金",
+        "url": "https://admission.princeton.edu/"
+      },
+      {
+        "label": "Princeton 工程與應用科學學院",
+        "url": "https://engineering.princeton.edu/"
+      },
+      {
+        "label": "Bendheim 金融中心",
+        "url": "https://bcf.princeton.edu/"
+      },
+      {
+        "label": "SPIA 公共與國際事務學院",
+        "url": "https://spia.princeton.edu/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "PRI-ECON",
+      "fac": "經濟系 × Bendheim 金融中心",
+      "zh": "經濟學＋金融證書 (A.B. 4年 🏆 全美最慷慨 Need-Blind：年薪 ≤$25萬免學費！)",
+      "en": "Economics + Certificate in Finance (Bendheim Center) [A.B., 4 yrs]",
+      "years": 4,
+      "median": "2026–27（2027 秋季入學）維持【Test-Optional】！⚠️ 但 2027–28 申請季（2028 秋季入學）起正式恢復強制要求 SAT 或 ACT！",
+      "ib": "脈絡式頂尖高分（2028 秋季起須 SAT/ACT）",
+      "interview": "校友面試（視地區安排）",
+      "tuitionNote": "2026/27 官方學費 USD $71,200、Total COA $98,698/年 → 4 年全額自費約 HK$308–315 萬；🏆 全美最慷慨國際生【Need-Blind＋100% 免貸助學】：年薪 ≤$150k（HK$117 萬！）全額 $0 負擔、年薪 ≤$250k（HK$195 萬！）免全額學費！",
+      "salary": "華爾街頂級投行、量化對沖基金、私募股權與聯儲局／央行核心人才庫",
+      "career": "投資銀行、對沖基金／私募基金、量化交易、宏觀經濟研究、管理顧問",
+      "accreditation": "經濟系＋Bendheim Center for Finance 證書為全美投行與對沖基金最強黃金通行證",
+      "rank": "🏆 香港年薪 HK$117 萬以下家庭讀 Princeton 幾乎 $0 全免！年薪 HK$195 萬以下免學費（年負擔僅 ~$12.5k–$25k）！",
+      "planBShort": "香港三大經濟 ~19.8萬 vs Princeton（年薪 ≤HK$117萬近 $0 全免！）",
+      "planB": "香港絕大多數受薪中產家庭（年收入 HK$100–200 萬）都能受惠於 Princeton 的階梯免貸助學，實際支出比英國大學便宜一半以上！",
+      "alternatives": "美國 Need-Blind 同級：Yale、Harvard、MIT；英國：Oxford/Cambridge/LSE。",
+      "advisorTip": "💡 震驚中產家長的真相：Princeton 對國際生年薪 ≤US$15 萬全免（連食宿）、≤US$25 萬免學費，有實力讀 Princeton 比讀英國平得多！"
+    },
+    {
+      "code": "PRI-ORFE",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "運籌學與金融工程 (ORFE B.S.E. 4年 🏆 華爾街量化神科！)",
+      "en": "Operations Research & Financial Engineering (ORFE) [B.S.E., 4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional（2028 秋季入學起強制 SAT/ACT）；極重高階數學、機率與編程實力",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA USD $98,698/年 → 4 年全額自費約 HK$308–315 萬（適用國際生 Need-Blind ≤$15萬全免／≤$25萬免學費！）",
+      "salary": "華爾街量化對沖基金 (Citadel/Jane Street/Two Sigma) 與投行衍生品部門最高薪搶手科",
+      "career": "量化分析師 (Quant)、金融工程師、風險管理總監、數據科學家、科技創投",
+      "accreditation": "⚠️ 注意：ORFE 屬數學與計算導向，【非 EAC-ABET 傳統工程認證】，但華爾街與金融科技界極度搶手，完全不靠 HKIE 執照",
+      "rank": "全美最具代表性的本科金融工程皇牌！量化金融起薪天花板",
+      "planBShort": "香港三大 QFin ~19.8萬 vs Princeton ORFE（Need-Blind 助學！）",
+      "planB": "對數理極強、目標全球量化金融的香港尖子，ORFE 是比一般商科更具技術護城河的終極選擇。",
+      "alternatives": "美國同級：MIT Course 18/6、Columbia IEOR/FinEcon、UPenn Wharton/M&T。",
+      "advisorTip": "留意 Princeton 2028 秋季入學（2027–28 申請季）起恢復強制 SAT/ACT，現時中四／Year 11 學生須提前準備！"
+    },
+    {
+      "code": "PRI-CS",
+      "fac": "工程學院 / 文理學院",
+      "zh": "電腦科學 (B.S.E. / A.B. 4年)",
+      "en": "Computer Science (B.S.E. or A.B.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional（2028 秋季入學起強制 SAT/ACT）；B.S.E. 重工科數理基礎、A.B. 重人文跨學科",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA USD $98,698/年（適用 Need-Blind＋免貸助學！）",
+      "salary": "矽谷 Big Tech、AI 基礎研究與頂級量化交易公司高薪核心",
+      "career": "AI 與演算法工程師、軟件架構師、量化開發、科技創業與頂尖博士深造",
+      "accreditation": "⚠️ 核心 CS 課程 B.S.E. 與 A.B. 相同，但同樣【非 EAC-ABET 工程認證】",
+      "rank": "艾倫圖靈 (Alan Turing) 母校，理論計算機科學與 AI 學術底蘊全球頂尖",
+      "planBShort": "香港三大 CS vs Princeton CS（中產年薪 ≤HK$195萬免學費！）",
+      "planB": "若必須取得香港 HKIE 華盛頓協議工程資格，請選 Princeton 5 大 ABET 認證 B.S.E. 工程主修（如 ECE）。",
+      "alternatives": "美國同級：MIT EECS (ABET)、Stanford CS、CMU CS、UC Berkeley EECS (ABET)。",
+      "advisorTip": "Princeton 本科極度重視導師制與獨立研究（Senior Thesis），適合走頂尖科研、AI 與量化路線。"
+    },
+    {
+      "code": "PRI-ENG",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "工程學 (B.S.E. 4年 🏆 5 大主修獲 ABET→HKIE 互認！)",
+      "en": "Aero / ChemBio / Civil / ECE / Mechanical Engineering (B.S.E.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional（2028 秋季入學起強制 SAT/ACT）＋ 極高數理物理水平",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA USD $98,698/年（適用 Need-Blind＋免貸助學！）",
+      "salary": "航太、晶片、新能源、基建與管理顧問頂尖起薪",
+      "career": "香港註冊工程師 (HKIE)、晶片與電機研發、航太／機械工程師、科技顧問",
+      "accreditation": "🏆 官方核實：Princeton【Aerospace / Chemical & Biological / Civil & Environmental / Electrical & Computer (ECE) / Mechanical Engineering (B.S.E.)】5 大主修獲 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "兼具常春藤本科教學第一美譽與香港 HKIE 華盛頓協議專業互認！",
+      "planBShort": "香港本地工程 vs Princeton ABET B.S.E.（Need-Blind 助學！）",
+      "planB": "想讀電機／電腦硬件又想要 HKIE 認證，選 ECE (B.S.E.) 即可完美兼得！",
+      "alternatives": "美國 ABET 工程：MIT、Cornell Engineering、Columbia SEAS、UC Berkeley EECS。",
+      "advisorTip": "💡 選科攻略：Princeton 不設醫學院、商學院與法學院，所有資源百分百傾斜在本科教學與頂尖工程／理數研究！"
+    },
+    {
+      "code": "PRI-SPIA",
+      "fac": "公共與國際事務學院 / 數學系",
+      "zh": "公共與國際事務 (SPIA) / 數學 (A.B. 4年)",
+      "en": "Public & International Affairs (SPIA) / Mathematics (A.B.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional（2028 秋季入學起強制 SAT/ACT）；數學系為菲爾茲獎得主搖籃",
+      "ib": "脈絡式頂尖高分",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 Total COA USD $98,698/年（適用 Need-Blind＋免貸助學！）",
+      "salary": "全球頂級金融、策略顧問、國際組織及頂尖學術殿堂",
+      "career": "國際政策與外交、管理顧問、投資銀行、量化數學研究、日後攻讀頂級 JD/PhD",
+      "accreditation": "Princeton 數學系長期位居全球第 1–2；SPIA 為全球公共政策與領袖搖籃（註：Princeton 不設醫學院）",
+      "rank": "轉學通道幾乎封閉（每年僅 ~32–35 人，傾斜退伍美軍與美國社大），適合中學直申或碩博衝刺",
+      "planBShort": "香港本地文社/數學 vs Princeton（中產享 Need-Blind 助學）",
+      "planB": "若本科未能直入，Princeton Master in Finance (MFin) 與 SPIA MPA 是極具回報的「兩步走」研究生目標。",
+      "alternatives": "美國同級：Harvard Gov/Math、Yale Global Affairs、Stanford IR。",
+      "advisorTip": "💡 家庭理財提示：留意 Princeton 年薪 >US$25 萬（甚至達 $35 萬+）若家中有兩名子女同時讀大學，依然有機會獲可觀助學金！"
+    }
+  ]
+}

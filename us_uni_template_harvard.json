@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "哈佛大學",
+    "name_en": "Harvard University",
+    "region": "美國（第 1 批：超級神校與 UC 雙雄）",
+    "city": "劍橋 / 波士頓 (麻省)",
+    "qs_world_2026": 5,
+    "tuition_policy": "2026/27 學費 USD $62,226、帳單總計 $91,634/年（未計零用書簿）；🏆 國際生享 Need-Blind 不看財力錄取＋100% 財務缺口助學（<$85k–$100k 收入近乎全免）",
+    "admissions_update_2026_27": "強制要求 SAT/ACT；僅 S.B. Engineering Sciences 獲 ABET→HKIE 互認（A.B. CS/工程不獲）；HMS MD 列香港 MCHK 名單（4+4 學士後，國際錄取 ~1.9%）",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無官方預科（轉學率 <1%，建議碩博兩步走）"
+      ],
+      "provider": "不設預科／社區大學轉學率僅 ~0.6–0.9%",
+      "min_hkdse": "不適用（強制 SAT/ACT＋頂尖全人履歷）",
+      "duration_impact": "建議先讀港/英/澳本科，再申請 HBS/HLS 碩博！",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "省下本科資金改衝刺哈佛碩士／MBA／JD 更實際",
+      "progression_note": "每年逾 2,000 名轉學申請者僅錄取 ~13–16 人。",
+      "advisor_tip": "💡 兩步走理財策略：本科在港/英/澳省逾 150 萬，留彈藥在研究生階段衝刺 Harvard Business / Law School！"
+    },
+    "official_sources": [
+      {
+        "label": "Harvard College 官方本科招生網",
+        "url": "https://college.harvard.edu/"
+      },
+      {
+        "label": "Harvard SEAS 工程學院官網",
+        "url": "https://seas.harvard.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK) 特別註冊名單",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE) 華盛頓協議",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "HAR-ECON",
+      "fac": "文理學院 (Harvard College)",
+      "zh": "經濟學 / 應用數學 (A.B. 4年 🏆 國際生 Need-Blind 助學！)",
+      "en": "Economics / Applied Mathematics (A.B.) [4 yrs]",
+      "years": 4,
+      "median": "已恢復強制要求 SAT / ACT（IELTS/TOEFL 不能替代）；整體錄取率 ~3–4%；HKDSE / IB 結合學校背景全面評核（無固定分數線）",
+      "ib": "脈絡式高分（一般 42+ 級）",
+      "interview": "校友面試（視地區安排）",
+      "tuitionNote": "2026/27 官方確認學費 USD $62,226 ＋ 住宿膳食雜費共計帳單 $91,634/年（未計書簿機票）→ 4 年全額自費約 HK$290–305 萬；🏆 但國際生享【Need-Blind 不看財力錄取＋100% 財務缺口助學金】（家庭年薪 <$85k–$100k 近乎全免！）",
+      "salary": "全球投行、私募基金 (PE)、對沖基金與管理顧問 MBB 最高殿堂（具體單科中位數待核）",
+      "career": "華爾街／香港投資銀行、私募股權、頂級策略顧問 (McKinsey/BCG/Bain)、央行與學術界",
+      "accreditation": "QS 世界第 5；全球最具品牌溢價大學經濟學位（屬文理學院 A.B. 學制）",
+      "rank": "🏆 國際生 Need-Blind（申請助學金絕不影響錄取機會！），真正「有實力唔怕無錢讀」的全球頂級神校！",
+      "planBShort": "香港三大商科 ~19.8萬 vs Harvard 自費 ~295萬（符合助學可近 $0！）",
+      "planB": "對資產充裕家庭須預備約 HK$300 萬教育基金；但對一般受薪中產家庭（年收入 <USD $15–20 萬），哈佛梯級助學金可大幅減免學費！",
+      "alternatives": "美國同級：Stanford Economics、MIT Sloan、Yale/Princeton；英國：LSE/Oxford/Cambridge。",
+      "advisorTip": "💡 財務規劃重要觀念：Harvard 與 MIT 對香港學生均實行 Need-Blind＋100% Need-Met 助學，切記資產透明申報而非盲目以為一定要付足 300 萬！"
+    },
+    {
+      "code": "HAR-CS",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "電腦科學 (A.B. 4年)",
+      "en": "Computer Science (SEAS — A.B.) [4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT；結合數學競賽／科研／HKDSE/IB 綜合評核",
+      "ib": "脈絡式頂尖高分",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 帳單小計 USD $91,634/年（含學費 $62,226＋宿餐服務醫療）→ 4 年全額自費約 HK$290–305 萬（適用 Need-Blind 助學）",
+      "salary": "矽谷 Big Tech、AI 初創及量化對沖基金頂尖起薪",
+      "career": "AI 與軟件工程師、量化研究員、科技創業、華爾街 FinTech",
+      "accreditation": "⚠️ 留意：哈佛電腦科學頒授文理學士 (A.B.)，【非 ABET 認證工程學位】，不享《華盛頓協議》HKIE 自動工程師互認",
+      "rank": "全球人脈與創業生態最強大學 CS，但硬核工程師認證須留意 SB vs AB 分別",
+      "planBShort": "香港三大 CS ~19.8萬 vs Harvard CS 4年 ~295萬",
+      "planB": "如目標兼顧北美科技創業與人脈選 Harvard；若目標香港 HKIE 註冊工程師認證，須選 Harvard S.B. 工程或 MIT/Berkeley！",
+      "alternatives": "美國同級：MIT Course 6-3 (ABET)、Stanford CS、UC Berkeley EECS (ABET)。",
+      "advisorTip": "哈佛 A.B. 電腦科學極適合配搭經濟／心理作跨學科科技創業，但留意無 ABET 認證。"
+    },
+    {
+      "code": "HAR-ENG",
+      "fac": "工程與應用科學院 (SEAS)",
+      "zh": "工程科學 (S.B. vs A.B. 4年 🏆 只有 S.B. 獲 HKIE 互認！)",
+      "en": "Engineering Sciences (S.B. ABET-accredited vs A.B.) [4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT ＋ 高階數理化能力",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 帳單小計 USD $91,634/年 → 4 年全額自費約 HK$290–305 萬（適用 Need-Blind 助學）",
+      "salary": "全球工程研發、科技顧問、生物工程及金融工程頂尖起薪",
+      "career": "註冊工程師（須選 S.B. 軌道！）、生物醫學／機械／電機研發、管理顧問",
+      "accreditation": "🏆 關鍵區分：只有哈佛【S.B. in Engineering Sciences】獲美國 ABET 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！A.B. 分流【不獲】ABET 認證！",
+      "rank": "選對 S.B. 軌道即可同時手握哈佛光環與香港 HKIE 華盛頓協議資格！",
+      "planBShort": "香港本地工程 vs Harvard S.B. 4年 ~295萬",
+      "planB": "選錯 A.B. 會失去《華盛頓協議》自動學術豁免，報讀分流前必分清楚！",
+      "alternatives": "美國 ABET 工程：MIT、Stanford MechE、UC Berkeley EECS/Eng、UCLA Samueli。",
+      "advisorTip": "💡 專業把關細節：美國常春藤不少設有「文理版工程 (BA/AB)」與「專業工程 (BS/SB)」，想回港銜接 HKIE 必須選 ABET 認證的 S.B.！"
+    },
+    {
+      "code": "HAR-MED",
+      "fac": "醫學院預科 (Pre-Med → HMS MD)",
+      "zh": "醫學預科 (Pre-Med) → 哈佛醫學院 (MD 4+4年 🏆 MCHK 認可)",
+      "en": "Pre-Med Track → Harvard Medical School (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "美國無高中直入醫科！須先完成 4 年任何學士（含 Pre-Med 理科＋MCAT）再申請 HMS（整體錄取率僅 ~3.2–3.5%，國際生僅 ~1.9–2%！）",
+      "ib": "本科須頂尖＋大學後考 MCAT",
+      "interview": "醫學院高強度面試（國際生名額極罕）",
+      "tuitionNote": "本科 4 年帳單 $91,634/年（~HK$295 萬）＋ 醫學院 4 年另計（總計 8 年全額自費逾 HK$600 萬！）",
+      "salary": "全球醫學界最高殿堂，臨床與研究薪資頂尖",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／國際醫學科研領袖",
+      "accreditation": "🏆 哈佛醫學院 4 年 MD (New Pathway) 及 Harvard-MIT 聯合醫學均列香港醫委會 (MCHK) 特別註冊名單 (mchk.org.hk)——⚠️ 但國際生錄取率僅 ~1.9%，且須讀 8 年！",
+      "rank": "全球醫學第 1 殿堂，但對香港中學生而言「難度極高＋成本 600 萬+」",
+      "planBShort": "英國 5 年醫科 (~300萬) vs 美國 8 年 MD (~600萬+ 且極難入!)",
+      "planB": "除非目標長留美國或極具科研天賦，純想穩陣回港執業行醫，英國 5 年／澳洲 Monash 5 年勝率高 50 倍兼省一半錢！",
+      "alternatives": "高勝率 MCHK 醫科：英國 Bristol/Sheffield/UCL/Oxford/Cambridge、澳洲 Monash/UNSW。",
+      "advisorTip": "💡 中產家庭真實忠告：美國醫科 8 年「先讀 4 年本科再過 ~2% 國際錄取率關卡」，風險與資金都屬天花板級！"
+    },
+    {
+      "code": "HAR-GOV",
+      "fac": "文理學院 (Harvard College)",
+      "zh": "政府與政治 / 心理學 / 社會研究 (A.B. 4年)",
+      "en": "Government / Psychology / Social Studies (A.B.) [4 yrs]",
+      "years": 4,
+      "median": "強制 SAT / ACT；領袖、公共事務與研究寫作實力極重",
+      "ib": "脈絡式頂尖高分",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 帳單小計 USD $91,634/年 → 4 年全額自費約 HK$290–305 萬（適用 Need-Blind 助學）",
+      "salary": "華爾街投行、管理顧問、國際組織、法學院 JD 頂尖輸送校",
+      "career": "公共政策、管理顧問、投資銀行、日後攻讀哈佛法學院 (HLS)／商學院 (HBS)",
+      "accreditation": "全球政商領袖與跨國企業最高密度校友網",
+      "rank": "不設預科且轉學率 <1%（約 0.6–0.9%），必須中學直入或日後碩博衝刺",
+      "planBShort": "香港本地文社科 vs Harvard 4年 ~295萬",
+      "planB": "若想日後去美國讀法學院 (JD) 或商學院 (MBA)，不少中產家庭會先在香港／英國讀完本科，再把 200 萬留給美國頂尖研究生！",
+      "alternatives": "美國同級：Yale/Princeton/Stanford IR；碩博跳板：先讀港英澳本科＋美國 JD/MBA。",
+      "advisorTip": "對中學未能直入哈佛的學生，省下本科資金改衝刺 HBS / HLS 研究生是極聰明的「兩步走」理財策略！"
+    }
+  ]
+}

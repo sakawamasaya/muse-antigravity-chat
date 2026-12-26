@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "加州大學聖地牙哥分校",
+    "name_en": "University of California, San Diego (UCSD)",
+    "region": "美國（第 3 批：公立神校、凍費王牌與 2+2 逆襲）",
+    "city": "聖地牙哥 (加州)",
+    "tuition_policy": "2026/27 核心學費 ($14,202)＋SSF ($1,386)＋NRST ($39,270) ＝ $54,858/年（UC Stability Plan 鎖定最多 6 年；完整 COA 詳見 fas.ucsd.edu 待核，參考約 $82k–$88k/年）",
+    "admissions_update_2026_27": "Test-Blind 免 SAT；Jacobs 工程獲 ABET→HKIE；⚠️ 不參與 UC TAG 保底，但整體轉學率高達 ~47–53%！⚠️ UCSD MD 雖上 MCHK 但【拒收 F-1 國際生】！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "加州社區學院 2+2 轉學制 (SMC / De Anza → UCSD，轉學率高達 ~47–53%！)"
+      ],
+      "provider": "Santa Monica College / De Anza College (CCC System — ⚠️ 注意 UCSD 不參與 UC TAG，靠常規 UC 轉學！)",
+      "min_hkdse": "社區學院彈性收生免 SAT！89–94% UCSD 轉學生來自加州社大，錄取率為 UCB/UCLA 兩倍！",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年 UCSD！）",
+      "tuition_estimate": "社大 2 年 COA ~$27k–$34k/年 ＋ UCSD 2 年 ~$82k–$88k/年",
+      "budget_delta_hkd": "🏆 4 年總開支由直入 ~HK$265 萬降至 ~HK$175–185 萬（倒慳 HK$80–90 萬！）",
+      "progression_note": "雖然不設 TAG 保底，但 ~47–53% 轉學率極高，非常適合與 UCB/UCLA 組成加州 2+2 黃金保底組合！",
+      "advisor_tip": "💡 加州 2+2 穩陣保底王：社大轉 UCSD 錄取率高達 ~50%，比 UCB/UCLA 穩一倍兼同樣省 HK$85 萬！"
+    },
+    "official_sources": [
+      {
+        "label": "UCSD 官方本科招生網",
+        "url": "https://admissions.ucsd.edu/"
+      },
+      {
+        "label": "UCSD 2026/27 官方學費表 (TritonLink)",
+        "url": "https://blink.ucsd.edu/instructors/courses/registration-fees/undergraduate.html"
+      },
+      {
+        "label": "UCSD 助學與生活費估算 (COA)",
+        "url": "https://fas.ucsd.edu/cost-of-attendance/index.html"
+      },
+      {
+        "label": "UCSD Jacobs 工學院",
+        "url": "https://jacobsschool.ucsd.edu/"
+      },
+      {
+        "label": "UCSD 醫學院 (僅限美籍/綠卡)",
+        "url": "https://medschool.ucsd.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UCSD-CS",
+      "fac": "雅各布斯工學院 (Jacobs / HDSI)",
+      "zh": "電腦科學 / 數據科學 (B.S. 4年 🏆 免 SAT＋加州社大轉學率 ~47–53%！)",
+      "en": "Computer Science (CSE) / Data Science (HDSI) [B.S., 4 yrs]",
+      "years": 4,
+      "median": "🏆 UC 全系統【Test-Blind 永久不看 SAT/ACT】！雖不設 UC TAG 保底，但 UCSD 整體轉學錄取率高達 ~47–53%（89–94% 來自加州社區學院！）",
+      "ib": "直入高分（或走加州社大 2+2 轉學！）",
+      "interview": "無面試（看重 UC 文書與先修 GPA）",
+      "tuitionNote": "2026/27 核心學費＋SSF＋NRST ($39,270) 小計 USD $54,858/年（UC Stability Plan 鎖定最多 6 年；含宿餐保險完整 Total COA 詳見 fas.ucsd.edu 待核，參考同級 UC 約 $82k–$88k/年）→ 4 年直入約 HK$255–275 萬；走加州社大 2+2 轉學可省 HK$80–90 萬！",
+      "salary": "聖地牙哥高通 (Qualcomm) 總部及加州科技、AI 數據產業核心人才庫",
+      "career": "AI 與軟件工程師、數據科學家、晶片與通訊研發、矽谷及香港科技職位",
+      "accreditation": "Jacobs 工學院為全美排名前 10–15 頂尖公立工學院（具體 CS/DS ABET 狀態按分流核實）",
+      "rank": "🏆 轉學錄取率高達 ~47–53%（為 UCB/UCLA 兩倍！），免 SAT＋2+2 社大入讀全球 Top 30 名校性價比之王！",
+      "planBShort": "4 年直入 (~265萬) vs 加州社大 2+2 轉 UCSD (~175–185萬，倒慳 HK$85萬！)",
+      "planB": "⚠️ 必須釐清常見誤區：UCSD 已【不參與 UC TAG 保底轉學】（與 UCB/UCLA 一樣，僅 UCI/UCD/UCSB 等設 TAG），但本身 ~47–53% 社大轉學率已極高！",
+      "alternatives": "加州 2+2 鐵三角：UC Berkeley (~24%)、UCLA (~23%)、UCSD (~47–53%)、USC (~21–27%)。",
+      "advisorTip": "💡 加州 2+2 黃金保底：報讀 SMC / De Anza 社大時以 UCB/UCLA 衝刺、UCSD (~50% 轉學率！) 作穩陣保底，兼省足 HK$85 萬！"
+    },
+    {
+      "code": "UCSD-ENG",
+      "fac": "雅各布斯工學院 (Jacobs School of Engineering)",
+      "zh": "生物工程 / 電機 / 機械 / 結構工程 (B.S. 4年 🏆 ABET→HKIE 互認！)",
+      "en": "Bioengineering / ECE / MechE / Aero / ChemE / Structural Eng (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT！可透過加州社區學院完成微積分／物理先修課後 2+2 轉入 Year 3",
+      "ib": "直入高分 / 加州社大 2+2 轉學",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 核心學費＋NRST $54,858/年（鎖定 6 年；完整 COA 待核，參考約 $82k–$88k/年）→ 4 年直入約 HK$255–275 萬；社大 2+2 轉學約 HK$175–185 萬！",
+      "salary": "全美生物醫療工程 (Bioengineering) 前 5 強校，聖地牙哥生科谷 (Biotech Beach) 就業極旺",
+      "career": "香港註冊工程師 (HKIE)、生物醫療儀器研發、晶片與航太工程師、基建結構師",
+      "accreditation": "🏆 官方核實：Jacobs 核心工程學系（BioE/CSE/ECE/MechAero/ChemNano/Structural）獲 ABET EAC 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "全美頂尖生科與工程重鎮，兼具免 SAT、HKIE 互認與 ~50% 高社大轉學率！",
+      "planBShort": "香港本地工程 vs UCSD 2+2 轉學 ~175–185萬",
+      "planB": "走 2+2 社大轉 UCSD 工程須嚴格對照 assist.org 完成理工先修學分。",
+      "alternatives": "美國 ABET 工程：UC Berkeley、UCLA、UIUC、Purdue (~165萬凍費！)。",
+      "advisorTip": "UCSD 生物工程全美前 5，若子女對生科＋工程有興趣且沒考 SAT，這是極具性價比的頂尖選擇！"
+    },
+    {
+      "code": "UCSD-ECON",
+      "fac": "社會科學院 (Social Sciences)",
+      "zh": "經濟學 / 數學與經濟 (B.A./B.S. 4年 🏆 2+2 轉學主力！)",
+      "en": "Economics / Mathematics-Economics (B.A. / B.S.) [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT！經濟／數學經濟為加州社區學院 2+2 轉入 UCSD 的極高勝率主力專業",
+      "ib": "中上成績走 2+2 社大轉學勝率高！",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 核心學費＋NRST $54,858/年（鎖定 6 年）→ 2+2 社大轉學 4 年總開支約 HK$175–185 萬（比直入省 HK$80–90 萬！）",
+      "salary": "計量經濟 (Econometrics) 全球排名前列，銜接金融分析、精算、數據與商業顧問",
+      "career": "金融與量化分析師、商業數據分析、管理顧問、日後升讀頂尖 MBA/MFin",
+      "accreditation": "UCSD 計量經濟學研究實力位居全球前 10，Math-Econ 數理含金量極高",
+      "rank": "免 SAT＋~50% 社大轉學率，中游數理學生殺入全球 Top 30 經濟系的高勝率跳板！",
+      "planBShort": "私校商科 (~315萬) vs UCSD Math-Econ 2+2 (~180萬，省 HK$135萬！)",
+      "planB": "相較 NYU/USC 等 315 萬私立名校，走社大 2+2 轉 UCSD Math-Econ 直接幫家庭省下逾 HK$130 萬！",
+      "alternatives": "加州 2+2 經濟：UCLA Business Econ / Applied Math (TAP)、UC Berkeley Econ。",
+      "advisorTip": "💡 理財對比：同樣讀美國 Top 30 經濟，社大 2+2 轉 UCSD 比直讀私立名校便宜足足 HK$135 萬！"
+    },
+    {
+      "code": "UCSD-MED",
+      "fac": "生物科學 / 醫學院 (UCSD MD)",
+      "zh": "生物學 → UCSD 醫科 (MD 🏆 MCHK 認可 ⚠️ 嚴禁國際 F-1 申請！)",
+      "en": "Biology / Pre-Med → UCSD School of Medicine (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "本科生物可走社大 2+2 轉入！⚠️【極關鍵紅燈】：UCSD 醫學院明文【只收美國公民、綠卡及 DACA】，絕不考慮 F-1 國際學生申請！",
+      "ib": "本科可免 SAT / 醫科僅限美籍/綠卡",
+      "interview": "醫學院面試（限美籍/綠卡）",
+      "tuitionNote": "本科 4 年直入約 HK$255–275 萬（2+2 約 HK$175–185 萬）；醫學院僅供美籍/綠卡子女規劃",
+      "salary": "聖地牙哥生科醫藥重鎮；美籍/綠卡生可走美國執業或回港 MCHK 特別註冊",
+      "career": "生物科技研發（F-1 適用）；美國／香港執業醫生（UCSD MD 僅限美籍/綠卡！）",
+      "accreditation": "🏆 UCSD 4 年 MD（2022/4 刊憲）及 8 年 MD-PhD（2025/6 刊憲）均列香港 MCHK 名單——⚠️ 但香港無美籍/綠卡的 F-1 學生【無法報考】UCSD MD！",
+      "rank": "對持有美國護照／綠卡的香港回流家庭屬極佳 MCHK 選擇；但純持香港特區護照 F-1 學生切勿誤報！",
+      "planBShort": "美籍/綠卡港生可報 UCSD MD vs 純 F-1 港生須轉投 Yale/NYU 或英澳 5 年醫科",
+      "planB": "純 F-1 港生在 UCSD 讀完生物本科後，可報讀接受國際生的美國醫學院（Yale YSM / NYU Grossman）或澳洲 4 年制 MCHK 醫科！",
+      "alternatives": "接受國際生 MCHK 醫科：Yale YSM、NYU Grossman (免費)、英澳 5 年制 (Monash/Bristol)。",
+      "advisorTip": "💡 專業核查價值：UCSD 醫學院雖上香港 MCHK，但拒收 F-1 國際生！先問清客戶子女有沒有美國護照／綠卡再規劃！"
+    },
+    {
+      "code": "UCSD-COGS",
+      "fac": "社會科學院 (Cognitive Science)",
+      "zh": "認知科學 / 互動設計 (UX) / 國際研究 (B.S./B.A. 4年)",
+      "en": "Cognitive Science (Design & Interaction / ML) / International Studies [4 yrs]",
+      "years": 4,
+      "median": "UC Test-Blind 免考 SAT！UCSD 認知科學為全球首創獨立學系，跨 AI、人機互動 (HCI/UX) 與神經科學",
+      "ib": "可走加州社大 2+2 轉入",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 核心學費＋NRST $54,858/年（2+2 社大轉學 4 年約 HK$175–185 萬）",
+      "salary": "矽谷科技大廠 UX/UI 產品設計、AI 產品經理及人機互動高薪職位",
+      "career": "UX/UI 產品設計師、科技產品經理 (PM)、AI 互動研究員、國際顧問",
+      "accreditation": "全球首個獨立 Cognitive Science 學系，人機互動與機器學習分支在矽谷認可度極高",
+      "rank": "避開 CS 極端內卷又能殺入矽谷科技產品與 AI 設計圈的黃金跨學科神科！",
+      "planBShort": "CS 內卷 vs Cognitive Science (Design/ML) 2+2 轉 UCSD (~180萬)",
+      "planB": "對喜歡科技與設計但不想死磕純硬核編程的中游港生，社大 2+2 轉 UCSD Cognitive Science 是極佳切入點。",
+      "alternatives": "美國同級：Stanford Symbolic Systems、UW Informatics (華盛頓 2+2)。",
+      "advisorTip": "💡 避卷選科策略：想進矽谷做科技產品但成績未夠直入 CS，選 UCSD Cognitive Science (ML / Design) 既易轉入又極好搵工！"
+    }
+  ]
+}

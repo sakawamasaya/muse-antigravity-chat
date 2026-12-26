@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "華盛頓大學西雅圖分校",
+    "name_en": "University of Washington (UW Seattle)",
+    "region": "美國（第 3 批：公立神校、凍費王牌與 2+2 逆襲）",
+    "city": "西雅圖 (華盛頓州)",
+    "tuition_policy": "2026/27 國際學費 ~$44.6k–$45.8k/年、官方 Total COA $69,129–$69,596/年（ISHIP 醫保另計；無國際生助學）→ 4 年直入 ~HK$220 萬；走 WA 社大 2+2 僅 ~HK$155–165 萬！",
+    "admissions_update_2026_27": "永久 Test-Optional（實質免 SAT）；工學院 10 大主修獲 ABET→HKIE；⚠️ UWSOM MD 雖上 MCHK 但受 WWAMI 限制【嚴格拒收 F-1 國際生】！",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "華盛頓州社區學院 2+2 轉學制 (Bellevue College / Seattle Central / Shoreline → UW，錄取率高達 ~70%！)"
+      ],
+      "provider": "Bellevue College / Seattle Central College / Shoreline CC (WA CTC System)",
+      "min_hkdse": "社區學院彈性收生免 SAT！WA 州內社大轉 UW 多年平均錄取率高達【~70%】（外州轉學僅 ~21%！）",
+      "duration_impact": "維持 4 年準時畢業（2 年社大 ＋ 2 年 UW 西雅圖！）",
+      "tuition_estimate": "Bellevue College 學費 ~$10.5k–$11.6k/年（COA ~$29k–$33k/年）＋ UW 2 年 ~$69.5k/年",
+      "budget_delta_hkd": "🏆 4 年總開支由直入 ~HK$220 萬降至 ~HK$155–165 萬（倒慳 USD $75k–$80k ≈ HK$58–62 萬！）",
+      "progression_note": "Allen School CS 須另交系內轉學申請（建議同步配 Informatics / Foster 作雙保險）；西雅圖背靠 Amazon/Microsoft 總部就業極佳。",
+      "advisor_tip": "💡 加州以外最強 2+2 寶藏：華盛頓州社大轉 UW 錄取率高達 ~70% 兼 4 年僅 HK$160 萬，是中游港生殺入西岸科技大廠的王牌！"
+    },
+    "official_sources": [
+      {
+        "label": "UW 西雅圖官方招生網",
+        "url": "https://admit.washington.edu/"
+      },
+      {
+        "label": "UW Allen School CS 轉學官網",
+        "url": "https://www.cs.washington.edu/academics/ugrad/admissions/transfer"
+      },
+      {
+        "label": "UW 官方主頁",
+        "url": "https://www.washington.edu/"
+      },
+      {
+        "label": "Bellevue College (華盛頓州社大 2+2)",
+        "url": "https://www.bellevuecollege.edu/"
+      },
+      {
+        "label": "UW 醫學院 (WWAMI 限制)",
+        "url": "https://www.uwmedicine.org/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UW-CS",
+      "fac": "艾倫電腦科學與工程學院 (Allen School)",
+      "zh": "電腦科學與工程 (Allen School B.S. 4年 🏆 華盛頓州社大 2+2 轉學王牌！)",
+      "en": "Paul G. Allen School of Computer Science & Engineering (B.S.) [4 yrs, Seattle]",
+      "years": 4,
+      "median": "🏆【永久 Test-Optional（實質免考 SAT）】！大一外州／國際生 Direct-to-Major (DTM) 極度競爭；但設獨立【轉學通道】（修滿 30 學分＋先修課，另交系內申請）！",
+      "ib": "直申極競爭（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 國際生學費 ~$44.6k–$45.8k/年、官方 Total COA【USD $69,129 – $69,596/年】（國際生醫保 ISHIP 另計待核；無國際生助學）→ 4 年直入約 HK$218–225 萬；🏆【華盛頓州社大 2+2（Bellevue College ~$30k/年）】4 年總計降至約【HK$155–165 萬】（倒慳 HK$58–62 萬！）",
+      "salary": "坐落西雅圖 Amazon 總部與 Microsoft 總部正中心，全美科技大廠招募密度僅次於矽谷！",
+      "career": "Amazon / Microsoft / Meta 軟件工程師、雲端與 AI 架構師、科技創業",
+      "accreditation": "Allen School 長年穩居全美 CS 前 10（尤其 AI 與系統領域），與微軟／亞馬遜深度產學合作",
+      "rank": "🏆 西雅圖科技心臟＋免 SAT＋華盛頓州社區學院（Bellevue/Seattle Central）整體轉 UW 錄取率高達 ~70%！",
+      "planBShort": "4 年直入 (~220萬) vs 華盛頓社大 2+2 轉 UW (~160萬，倒慳 HK$60萬！)",
+      "planB": "⚠️ 提醒：雖 WA 社大整體轉入 UW 錄取率高達 ~70%，但 Allen School CS 屬獨立系審依然高度競爭，建議同時配搭 Informatics / Data Science 作雙保險！",
+      "alternatives": "美國 2+2 科技名校：UCSD (~50% 社大轉學)、UC Berkeley (~24%)、Purdue (~165萬直讀)。",
+      "advisorTip": "💡 加州以外最強 2+2 秘密武器：華盛頓州社大 (Bellevue College) 轉入 UW 整體錄取率高達 ~70%（外州轉學僅 ~21%！），總預算只需 HK$160 萬！"
+    },
+    {
+      "code": "UW-ENG",
+      "fac": "工學院 (College of Engineering)",
+      "zh": "工程學 (B.S. 4年 🏆 10 大主修獲 ABET→HKIE＋WA 社大 2+2 僅 ~HK$160萬！)",
+      "en": "Aero / BioE / ChemE / Civil / CompE / ECE / EnvE / IE / MSE / MechE (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "永久 Test-Optional 免考 SAT！可透過 Bellevue / Seattle Central 社大完成工程先修課後 2+2 轉入 Year 3",
+      "ib": "中上至頂尖數理（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 官方 Total COA $69,129–$69,596/年（4 年直入 ~HK$220 萬；走華盛頓社大 2+2 總開支降至僅 ~HK$155–165 萬！）",
+      "salary": "西雅圖波音 (Boeing) 總部、Amazon、微軟硬件與生物工程高薪核心",
+      "career": "香港註冊工程師 (HKIE)、航太與機械工程師、晶片／生物醫療／土木工程師",
+      "accreditation": "🏆 官方核實：UW 工學院 10 大核心工程 B.S. 均獲 ABET EAC 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 4 年總開支 HK$160 萬（2+2）免 SAT 拿全美前 20 工學院＋HKIE 互認，比英國羅素大學仲平！",
+      "planBShort": "香港/英國工程 vs 華盛頓社大 2+2 轉 UW (~160萬，~70% 轉學優勢！)",
+      "planB": "西雅圖與香港同處太平洋西岸（直航方便、華人生活圈成熟、氣候溫和），是加州以外極受香港家長歡迎的 2+2 基地！",
+      "alternatives": "美國高性價比工程：Purdue (~165萬，須 SAT)、UIUC (~225萬)、UCSD (2+2 ~180萬)。",
+      "advisorTip": "💡 家長最愛地理賣點：西雅圖比加州生活費略低、沒有州所得稅、又背靠微軟與亞馬遜，2+2 轉 UW 僅約 HK$160 萬！"
+    },
+    {
+      "code": "UW-FOSTER",
+      "fac": "福斯特商學院 (Foster School of Business)",
+      "zh": "工商管理 / 金融 / 資訊系統 (Foster B.A. 4年 🏆 免 SAT＋2+2 ~HK$160萬！)",
+      "en": "Foster School of Business (Finance / Information Systems / Accounting) [4 yrs]",
+      "years": 4,
+      "median": "永久 Test-Optional 免考 SAT！可大一直申，或透過華盛頓州社區學院 (Bellevue/Seattle Central) 修畢商科先修課後 2+2 轉入",
+      "ib": "中上成績友善（2+2 勝率極高！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方 Total COA $69,129–$69,596/年（高年級商科另或有課程差異費；2+2 社大轉學 4 年約 HK$155–168 萬！）",
+      "salary": "西雅圖科技巨頭 (Amazon/Microsoft) 企業財務、商業分析與四大會計師行核心目標校",
+      "career": "科技企業財務分析 (FP&A)、商業資訊系統顧問、會計與審計、產品營運",
+      "accreditation": "全美排名前 20 頂級公立商學院，資訊系統 (IS) 與科技商業管理實力極強",
+      "rank": "🏆 走 Bellevue College 2+2 轉入 UW Foster，免 SAT、總開支 ~HK$160 萬，完美切中香港中產預算甜蜜點！",
+      "planBShort": "USC/NYU 商科 (~320萬) vs 華盛頓社大 2+2 轉 UW Foster (~160萬，平一半！)",
+      "planB": "預算約 HK$160 萬想讀美國 Top 20 商學院兼不想考 SAT，Bellevue → UW Foster 比私校直讀平足一半！",
+      "alternatives": "美國 2+2 商科：UCSD Math-Econ (~180萬)、UCLA Business Econ (~185萬)；加拿大：UBC Sauder (Langara 轉學)。",
+      "advisorTip": "💡 中產避坑對比：同樣讀西岸名校商科，走 Bellevue → UW Foster 4 年約 HK$160 萬，比直讀 USC 省足 HK$160 萬！"
+    },
+    {
+      "code": "UW-INFO",
+      "fac": "資訊學院 (iSchool — Informatics)",
+      "zh": "資訊科學 / 數據科學 (Informatics B.S. 4年 🏆 避開 CS 內卷的科技神科！)",
+      "en": "Informatics (iSchool — Data Science / HCI / Cybersecurity) [B.S., 4 yrs]",
+      "years": 4,
+      "median": "永久 Test-Optional 免考 SAT！極適合華盛頓州社大 2+2 轉入 UW 後作為 Allen School CS 的黃金雙保險專業！",
+      "ib": "中上成績友善（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 官方 Total COA ~$69.5k/年（4 年直入 ~HK$220 萬；走華盛頓社大 2+2 僅 ~HK$155–165 萬！）",
+      "salary": "西雅圖 Amazon/Microsoft UX 設計、產品經理 (PM)、數據科學與網絡安全搶手神科",
+      "career": "科技產品經理 (PM)、UX/UI 設計師、數據分析師、資訊安全顧問",
+      "accreditation": "UW iSchool 資訊學院長期位居全美前 2–3 名，人機互動與數據科學口碑極佳",
+      "rank": "🏆 就算未能擠進 Allen School 純 CS，讀 UW Informatics 一樣無縫入職微軟／亞馬遜做產品與數據！",
+      "planBShort": "Allen CS 極難進 vs UW Informatics (iSchool 2+2 ~160萬，一樣入大廠！)",
+      "planB": "對中游科技生而言，「Bellevue 社大 → UW Informatics」是性價比與就業回報最平衡的西岸黃金路線。",
+      "alternatives": "美國避卷科技科：UCSD Cognitive Science (ML/UX)、UIUC X+Data Science。",
+      "advisorTip": "💡 轉學雙保險：去華盛頓州讀 2+2 社大轉 UW，必把【Informatics】列為 CS 以外的王牌備選，確保 100% 穩拿西雅圖大廠入場券！"
+    },
+    {
+      "code": "UW-MED",
+      "fac": "醫學院預科 (Pre-Med → UWSOM MD)",
+      "zh": "生物 / 醫預科 → 華大醫學院 (MD 🏆 MCHK 認可 ⚠️ 嚴格拒收 F-1 國際生！)",
+      "en": "Biology / Pre-Med → UW School of Medicine (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "本科生物可走 WA 社大 2+2 轉入（~70% 轉學率）！⚠️【重大紅燈】：UW 醫學院受 WWAMI 區域協議限制，明文【不接受 F-1 國際生申請且不擔保 F-1 簽證】！",
+      "ib": "本科可免 SAT / 醫科僅限美籍/綠卡",
+      "interview": "醫學院面試（限美籍/綠卡，~95% 留予 WWAMI 五州居民！）",
+      "tuitionNote": "本科 4 年約 HK$220 萬（2+2 約 HK$160 萬）；醫學院僅限美籍／綠卡（且極傾斜 WWAMI 州居民）",
+      "salary": "全美基層醫療與生物醫學研究前 10 重鎮；F-1 生本科畢業適合進生物科技業或轉申其他接受國際生的醫學院",
+      "career": "生物醫藥研發（F-1 適用）；美國／香港執業醫生（UWSOM 僅限美籍/綠卡！）",
+      "accreditation": "🏆 UW 4 年 MD（2022/4 刊憲）及 8 年 MD/PhD 均列香港 MCHK 名單——⚠️ 但香港 F-1 國際生【絕無資格】由 UW 本科直升 UWSOM！",
+      "rank": "千萬別只看「UW 上榜香港 MCHK」就送子女去讀醫預科——WWAMI 條款直接鎖死 F-1 國際生！",
+      "planBShort": "UW MD (拒收 F-1!) vs 接受國際生 MCHK 醫科 (Yale/NYU/UMich 或英澳 5 年！)",
+      "planB": "純持特區護照想回港行醫，直接鎖定英國 5 年制（Bristol/UCL/Sheffield）或澳洲 5 年制（Monash/UNSW），勝率高百倍！",
+      "alternatives": "高勝率 MCHK 醫科：澳洲 Monash (~345萬)、英國 Bristol/Sheffield (~300萬)；美國接受國際生：Yale/NYU/UMich。",
+      "advisorTip": "💡 核實級避坑情報：UCSD 與 UW 兩大西岸公立醫學院雖同在香港 MCHK 名單，但皆【拒收 F-1 國際生】——這就是你幫家長避開百萬冤枉路的核心價值！"
+    }
+  ]
+}

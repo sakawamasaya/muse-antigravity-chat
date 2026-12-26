@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "史丹福大學",
+    "name_en": "Stanford University",
+    "region": "美國（第 1 批：超級神校與 UC 雙雄）",
+    "city": "帕羅奧圖 Palo Alto (加州矽谷)",
+    "qs_world_2026": 3,
+    "tuition_policy": "2026/27 學費持平 USD $67,731、官方 Total COA $97,545/年（4 年約 HK$304–315 萬）；⚠️ 對國際生採 Need-Aware（申請助學影響錄取，入學後不可補申）",
+    "admissions_update_2026_27": "⚠️ 2026 秋季入學起全面恢復強制 SAT/ACT；MechE 獲 ABET→HKIE（MS&E 非 ABET）；Stanford MD 列香港 MCHK 名單（<1% 錄取）",
+    "pathway_for_mid_tier": {
+      "available": false,
+      "pathway_types": [
+        "無官方預科（轉學率僅 ~2–3%，極少收中游）"
+      ],
+      "provider": "不設預科（轉學生同樣須於 2026 秋起提交 SAT/ACT）",
+      "min_hkdse": "不適用",
+      "duration_impact": "轉學極罕見，中游想入矽谷名校應轉看 UC Berkeley / UCLA 2+2！",
+      "tuition_estimate": "—",
+      "budget_delta_hkd": "同一加州矽谷圈，轉報「社區學院 → UC Berkeley」4 年總省 HK$90 萬且勝率大得多！",
+      "progression_note": "可透過本科完成後申請史丹福工科／商科研究生。",
+      "advisor_tip": "💡 同城完美替代：史丹福無中游通道，想進矽谷讀 CS/AI，改走「De Anza 社大 → UC Berkeley」可行性高 10 倍！"
+    },
+    "official_sources": [
+      {
+        "label": "Stanford 官方本科招生網",
+        "url": "https://admission.stanford.edu/"
+      },
+      {
+        "label": "Stanford 官方財務助學與 COA 網",
+        "url": "https://financialaid.stanford.edu/"
+      },
+      {
+        "label": "香港醫務委員會 (MCHK)",
+        "url": "https://www.mchk.org.hk/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "STA-CS",
+      "fac": "工程學院 (School of Engineering)",
+      "zh": "電腦科學 / 符號系統 (BS 4年 🏆 矽谷心臟！)",
+      "en": "Computer Science / Symbolic Systems (B.S.) [4 yrs, Palo Alto]",
+      "years": 4,
+      "median": "⚠️ 2026 秋季起恢復強制要求 SAT / ACT（Class of 2030 及轉學生均須提交！）；HKDSE / IB 結合學校背景評核",
+      "ib": "脈絡式頂尖高分",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方確認學費 USD $67,731（持平未加價）＋ 宿餐雜費 → 官方 Total COA 高達 USD $97,545/年！4 年總預算約 HK$304–315 萬！（⚠️ 國際生屬 Need-Aware 看財力審批！）",
+      "salary": "全球科技創業與矽谷 AI 巨頭誕生地（Google/Nvidia/OpenAI 生態核心），起薪與股權回報天花板最高",
+      "career": "AI 與大語言模型研發、科技創業 (Founder)、矽谷 Big Tech、頂尖風投 (VC)",
+      "accreditation": "符號系統 (Symbolic Systems) 為史丹福獨創跨 CS＋AI＋認知科學神科（註：CS/SymSys 單獨 ABET 狀態待核）",
+      "rank": "QS 2027 並列全球第 2！全球創業與 AI 氛圍無校能及",
+      "planBShort": "香港三大 CS vs Stanford 4年 ~304–315萬",
+      "planB": "⚠️ 注意：史丹福對國際生採【Need-Aware（申請助學金會影響錄取率）】且入學後不能補申——有能力全額自費 HK$305 萬的家庭更具錄取優勢！",
+      "alternatives": "美國同級：MIT EECS、UC Berkeley EECS、CMU CS；加拿大：Waterloo CS (Co-op)。",
+      "advisorTip": "💡 高淨值家庭策略關鍵：史丹福國際生屬 Need-Aware，不申請助學金（全額自費約 HK$305 萬）在錄取競爭上明顯佔優！"
+    },
+    {
+      "code": "STA-ENG",
+      "fac": "工程學院",
+      "zh": "機械 / 電機 / 管理科學與工程 (BS 4年 — 留意 MS&E 非 ABET!)",
+      "en": "Mechanical Eng / Electrical Eng / MS&E (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026 秋季起強制 SAT / ACT ＋ 頂尖數理背景",
+      "ib": "頂尖數理背景",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $97,545/年（含學費 $67,731＋宿餐 $22,944＋雜費）→ 4 年約 HK$304–315 萬",
+      "salary": "矽谷硬件、機器人、產品顧問與科技金融高薪核心",
+      "career": "機械／機器人工程師、半導體工程師、科技產品經理 (PM)、創投與顧問",
+      "accreditation": "🏆 機械工程 (MechE) 已核實獲 ABET 認證 → 銜接香港 HKIE；⚠️ MS&E (管理科學與工程) 【非】ABET 認證；電機工程最新 ABET 狀態待核",
+      "rank": "MS&E 為史丹福最熱門工程商管跨界科，但目標回港拿工程師牌照須選 MechE 等 ABET 專業",
+      "planBShort": "香港本地工程 vs Stanford 4年 ~304–315萬",
+      "planB": "4 年逾 300 萬港元屬最高階教育投資，務必提前用美元／多貨幣儲蓄對沖風險。",
+      "alternatives": "美國同級：MIT Course 2/6、UC Berkeley EECS/MechE、Cornell Engineering。",
+      "advisorTip": "提醒工程學生：MS&E 偏重科技管理與創投，若要回港考 HKIE 註冊工程師請選 MechE！"
+    },
+    {
+      "code": "STA-ECON",
+      "fac": "人文與科學學院",
+      "zh": "經濟學 (B.A. 4年)",
+      "en": "Economics (B.A.) [4 yrs, Palo Alto]",
+      "years": 4,
+      "median": "2026 秋季起強制 SAT / ACT；結合數學與量化研究表現",
+      "ib": "頂尖高分",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $97,545/年 → 4 年全額自費約 HK$304–315 萬",
+      "salary": "矽谷科技戰略、頂尖創投 (VC/PE)、華爾街投行與管理顧問",
+      "career": "科技企業戰略分析、私募與創投、投資銀行、經濟研究",
+      "accreditation": "史丹福經濟系在矽谷與金融政策界影響力巨大（胡佛研究所智庫氛圍）",
+      "rank": "QS 2027 全球並列第 2；矽谷金融與科技商業核心直通車",
+      "planBShort": "香港三大經濟 vs Stanford 4年 ~304–315萬",
+      "planB": "若未達直入，史丹福轉學率極低（歷年約 ~2–3%），不建議當作常規轉學目標。",
+      "alternatives": "美國同級：Harvard Economics、UPenn Wharton、UC Berkeley Haas/Econ。",
+      "advisorTip": "全額 4 年 Total COA 近 USD $39 萬，加上每年生活通脹宜預留 HK$310–320 萬！"
+    },
+    {
+      "code": "STA-MED",
+      "fac": "醫學院預科 (Human Bio → MD)",
+      "zh": "人類生物學 (Human Bio) → 史丹福醫科 (MD 4+4年 🏆 MCHK 認可)",
+      "en": "Human Biology → Stanford Medicine (MD) [4+4 yrs]",
+      "years": 8,
+      "median": "本科 4 年完成 Pre-Med ＋ MCAT 再考 Stanford Medicine（全美錄取率 <1%，每年僅收極少於 5–10 位國際生！）",
+      "ib": "本科＋MCAT 極限競爭",
+      "interview": "極高難度醫學院面試",
+      "tuitionNote": "本科 4 年 ~$97.5k/年（~HK$304 萬）＋ 醫學院 4 年另計（共 8 年約 HK$600 萬+；註：MD 階段不看國籍適用 Need-Based 助學）",
+      "salary": "頂尖美國醫師與臨床醫學科學家薪酬",
+      "career": "美國執業醫生／香港公營醫院特別註冊醫生／生物醫藥科研創業",
+      "accreditation": "🏆 史丹福 4 年 MD 及 MD-PhD (MSTP) 均列香港醫委會 (MCHK) 特別註冊名單 (mchk.org.hk)——⚠️ 唯國際生每年錄取少於 5–10 人！",
+      "rank": "全美最難進醫學院之一（錄取率 <1%），極少數國際生能成功升讀",
+      "planBShort": "英國/澳洲 5 年 MCHK 醫科 (~300–350萬) vs 美國 8 年 MD (<1% 錄取率)",
+      "planB": "即使想在史丹福讀 Human Bio，亦建議畢業後同步考慮申請澳洲 4 年制 MCHK 醫科或英國學士後醫科作保險！",
+      "alternatives": "高確定性 MCHK 醫科：英國 Bristol/Sheffield/Oxford/Cambridge、澳洲 Monash/Melbourne/UNSW。",
+      "advisorTip": "Human Biology 本身極適合對生科與公共衛生有興趣的學生，但切勿把史丹福 MD 當作可規劃的高勝率目標。"
+    },
+    {
+      "code": "STA-PD",
+      "fac": "工程 / 人文跨學科",
+      "zh": "產品設計 (Product Design B.S.) / 國際關係 (B.A.)",
+      "en": "Product Design (B.S.) / International Relations (B.A.) [4 yrs]",
+      "years": 4,
+      "median": "2026 秋季起強制 SAT / ACT；重視設計思維 (d.school) 或國際事務實績",
+      "ib": "頂尖高分",
+      "interview": "校友面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $97,545/年 → 4 年全額自費約 HK$304–315 萬",
+      "salary": "全球 Design Thinking 發源地 (d.school)，蘋果／矽谷頂級產品設計與國際政策人才搖籃",
+      "career": "科技產品設計師 (UI/UX/硬件)、創業家、國際政策與戰略顧問",
+      "accreditation": "Product Design ABET 狀態待核（偏向跨學科設計創新而非傳統工程師執照）",
+      "rank": "史丹福 d.school 享譽全球，是科技產品經理與設計創新最高殿堂",
+      "planBShort": "香港/英國設計 vs Stanford 4年 ~304–315萬",
+      "planB": "全額自費約 HK$310 萬，無官方預科，適合高資產家庭頂尖全才生。",
+      "alternatives": "美國同級：UPenn Huntsman / M&T、Harvard Social Studies。",
+      "advisorTip": "留意史丹福 2026 秋季起強制要求 SAT/ACT，高二高三必須預早安排考期！"
+    }
+  ]
+}

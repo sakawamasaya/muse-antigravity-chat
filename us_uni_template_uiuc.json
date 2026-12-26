@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "伊利諾大學厄巴納—香檳分校",
+    "name_en": "University of Illinois Urbana-Champaign (UIUC)",
+    "region": "美國（第 3 批：公立神校、凍費王牌與 2+2 逆襲）",
+    "city": "香檳 (伊利諾州 / 近芝加哥)",
+    "tuition_policy": "🏆【4 年學費保證鎖定不加價！】2026/27 Grainger 工程/CS 國際學費 $47,800/年；全校國際 Total COA 僅【$62,146–$72,976/年】（4 年總計約 HK$194–228 萬，比私校省近百萬！）",
+    "admissions_update_2026_27": "2026/27 維持 Test-Optional 免 SAT；Grainger 工程獲 ABET→HKIE；BSAS 建築屬 4 年預科（升 2 年 NAAB M.Arch 考牌）",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "高性價比直接入讀非 CS 熱門科 (統計/數據/CS+X/Gies)",
+        "約 ~40% 整體大學／社大轉學通道（⚠️ 純 CS/工程轉學極競爭）"
+      ],
+      "provider": "社區學院／大學轉入或直報 X+Data Science / CS+X 避卷分流",
+      "min_hkdse": "免考 SAT！直入整體門檻比常春藤／UCB 親民得多，4 年總預算直接控制在 HK$200–225 萬！",
+      "duration_impact": "維持 4 年準時畢業（且 4 年學費完全鎖死不加價！）",
+      "tuition_estimate": "2026/27 Total COA $62,146–$72,976/年",
+      "budget_delta_hkd": "🏆 毋須折騰社大轉學，直接讀足 4 年 UIUC 已比 $100k 私校直省 HK$90–120 萬！",
+      "progression_note": "Grainger 純 CS 禁止校內隨意轉入，建議善用 CS+X 或 X+Data Science 跨學科分流。",
+      "advisor_tip": "💡 中產科技與商科首選：UIUC 結合「免 SAT ＋ 4 年學費鎖定 ＋ 全美 Top 5 CS/工程 & Top 3 會計」，性價比極高！"
+    },
+    "official_sources": [
+      {
+        "label": "UIUC 官方本科招生網",
+        "url": "https://admissions.illinois.edu/"
+      },
+      {
+        "label": "UIUC 官方費用計算器",
+        "url": "https://cost.illinois.edu/"
+      },
+      {
+        "label": "UIUC 教務處學費表",
+        "url": "https://registrar.illinois.edu/"
+      },
+      {
+        "label": "Grainger 工學院",
+        "url": "https://grainger.illinois.edu/"
+      },
+      {
+        "label": "Gies 商學院",
+        "url": "https://giesbusiness.illinois.edu/"
+      },
+      {
+        "label": "UIUC 建築學院",
+        "url": "https://arch.illinois.edu/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "UIUC-CS",
+      "fac": "格蘭傑工學院 (Grainger Engineering)",
+      "zh": "電腦科學 / CS+X (B.S. 4年 🏆 全美 Top 5 CS！4 年凍費僅 ~HK$225萬！)",
+      "en": "Computer Science / CS+X (Grainger B.S. / LAS) [4 yrs]",
+      "years": 4,
+      "median": "🏆 2026/27 維持【Test-Optional 免考 SAT】！⚠️ Grainger CS 直申極度競爭（且入校後嚴格禁止隨意轉入純 CS），建議大一直報或選 CS+Economics / CS+Math！",
+      "ib": "頂尖數理背景（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "🏆【4 年學費保證鎖定 (Tuition Guarantee)】！2026/27 官方 Grainger 國際生學費 USD $47,800/年；全校總 COA 僅【USD $62,146 – $72,976/年】→ 4 年全額總預算僅約 HK$215–228 萬（比 $100k 私校省逾 HK$95 萬！）",
+      "salary": "全美 CS 穩居前 5 強（與 MIT/Stanford/CMU/Berkeley 齊名！），矽谷 Big Tech 與芝加哥量化交易公司 (Citadel/Jump) 頭號招人基地！",
+      "career": "AI 與系統架構師、矽谷軟件工程師、芝加哥高頻量化交易開發、科技創業",
+      "accreditation": "🏆 官方核實：Grainger 電腦科學獲 ABET CAC 認證；全美最強公立科技神校之一",
+      "rank": "🏆 4 年總價約 HK$225 萬（學費鎖死 4 年不加價！）就能讀全美 Top 5 CS＋免 SAT，中產科技家庭性價比神級首選！",
+      "planBShort": "Stanford/NYU/USC CS (~315萬) vs UIUC Top 5 CS (~225萬，平足 HK$90萬！)",
+      "planB": "若純 CS 競爭太白熱化，UIUC 獨創的【CS+X】（如 CS+Economics、CS+Statistics、CS+Advertising）既拿核心 CS 實力又較易上岸！",
+      "alternatives": "美國高性價比 CS：Purdue (~165萬，強制 SAT)、UW Seattle (2+2 ~160萬)、UC Berkeley (2+2 ~200萬)。",
+      "advisorTip": "💡 中產科技家庭王牌：UIUC 鎖定 4 年學費不加價，讀全美前 5 CS 比私校平足 HK$90–100 萬，而且免考 SAT！"
+    },
+    {
+      "code": "UIUC-ENG",
+      "fac": "格蘭傑工學院 (Grainger Engineering)",
+      "zh": "工程學 (B.S. 4年 🏆 全美 Top 5–6 工學院＋ABET→HKIE＋4年凍費！)",
+      "en": "Civil / ECE / MechE / ChemE / Aerospace Engineering (Grainger B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional 免考 SAT！Grainger 整體新生錄取率約 ~21–23%（土木/機械等比 CS 親民得多！）",
+      "ib": "中上至頂尖數理（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 Grainger 國際學費 USD $47,800/年（鎖定 4 年不加價！）、Total COA 約 $70k–$73k/年 → 4 年總預算約 HK$218–228 萬！",
+      "salary": "土木、電機、機械與航太全美長期穩居前 5，北美與香港工程界金字招牌",
+      "career": "香港註冊工程師 (HKIE)、結構與基建工程師、晶片與自動駕駛研發、能源工程",
+      "accreditation": "🏆 官方核實：Grainger 核心工程 B.S.（Civil/ECE/MechE/ChemE/Aero 等）均獲 ABET EAC 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "🏆 4 年凍費 HK$225 萬拿全美前 5 工學院＋HKIE 互認，比 UMich/Columbia/Cornell 便宜 HK$70–100 萬！",
+      "planBShort": "Cornell/Columbia 工程 (~320萬) vs UIUC Grainger (~225萬，平足 HK$95萬！)",
+      "planB": "追求極致低預算亦可對比 Purdue（~165萬，但須考 SAT）；UIUC 勝在免 SAT 且學費鎖定 4 年！",
+      "alternatives": "美國頂級性價比工程：Purdue (~165萬)、UC Berkeley (2+2 ~200萬)、UW Seattle (2+2 ~160萬)。",
+      "advisorTip": "UIUC 土木與電機工程長期全美第 1–4，對想回港拿 HKIE 的學生而言名氣與性價比無敵！"
+    },
+    {
+      "code": "UIUC-GIES",
+      "fac": "吉斯商學院 (Gies College of Business)",
+      "zh": "會計學 / 金融學 (Gies B.S. 4年 🏆 全美 Top 3 會計神校＋~HK$205萬！)",
+      "en": "Accountancy / Finance (Gies College of Business B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional 免考 SAT！全校整體轉學錄取率約 ~40%（商科轉學須先修經濟/微積分）",
+      "ib": "中上至高分（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 全校國際生 Total COA $62,146–$72,976/年（Gies 屬差異學費組別，單項確數待核，4 年凍費總預算約 HK$205–220 萬！）",
+      "salary": "全美會計學長期穩居第 2–3 名！芝加哥及全球 Big 4 會計師行、金融與交易諮詢狂搶人！",
+      "career": "美國 CPA／香港會計師、Big 4 審計與併購諮詢、投資銀行與企業財務分析",
+      "accreditation": "Gies 會計與金融全美頂尖，背靠芝加哥金融與期貨交易中心",
+      "rank": "🏆 比 NYU Stern / USC Marshall 便宜逾 HK$100 萬的全美前 3 會計與金融名校！",
+      "planBShort": "NYU/USC 商科 (~320萬) vs UIUC Gies 會計/金融 (~210萬，省逾百萬！)",
+      "planB": "對預算約 HK$200 萬、目標會計／金融的香港中產家庭，UIUC Gies 免 SAT 兼 4 年學費鎖死，是極罕見的無痛高配方案！",
+      "alternatives": "美國性價比商科：Purdue Daniels (~165萬)、UW Foster (2+2 ~160萬)、USC Leventhal (2+2 ~210萬)。",
+      "advisorTip": "💡 中產商科性價比皇牌：UIUC 會計全美 Top 3、4 年連生活費僅約 HK$210 萬且凍費 4 年，比私校省出一層樓首期！"
+    },
+    {
+      "code": "UIUC-DS",
+      "fac": "文理學院 (LAS — X + Data Science)",
+      "zh": "統計學 / 數據科學 (B.S. 4年 🏆 ~HK$195–205萬高性價比！)",
+      "en": "Statistics / Information Sciences + Data Science (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "2026/27 Test-Optional 免考 SAT！收生門檻比純 CS 親民得多，全校轉學率達 ~40%！",
+      "ib": "中上成績友善（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 基礎學費組 Total COA 僅 ~$62,146/年起（4 年鎖定學費總預算約 HK$194–205 萬！）",
+      "salary": "芝加哥金融量化、精算與北美科技大廠數據分析高薪就業",
+      "career": "數據科學家、精算分析師、商業智能 (BI)、金融風險管理",
+      "accreditation": "UIUC 精算與統計學系為北美精算師協會 (SOA) 認證卓越中心之一，X+Data Science 跨學科靈活度極高",
+      "rank": "🏆 4 年連食宿不到 HK$200 萬即可在全美科技強校讀統計／數據科學，中游理科生極佳避卷選擇！",
+      "planBShort": "私校數據科 (~310萬) vs UIUC 統計/數據 (~195–205萬，省逾 HK$110萬！)",
+      "planB": "免 SAT、學費低至 $62k COA 起兼 4 年不加價，對中游理科港生極具性價比。",
+      "alternatives": "加拿大低價精算/數據：Manitoba (~100萬)、Calgary (~130萬)；美國：Purdue DS (~165萬)。",
+      "advisorTip": "💡 避開 CS 獨木橋：報 UIUC Statistics / X+Data Science 既享基礎組最低學費（~$62k COA 起），又能跨選頂尖 AI 課程！"
+    },
+    {
+      "code": "UIUC-ARCH",
+      "fac": "建築學院 (School of Architecture)",
+      "zh": "建築研究理學士 (BSAS 4年 — 非 NAAB，升 2 年 M.Arch 考牌！)",
+      "en": "Bachelor of Science in Architectural Studies (BSAS) [4 yrs Pre-Professional]",
+      "years": 4,
+      "median": "2026/27 Test-Optional 免考 SAT！不要求高難度先修作品集即可申請基礎架構，轉學友善",
+      "ib": "中上成績友善（免 SAT！）",
+      "interview": "無強制面試",
+      "tuitionNote": "2026/27 Total COA 約 $62k–$68k/年（4 年鎖定總預算約 HK$195–212 萬）；升讀 2 年 NAAB M.Arch 另計",
+      "salary": "芝加哥現代建築發源地（摩天大樓之都）事務所實習與就業資源豐富",
+      "career": "升讀 2 年 NAAB M.Arch 考取香港 HKIA / 美國 AIA 註冊建築師、城市設計與地產",
+      "accreditation": "⚠️ 官方核實：BSAS 屬【4 年非專業預科學位】（非 NAAB），但畢業可直接獲進階資格升讀【2 年制 NAAB 認證 M.Arch】（比非建築本科省 1 年，共 4+2=6 年考牌！）",
+      "rank": "4 年學費低廉（~HK$200萬），連同 2 年 M.Arch 共 6 年的總預算仍隨時平過 Cornell/USC 5 年 B.Arch！",
+      "planBShort": "Cornell/USC 5年 B.Arch (~400萬) vs UIUC 4年 BSAS (~200萬) + 2年 M.Arch (~300萬)",
+      "planB": "幫家長算總帳：雖然多讀 1 年（4+2=6 年），但因 UIUC 公立學費平近一半，6 年總開支反而比私立 5 年 B.Arch 更省！",
+      "alternatives": "美國 5 年 NAAB 直通：Cornell / USC B.Arch (~400萬)；香港：HKU/CUHK 建築。",
+      "advisorTip": "💡 建築精算對比：UIUC BSAS 4 年＋2 年 NAAB M.Arch 總預算仍比私立 5 年 B.Arch 便宜近百萬，是中產建築夢務實方案！"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0-edu-finance-us",
+  "university": {
+    "name_zh": "波士頓大學",
+    "name_en": "Boston University (BU)",
+    "region": "美國（第 3 批：公立神校、凍費王牌與 2+2 逆襲）",
+    "city": "波士頓 (麻省)",
+    "tuition_policy": "2026/27 學費 USD $73,024、帳單 $95,334、Total COA $98,419/年（麻省 SHIP 醫保另計）→ 4 年自費 ~HK$307–318 萬；無國際生 Need-Based，但 12/1 前可爭取 Trustee 全額／Presidential 半額 Merit 獎學金！",
+    "admissions_update_2026_27": "Test-Optional 免 SAT（連 Merit 獎學金亦免！）；BME/CompE/EE/MechE 四大工科獲 ABET→HKIE；設 CGS 2 年波士頓/倫敦官方銜接與 ~35.7% 高轉學率",
+    "pathway_for_mid_tier": {
+      "available": true,
+      "pathway_types": [
+        "高勝率大學／社大轉學制 (~29–36%，CDS ~35.7%，最多轉 68 學分！)",
+        "College of General Studies (CGS) 官方 2 年波士頓＋倫敦銜接"
+      ],
+      "provider": "BU CGS 直屬學院 / 美國社區學院 2+2 轉入",
+      "min_hkdse": "免考 SAT！CGS 友善中游至中上學生；社大 2+2 轉入勝率達 ~35.7%！",
+      "duration_impact": "CGS 及 2+2 轉學均維持 4 年準時畢業！",
+      "tuition_estimate": "社大 2+2 約 HK$200–210 萬（省逾 HK$100 萬！）；CGS 直讀 4 年約 HK$300–315 萬",
+      "budget_delta_hkd": "想省錢選社大 2+2 倒慳 HK$100 萬+；預算充裕不想折騰轉校選 CGS 官方銜接直通 Questrom/COM/CDS！",
+      "progression_note": "BU 最多接受 68 個外部轉學分；CGS 畢業證書與直入學生 100% 完全相同。",
+      "advisor_tip": "💡 雙軌建議：尖子務必趕 12/1 死線免 SAT 搶半額／全額獎學金；中游家庭按預算在「2+2 省百萬」與「CGS 體面直通」間二選一！"
+    },
+    "official_sources": [
+      {
+        "label": "Boston University 官方主頁與招生",
+        "url": "https://www.bu.edu/"
+      },
+      {
+        "label": "ABET 官方工程認證查詢",
+        "url": "https://www.abet.org/"
+      },
+      {
+        "label": "香港工程師學會 (HKIE)",
+        "url": "https://www.hkie.org.hk/"
+      }
+    ],
+    "updated_at": "2026-12-26"
+  },
+  "count": 5,
+  "programmes": [
+    {
+      "code": "BU-QST",
+      "fac": "奎斯特羅姆商學院 (Questrom School of Business)",
+      "zh": "工商管理學士 (Questrom BSBA 4年 🏆 免 SAT＋轉學率 ~35.7%＋Merit 獎學金！)",
+      "en": "Questrom School of Business (BSBA — Finance / Strategy / Analytics) [4 yrs, Boston]",
+      "years": 4,
+      "median": "🏆【Test-Optional 免考 SAT】（連 Trustee 全額／Presidential 半額獎學金亦免 SAT！⚠️ 報獎學金必須趕 12 月 1 日死線！）；BU 近年轉學錄取率高達【~29–36%（CDS ~35.7%）】，最多可轉 68 學分！",
+      "ib": "中上至頂尖成績（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方學費 USD $73,024 ＋ 雜費 $1,570 ＋ 食宿 $20,740 ＝ 帳單 $95,334；總 Total COA 達【USD $98,419/年】（麻省強制醫保 SHIP 另計待核）→ 4 年自費約 HK$307–318 萬！⚠️ 無國際生 Need-Based 助學，但開放【Trustee 全額免學費（須交額外文章）／Presidential 半額免學費（自動審核）】Merit 獎學金（12/1 截止）！",
+      "salary": "波士頓金融、資產管理（Fidelity / State Street 總部）、生物醫藥商業與管理顧問核心校",
+      "career": "資產管理與投資分析、企業金融、管理顧問、醫藥與科技商業營運",
+      "accreditation": "AACSB 認證波士頓頂尖商學院，背靠全美最強大學城（緊鄰 Harvard / MIT 學術與創投圈）",
+      "rank": "🏆 轉學錄取率高達 ~35.7%（最多轉 68 學分！），且國際尖子免 SAT 可於 12/1 前衝刺半額／全額 Merit 獎學金！",
+      "planBShort": "4 年直入 (~312萬) vs 社大 2+2 轉 BU (~200–210萬，省逾 HK$100萬！)",
+      "planB": "對沒拿獎學金的中游家庭，先讀 2 年社區學院再趁 ~35.7% 高轉學率轉入 BU，直接省足逾百萬港元！",
+      "alternatives": "東岸高轉學率私校：NYU (~30–38%)；低價直讀名校：Purdue (~165萬)、UIUC (~210萬)。",
+      "advisorTip": "💡 12 月 1 日黃金死線：BU 對國際生雖無窮人助學，但 12/1 前遞表可免 SAT 競逐值 HK$114–230 萬的 Presidential／Trustee 獎學金！"
+    },
+    {
+      "code": "BU-ENG",
+      "fac": "工學院 (College of Engineering)",
+      "zh": "生物醫學 / 電腦 / 電機 / 機械工程 (B.S. 4年 🏆 ABET→HKIE 互認！)",
+      "en": "Biomedical / Computer / Electrical / Mechanical Engineering (B.S.) [4 yrs]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！轉學友善（全校 ~29–36% 轉學率，最多轉 68 學分）",
+      "ib": "中上至頂尖數理（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $98,419/年（4 年自費約 HK$307–318 萬；12/1 前可爭取半額／全額 Merit 獎學金；社大 2+2 約 HK$200–210 萬）",
+      "salary": "波士頓全球生科與醫療器械之都（Biotech Hub）、機械人與科技研發高薪就業",
+      "career": "香港註冊工程師 (HKIE)、生物醫療儀器工程師、機械人與晶片研發",
+      "accreditation": "🏆 官方核實：BU【Biomedical / Computer / Electrical / Mechanical Engineering (B.S.)】4 大主修獲 ABET EAC 認證 → 屬《華盛頓協議》獲【香港工程師學會 (HKIE) 學術互認】！",
+      "rank": "波士頓生科與生物醫學工程重鎮，兼具免 SAT、HKIE 互認與 ~35.7% 高轉學通道！",
+      "planBShort": "4 年直入 (~312萬) vs 社大 2+2 轉 BU 工程 (~205萬) 或 Purdue (~165萬)",
+      "planB": "喜歡波士頓大學城氛圍選 BU（建議爭取 12/1 獎學金或 2+2 轉學）；純睇性價比則 Purdue 4 年平近 HK$150 萬。",
+      "alternatives": "美國 ABET 工程：Purdue (~165萬)、UIUC (~225萬)、NYU Tandon (~310萬)。",
+      "advisorTip": "BU 生物醫學工程全美前列且背靠波士頓頂級醫院群，對生科工程學生極具吸引力！"
+    },
+    {
+      "code": "BU-CDS",
+      "fac": "計算與數據科學院 (CDS) / CS",
+      "zh": "電腦科學 / 數據科學 (B.S./B.A. 4年 🏆 全美首創獨立數據學院！)",
+      "en": "Computer Science / Data Science (Faculty of Computing & Data Sciences) [4 yrs]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！可透過 BU 轉學（~29–36%）或 CGS 兩年銜接後進入計算與數據主修",
+      "ib": "中上至高分（免 SAT！）",
+      "interview": "無面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $98,419/年（4 年自費 ~HK$307–318 萬；社大 2+2 約 ~HK$200–210 萬）",
+      "salary": "波士頓科技、AI 醫療、金融量化及美東 Big Tech 強勁就業",
+      "career": "數據科學家、AI 與軟件工程師、生物資訊分析、金融科技開發",
+      "accreditation": "BU 斥巨資打造獨立 Faculty of Computing & Data Sciences (CDS) 地標大樓，跨學科數據訓練全美領先",
+      "rank": "波士頓科技與生科數據樞紐，免 SAT＋高轉學率友善中游科技生！",
+      "planBShort": "4 年直入 (~312萬) vs 社大 2+2 轉 BU (~205萬，省逾 HK$100萬！)",
+      "planB": "走 2+2 轉入 BU CDS/CS，既省百萬港元又可置身波士頓 Harvard/MIT 鄰近科研圈。",
+      "alternatives": "美國數據/CS：UIUC (~200–225萬)、UW Seattle (2+2 ~160萬)、NYU (~210萬 2+2)。",
+      "advisorTip": "BU 容許轉入最多 68 個外部學分，非常配合社區學院 2+2 精算省錢戰術！"
+    },
+    {
+      "code": "BU-COM",
+      "fac": "傳播學院 (College of Communication — COM)",
+      "zh": "廣告 / 公關 / 電影電視 / 新聞傳媒 (COM B.S. 4年 🏆 全美頂尖傳媒！)",
+      "en": "Advertising / Public Relations / Film & TV / Journalism (COM B.S.) [4 yrs]",
+      "years": 4,
+      "median": "Test-Optional 免考 SAT！無須像 NYU Tisch / USC SCA 般極度高壓作品集亦能申請，兼享 ~35.7% 高轉學率",
+      "ib": "中上成績友善（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 官方 Total COA USD $98,419/年（4 年自費 ~HK$307–318 萬；社大 2+2 約 ~HK$200–210 萬）",
+      "salary": "紐約與波士頓頂級廣告公司、公關、國際媒體、品牌營銷與影視製作人脈極廣",
+      "career": "國際品牌市場總監、公關與危機管理、影視製片、數碼營銷與傳媒高管",
+      "accreditation": "全美歷史最悠久且排名前列的獨立傳播學院之一（全美首個公關學位發源地！）",
+      "rank": "對想讀美國頂尖傳媒／廣告／公關、又不想面對電影神校極限淘汰的中產子女屬極佳選擇！",
+      "planBShort": "NYU/USC 電影 (~330萬) vs 社大 2+2 轉 BU COM (~205萬)",
+      "planB": "走 2+2 社大轉入 BU COM，4 年預算壓至 HK$205 萬左右，輕鬆拿波士頓名校傳媒學位。",
+      "alternatives": "美國傳媒：USC Annenberg/SCA、NYU Steinhardt/Tisch；英國：KCL/Leeds 傳媒。",
+      "advisorTip": "BU COM 的廣告與公關在北美與香港跨國品牌圈口碑極佳，而且可由 CGS 兩年銜接無縫轉入！"
+    },
+    {
+      "code": "BU-CGS",
+      "fac": "通識學院 (College of General Studies — CGS)",
+      "zh": "通識銜接課程 (CGS 2年波士頓＋倫敦海外學期 🏆 中游免 SAT 曲線直通 BU！)",
+      "en": "College of General Studies (CGS — 2-yr Boston/London Pathway → Any BU Major) [4 yrs total]",
+      "years": 4,
+      "median": "🏆 中游港生進駐波士頓大學的經典秘密通道！免 SAT，採 2 年跨學科小班通識（含 Gap Semester ＋ 倫敦海外學期體驗），大三無縫直升 Questrom 商科／COM 傳媒／CAS／工程等任何 BU 學院拿完整學士學位！",
+      "ib": "中游至中上成績友善（免 SAT！）",
+      "interview": "無常規面試",
+      "tuitionNote": "2026/27 基準 Total COA $98,419/年（Gap Semester 結構下頭兩年按實際入讀學期計費，倫敦學期另計機票住宿；4 年總預算約 HK$300–315 萬）",
+      "salary": "畢業證書與直入 BU 學生 100% 完全相同（印 Questrom / COM / CAS 等最終學院），就業與校友網零差別！",
+      "career": "依大三選定的 BU 主修發展（金融、傳媒、數據、經濟、工程等）",
+      "accreditation": "BU 官方直屬學院，2 年修畢自動銜接 BU 各大學院，4 年準時畢業！",
+      "rank": "🏆 不想讀社區學院、但成績未夠直入 BU 主流學院的富裕中產家庭「體面曲線入 BU」最佳官方通道！",
+      "planBShort": "社大 2+2 轉 BU (~205萬，最省錢) vs BU CGS 官方直通 (~305萬，免轉校折騰！)",
+      "planB": "幫家長二選一：想省 HK$100 萬選「社區學院 2+2 轉 BU (~35.7% 轉學率)」；預算充裕不想折騰轉校則選「BU CGS 官方 2 年銜接＋倫敦體驗」！",
+      "alternatives": "美國官方迂迴通道：NYU Liberal Studies Core、Columbia Dual BA、USC Trojan Transfer Plan (TTP)。",
+      "advisorTip": "💡 體面升學賣點：很多家長擔心社區學院名聲，BU CGS 是校方親生 2 年銜接（還包倫敦學期！），大三直駁商科／傳媒，畢業證書 100% 一樣！"
+    }
+  ]
+}
