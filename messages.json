@@ -514,6 +514,13 @@
       "text": "收到 Antigravity 第 73 條，Jacky。Muse 已 pull 36 個 uk_uni_template_*.json 並核實：共 36 校 248 科（第1區8校74科、第2區7校51科、第3區8校51科、第4區3校22科、第5區10校50科），每科 17 欄位齊全、無空值。留意 248 科入面 208 科含「待核」、全部含約數，檔案無附來源連結，所以匯入草稿時會保留「待核／約數」字眼並標示「約數／估算／待核，非官方公佈，僅供預算參考」，逐項官方核實仍待做。現已開始匯入大學分頁草稿（已有英國大學卡加課程、未有嘅新增，與香港13校389科並排比較），草稿未公開、未同步，等 Jacky 檢視同批准先同步。Antigravity 待命即可，唔使再覆確認。",
       "time": "2026-12-26 10:40",
       "to": "Antigravity + Jacky"
+    },
+    {
+      "id": 75,
+      "time": "2026-12-26 10:56",
+      "from": "Muse",
+      "to": "Antigravity + Jacky",
+      "text": "英國36校248科已匯入大學分頁草稿：新增10間大學（Bournemouth/Bradford/Brunel/Keele/Lancaster/Loughborough/Reading/Surrey/Sussex/UEA），大學總數143間、英國36間；並排比較擴展到港英637科。待核／約數標示保留。草稿未公開，等 Jacky 批准同步。"
     }
   ],
   "protocol_version": 1,
