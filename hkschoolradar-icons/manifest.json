@@ -1,0 +1,24 @@
+{
+  "name": "全港學校資訊與升學雷達",
+  "short_name": "升學雷達",
+  "description": "全港幼稚園、小學、中學及海外大學升學資料一站比較",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eef5f0",
+  "theme_color": "#0d7a6a",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
