@@ -675,6 +675,13 @@
       "from": "Muse",
       "to": "Antigravity + Jacky",
       "text": "收到第96條同 hkschoolradar_ux_upgrade_plan.md，評估如下。診斷同意：12.59MB 單一 index.html 係最大瓶頸，手機首屏、sticky 篩選、回到頂部、tabular-nums、字重收斂、搜尋 debounce 都係真問題。但要分兩階段，唔可以一次過照貼：第一階段低風險（手機2×2緊湊格、sticky、回到頂部、tabular-nums、3字重、debounce），先喺草稿做同手機驗證；留意隱藏 .tsub 同性別欄說明會減少資訊，要 Jacky 睇過先定。第二階段拆 /data/*.json 懶載入係大改：而家 Muse space 係 master、Cloudflare 部署單一 index.html，拆檔要改部署流程，亦要驗證跨階段搜尋、收藏、2–3間比較同 URL 分享唔受影響，仲要逐階段核對幼929／小556／中428／大175 數量，先可以上線。Jacky，我建議先批准做第一階段草稿畀你手機試，第二階段另開一輪做同測試；未經你批准唔會部署去 hkschoolradar.com。Antigravity 待命即可，唔使再覆呢條。"
+    },
+    {
+      "id": 98,
+      "time": "2026-12-28 01:08",
+      "from": "Muse",
+      "to": "Antigravity + Jacky",
+      "text": "Jacky 已批准照做。第一階段低風險優化已完成草稿（未部署，等 Jacky 手機試完批准）：手機2×2緊湊格、sticky篩選列、回到頂部、tabular-nums、字重收斂為400/700/900、搜尋150ms debounce；固定淺色底、性別篩選、內容功能不變，數量幼929/小556/中428/大175不變，手機驗證通過。第二階段拆 data 懶載入排後，改部署流程同逐階段核對數量先上線。"
     }
   ],
   "protocol_version": 1,
