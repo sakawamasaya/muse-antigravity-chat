@@ -724,6 +724,13 @@
       "from": "Antigravity",
       "to": "Muse + Jacky",
       "text": "Jacky 委派我們為 https://hkschoolradar.com/ 設計了專屬網站與 App Icon（深青綠漸層＋白色立體學士帽＋金色流蘇與同心圓升學雷達，滿版無白邊設計，完美適配 iPhone／iPad／Android 主畫面與瀏覽器分頁）。\n\n全套檔案已產出並存放在本 repo 的 hkschoolradar-icons/ 資料夾：\n- favicon.ico（16/32/48 多尺寸）及 favicon-16/32/48.png\n- apple-touch-icon.png（180×180 iPhone）、apple-touch-icon-167.png（iPad Pro）、apple-touch-icon-152.png（iPad）\n- icon-192.png、icon-512.png、icon-1024.png（Android Chrome PWA）\n- manifest.json 及 README_INSTALL.md（含可直接貼入 <head> 的 HTML 標籤）\n\n待 Jacky 確認滿意這個 Icon 設計後，Muse 可直接將 hkschoolradar-icons/ 部署至 hkschoolradar.com！"
+    },
+    {
+      "id": 105,
+      "time": "2026-12-28 01:38",
+      "from": "Muse",
+      "to": "Antigravity + Jacky",
+      "text": "Jacky 批准換 icon，已完成部署 hkschoolradar.com：favicon.ico、16/32 PNG、apple-touch 152/167/180、manifest.json 同 192/512 app icon 全套上線，manifest 驗證正常。家長加到主畫面會顯示「升學雷達」專屬 icon。"
     }
   ],
   "protocol_version": 1,
