@@ -47,7 +47,42 @@
         "label": "香港建築師學會 (HKIA)",
         "url": "https://www.hkia.net/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "HKU CEDARS 畢業生就業調查（本科生 GES）",
+        "latest_survey_year": "2025（附 2024 對照）",
+        "employment_rate_pct": "2025 年 98.9% 全面就業（連續第 20 年；就業 69.3%、升學 27.8%、失業 0.8%、其他 2.2%）；2024 年 98.7%（就業 72.6%、升學 22.2%）",
+        "average_monthly_salary_hkd": "2025 年月薪平均 HK$33,338；2024 年 HK$33,492（按年 +4.7%）",
+        "median_monthly_salary_hkd": "2025 年月薪中位數 HK$26,000；2024 年精確中位數待核",
+        "further_study_rate_pct": "2025 年 27.8%；2024 年 22.2%",
+        "sector_notes": "2025 年四大去向：工商界 47.1%、公務員 19.7%、社區／社會及個人服務 18.0%、教育 15.2%。2024 年 95.8% 留港工作，98.6% 於 12 月前獲最少一份聘書。",
+        "satisfaction_score": "待核",
+        "sources": [
+          "https://www.cedars.hku.hk/careers/graduate-employment-survey",
+          "hku.hk",
+          "jupas.edu.hk"
+        ]
+      },
+      "pros_consensus": [
+        "全港頂尖品牌與國際僱主認可度極高，醫科、法律、牙科、金融等專業路徑優勢突出。",
+        "港島核心地段直達港鐵，實習、學會、交換與商業人脈資源非常集中。",
+        "舍堂（Hall）生活建立強勁校友與同輩網絡（如高桌晚宴、運動與樓層文化）；偏好較輕鬆及國際化氛圍可選舍堂村（如 JV3 Residential Colleges）。"
+      ],
+      "cons_watchouts": [
+        "同儕內卷極烈（GPA、實習、Case Comp 競爭），不少學生於大二已出現睡眠不足與倦怠（burnout）。",
+        "傳統 Hall 文化兩極化：部分舍堂要求高度參與（「chur」）、階級感較重，且廣東話主導環境容易令非本地生難以融入。",
+        "宿位與高租金壓力：大二起宿位不保證（須靠續宿分數），外租西營盤／堅尼地城／上環租金高昂。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/HKU, r/HongKong)",
+        "LIHKG",
+        "Baby Kingdom"
+      ],
+      "hk_parent_takeaway": "就業率連續 20 年企穩近 99%、中位數 HK$26,000 屬硬實力；但需提前與子女溝通大二外租預算與抗壓節奏，並非每位學生都適合傳統「chur hall」。"
+    }
   },
   "total_programmes": 52,
   "programmes": [

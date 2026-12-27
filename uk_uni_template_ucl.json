@@ -51,7 +51,40 @@
         "label": "英國官方 Discover Uni 畢業出路查核",
         "url": "https://discoveruni.gov.uk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UK OfS NSS 2026（附 2025 參考）／DfE LEO",
+        "latest_survey_year": "2026 NSS（回覆率 73.6%，共 4,570 名本科畢業生）",
+        "nss_teaching_pct": "87.6%（較 2025 年 86.5% 升 1.1%，倫敦羅素集團第 3 名）；Organisation & Management 較弱僅 78.9%（2025 年 76.7%）；Learning Opportunities 83.6%。2025 參考：Academic Support 86.7%、Learning Resources 89.9%",
+        "continuation_rate_pct": "~96.2%（全日制本科）",
+        "graduate_outcomes_15mo": "待核（本次檢索未取得最新單一全校確切 %）",
+        "leo_5yr_median_gbp": "全校綜合約 £41,500–£42,500（高薪學科如 Computing、Management Science 可達 ~£59,000–£71,000）",
+        "sources": [
+          "https://www.ucl.ac.uk/",
+          "https://www.imperial.ac.uk/",
+          "https://www.officeforstudents.org.uk/",
+          "campusquant.com",
+          "schoolsinfo.co.uk"
+        ]
+      },
+      "pros_consensus": [
+        "綜合型全球名校品牌涵蓋人文至建築、法律與理工，跨學科聲譽及 96.2% 續讀率表現穩健。",
+        "Bloomsbury 倫敦核心地段，鄰近 Soho、Camden 及交通樞紐，實習與生活便利。",
+        "Students’ Union UCL 社團與體育規模極龐大，主動型學生極易找到歸屬圈子。"
+      ],
+      "cons_watchouts": [
+        "倫敦租屋鐵律「近、平、靚只能三選二」：大二起常需遷往 Camden／Holloway／Archway／Stratford；且國際富生消費高，預算有限易感落差。",
+        "大班課欠缺個人化關注，加上行政效率與宿舍維修回覆偏慢（亦反映於 NSS 組織管理 78.9% 偏弱）。",
+        "分散式城市「準校園」無封閉氣泡，大二後同學散居全倫敦，交通成本降低即興社交。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/UCL, r/UniUK)"
+      ],
+      "hk_parent_takeaway": "全科綜合選擇彈性大，但倫敦大二起租金與通勤是預算黑洞——做 3 年財務規劃時務必預留倫敦二區至三區租金緩衝。"
+    }
   },
   "count": 10,
   "programmes": [

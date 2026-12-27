@@ -39,7 +39,38 @@
         "url": "https://www.mchk.org.hk/"
       }
     ],
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "MIT Common Data Set (CDS 2024–25 & 2025–26) 及官方就業報告",
+        "latest_survey_year": "2024–25 & 2025–26 CDS；Sloan 2025 屆報告",
+        "first_year_retention_rate_pct": "99%（連續兩年 CDS 核實）",
+        "graduation_rate_4yr_pct": "~83%",
+        "graduation_rate_6yr_pct": "96%",
+        "student_faculty_ratio": "3:1（2024–25 CDS 本科 FTE 4,504 : 1,466）；8:1（2025–26 CDS 全校含研究生 FTE 11,379 : 1,466）",
+        "outcome_salary_highlights": "本科生平均起薪 USD $145,820（學生財務調查，基礎行業職位）；Sloan MBA 2025 屆中位底薪 USD $175,000（簽約獎金中位數 $30,000）；Sloan MBAn 2025 屆 6 個月內 98.5% 接聘、平均底薪 USD $139,496。",
+        "sources": [
+          "https://www.mit.edu/",
+          "https://commondataset.org/"
+        ]
+      },
+      "pros_consensus": [
+        "極限高壓下的硬核技術掌握力與解難能力全球無人能及。",
+        "極深厚的協作文化（深夜一起趕 problem sets、「hacking」創意傳統，共患難凝聚力極強）。",
+        "頂尖職涯回報率（本科平均起薪 $145.8k）；僱主與研究院主動考慮 MIT 難度，不會機械式只看裸 GPA。"
+      ],
+      "cons_watchouts": [
+        "「Drinking from a firehose（消防喉灌水）」式課業量，極高機率出現焦慮與燃盡。",
+        "作息失衡與長期睡眠不足，幾乎難留餘裕予休息或非學術嗜好。",
+        "嚴酷評分、冒名頂替症候群，以及 Cambridge 昂貴的校外租金。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/mit, r/ApplyingToCollege)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "99% 留存率＋$145,820 本科平均起薪代表極致投資回報，但其強度遠高於一般名校，關鍵是孩子本身是否真正熱愛高密度協作解難。"
+    }
   },
   "count": 5,
   "programmes": [

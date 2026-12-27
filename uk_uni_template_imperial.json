@@ -40,7 +40,40 @@
         "label": "英國官方 Discover Uni 畢業出路查核",
         "url": "https://discoveruni.gov.uk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UK OfS NSS 2026（附 2025 對比）／DfE LEO",
+        "latest_survey_year": "2026 NSS（2026 年 7 月發布，全英 Teaching 基準 88.1%）",
+        "nss_teaching_pct": "92.1%（倫敦羅素集團第 1 名！整體匯報指標 86.9%，全英急升 62 位至第 19 名）。2025 對比：Teaching 88.9%、Learning Resources 90.6%、Learning Opps 85.7%，但 Assessment & Feedback 僅 69.9%（相對短板）",
+        "continuation_rate_pct": "~95.2%（遠高於全英中位數約 87–88%）",
+        "sustained_destinations_pct": "約 92%–96%（畢業 1–3 年持續就業／深造）",
+        "leo_3yr_median_gbp": "畢業 3 年整體約 £48,300（全英中位數約 £30,000）；5 年理工／醫科／電腦可達 ~£51,800–£77,000+（5 年全校總中位數待核）",
+        "sources": [
+          "https://www.imperial.ac.uk/",
+          "https://www.officeforstudents.org.uk/",
+          "universitydata.co.uk",
+          "timeshighereducation.com",
+          "huntukvisasponsors.com"
+        ]
+      },
+      "pros_consensus": [
+        "頂級理工金字招牌與極強就業力，深受科技、投行、工程及科研機構青睞。",
+        "STEM 同輩質素高，加上 2026 NSS 教學評分逆勢奪得倫敦羅素集團第 1。",
+        "南肯辛頓市中心地段，鄰近倫敦博物館區，實習與文化資源便利。"
+      ],
+      "cons_watchouts": [
+        "每週 50–60+ 小時高強度課業與雪球效應：實驗與作業極密集，一旦期初落後極難追回。",
+        "行政彈性偏僵化：學生常抱怨延長死線（extensions）、特殊支援審批官僚，評核回饋過去亦屬弱項（2025 NSS 僅 69.9%）。",
+        "性別比例失衡（歷史本科約 64% 男性，工程系更懸殊）加上倫敦高物價壓縮社交，社交「不會自動發生」，須主動經營。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/Imperial, r/UniUK)"
+      ],
+      "hk_parent_takeaway": "2026 NSS 教學反彈至倫敦羅素第一（92.1%），加上 3 年 £48.3k 起薪實力極硬；但選讀前須評估子女自律性及是否介意較純理工、男女比失衡的校園生活。"
+    }
   },
   "total_programmes": 10,
   "programmes": [

@@ -41,7 +41,41 @@
         "label": "香港建築師學會 (HKIA)",
         "url": "https://www.hkia.net/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "教資會（UGC）匯報畢業生薪酬統計及中大 CPDC 門戶",
+        "latest_survey_year": "待核（檢索摘要未標定單一屆別年份）",
+        "employment_rate_pct": "待核（二手摘要指整體正面出路一般逾 90%–95%，CPDC 整體官方百分比未直接取得）",
+        "average_monthly_salary_hkd": "約 HK$33,250（由 UGC 匯報全日制本科平均年薪約 HK$399,000 換算，來源 tvb.com；被醫科／牙科／護理等高薪學科拉高）",
+        "median_monthly_salary_hkd": "全校總中位數待核（二手資料 studyin.hk 引述中大商學院中位數約 HK$28,000／月作為學院參考）",
+        "further_study_rate_pct": "待核",
+        "satisfaction_score": "待核",
+        "sources": [
+          "https://cpdc.osa.cuhk.edu.hk/",
+          "tvb.com",
+          "studyin.hk"
+        ]
+      },
+      "pros_consensus": [
+        "獨有 9 大書院制提供更緊密社群、通識、獎學金、導師支援與保證宿位年期，在香港極具優勢。",
+        "吐露港山城校園環境綠化充裕、自成一國，具典型外國大學氛圍且直達港鐵大學站。",
+        "全球排名穩居前列（約 Top 50–60 區間口碑），醫科、法律、計量金融等實用專科深獲家長信賴。"
+      ],
+      "cons_watchouts": [
+        "「山城」地形消耗：潮濕夏季行樓梯及排校巴疲憊；港鐵尾班車後出入較隔涉，夜間返校須依賴小巴或的士。",
+        "評分與資訊圈落差：理科／CS 考核嚴格，「past paper 資源圈」令國際生或人脈較弱學生較吃虧；另須兼顧書院行政、強制晚宴及服務要求。",
+        "社交分層與語言隔閡：雖以英語授課，但本地與內地同學課外常各自聚堆並轉用廣東話／普通話，非廣東話學生易感疏離。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/cuhk, r/HongKong)",
+        "LIHKG",
+        "Baby Kingdom"
+      ],
+      "hk_parent_takeaway": "書院保證宿位年期變相幫中產家庭省下大筆市區租金；選科前須提醒子女留意書院義務活動與 STEM 考核難度。"
+    }
   },
   "total_programmes": 67,
   "programmes": [

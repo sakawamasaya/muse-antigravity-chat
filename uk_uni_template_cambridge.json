@@ -44,7 +44,43 @@
         "label": "英國官方 Discover Uni 畢業出路查核",
         "url": "https://discoveruni.gov.uk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UK OfS NSS／HESA Graduate Outcomes／DfE LEO 稅務薪資追蹤",
+        "latest_survey_year": "2026 NSS（全校回覆率 57.69%，已重越 50% 發布門檻）",
+        "nss_teaching_pct": "待核（2026 單項 Teaching % 未於檢索摘要直接取得，但校方已確認過門檻並附設學院督導題目）",
+        "continuation_rate_pct": "~99.0%（大一升大二續讀率，極高）",
+        "graduate_outcomes_15mo": "約 85% 短期內就業或繼續深造",
+        "leo_3yr_5yr_median_gbp": "畢業 3 年整體約 £43,900；畢業 5 年整體約 £52,300（熱門學科 5 年中位數：Economics ~£89,500、Computing/CS ~£88,500、Law ~£70,500、Mathematical Sciences ~£63,500）",
+        "sources": [
+          "https://www.cam.ac.uk/",
+          "https://www.officeforstudents.org.uk/",
+          "https://discoveruni.gov.uk/",
+          "cambridgesu.co.uk",
+          "universitydata.co.uk",
+          "coursetojob.co.uk",
+          "campusquant.com"
+        ]
+      },
+      "pros_consensus": [
+        "學院制穩定住宿與終身人脈社群，減少外租通勤耗損。",
+        "督導制（Supervision）密集學術討論，打造極高問題拆解力與思考密度。",
+        "長期職涯回報驚人：全校 5 年 LEO 中位數約 £52,300（經濟及電腦接近 £90,000）。"
+      ],
+      "cons_watchouts": [
+        "連官方福利團隊都正視的「Week 5 Blues」與 8 週燃盡循環，睡眠債與趕 deadline 是常態。",
+        "入學前已透支（考完多個 A*）加上同輩皆為頂尖尖子，若執著 100% 完美極易 burnout。",
+        "與現實脫節的「氣泡感」及「學業／社交／課外活動三選二」生活取捨。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/cambridge_uni, r/UniUK)",
+        "cam.ac.uk"
+      ],
+      "hk_parent_takeaway": "長期薪資 ROI 與 99% 續讀率堪稱英國天花板，但必須幫孩子放下「中學一定要科科滿分」的完美主義執念，才能健康完成學業。"
+    }
   },
   "total_programmes": 9,
   "programmes": [

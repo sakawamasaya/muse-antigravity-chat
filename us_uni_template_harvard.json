@@ -39,7 +39,41 @@
         "url": "https://www.hkie.org.hk/"
       }
     ],
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "Harvard OIRA Common Data Set (CDS 2024–25 / 2025–26) 及學院就業報告",
+        "latest_survey_year": "2024–25 / 2025–26 CDS；研究生就業報告 2024–2025",
+        "first_year_retention_rate_pct": "~97%–98%（CDS 摘要普遍引述 ~98%）",
+        "graduation_rate_4yr_pct": "待核（CDS B4–B11 原表分頁未直接顯示）",
+        "graduation_rate_6yr_pct": "~97%–98%",
+        "student_faculty_ratio": "7:1（主要教學教員口徑；較寬鬆總人數統計偶見 11:1）",
+        "outcome_salary_highlights": "本科全校單一中位數起薪待核。學院亮點：HBS MBA 2025 屆中位底薪 USD $184,500（按年升 $9,500）、簽約獎金中位數 $30,000（金融 34%、科技 22%、顧問 21%）；HGSE 2024 屆 Ed.M. 中位數 $70,000、Ph.D. $79,500。",
+        "sources": [
+          "https://oira.harvard.edu/",
+          "https://www.hbs.edu/",
+          "harvard.edu",
+          "road2college.com",
+          "collegetuitioncompare.com"
+        ]
+      },
+      "pros_consensus": [
+        "評分相對寬鬆（grade-inflation buffer）減低 GPA 存在焦慮，有利跨過醫科／法學院／研究院門檻。",
+        "橫跨金融、顧問、科技與政界的頂級精英校友網絡全球無雙。",
+        "小班研討課多、容易接觸頂尖教授，Cambridge 社區精緻且公共交通便利。"
+      ],
+      "cons_watchouts": [
+        "分數通脹爭議與政策反覆（收緊／爭議）令預科醫法學生產生額外焦慮，亦削弱成績區分度。",
+        "「Final Clubs」社交階級感與精英排外文化爭議不斷，與校方政策屢有摩擦。",
+        "Cambridge／波士頓校外租金高昂（若未獲全額助學住宿津貼）。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/harvard, r/ApplyingToCollege)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "本科 97–98% 留存與畢業率極穩，但哈佛真正護城河在於「人脈＋跨學院資源」，同時留意國際自費生無法完全靠助學豁免波士頓高生活成本。"
+    }
   },
   "count": 5,
   "programmes": [

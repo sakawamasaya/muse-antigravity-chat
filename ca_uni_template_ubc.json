@@ -36,7 +36,42 @@
         "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
         "url": "https://www.hkie.org.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "Maclean’s 排名指標 / BC Student Outcomes / UBC PAIR",
+        "latest_survey_year": "待核（檢索摘要未標定單一屆別年份）",
+        "freshman_retention_rate_pct": "~91.3%–91.8%（大一升大二續讀率）",
+        "graduation_rate_pct": "83.5%（6 年畢業率，Maclean’s／SchoolFinder）",
+        "employment_rate_pct": "~84%–89%（畢業約 2 年，失業率約 5%–6%，約 71% 指工作與學位高度或部分相關；Sauder 商學院／應用科學 Co-op 等王牌達 >84% 於 3–6 個月內就業）",
+        "coop_employment_rate_pct": "待核（全校即時統一 Co-op 就業率未直接取得）",
+        "satisfaction_score": "待核",
+        "sources": [
+          "https://pair.ubc.ca",
+          "macleans.ca",
+          "gov.bc.ca",
+          "schoolfinder.com",
+          "ubc.ca",
+          "studyinternational.com"
+        ]
+      },
+      "pros_consensus": [
+        "海灘與原始公園環繞的絕美海岸校園，加拿大難得一見的溫和冬季（較少大雪）。",
+        "大一宿舍社群極強（保證宿位、Jumpstart 迎新及飯堂文化），且校內宿費較市面租金實惠。",
+        "數百個社團及全國頂尖畢業率（Maclean’s 醫博類前 3–4 名水平）。"
+      ],
+      "cons_watchouts": [
+        "溫哥華嚴重住屋危機與宿位輪候：高年級全年宿舍競爭激烈，周邊 Kitsilano／Dunbar／Marpole 一房租金輕鬆逾 CAD $2,500／月。",
+        "長程通勤與雪日崩潰：由 Surrey／Tri-Cities／Langley 通勤單程 1.5–2 小時，耗損體力與 GPA，遇上罕見大雪更癱瘓考試周交通。",
+        "10 月至 3 月陰雨天氣（容易引發季節性情緒低落 SAD），加上大一過後搬出宿舍容易遇上「友誼斷崖（friendship cliff）」。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/UBC)"
+      ],
+      "hk_parent_takeaway": "天氣與大一體驗是加拿大三強中最宜居，但大二起「搬出去住＝CAD $2,500+ 月租或每日來回 3 小時通勤」，必須於入學前規劃 4 年總住宿現金流。"
+    }
   },
   "count": 6,
   "programmes": [

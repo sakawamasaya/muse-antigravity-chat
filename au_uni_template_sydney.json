@@ -43,7 +43,37 @@
         "label": "香港 PCLL 轉換試委員會 (PCEA)",
         "url": "https://www.pcea.com.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "澳洲政府 QILT（SES & GOS）",
+        "latest_survey_year": "2024–2025 週期摘要（對照全澳本科基準：SES ~76.5%；GOS 全職就業 74.0%、中位數 AUD $75,000）",
+        "ses_overall_quality_pct": "~71.3%（低於全澳基準 ~76.5%）",
+        "gos_ft_employment_pct": "~79.8%（畢業 4 個月；2024 單一年份 QILT 原表儲存格待核）",
+        "gos_median_salary_aud": "~AUD $71,200（2024 單一年份 QILT 原表儲存格待核）",
+        "sources": [
+          "https://www.qilt.edu.au/",
+          "https://www.compared.edu.au/",
+          "uniranking.au"
+        ]
+      },
+      "pros_consensus": [
+        "保留傳統本科雙學位選項（較 UniMelb 彈性更高、省時省錢）。",
+        "八大就業能見度強（GOS 全職就業快照約 79.8%），研究型名校聲譽高。",
+        "基本選課與行政門戶自動化程度高，網上知識庫齊全。"
+      ],
+      "cons_watchouts": [
+        "本科教育體驗滿意度低於全澳平均（~71.3% vs ~76.5%），屬大型研究導向八大通病。",
+        "特殊考量（special consideration）、撞堂、學費與 IT 支援處理偏慢，人數龐大缺乏人情味。（特定拉 curve 負評帖待核）",
+        "悉尼市中心 Camperdown 租屋短缺及租金飛漲，住外區單程通勤動輒 1–2 小時。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/usyd)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "想讀雙學位且看重八大招牌，USYD 較 UniMelb 更慳時間；但悉尼房租是澳洲最貴一線，預算須優先鎖定住宿安排。"
+    }
   },
   "count": 8,
   "programmes": [

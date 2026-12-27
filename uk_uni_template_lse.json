@@ -36,7 +36,39 @@
         "label": "英國官方 Discover Uni 畢業出路查核",
         "url": "https://discoveruni.gov.uk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UK OfS NSS 2026／DfE LEO",
+        "latest_survey_year": "2026 NSS（全英 Teaching 基準 88.1%；切勿混淆 LSE 校內自辦調查 93% 滿意度）",
+        "nss_teaching_pct": "91.6%（倫敦羅素集團第 2 名，僅次於 Imperial——徹底打破過往教學墊底舊印象！）。Assessment & Feedback、Academic Support、Organisation & Management 亦奪倫敦羅素集團第 1（分項精確 % 待核）",
+        "continuation_rate_pct": "待核（OfS／校方指整體進度達標，但單一全校最新 % 未取得）",
+        "graduate_outcomes_15mo": "待核（高技能就業／深造比例一般屬高水平，但最新精確 % 未取得）",
+        "leo_3yr_5yr_median_gbp": "畢業 3–5 年約 £45,000–£50,000+（最新全校單一 5 年精確中位數待核；過往數據反映明顯性別薪資差，受金融及法律分佈影響：女 ~£50,400 vs 男 ~£61,400）",
+        "sources": [
+          "https://www.lse.ac.uk/",
+          "https://www.imperial.ac.uk/",
+          "https://www.officeforstudents.org.uk/",
+          "document-centre.co.uk"
+        ]
+      },
+      "pros_consensus": [
+        "金融、投行、顧問、法律與公共政策領域的倫敦核心招聘管道無可匹敵。",
+        "約 70% 國際生構成高度多元化且具職涯野心的同輩圈。",
+        "2026 官方 NSS 指標強勢反彈（教學 91.6%），且毗鄰 UCL 與 KCL，跨校社交便利。"
+      ],
+      "cons_watchouts": [
+        "極度功利且高壓的「Finance Bro」投行內卷文化，求職焦慮與心理倦怠常見。",
+        "數據與體感落差：雖官方 NSS 大升，但論壇仍提醒部分教授重研究多於教學，授課質素略屬「看運氣（hit-or-miss）」。",
+        "缺乏傳統封閉校園社區感，氛圍偏交易型；若不住活躍宿舍或加入社團容易感到疏離孤單。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/LSE, r/UniUK)"
+      ],
+      "hk_parent_takeaway": "家長應更新舊印象——LSE 2026 NSS 教學已升至 91.6%！最適合職涯目標明確、想衝投行／顧問／經濟政策的外向主動型學生。"
+    }
   },
   "total_programmes": 9,
   "programmes": [

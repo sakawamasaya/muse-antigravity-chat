@@ -38,7 +38,39 @@
         "url": "https://www.hkie.org.hk/"
       }
     ],
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-26",
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UC Berkeley OPA Common Data Set (2024–25 / 2025–26) 及 Career Engagement 報告",
+        "latest_survey_year": "2024–25 / 2025–26 CDS；Haas 2025 屆就業報告",
+        "first_year_retention_rate_pct": "待核（存放於 opa.berkeley.edu 下載版 Excel 原表分頁，未直接顯示）",
+        "graduation_rate_4yr_pct": "~81%（berkeley.edu 近期新生背景數據；CDS 原表儲存格待核）",
+        "graduation_rate_6yr_pct": "~94%（berkeley.edu 近期新生背景數據；CDS 原表儲存格待核）",
+        "student_faculty_ratio": "~18:1（2025–26 CDS 外部彙編來源 road2college.com；Excel 原表待核）",
+        "outcome_salary_highlights": "本科全校單一中位數待核（科系差異極大：工程與 CS 普遍突破 USD $110,000–$140,000 中位數區間，矽谷吸納最多本地畢業生）。Haas MBA 2025 屆中位底薪 USD $167,250（科技 38.6% 中位 $159k、顧問 26.8% 中位 $190k、金融 15.7% 中位 $175k）。",
+        "sources": [
+          "https://opa.berkeley.edu/common-data-set",
+          "https://www.berkeley.edu/",
+          "road2college.com"
+        ]
+      },
+      "pros_consensus": [
+        "公立旗艦級世界頂級師資與極深厚的冷門／專精選課目錄。",
+        "直連灣區與矽谷核心招聘管道（尤其是 CS 及工程學科）。",
+        "學術硬實力受高度尊重——僱主與研究院理解其嚴苛評分曲線並重視真材實料。"
+      ],
+      "cons_watchouts": [
+        "Phase 1 / Phase 2 搶課惡夢與超大型講堂：熱門 CS／數據科學／經濟課瞬間爆滿，甚至面臨延遲修課路徑；低年級難以親近教授。",
+        "評分緊縮（grade deflation）與篩選文化（weed-out courses），容易誘發冒名頂替感與心理壓力。",
+        "灣區租金極貴且易遇租屋騙案；論壇頻繁提醒夜間市中心／Telegraph Ave 治安風險、爆車窗及單車失竊。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/berkeley, r/ApplyingToCollege)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "國際生付私立級別學費讀公立旗艦，矽谷招聘管道無敵，但必須做好「搶課靠策略＋夜間交通治安警戒＋灣區高昂生活費」三大心理準備。"
+    }
   },
   "count": 5,
   "programmes": [

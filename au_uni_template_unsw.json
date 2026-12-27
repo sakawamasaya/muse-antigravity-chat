@@ -44,7 +44,38 @@
         "label": "香港 PCLL 轉換試委員會 (PCEA)",
         "url": "https://www.pcea.com.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "澳洲政府 QILT（SES & GOS）",
+        "latest_survey_year": "2024–2025 週期摘要（對照全澳本科基準：SES ~76.5%；GOS 全職就業 74.0%、中位數 AUD $75,000）",
+        "ses_overall_quality_pct": "~72%–74%（unsw.edu.au 過往週期約 72%，低於全澳基準；2024 單一年份原表待核）",
+        "gos_ft_employment_pct": "~77%–80.9%（高於全澳 74.0% 基準；2024 單一年份原表待核）",
+        "gos_median_salary_aud": "~AUD $74,400–$76,200（位居八大最頂尖！個別授課碩士子集甚至逾 AUD $128,000）",
+        "sources": [
+          "https://www.qilt.edu.au/",
+          "https://www.unsw.edu.au/",
+          "uniranking.au",
+          "choosingyouruni.com"
+        ]
+      },
+      "pros_consensus": [
+        "八大中就業率與起薪雙強（中位數約 AUD $74.4k–76.2k，理工及商科極具叫座力）。",
+        "每學期集中讀 3 科而非 4 科，單期科目焦點更集中。",
+        "學曆彈性高，方便減科、抽一個學期做實習或加快畢業進度。"
+      ],
+      "cons_watchouts": [
+        "「3+3+3」三學期制極易燃盡（Trimester Burnout）：10 週衝刺幾乎無落後空間，期與期之間僅約 2 週假期。",
+        "課程節奏過急，特別是 STEM 及硬核科目被指壓縮教學與考核密度高。",
+        "與行雙學期制的朋友假期錯開易致社交孤立，加上 Kensington 附近租金競爭激烈。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/unsw)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "論就業與起薪是澳洲八大頭牌，但三學期衝刺制絕不適合慢熱或需要長假回氣的學生；出發前必須與子女講清楚 10 週衝刺節奏。"
+    }
   },
   "count": 7,
   "programmes": [

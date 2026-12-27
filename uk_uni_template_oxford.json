@@ -44,7 +44,41 @@
         "label": "英國官方 Discover Uni 畢業出路查核",
         "url": "https://discoveruni.gov.uk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UK OfS NSS（全國學生調查）／HESA Graduate Outcomes／DfE LEO 稅務薪資追蹤",
+        "latest_survey_year": "2026 NSS 口徑說明（OfS 已於 2023 年取消 Q27 單一整體滿意度，改以主題正面評分 % 發布；2026 全英 Teaching 基準 88.1%）",
+        "nss_teaching_pct": "待核（過往因 Oxford SU 杯葛，回覆率曾跌破 50% 發布門檻而缺席部分全校總表；須直查 Discover Uni 學科層級數據）",
+        "continuation_rate_pct": "~98.5%（大一升大二續讀率，遠高於全英基準）",
+        "graduate_outcomes_15mo": "約 84%–90%+ 就業或深造（授課式碩士約 94%）；15 個月中位數起薪視乎學科差異極大（人文社科約 £28,000–£34,000；經濟／商科／電腦可達 £50,000–£57,000+）",
+        "leo_5yr_median_gbp": "全校整體約 £42,500（熱門學科 5 年中位數：Law ~£75,500、Business & Management ~£75,000、Computing ~£68,500、Economics ~£62,000）",
+        "sources": [
+          "https://www.officeforstudents.org.uk/",
+          "https://discoveruni.gov.uk/",
+          "ox.ac.uk",
+          "universitydata.co.uk",
+          "campusquant.com",
+          "cherwell.org"
+        ]
+      },
+      "pros_consensus": [
+        "學院制（Collegiate System）歸屬感極強：3–4 年於學院住宿、用膳與社交，大幅減少私樓租房摩擦與孤立感。",
+        "一對一／小組導修（Tutorial）高密度訓練，直面頂尖學者，鍛鍊極強思考優先級與表達抗壓能力。",
+        "世界級圖書館、劃船／體育、戲劇、辯論及講座資源極度密集。"
+      ],
+      "cons_watchouts": [
+        "8 週超短學期與「Week 5 Blues」崩潰期：幾乎無喘息緩衝，第 5 週起論文、導修死線與睡眠債同時爆發。",
+        "完美主義倦怠與冒名頂替症候群（Imposter Syndrome）：學生普遍提醒存在「學業／社交／課外活動三選二」殘酷取捨。",
+        "封閉「氣泡（Insular Bubble）」效應：高壓環境與外界脫節，容易放大同儕比較焦慮。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/oxforduni, r/UniUK)"
+      ],
+      "hk_parent_takeaway": "勿只看 NSS 空缺而誤判牛津教學差——應以 98.5% 續讀率與 LEO 5 年高薪作為量化依據，同時提前關注子女面對第 5 週低潮的心理支援。"
+    }
   },
   "total_programmes": 10,
   "programmes": [

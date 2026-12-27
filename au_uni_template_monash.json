@@ -48,7 +48,39 @@
         "label": "香港 PCLL 轉換試委員會 (PCEA)",
         "url": "https://www.pcea.com.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "澳洲政府 QILT（SES & GOS）",
+        "latest_survey_year": "2024–2025 週期摘要（對照全澳本科基準：SES ~76.5%；GOS 全職就業 74.0%、中位數 AUD $75,000）",
+        "ses_overall_quality_pct": "~70%–71%（全校過往週期低於基準；個別學科快照約 73%–78%；2024 單一年份全校原表待核）",
+        "gos_ft_employment_pct": "~77%–79%（2024 單一年份原表待核）",
+        "gos_median_salary_aud": "~AUD $71,000（2024 單一年份原表待核）",
+        "sources": [
+          "https://www.qilt.edu.au/",
+          "https://www.monash.edu/",
+          "icms.edu.au",
+          "uniranking.au",
+          "studiesinaustralia.com"
+        ]
+      },
+      "pros_consensus": [
+        "保留傳統本科雙學位選擇（相較 UniMelb 更具時間與費用效益）。",
+        "八大畢業出路穩健，全職就業率快照約 77%–79%。",
+        "如本身居於合適距離可從家中通勤，可大幅節省澳洲高昂租金開支。"
+      ],
+      "cons_watchouts": [
+        "墨爾本通勤疲憊感重（例如從西區往 Clayton 校區每日耗時極長），壓縮社團與社交參與。",
+        "非通勤學生面臨 Clayton／Caulfield 租屋短缺與租金壓力。",
+        "大型八大行政摩擦與缺乏個人感（特殊考量／IT／學費查詢回覆慢）。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/Monash)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "澳洲四強中有共通警號——全部本科 SES 滿意度均低於全澳平均（70%–74% vs 76.5%），中產家長宜用就業率＋專業認證＋雙學位彈性決策，而非盲目追求「輕鬆快樂校園」。"
+    }
   },
   "count": 8,
   "programmes": [

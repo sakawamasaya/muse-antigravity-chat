@@ -43,7 +43,38 @@
         "label": "香港 PCLL 轉換試委員會 (PCEA)",
         "url": "https://www.pcea.com.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "澳洲政府 QILT（SES 學生體驗調查 & GOS 畢業生出路調查）",
+        "latest_survey_year": "2024–2025 週期摘要（對照全澳本科基準：SES 教育體驗 ~76.5%；GOS 全職就業 74.0%、中位數年薪 AUD $75,000）",
+        "ses_overall_quality_pct": "~70.6%（低於全澳基準 ~76.5%）",
+        "gos_ft_employment_pct": "~61.6%–66.7%（畢業 4 個月；2024 單一年份 QILT Excel 原表儲存格待核）",
+        "gos_median_salary_aud": "~AUD $65,200–$67,900（2024 單一年份 QILT Excel 原表儲存格待核）",
+        "sources": [
+          "https://www.qilt.edu.au/",
+          "https://www.compared.edu.au/",
+          "uniranking.au",
+          "choosingyouruni.com"
+        ]
+      },
+      "pros_consensus": [
+        "適合中學畢業仍未定好單一職業路向的學生，探索彈性極高。",
+        "必修「廣度科目（Breadth Subjects）」有助培養跨領域視野。",
+        "銜接 JD（法律）、MD（醫學）等旗艦專業研究生學位的路徑清晰。"
+      ],
+      "cons_watchouts": [
+        "Melbourne Model「3+2」增加額外時間與學費：如工程／IT 常須額外讀碩士才達專業認證，被批評具「學歷通脹」效應。",
+        "不設傳統本科雙學位（Double Degree），本科進階核心選修空間相對較少。",
+        "通勤孤立感、Parkville 周邊高租金及大型中央行政僵化，學生常形容像「一個編號（just a number）」。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/unimelb, r/melbourne)（注：是次未另行檢索 LIHKG／Baby Kingdom 帖文）"
+      ],
+      "hk_parent_takeaway": "家長切忌被 QS 排名單一指標迷惑——若目標是工程／IT 等專業註冊，須把 3+2 多出的 2 年學費與生活費算進總預算，否則性價比未必勝過其他八大。"
+    }
   },
   "count": 7,
   "programmes": [

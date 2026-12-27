@@ -32,7 +32,39 @@
         "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
         "url": "https://www.hkie.org.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "UWaterloo IAP / 安大略省 KPI 及 Co-op 報告",
+        "latest_survey_year": "待核（KPI 單一年份未標定；Co-op 市況轉弱回落參考 2025 年）",
+        "freshman_retention_rate_pct": "~90%–92%（大一升大二續讀率）",
+        "graduation_rate_pct": "~80%–85%（整體平均區間；精確單一年份原表待核）",
+        "employment_rate_pct": "安大略 KPI 整體：畢業 6 個月 91.5%–93.6%、畢業 2 年 93.5%–94.9%（精選主修：CS 96.1%–96.9%、工程 93.1%–96.1%）",
+        "coop_employment_rate_pct": "歷史高位約 90%–95%+（uwaterloo.ca）；但 2025 年就業市況放緩，個別學期曾回落至約 75%–77%（校報 uwimprint.ca）。即時內部數據待核",
+        "satisfaction_score": "待核",
+        "sources": [
+          "https://uwaterloo.ca/institutional-analysis-planning/",
+          "uwaterloo.ca",
+          "uwimprint.ca"
+        ]
+      },
+      "pros_consensus": [
+        "無可匹敵的職場起跑線：長達 2 年帶薪 Co-op 實習經驗，美加科技與金融回聘（return offer）管道極強，真正實現大學期間財務獨立。",
+        "數學／CS／工程同屆共同刷題與同步學期，同輩連結極為緊密。",
+        "畢業就業率極高（CS 逾 96%、工程逾 93%–96%）。"
+      ],
+      "cons_watchouts": [
+        "無休止「Waterloo Grind」與心理壓力：全年 Study↔Work↔Study 循環幾乎無長假，容易造成倦怠、冒名頂替症候群與搶實習排名焦慮（校內輔導輪候時間亦常被反映）。",
+        "社交氣氛平淡、友誼碎片化與灰暗寒冬：非傳統派對型校園，每 4 個月輪替實習拆散朋友圈，加上安省西南部漫長陰冷冬季（易誘發 SAD）。",
+        "每 4 個月搬一次屋的「Sublet Hunger Games」：校區周邊租金上升，反覆轉租與搬遷帶來持續壓力。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/uwaterloo)"
+      ],
+      "hk_parent_takeaway": "家長必睇更新——過去坊間吹捧「Co-op 100% 穩陣」，但 2025 年科技市況放緩已令個別學期配對率跌至約 75%–77%！財務規劃上切勿 100% 假設帶薪實習一定全額覆蓋生活費。"
+    }
   },
   "count": 6,
   "programmes": [

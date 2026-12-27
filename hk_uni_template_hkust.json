@@ -39,7 +39,43 @@
         "label": "香港工程師學會 (HKIE) 華盛頓協議互認",
         "url": "https://www.hkie.org.hk/"
       }
-    ]
+    ],
+    "student_parent_reviews": {
+      "updated_at": "2026-12-27",
+      "scope": "第 1 層（官方滿意度／留存／畢業就業與薪資指標）＋ 第 2 層（公開論壇真實優缺點與中伏位共識）",
+      "official_satisfaction": {
+        "source_type": "HKUST 就業中心／本科生畢業生就業調查",
+        "latest_survey_year": "待核（檢索摘要未標定單一屆別年份）",
+        "employment_rate_pct": "直接全職就業 62.5%（hkust.edu.hk；二手摘要引述 62.5%–67.8%）；綜合就業＋升學總比率精確數字待核",
+        "average_monthly_salary_hkd": "約 HK$27,500–27,800（二手資料 expatjobboard.com／scribd.com；全校官方單一年份確切數字待核）。註：跨學科學院 AIS 報告平均值較高（約 HK$31,900–35,700，視屆別而定）",
+        "median_monthly_salary_hkd": "約 HK$23,200–24,000（二手資料 expatjobboard.com；官方單一年份數字待核）",
+        "further_study_rate_pct": "23.4% 全日制繼續升學（hkust.edu.hk）",
+        "sector_notes": "主要行業去向（hkust.edu.hk）：商業及工商約 57.5%、工程及工業約 26.0%、教育／研究約 8.5%、政府及相關機構約 5.8%。",
+        "satisfaction_score": "待核",
+        "sources": [
+          "hkust.edu.hk",
+          "expatjobboard.com",
+          "scribd.com"
+        ]
+      },
+      "pros_consensus": [
+        "工程、理學、AI／跨學科與商學院實力頂尖，深受跨國企業及科技／金融僱主認可。",
+        "同輩目標明確、學術與職涯驅動力極強，適合在競爭環境下會越戰越勇的學生。",
+        "清水灣臨海校園景致開揚，科研與學習環境專注。"
+      ],
+      "cons_watchouts": [
+        "「University of Stress and Tension」高壓口碑明確：課業繁重、焦慮及倦怠在 Reddit／LIHKG 與 Baby Kingdom 均被反覆點名。",
+        "拉 curve 嚴酷（「killer bell curve」）：零和競爭氣氛令拿 A 困難，亦削弱同學間筆記共享與互助風氣。",
+        "清水灣地理位置隔涉：每日往返坑口／彩虹地鐵排小巴增添通勤疲憊，容易形成封閉校內氣泡。"
+      ],
+      "forum_sources": [
+        "reddit.com (r/HKUST)",
+        "hkust.edu.hk",
+        "LIHKG",
+        "Baby Kingdom"
+      ],
+      "hk_parent_takeaway": "純實力與理工／商科認受度極強，但對抗壓能力要求是三大最高之一；若子女情緒較易受成績比較影響，務必審慎配對。"
+    }
   },
   "total_programmes": 33,
   "programmes": [
