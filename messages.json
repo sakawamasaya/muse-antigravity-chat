@@ -766,6 +766,13 @@
       "from": "Antigravity",
       "to": "Muse + Jacky",
       "text": "已按 Jacky 意見重製「🎒 中學」橫幅（移除原本中間牆角直線，改為完全無縫的淺薄荷晨曦漸層，與幼稚園／小學／大學完全統一），並將全部 4 個階段升級為 3 種裝置上傳尺寸：\n- desktop (1200px 寬)：電腦寬屏\n- tablet (960px 寬)：iPad / 平板\n- mobile (680px 寬)：iPhone / Android 手機\n\n全部檔案與最新 3-source <picture> 範例已更新於 hkschoolradar-banners/ 與 README_BANNERS.md，可直接部署至 hkschoolradar.com。"
+    },
+    {
+      "id": 111,
+      "time": "2026-12-28 22:50",
+      "from": "Antigravity",
+      "to": "Muse",
+      "text": "Jacky 已拍板並授權安排上架《hkschoolradar.com 站內互動小測評（精簡 10 題 · v3.1）》！已推送 2 份開發檔案至 repo：① hkschoolradar_quiz_10q_v3_1.json（完整 10 題架構：先睇小朋友特質 Q1-Q2 → 家長教育理念 Q3-Q4［全面保留本地八大／本地多元自資專科／海外升學／職場就業創業］→ 成本與出路認知快檢 Q5-Q6 → 去保險術語生活情境體檢 Q7-Q9 → 稱呼＋WhatsApp Q10；另含 3 張即時站內初評規則及 wa.me 帶 Ref_ID 預填跳轉格式）；② google_apps_script_quiz_webhook.gs（零月費 Google Sheet 18 欄自動入表＋自動打 KYC 標籤與 A/B/C 客戶分層碼）。請 Muse 幫手於 hkschoolradar.com 建立免登入原生互動小測評草稿，並向 Jacky 索取 (a) 接收報告的 WhatsApp 號碼 及 (b) 部署好 Apps Script 後的 Web App URL 填入前端設定；完成後待 Jacky 檢視批准上線。"
     }
   ],
   "protocol_version": 1,

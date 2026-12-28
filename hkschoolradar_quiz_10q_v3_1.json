@@ -1,0 +1,211 @@
+{
+  "schema_version": "hkschoolradar_quiz_v3.1",
+  "updated_at": "2026-12-28",
+  "meta": {
+    "title": "家庭升學路線 × 教育資源配對小測評",
+    "subtitle": "先睇小朋友特質，再對齊家長教育理念，90 秒睇清合適路線與家庭準備方向",
+    "intro": "每個小朋友都係獨一無二。我哋相信好的規劃唔係盲目追名校，而係先了解小朋友性格與學習特質、再對齊家長教育理念，最後先配對合適的本地／海外升學或職場起步路線與家庭資源。完成 10 條簡單問題即可即時睇到初評，並可領取完整個人化分析（純資訊參考，絕不硬銷）。",
+    "estimated_seconds": 90,
+    "ref_id_format": "SR-YYYYMMDD-NNN",
+    "config_placeholders": {
+      "whatsapp_number": "REPLACE_WITH_JACKY_WHATSAPP_E164_NO_PLUS",
+      "apps_script_webhook_url": "REPLACE_WITH_DEPLOYED_GOOGLE_APPS_SCRIPT_WEB_APP_URL"
+    },
+    "privacy_note": "資料僅用於為你整理及發送初步分析，嚴格保密，絕不濫發推廣。",
+    "compliance_note": "本測評及初評僅供教育規劃與財務認知參考，不構成任何錄取保證、投資建議或回報承諾。"
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "module": "A｜先睇小朋友特質",
+      "type": "single",
+      "required": true,
+      "prompt": "小朋友目前處於哪個階段？",
+      "options": [
+        { "value": "K1-K3", "label": "幼稚園（K1–K3）", "horizon_years": "12-15年" },
+        { "value": "P1-P3", "label": "初小（P1–P3）", "horizon_years": "9-11年" },
+        { "value": "P4-P6", "label": "高小（P4–P6）", "horizon_years": "6-8年" },
+        { "value": "S1-S3", "label": "初中（S1–S3）", "horizon_years": "3-5年" },
+        { "value": "S4-S6", "label": "高中（S4–S6）", "horizon_years": "0-2年" },
+        { "value": "MULTI_KIDS", "label": "家中有 2 位或以上不同階段子女", "horizon_years": "多子女交錯期" }
+      ]
+    },
+    {
+      "id": "Q2",
+      "module": "A｜先睇小朋友特質",
+      "type": "multi",
+      "max_select": 2,
+      "required": true,
+      "prompt": "小朋友最貼近以下哪種學習與性格特質？（限選 2 項）",
+      "options": [
+        { "value": "RESILIENT", "label": "自動波、抗壓強（適合競爭環境）" },
+        { "value": "NURTURE", "label": "慢熱、重師生關懷（需要鼓勵與支援）" },
+        { "value": "STEM", "label": "邏輯數理／STEM 探索型" },
+        { "value": "CREATIVE", "label": "語文／文藝／創意表達型" },
+        { "value": "SOCIAL", "label": "活潑好動／體育社交外向型" },
+        { "value": "EXPLORING", "label": "年紀尚小／仍在發掘中" }
+      ]
+    },
+    {
+      "id": "Q3",
+      "module": "B｜再睇家長教育理念",
+      "type": "multi",
+      "max_select": 2,
+      "required": true,
+      "prompt": "作為家長，你最希望小朋友成長中優先獲得哪 2 件事？（限選 2 項）",
+      "options": [
+        { "value": "BALANCE", "label": "快樂童年與身心平衡" },
+        { "value": "PRESTIGE", "label": "學術競爭力與名校學歷" },
+        { "value": "GLOBAL", "label": "國際視野與語言能力" },
+        { "value": "PROFESSION", "label": "專業資格與穩定出路（醫／法／工／商）" },
+        { "value": "INDEPENDENT", "label": "獨立思考與財商素養" }
+      ]
+    },
+    {
+      "id": "Q4",
+      "module": "B｜再睇家長教育理念",
+      "type": "single",
+      "required": true,
+      "prompt": "現階段你心目中小朋友將來的發展大方向？",
+      "options": [
+        { "value": "HK_UGC", "label": "優先留港升學（香港八大／資助大學）" },
+        { "value": "HK_MULTI", "label": "留港多元升學（自資大學／副學士／高級文憑／實用專科）" },
+        { "value": "OVERSEAS", "label": "計劃海外升學（英／澳／加／美／紐等英語區，或高性價比歐亞名校）" },
+        { "value": "HYBRID", "label": "本地與海外兩手準備（視乎成績，亦會考慮社大 2+2／銜接路線）" },
+        { "value": "CAREER_SKILL", "label": "未必執著一定要讀傳統大學，亦支持按興趣直接投身職場、學一門手藝或創業" },
+        { "value": "UNDECIDED", "label": "暫未有頭緒，想先了解不同出路同成本" }
+      ]
+    },
+    {
+      "id": "Q5",
+      "module": "C｜升學與出路認知快檢",
+      "type": "multi",
+      "required": true,
+      "prompt": "以下邊幾項現實細節，你之前較少留意、想知多啲？（可多選）",
+      "options": [
+        { "value": "HK_COST_GAP", "label": "本地讀書成本差距：香港八大 4 年純學費約 HK$19.8 萬，自資本科約 HK$32–44 萬" },
+        { "value": "OVERSEAS_SPECTRUM", "label": "海外留學真實區間：歐亞低學費名校可壓在 HK$50 萬內；英澳加非醫主流約 HK$100–220 萬；美私校直讀約 HK$280–310 萬" },
+        { "value": "PATHWAY_ACCRED", "label": "不同路線的銜接彈性：如副學士／HD、美國社大 2+2（有機會比直入慳約 HK$74–104 萬）或海外醫科／獸醫（MCHK／VSBHK）認可名單限制" },
+        { "value": "CAREER_SEED", "label": "無論留港升學定早啲出來工作／創業，香港熱門科起薪差距與「第一桶起步資金」準備" },
+        { "value": "YEAR2_RENT", "label": "海外大學大二起常不保證宿位，外租往往係最大隱形開支" },
+        { "value": "ALL_KNOWN", "label": "以上我都大致清楚" }
+      ]
+    },
+    {
+      "id": "Q6",
+      "module": "C｜升學與出路認知快檢",
+      "type": "single",
+      "required": true,
+      "prompt": "無論將來係留港升學、海外進修定支持小朋友投身社會／創業，你預計為每位小朋友預留的總教育／起步預算大約在？",
+      "options": [
+        { "value": "UNDER_500K", "label": "HK$50 萬以下" },
+        { "value": "500K_1M", "label": "HK$50–100 萬" },
+        { "value": "1M_2M", "label": "HK$100–200 萬" },
+        { "value": "OVER_2M", "label": "HK$200 萬以上" },
+        { "value": "NOT_SURE", "label": "未計過數，想睇對照表先定" }
+      ]
+    },
+    {
+      "id": "Q7",
+      "module": "D｜家庭規劃與現實情境體檢",
+      "type": "multi",
+      "required": true,
+      "prompt": "目前你已透過哪些方式為小朋友的未來教育或起步資金作準備？（可多選）",
+      "options": [
+        { "value": "DEPOSIT", "label": "銀行活期／定期存款（含即將到期定存）", "kyc_tag": "到期定存/現金池" },
+        { "value": "EQUITY", "label": "股票／ETF／基金投資", "kyc_tag": "市場波動配置" },
+        { "value": "SAVINGS_PLAN", "label": "儲蓄保險／教育基金計劃", "kyc_tag": "已有保單可檢視" },
+        { "value": "PROPERTY", "label": "物業收租或套現備用", "kyc_tag": "物業資產配置" },
+        { "value": "NOT_STARTED", "label": "暫未正式分開專款專用", "kyc_tag": "未專款專用" }
+      ]
+    },
+    {
+      "id": "Q8",
+      "module": "D｜家庭規劃與現實情境體檢",
+      "type": "multi",
+      "required": true,
+      "prompt": "展望未來 10–15 年陪小朋友成長，以下邊種現實情況最令你覺得「要提早準備定先安心」？（可多選）",
+      "options": [
+        { "value": "BREADWINNER_STOP", "label": "如果家中主要搵錢嗰位突然要停工休養一段時間，點樣保證小朋友學業同屋企供樓唔受影響？", "kyc_tag": "支柱危疾/人壽/按揭" },
+        { "value": "CASHFLOW_SQUEEZE", "label": "同時要應付供樓、屋企日常開支同小朋友升學／興趣班，擔心將來現金流突然繃緊", "kyc_tag": "現金流專款規劃" },
+        { "value": "INFLATION_GAP", "label": "見住學費同生活費年年加價，擔心依家儲落嘅錢 10 年後買唔返同樣選擇", "kyc_tag": "抗通脹教育儲蓄" },
+        { "value": "MEDICAL_CHOICE", "label": "萬一小朋友或家人在香港或外地生活期間有大病／意外入院，想確保可以揀最好嘅治療而唔使為錢妥協", "kyc_tag": "VHIS/高端全球醫療" },
+        { "value": "SEED_FUND", "label": "小朋友將來如果想早啲出來工作、學手藝或創業，想有一筆「底氣資金」畀佢無後顧之憂", "kyc_tag": "靈活起步成長基金" },
+        { "value": "NO_SPECIFIC", "label": "暫時未有特別擔心，只係想提早睇清全局做定準備", "kyc_tag": "全局體檢" }
+      ]
+    },
+    {
+      "id": "Q9",
+      "module": "D｜家庭規劃與現實情境體檢",
+      "type": "single",
+      "required": true,
+      "prompt": "家中關於升學與家庭財務的重大決定，平時點樣商量？",
+      "options": [
+        { "value": "SELF", "label": "主要由我自己搜集及主導" },
+        { "value": "COUPLE", "label": "我與另一半一齊商量拍板" },
+        { "value": "EXTENDED", "label": "另有長輩共同支援或參與意見" }
+      ]
+    },
+    {
+      "id": "Q10",
+      "module": "E｜解鎖即時初評 ＋ 領取完整報告",
+      "type": "contact",
+      "required": true,
+      "prompt": "留下稱呼及 WhatsApp，即時解鎖站內初評並領取完整個人化分析",
+      "fields": [
+        { "name": "parent_name", "label": "你的稱呼（如陳太／Alex）", "type": "text", "required": true },
+        { "name": "whatsapp", "label": "WhatsApp 號碼（預設 +852）", "type": "tel", "required": true },
+        { "name": "custom_question", "label": "（選填）目前最想了解的 1 個具體升學或家庭規劃疑問", "type": "text", "required": false }
+      ]
+    }
+  ],
+  "instant_result_cards": {
+    "card_1_trait_match": {
+      "title": "1. 小朋友特質 × 發展文化初評",
+      "rules": [
+        { "if_q2_includes": "NURTURE", "text": "小朋友屬慢熱重關懷型：選校時宜避開極高壓三學期或拉 curve 過重環境，優先留意師生比與書院／導師支援較佳的本地或海外選項。" },
+        { "if_q2_includes": "RESILIENT", "text": "小朋友抗壓與自驅力強：無論留港衝八大熱門專業或海外頂尖院校，均能較快適應高節奏環境，建議提早鎖定專業認證（如 MCHK / VSBHK / HKIE）。" },
+        { "if_q2_includes": "STEM", "text": "小朋友偏數理／STEM 探索：可同步比較本地三大工程／AI 科、歐亞低學費理工名校，及美加 Co-op／2+2 銜接路徑。" },
+        { "if_q4_equals": "CAREER_SKILL", "text": "欣賞你開明支持多元出路：無論讀實用專科抑或提早投身職場／創業，預早建立一筆靈活「起步底氣資金」最能放大選擇權。" },
+        { "default": "建議先按小朋友性格與學習節奏篩選合適體系，再比較升學與就業回報，避免盲目跟風。" }
+      ]
+    },
+    "card_2_budget_horizon": {
+      "title": "2. 時間窗 × 預算座標參考",
+      "rules": [
+        { "if_q1_in": ["K1-K3", "P1-P3", "P4-P6"], "text": "你尚有 6–15 年複利準備時間窗：及早分開專款規劃，可顯著減低將來一次性動用現金或賣樓的壓力。" },
+        { "if_q1_in": ["S1-S3", "S4-S6"], "text": "升學／轉折時間窗較近（0–5 年）：規劃重心應放在「現金流確定性」與性價比路徑比較（含本地多元、歐亞低學費及銜接方案）。" },
+        { "if_q1_equals": "MULTI_KIDS", "text": "家有兩位或以上子女：最關鍵是錯開升學現金流高峰期，建議為每位子女建立獨立時間表與預算分層。" }
+      ]
+    },
+    "card_3_family_readiness": {
+      "title": "3. 家庭準備溫馨提示",
+      "text_template": "我們已按你的關注重點（{q8_short_summary}）標記於專屬報告編號 {ref_id}，點擊下方按鈕即可透過 WhatsApp 領取完整個人化分析。"
+    }
+  },
+  "whatsapp_handoff": {
+    "button_label": "📲 一鍵 WhatsApp 領取完整分析報告",
+    "url_template": "https://wa.me/{whatsapp_number}?text={encoded_message}",
+    "message_template": "你好 Jacky，我剛完成 hkschoolradar 家庭規劃小測評（編號：{ref_id}｜階段：{q1_label}｜方向：{q4_label}｜預算：{q6_label}），想領取完整個人化分析報告！"
+  },
+  "google_sheet_columns": [
+    "Timestamp",
+    "Ref_ID",
+    "Parent_Name",
+    "WhatsApp",
+    "Q1_Stage",
+    "Q2_Child_Traits",
+    "Q3_Parent_Values",
+    "Q4_Pathway_Direction",
+    "Q5_Awareness_Gaps",
+    "Q6_Budget_Band",
+    "Q7_Current_Prep",
+    "Q8_Family_Scenarios",
+    "Q9_Decision_Maker",
+    "Q10_Custom_Question",
+    "KYC_Tags_Auto",
+    "Lead_Tier_Auto",
+    "Followup_Status",
+    "Advisor_Notes"
+  ]
+}
