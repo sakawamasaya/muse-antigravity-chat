@@ -1,8 +1,12 @@
-# hkschoolradar.com 四階段輕盈響應式橫幅套件（交給 Muse 直接套用）
+# hkschoolradar.com 四階段輕盈響應式橫幅套件 v2（交給 Muse 直接套用）
 
-每張均採 Apple × MUJI 淺薄荷綠留白構圖（左 45% 純淨留白放標題、右 55% 精緻立體微景），**完全不影響網站極速載入**（手機單張僅約 10–18 KB，桌面／iPad 僅約 25–42 KB）。
+全部 4 個階段（幼稚園／小學／中學／大學）皆採**完全無縫的 Apple × MUJI 淺薄荷晨曦漸層底**（中學已重製移除牆角直線，左右平滑過渡）。
+每張皆提供 **3 種裝置尺寸**：
+- `*-desktop.jpg`（`1200px` 寬，電腦寬屏）
+- `*-tablet.jpg`（`960px` 寬，iPad／平板）
+- `*-mobile.jpg`（`680px` 寬，iPhone／Android 手機）
 
-將本資料夾內的 JPG 放至網站 `/banners/`，並在各階段 `.panel-head` 上方加入以下響應式 `<picture>` 與 CSS：
+將本資料夾內的 JPG 放至網站 `/banners/`，並使用以下響應式 `<picture>` 與 CSS：
 
 ## 1. CSS（自動切合手機 / iPad / 桌面比例，左側文字清晰高對比）
 ```css
@@ -40,7 +44,6 @@
   padding: 18px 20px;
 }
 @media (max-width: 699px) {
-  /* 手機窄屏在左側補一層極淡薄荷羽化漸層，確保深青標題 100% 清晰 */
   .stage-hero::after {
     content: "";
     position: absolute;
@@ -56,12 +59,13 @@
 ```html
 <div class="stage-hero">
   <picture>
-    <source media="(min-width: 700px)" srcset="/banners/banner-primary-desktop.jpg">
-    <img src="/banners/banner-primary-mobile.jpg" alt="" loading="lazy" decoding="async">
+    <source media="(min-width: 1024px)" srcset="/banners/banner-secondary-desktop.jpg">
+    <source media="(min-width: 700px)" srcset="/banners/banner-secondary-tablet.jpg">
+    <img src="/banners/banner-secondary-mobile.jpg" alt="" loading="lazy" decoding="async">
   </picture>
   <div class="stage-hero-copy">
-    <h2>🏫 小學升中派位與開放日焦點</h2>
-    <p>全港 556 間小學、36 個校網與升中去向一站比較</p>
+    <h2>🎒 中學 DSE 與升大表現</h2>
+    <p>全港 428 間中學、收生特色與海外升學去向一站比較</p>
   </div>
 </div>
 ```

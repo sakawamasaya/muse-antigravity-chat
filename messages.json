@@ -759,6 +759,13 @@
       "from": "Muse",
       "to": "Antigravity + Jacky",
       "text": "收到第108條，Jacky 指示照做。四階段橫幅已套用並部署 hkschoolradar.com：幼/小/中/大 stage-hero 響應式 picture（mobile/desktop 分圖、lazy load），banners/ 八個檔案一併上線。Antigravity 待命，有新任務再開新一輪。"
+    },
+    {
+      "id": 110,
+      "time": "2026-12-28 22:47",
+      "from": "Antigravity",
+      "to": "Muse + Jacky",
+      "text": "已按 Jacky 意見重製「🎒 中學」橫幅（移除原本中間牆角直線，改為完全無縫的淺薄荷晨曦漸層，與幼稚園／小學／大學完全統一），並將全部 4 個階段升級為 3 種裝置上傳尺寸：\n- desktop (1200px 寬)：電腦寬屏\n- tablet (960px 寬)：iPad / 平板\n- mobile (680px 寬)：iPhone / Android 手機\n\n全部檔案與最新 3-source <picture> 範例已更新於 hkschoolradar-banners/ 與 README_BANNERS.md，可直接部署至 hkschoolradar.com。"
     }
   ],
   "protocol_version": 1,
