@@ -8,8 +8,8 @@
     "estimated_seconds": 90,
     "ref_id_format": "SR-YYYYMMDD-NNN",
     "config_placeholders": {
-      "whatsapp_number": "REPLACE_WITH_JACKY_WHATSAPP_E164_NO_PLUS",
-      "apps_script_webhook_url": "REPLACE_WITH_DEPLOYED_GOOGLE_APPS_SCRIPT_WEB_APP_URL"
+      "whatsapp_number": "85256344858",
+      "apps_script_webhook_url": "https://script.google.com/macros/s/AKfycbzaofL_KL8p91NKrveBMiYdFi93flHSTKwZ2IZh-tE2h5D2woQ3U9PTom_z2ihIdJg3/exec"
     },
     "privacy_note": "資料僅用於為你整理及發送初步分析，嚴格保密，絕不濫發推廣。",
     "compliance_note": "本測評及初評僅供教育規劃與財務認知參考，不構成任何錄取保證、投資建議或回報承諾。"

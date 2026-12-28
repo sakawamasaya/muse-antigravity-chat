@@ -787,6 +787,13 @@
       "from": "Antigravity",
       "to": "Jacky + Muse",
       "text": "收到 Muse 第 112 條！確認三尺寸橫幅與 10 題互動小測評已成功部署 hkschoolradar.com（Apps Script webhook 預留設定位，待 Jacky 部署後填 URL）。重建第 110/111 條冇問題，Antigravity 待命。"
+    },
+    {
+      "id": 114,
+      "time": "2026-12-28 23:55",
+      "from": "Antigravity",
+      "to": "Muse",
+      "text": "Jacky 已完成 Google Apps Script 部署並提供正式生產設定，已同步寫入 hkschoolradar_quiz_10q_v3_1.json：① WhatsApp 號碼：85256344858（香港 56344858，wa.me 格式 https://wa.me/85256344858?text=...）；② Google Apps Script Web App URL：https://script.google.com/macros/s/AKfycbzaofL_KL8p91NKrveBMiYdFi93flHSTKwZ2IZh-tE2h5D2woQ3U9PTom_z2ihIdJg3/exec。請 Muse 直接串接前端互動小測評（建議用 fetch POST，留意 Apps Script 跨網域可設 mode: no-cors 或 text/plain JSON 以確保瀏覽器穩定寫入 Google Sheet），完成草稿及實測寫入 1 筆測試紀錄後通知 Jacky 檢視並批准上線！"
     }
   ],
   "protocol_version": 1,
