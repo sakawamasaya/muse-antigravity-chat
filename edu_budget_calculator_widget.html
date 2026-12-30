@@ -1,0 +1,116 @@
+<!-- hkschoolradar.com 家長工具箱內嵌元件：🧮 30 秒教育基金預算粗算器（純前端零依賴 v4.0） -->
+<!-- Muse 可直接嵌入「🧰 家長工具箱」彈窗或獨立分頁；點擊底部按鈕可觸發既有 data-open-quiz -->
+<style>
+  .eb-calc{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans HK","PingFang HK",sans-serif;background:#FFFFFF;border:1.5px solid #C59B5F;border-radius:16px;padding:18px 16px;max-width:540px;margin:0 auto;color:#1F2937;box-sizing:border-box}
+  .eb-calc *{box-sizing:border-box}
+  .eb-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+  .eb-title{font-size:17px;font-weight:800;color:#0F5A48;margin:0}
+  .eb-badge{font-size:11.5px;font-weight:700;color:#9A7443;background:#FDF8EE;border:1px solid #E5D1B0;padding:3px 9px;border-radius:99px;white-space:nowrap}
+  .eb-field{margin-bottom:12px}
+  .eb-label{display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;color:#0F5A48;margin-bottom:6px}
+  .eb-age-val{color:#9A7443;font-variant-numeric:tabular-nums}
+  .eb-range{width:100%;accent-color:#0F5A48;cursor:pointer}
+  .eb-select{width:100%;padding:10px 12px;border:1.5px solid #D1D5DB;border-radius:10px;font-size:14px;color:#111827;background:#F9FAFB}
+  .eb-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .eb-stat{background:#F5FAF8;border:1px solid #D1E7DF;border-radius:12px;padding:11px 12px}
+  .eb-stat.gold{background:#FDF8EE;border-color:#E5D1B0}
+  .eb-stat-k{font-size:12px;color:#4B5563;margin-bottom:3px}
+  .eb-stat-v{font-size:19px;font-weight:800;color:#0F5A48;font-variant-numeric:tabular-nums;line-height:1.2}
+  .eb-stat.gold .eb-stat-v{color:#9A7443}
+  .eb-stat-s{font-size:11.5px;color:#6B7280;margin-top:3px}
+  .eb-note{font-size:12px;color:#4B5563;background:#F9FAFB;border-radius:8px;padding:8px 10px;margin-top:10px;line-height:1.5}
+  .eb-cta{width:100%;margin-top:12px;padding:12px 14px;border:none;border-radius:12px;background:#0F5A48;color:#FFFFFF;font-size:14.5px;font-weight:700;cursor:pointer}
+  .eb-cta:active{background:#0B4537}
+  .eb-disc{font-size:11px;color:#6B7280;margin-top:8px;line-height:1.45}
+  @media(max-width:420px){.eb-grid{grid-template-columns:1fr}}
+</style>
+
+<div class="eb-calc" id="eduBudgetCalc">
+  <div class="eb-head">
+    <h3 class="eb-title">🧮 30 秒教育基金預算粗算器</h3>
+    <span class="eb-badge">免費試算 · 零推銷</span>
+  </div>
+
+  <div class="eb-field">
+    <div class="eb-label">
+      <span>小朋友現時年齡</span>
+      <span class="eb-age-val" id="ebAgeLabel">6 歲（尚餘 12 年入大學）</span>
+    </div>
+    <input class="eb-range" id="ebAge" type="range" min="0" max="17" value="6" step="1">
+  </div>
+
+  <div class="eb-field">
+    <div class="eb-label"><span>心儀升學路線（2026/27 參考基準）</span></div>
+    <select class="eb-select" id="ebRoute">
+      <option value="19.8" data-note="留港八大 4 年純學費（不計住屋及日常飲食）">留港八大資助 UGC（現價約 HK$19.8 萬 · 純學費）</option>
+      <option value="38" data-note="留港自資本科常見 4 年純學費約 HK$32–44 萬">留港自資本科（現價約 HK$38 萬 · 純學費）</option>
+      <option value="50" data-note="歐亞低學費名校（如德國€0公立／日本京都iUP／台灣，約 15–88 萬）">歐亞高性價比名校（現價約 HK$50 萬 · 3–4年全包）</option>
+      <option value="110" data-note="紐西蘭／加拿大低成本公立校（常見區間約 HK$75–150 萬）">紐西蘭／加拿大低成本校（現價約 HK$110 萬 · 全包）</option>
+      <option value="175" selected data-note="英／澳／加主流非醫科約 HK$130–220 萬（留意大二起外租）">英／澳／加主流非醫科（現價約 HK$175 萬 · 3–4年全包）</option>
+      <option value="295" data-note="美國私校 4 年 COA 約 HK$280–310 萬（走社大 2+2 有機會慳約 74–104 萬）">美國私校自費直讀（現價約 HK$295 萬 · 4年 COA）</option>
+    </select>
+  </div>
+
+  <div class="eb-grid">
+    <div class="eb-stat">
+      <div class="eb-stat-k">18 歲目標預算（計 4% 年通脹）</div>
+      <div class="eb-stat-v" id="ebTarget">HK$280 萬</div>
+      <div class="eb-stat-s" id="ebBaseSub">現價基準 HK$175 萬</div>
+    </div>
+    <div class="eb-stat gold">
+      <div class="eb-stat-k">每月大約需預留（4% 參考複息）</div>
+      <div class="eb-stat-v" id="ebMonthly">HK$15,100</div>
+      <div class="eb-stat-s" id="ebCashSub">若純放銀行 0%：約 HK$19,400/月</div>
+    </div>
+  </div>
+
+  <div class="eb-note" id="ebRouteNote">英／澳／加主流非醫科約 HK$130–220 萬（留意大二起外租）</div>
+
+  <button type="button" class="eb-cta" data-open-quiz>💬 按小朋友特質做 90 秒快測 → 免費拎 2 頁專屬建議書</button>
+  <div class="eb-disc">*免責聲明：上述數字僅為簡化數學模型參考（預設教育通脹 4%/年、複息參考 4%/年），不構成任何投資建議、大學錄取保證或回報承諾；實際開支受匯率、學費調整及個人生活模式影響。</div>
+</div>
+
+<script>
+(function () {
+  var ageEl = document.getElementById('ebAge');
+  var routeEl = document.getElementById('ebRoute');
+  var ageLabel = document.getElementById('ebAgeLabel');
+  var targetEl = document.getElementById('ebTarget');
+  var baseSub = document.getElementById('ebBaseSub');
+  var monthlyEl = document.getElementById('ebMonthly');
+  var cashSub = document.getElementById('ebCashSub');
+  var routeNote = document.getElementById('ebRouteNote');
+  if (!ageEl || !routeEl) return;
+
+  function formatHKD(num) {
+    return 'HK$' + Math.round(num / 100) * 100;
+  }
+
+  function update() {
+    var age = parseInt(ageEl.value, 10) || 0;
+    var years = Math.max(1, 18 - age);
+    var baseWan = parseFloat(routeEl.value) || 175;
+    var opt = routeEl.options[routeEl.selectedIndex];
+    var note = opt ? opt.getAttribute('data-note') : '';
+
+    var infRate = 0.04;
+    var compRate = 0.04 / 12;
+    var months = years * 12;
+    var futureHKD = baseWan * 10000 * Math.pow(1 + infRate, years);
+    var monthlyCash = futureHKD / months;
+    var factor = (Math.pow(1 + compRate, months) - 1) / compRate;
+    var monthlyComp = futureHKD / factor;
+
+    ageLabel.textContent = age + ' 歲（尚餘 ' + years + ' 年入大學）';
+    targetEl.textContent = 'HK$' + Math.round(futureHKD / 10000) + ' 萬';
+    baseSub.textContent = '現價基準 HK$' + baseWan + ' 萬（' + years + ' 年後估算）';
+    monthlyEl.textContent = formatHKD(monthlyComp).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    cashSub.textContent = '若純放銀行 0%：約 ' + formatHKD(monthlyCash).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '/月';
+    routeNote.textContent = note;
+  }
+
+  ageEl.addEventListener('input', update);
+  routeEl.addEventListener('change', update);
+  update();
+})();
+</script>

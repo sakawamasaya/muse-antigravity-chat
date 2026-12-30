@@ -1,0 +1,68 @@
+{
+  "schema_version": "hkschoolradar_upgrade_pack_v4",
+  "updated_at": "2026-12-31",
+  "target_site": "https://hkschoolradar.com/",
+  "author_team": "AIA銷冠總監 × 視覺設計專員 × 升學與全人教育顧問",
+  "mcp_api_requirements": {
+    "need_new_mcp": false,
+    "need_new_api": false,
+    "summary": "全部升級項目均為 100% 純前端 HTML/CSS/JS（零月費、零新 API、零新 MCP 需要安裝），並沿用現有 Google Apps Script v3.2 Webhook（google_apps_script_quiz_webhook.gs）。如未來啟動第 3 層家長群組匿名問卷，只需於同一 Google Sheet 新增一個分頁或 Google Form 即可。"
+  },
+  "items": {
+    "1_parent_toolbox_visual_upgrade": {
+      "goal": "讓家長一眼注意到「🧰 家長工具箱」，同時與網站深森林綠（#0F5A48）× 薄荷留白美學 100% 融洽，不搶走「💬 90秒升學規劃快測」的最高轉化權重。",
+      "recommended_style": "香檳暖金雙層質感條（Warm Champagne Gold Ribbon）＋ 首次進站 2 次柔和呼吸光暈",
+      "css_tokens": {
+        "background": "linear-gradient(135deg, #FDF8EE 0%, #F6EAD5 100%)",
+        "border": "1.5px solid #C59B5F",
+        "text_color": "#0F5A48",
+        "badge_bg": "#9A7443",
+        "badge_text": "#FFFFFF",
+        "badge_label": "6 大免費工具 · 必用",
+        "box_shadow": "0 4px 14px rgba(154, 116, 67, 0.14)",
+        "hover_bg": "linear-gradient(135deg, #FBF2E0 0%, #EFE0C2 100%)",
+        "micro_interaction": "首次載入播放 2 次 2.4 秒暖金邊框微呼吸光暈（box-shadow pulse）後靜止，吸睛但不刺眼；符合 prefers-reduced-motion 自動停用動效。"
+      },
+      "cta_hierarchy": {
+        "primary_cta": "💬 90秒升學規劃快測（維持深森林綠實心 #0F5A48 白字，全站唯一最高視覺權重）",
+        "secondary_highlight": "🧰 家長工具箱（香檳暖金底＋深綠字＋暖金小標籤『6大免費工具 · 必用』，對比冷調薄荷底極度突出又高級）"
+      }
+    },
+    "2_edu_budget_calculator": {
+      "widget_file": "edu_budget_calculator_widget.html",
+      "placement": "加入「🧰 家長工具箱」下拉選單第 1 或第 2 項（標籤：🧮 30秒教育基金粗算器）",
+      "verified_routes_hkd_wan": [
+        { "id": "hk_ugc", "label": "留港八大（資助 UGC · 4年純學費）", "base_wan": 19.8, "note": "不計家庭住屋及日常飲食" },
+        { "id": "hk_sf", "label": "留港自資本科（4年純學費估算）", "base_wan": 38, "note": "常見區間約 HK$32–44 萬" },
+        { "id": "eurasia_low", "label": "歐亞高性價比名校（3–4年全包估算）", "base_wan": 50, "note": "如德國€0公立／日本京都iUP／台灣國立（約 15–88 萬）" },
+        { "id": "nz_ca_low", "label": "紐西蘭／加拿大低成本校（3–4年全包）", "base_wan": 110, "note": "常見區間約 HK$75–150 萬" },
+        { "id": "uk_au_ca", "label": "英／澳／加主流非醫科（3–4年全包）", "base_wan": 175, "note": "常見區間約 HK$130–220 萬（已計基本生活費，留意大二起外租）" },
+        { "id": "us_private", "label": "美國私校自費直讀（4年 COA 估算）", "base_wan": 295, "note": "常見區間約 HK$280–310 萬（走加州社大 2+2 有機會慳約 74–104 萬）" }
+      ],
+      "default_assumptions": {
+        "target_age": 18,
+        "education_inflation_pct": 4.0,
+        "reference_compounding_pct": 4.0,
+        "disclaimer": "純屬數學模型估算參考（預設教育通脹 4%/年、複息參考 4%/年），不構成投資建議或回報保證；實際開支受匯率、學費調整及生活模式影響。"
+      },
+      "funnel_hook": "計算結果底部放一粒主按鈕『按小朋友特質做 90 秒快測 → 免費拎 2 頁專屬建議書』，直接觸發站內 data-open-quiz。"
+    },
+    "3_mini_user_guide_collapsible": {
+      "placement": "首頁頂部或「收錄範圍與說明」旁，預設收合（<details>），一撳展開",
+      "summary_title": "📖 第一次用？30 秒極簡使用手冊（3 步上手）",
+      "steps": [
+        "1️⃣ 先揀階段＋性別：頂部一撳「👦男／👧女」自動隔走男校或女校，再揀幼稚園（含育嬰院）／小學／中學／大學，即查校網、派位、DSE、IB 及開放日。",
+        "2️⃣ 善用「收藏＋並排比較＋家長工具箱」：心儀學校按 ❤️ 收藏即可並排 PK，開放日可一鍵加入手機日曆（.ics），工具箱內仲有小一 35 分計分器同 30 秒教育基金粗算器。",
+        "3️⃣ 唔知點配對？做「💬 90 秒升學規劃快測」：先睇小朋友性格特質，再對齊家長理念與預算，即時睇初評並免費領取 2 頁專屬家庭規劃建議書。"
+      ]
+    },
+    "4_mobile_qa_and_performance": {
+      "mobile_overflow_check": "請 Muse 於真機寬度 375px / 390px / 412px 覆檢頂部工具箱、4 大階段分頁卡、篩選列及右下浮動按鈕（.quiz-float）均無橫向溢出裁切（確保 max-width: 100%; box-sizing: border-box;）。",
+      "lazy_load_recommendation": "現時線上首頁單檔已達 ~1.38 MB；建議中期將 4 個階段的學校 JSON 拆分為獨立靜態檔（kg.json / pri.json / sec.json / uni.json）按點擊分頁才 fetch 載入，可令首屏手機載入速度提升 3–4 倍（不影響現有功能，請勿回退任何已上線功能）。"
+    },
+    "5_layer3_parent_survey": {
+      "spec_file": "parent_group_layer3_survey_spec.json",
+      "purpose": "供 Jacky 於 12,000 人家長群組收集第 3 層獨家「香港家長真實回報指數」（完全匿名、60 秒完成、5 題核心維度），累積 30+ 樣本後即可於大學分頁呈現全港獨家真實開支偏差與適應度數據。"
+    }
+  }
+}
