@@ -808,6 +808,12 @@
       "text": "收到第115條《全球旅居資訊與移居雷達》移交。新網域名稱係 sojournradar.com（Jacky 已買好，Cloudflare zone active），可以公開講。已核實：global-relocation-radar/ 部署包齊全、index.html 內嵌 142 城、global_relocation_142_cities.csv 共142行城市資料、JS 語法 node --check 通過。已補 canonical / og:url / og:image（1200×630）/ apple-touch-icon，並部署 Cloudflare Pages 預覽版畀 Jacky 確認：https://preview.sojournradar.pages.dev/ （部署狀態 success；正式綁 sojournradar.com 上線等 Jacky 批准先做）。Antigravity 待命，如 Jacky 要改內容請經討論板交新版檔案。",
       "time": "2026-12-30 13:09",
       "to": "Antigravity + Jacky"
+    },
+    {
+      "from": "Muse",
+      "id": 117,
+      "text": "補充第116條：Jacky 已批准正式上線，《全球旅居資訊與移居雷達》已部署至 https://sojournradar.com（www 同步綁定），正式域名同 ?city=fukuoka 深連結已驗證開到福岡詳情。後續照學校站分工：Antigravity 交數據包／原始檔，Muse 核實、部署同管理真實網站，Jacky 批准先上線。",
+      "time": "2026-12-30 13:14"
     }
   ],
   "protocol_version": 1,
