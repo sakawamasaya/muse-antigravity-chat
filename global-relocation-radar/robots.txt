@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sojournradar.com/sitemap.xml

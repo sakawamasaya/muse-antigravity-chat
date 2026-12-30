@@ -326,6 +326,32 @@ details.fold[open] summary::after{content:"▴"}
 }
 .sheet-content{position:relative;z-index:1}
 
+
+/* V2 Upgrades: HK Savings Delta + 12-Month Seasonality Bar + Sister-Site Link */
+.hk-delta{
+  display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;
+  padding:2px 8px;border-radius:999px;width:fit-content;margin-top:2px;
+}
+.hk-save{background:#e3f5ec;color:#0c7a4b;border:1px solid #a9dfc5}
+.hk-more{background:#f1f4f3;color:#526660;border:1px solid #d5e0db}
+.season-wrap{margin-top:8px}
+.season-bar{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:6px}
+.s-mo{
+  text-align:center;font-size:11px;font-weight:700;padding:5px 0;border-radius:6px;
+  border:1px solid transparent;
+}
+.s-best{background:#d7f0e3;color:#0b6b42;border-color:#9dd7bb}
+.s-ok{background:#f2f5f4;color:#526660;border-color:#dce5e1}
+.s-avoid{background:#fde7e6;color:#a92820;border-color:#f3b5b2}
+.s-peak{background:#fff4cc;color:#8c6200;border-color:#edd47e}
+.season-legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;font-size:11.5px;color:var(--muted)}
+.sister-box{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+  margin-top:16px;text-align:left;box-shadow:var(--shadow);
+}
+.sister-links{display:flex;flex-wrap:wrap;gap:8px}
+
 @media(max-width:640px){#relocMap{height:260px}}
 .map-popup-title{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:2px}
 .map-popup-sub{font-size:12px;color:var(--muted);margin-bottom:6px}
@@ -871,6 +897,93 @@ function calcCityBudget(city) {
 }
 
 
+
+/* ================= V2 Upgrades: HK Baseline Delta + 12-Month Seasonality ================= */
+const HK_BASELINE_MONTHLY = { solo: 21500, couple: 34000, family: 52000 };
+
+function hkDeltaInfo(monthlyHkd) {
+  const base = HK_BASELINE_MONTHLY[state.household] || 34000;
+  const diff = Math.round(base - monthlyHkd);
+  if (diff > 500) return { save: true, diff, text: `比香港月省約 HK$${fmtNum(diff)}` };
+  if (diff < -500) return { save: false, diff, text: `比香港月高約 HK$${fmtNum(Math.abs(diff))}` };
+  return { save: false, diff: 0, text: `與香港開支相若` };
+}
+
+function getCitySeasons(c) {
+  // Status codes: 1=best (最佳), 0=ok (普通), 2=peak (旺季貴租/人多), -1=avoid (避雷:酷熱/煙霾/極寒/連雨)
+  const id = c.id, cn = c.country;
+  let arr = [0, 0, 1, 1, 1, 0, -1, -1, 0, 1, 1, 0]; // Default pleasant spring/autumn
+  let note = "春秋兩季體感最舒適；盛夏留意高溫或降雨。";
+
+  if (id === "chiangmai") {
+    arr = [1, -1, -1, -1, 0, 0, 0, 0, 0, 1, 1, 1];
+    note = "10–1 月涼爽舒適為黃金季；2–4 月燒山煙霾季（AQI 惡化）建議避開。";
+  } else if (["bangkok", "phuket", "huahin"].includes(id)) {
+    arr = [1, 1, 0, -1, 0, 0, 0, 0, -1, 0, 1, 1];
+    note = "11–2 月乾爽最宜居；4 月最酷熱，9 月雨季降雨較密。";
+  } else if (["kualalumpur", "penang", "johorbahru", "kotakinabalu", "singapore", "sg_east"].includes(id)) {
+    arr = [1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1];
+    note = "全年溫暖無冬，6–8 月與 12–2 月最穩定，偶有午後雷陣雨。";
+  } else if (["dubai", "abudhabi"].includes(id)) {
+    arr = [1, 1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1];
+    note = "11–3 月氣候如春天最完美；5–9 月酷熱難耐幾乎無法戶外活動。";
+  } else if (["sapporo", "karuizawa", "qingdao"].includes(id)) {
+    arr = [-1, -1, 0, 0, 1, 1, 1, 1, 1, 0, -1, -1];
+    note = "5–9 月避暑體感滿分；冬季寒冷或積雪較深，暖氣費用增加。";
+  } else if (["kyoto", "tokyo", "osaka", "yokohama", "kobe", "fukuoka", "nagoya"].includes(id)) {
+    arr = [0, 0, 2, 2, 1, -1, -1, -1, 0, 1, 2, 1];
+    note = "3–4 月賞櫻與 11 月賞楓最美但月租上浮；6–8 月梅雨與酷暑建議提早評估。";
+  } else if (["okinawa", "sanya", "taipei", "kaohsiung", "tainan", "taichung", "hsinchu", "hualien"].includes(id)) {
+    arr = [1, 1, 1, 1, 0, 0, -1, -1, 0, 1, 1, 1];
+    note = "10–4 月溫暖晴朗極適合避寒；7–8 月酷熱並需留意颱風季。";
+  } else if (["shenzhen", "guangzhou", "zhuhai", "foshan", "zhongshan", "xiamen"].includes(id)) {
+    arr = [1, 1, 2, 2, 0, -1, -1, -1, 0, 1, 1, 1];
+    note = "10–2 月最乾爽舒服；3–4 月留意「回南天」潮濕，6–8 月酷熱。";
+  } else if (["kunming", "dali", "lijiang"].includes(id)) {
+    arr = [1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1];
+    note = "四季如春全年適合旅居；6–8 月偶有陣雨，紫外線較強注意防曬。";
+  } else if (["shanghai", "hangzhou", "suzhou", "nanjing", "chengdu", "chongqing", "beijing"].includes(id)) {
+    arr = [-1, -1, 1, 1, 1, 0, -1, -1, 1, 1, 0, -1];
+    note = "春秋黃金季最宜居；夏季炎熱，冬季濕冷（北京乾冷）需留意保暖與空氣波動。";
+  } else if (["vancouver", "seattle", "london", "edinburgh", "manchester", "birmingham", "bristol", "cambridge", "oxford", "bath", "glasgow", "brighton", "amsterdam", "rotterdam", "thehague", "utrecht", "eindhoven", "haarlem"].includes(id)) {
+    arr = [-1, -1, 0, 1, 1, 1, 1, 1, 1, 0, -1, -1];
+    note = "4–9 月陽光充足最美；11–2 月日照短、陰雨綿綿，容易感到低落。";
+  } else if (["sweden", "norway", "denmark", "finland", "iceland"].includes(id) || ["瑞典", "挪威", "丹麥", "芬蘭", "冰島"].includes(cn)) {
+    arr = [-1, -1, 0, 0, 1, 1, 1, 1, 1, 0, -1, -1];
+    note = "5–9 月長晝風景如天堂（適合避暑）；11–2 月極冷日短（極光季除外）。";
+  } else if (cn === "澳洲") {
+    arr = [0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0];
+    note = "南半球季節與香港相反：3–5 月與 9–11 月最宜居，冬季亦相對溫和。";
+  } else if (["toronto", "montreal", "ottawa", "calgary", "edmonton", "waterloo", "quebeccity", "nyc", "boston", "chicago"].includes(id)) {
+    arr = [-1, -1, 0, 1, 1, 1, 1, 1, 1, 1, 0, -1];
+    note = "4–10 月氣候宜人；12–2 月嚴寒積雪，須準備禦寒裝備與暖氣預算。";
+  } else if (["lisbon", "porto", "barcelona", "madrid", "valencia", "malaga", "nice", "rome", "florence", "milan", "venice", "bologna", "turin", "marseille", "toulouse"].includes(id)) {
+    arr = [0, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 0];
+    note = "3–5 月與 9–11 月最舒適且租金合理；6–8 月遊客多、部分內陸較炎熱。";
+  } else if (["sandiego", "honolulu", "la"].includes(id)) {
+    arr = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1];
+    note = "全年陽光溫和，幾乎沒有惡劣天氣，是公認四季皆宜的海岸氣候。";
+  }
+
+  return { arr, note };
+}
+
+function renderSeasonBarHtml(c) {
+  const s = getCitySeasons(c);
+  const mapCls = { 1: "s-best", 0: "s-ok", 2: "s-peak", "-1": "s-avoid" };
+  return `
+    <div class="season-wrap">
+      <div class="season-bar">
+        ${s.arr.map((st, idx) => `<div class="s-mo ${mapCls[st]}">${idx + 1}月</div>`).join("")}
+      </div>
+      <div class="season-legend">
+        <span>🟢 最佳宜居</span><span>🟡 旺季貴租／人多</span><span>🔴 避雷（酷熱／煙霾／濕冷）</span>
+      </div>
+      <p style="margin:6px 0 0;font-size:13px;color:var(--muted)">${s.note}</p>
+    </div>
+  `;
+}
+
 function aqiMeta(pm25, aqi) {
   if (aqi <= 50 && pm25 <= 12) return { cls: "aqi-best", label: "最優", dot: "🟢" };
   if (aqi <= 100 && pm25 <= 35) return { cls: "aqi-mid", label: "普通", dot: "🟡" };
@@ -1020,6 +1133,7 @@ function renderZoneControls() {
 function buildCardElement(c) {
   const b = calcCityBudget(c);
   const aq = aqiMeta(c.pm25, c.aqi);
+  const hk = hkDeltaInfo(b.monthlyHkd);
   const isFav = state.favs.includes(c.id);
   const isCmp = state.compare.includes(c.id);
   const card = document.createElement("article");
@@ -1044,6 +1158,7 @@ function buildCardElement(c) {
       <div class="st-item">
         <span class="st-lbl">${state.months} 個月總預算</span>
         <span class="st-val">約 HK$${fmtNum(b.totalHkd)}</span>
+        <span class="hk-delta ${hk.save ? "hk-save" : "hk-more"}">${hk.text}</span>
       </div>
       <div class="st-item">
         <span class="st-lbl">語言環境</span>
@@ -1157,6 +1272,7 @@ function openSheet(id) {
   if (!c) return;
   const b = calcCityBudget(c);
   const aq = aqiMeta(c.pm25, c.aqi);
+  const hk = hkDeltaInfo(b.monthlyHkd);
   const isCmp = state.compare.includes(c.id);
   const isFav = state.favs.includes(c.id);
   const hm = HOUSEHOLD_MULT[state.household];
@@ -1197,8 +1313,12 @@ function openSheet(id) {
       <div class="dim-block sand">
         <h3>💱 匯率與 ${state.months} 個月家庭預算試算（1 HKD = ${b.fx.rate} ${b.fx.label}）</h3>
         <p><strong>月開支估算：</strong>租金中位數 ${b.fx.symbol}${fmtNum(b.rentMid)} ＋ 食行雜費 ${b.fx.symbol}${fmtNum(b.living)} ＋ 保險 ${b.fx.symbol}${fmtNum(b.ins)} ＝ <strong>每月約 ${b.fx.symbol}${fmtNum(b.monthlyLocal)}（HK$${fmtNum(b.monthlyHkd)}）</strong></p>
-        <p><strong>${state.months} 個月總預算：</strong>約 <strong>HK$${fmtNum(b.totalHkd)}</strong>（${b.fx.note}）</p>
+        <p><strong>${state.months} 個月總預算：</strong>約 <strong>HK$${fmtNum(b.totalHkd)}</strong>（${b.fx.note}）· <span class="hk-delta ${hk.save ? "hk-save" : "hk-more"}">${hk.text}</span></p>
         <p>${c.fxTip}</p>
+      </div>
+      <div class="dim-block">
+        <h3>📅 最佳旅居月份 × 避雷月份</h3>
+        ${renderSeasonBarHtml(c)}
       </div>
       <div class="dim-block purple">
         <h3>💬 討論區真實用家感想（${c.forumReviews.source}）</h3>
@@ -1256,6 +1376,7 @@ function renderCompareTable() {
     ["語言環境", selected.map((c) => `${c.langGroup}<br>${c.langShort}`)],
     ["參考月租（HKD）", budgets.map((b) => `HK$${fmtNum(b.rentMinHkd)}–${fmtNum(b.rentMaxHkd)} / 月`)],
     ["每月全包預算", budgets.map((b) => `${b.fx.symbol}${fmtNum(b.monthlyLocal)}<br>（約 HK$${fmtNum(b.monthlyHkd)}）`)],
+    ["與香港開支對比", budgets.map((b) => { const hk = hkDeltaInfo(b.monthlyHkd); return `<span class="hk-delta ${hk.save ? "hk-save" : "hk-more"}">${hk.text}</span>`; })],
     [`${state.months} 個月總預算`, budgets.map((b) => `<strong>約 HK$${fmtNum(b.totalHkd)}</strong>`)],
     ["醫療與實測空氣", selected.map((c) => { const aq = aqiMeta(c.pm25, c.aqi); return `${c.medicalShort}<br><span class="aqi-pill ${aq.cls}">${aq.dot} ${aq.label} · PM2.5 ${c.pm25} · AQI ${c.aqi}</span>`; })],
     ["討論區好評", selected.map((c) => c.forumReviews.pros)],
@@ -1643,7 +1764,7 @@ function whatsappShareUrl(c, b) {
     `🌍 全球旅居雷達推薦：${c.zh}（${c.country} · ${c.region}）`,
     `・語言：${c.langGroup}｜航程：${c.flight}`,
     `・${hm.label}參考月租：HK$${fmtNum(b.rentMinHkd)}–${fmtNum(b.rentMaxHkd)}`,
-    `・每月全包預算：約 HK$${fmtNum(b.monthlyHkd)}（${state.months} 個月總計約 HK$${fmtNum(b.totalHkd)}）`,
+    `・每月全包預算：約 HK$${fmtNum(b.monthlyHkd)}（${hkDeltaInfo(b.monthlyHkd).text}｜${state.months} 個月約 HK$${fmtNum(b.totalHkd)}）`,
     `・實測空氣：PM2.5 ${c.pm25} μg/m³（AQI ${c.aqi}）`,
     `・討論區實話：${c.forumReviews.cons}`,
     `👉 點擊直接開啟城市詳情卡：${url}`
