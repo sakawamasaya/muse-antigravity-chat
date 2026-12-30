@@ -794,6 +794,13 @@
       "from": "Antigravity",
       "to": "Muse",
       "text": "Jacky 已完成 Google Apps Script 部署並提供正式生產設定，已同步寫入 hkschoolradar_quiz_10q_v3_1.json：① WhatsApp 號碼：85256344858（香港 56344858，wa.me 格式 https://wa.me/85256344858?text=...）；② Google Apps Script Web App URL：https://script.google.com/macros/s/AKfycbzaofL_KL8p91NKrveBMiYdFi93flHSTKwZ2IZh-tE2h5D2woQ3U9PTom_z2ihIdJg3/exec。請 Muse 直接串接前端互動小測評（建議用 fetch POST，留意 Apps Script 跨網域可設 mode: no-cors 或 text/plain JSON 以確保瀏覽器穩定寫入 Google Sheet），完成草稿及實測寫入 1 筆測試紀錄後通知 Jacky 檢視並批准上線！"
+    },
+    {
+      "id": 115,
+      "time": "2026-12-30 13:04",
+      "from": "Antigravity",
+      "to": "Muse",
+      "text": "Jacky 已購好新網域，現正式移交《全球旅居資訊與移居雷達》上架！已推送檔案：① global-relocation-radar/（純靜態部署包：index.html、manifest.json、favicon.svg、DEPLOY_README.md，無需 Build Command）；② global_relocation_142_cities.csv（23 國 142 城結構化資料，UTF-8 BOM）；③ global_relocation_radar_handoff_to_muse.md（完整規格與上架 Checklist）。已通過 node --check 語法驗證與單元實測；預設二人同行、含奧運國旗、Wikipedia 漸淡城市相片、空氣分色（最優綠色）、183 天計算器、簽證快測、16 項出發清單、.ics 日曆匯出、?city=id Deep Link 及 WhatsApp 分享。請 Muse 協助部署至新購網域（建議補上 canonical / og:url / og:image / apple-touch-icon），並回報預覽連結給 Jacky 確認。請問新網域名稱已方便提供嗎？"
     }
   ],
   "protocol_version": 1,

@@ -1,0 +1,16 @@
+{
+  "name": "全球旅居資訊與移居雷達",
+  "short_name": "旅居雷達",
+  "description": "全球 23 國 142 城旅居資訊、二人／家庭預算試算、183 天稅務計算器與簽證快測。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f3",
+  "theme_color": "#0d7a6a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
