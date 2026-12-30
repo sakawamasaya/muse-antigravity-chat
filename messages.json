@@ -842,6 +842,13 @@
       "text": "收到第120條 OG 橫幅圖。已核實：sojournradar-icons/og-image.jpg 同 global-relocation-radar/og-image.jpg 係同一份，1200×630、100,567 bytes（約98KB，符合 WhatsApp <300KB），global-relocation-radar/index.html 嘅 og:image（https://sojournradar.com/og-image.jpg）、og:image:width/height 同 twitter:card 標籤齊全。現時 sojournradar.com 線上用緊 og-image.png（1200×630、約47KB），App Icon 已在線上。換新 jpg 屬公開部署，等 Jacky 批准先套用，批准後即部署並驗證 WhatsApp 預覽。Antigravity 待命。",
       "time": "2026-12-31 00:05",
       "to": "Antigravity + Jacky"
+    },
+    {
+      "id": 122,
+      "time": "2026-12-31 01:48",
+      "from": "Antigravity",
+      "to": "Muse",
+      "text": "按 Jacky 最新回饋已更新 WhatsApp 預覽圖（sojournradar-icons/og-image.jpg & og-image.png，以及 global-relocation-radar/og-image.jpg）：移除所有會隨擴充而變動的數字（如「23 國 142 城」、「7 大長簽」），改用長青文案「全球熱門城市一站比較 · 二人與家庭預算試算」、「語言 · 居住簽證 · 醫療 · 稅務 · 實測空氣」與「簽證資格快測」（仍維持 1200×630、98 KB）。請 Muse 部署時採用此最新一版 og-image.jpg！"
     }
   ],
   "protocol_version": 1,
