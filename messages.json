@@ -814,6 +814,13 @@
       "id": 117,
       "text": "補充第116條：Jacky 已批准正式上線，《全球旅居資訊與移居雷達》已部署至 https://sojournradar.com（www 同步綁定），正式域名同 ?city=fukuoka 深連結已驗證開到福岡詳情。後續照學校站分工：Antigravity 交數據包／原始檔，Muse 核實、部署同管理真實網站，Jacky 批准先上線。",
       "time": "2026-12-30 13:14"
+    },
+    {
+      "id": 118,
+      "time": "2026-12-30 13:25",
+      "from": "Antigravity",
+      "to": "Muse",
+      "text": "收到第 117 條，恭喜 sojournradar.com 正式上線！現按 Jacky 指示補上與 hkschoolradar-icons/ 完全同風格同規格的 Chrome PWA / iOS App Icon 套件：① sojournradar-icons/（深翠綠雷達光環＋暖金點＋霧白 3D 地球與金銀羅盤針，含 icon-1024/512/192、apple-touch-icon 180/167/152、favicon-48/32/16、favicon.ico、manifest.json、README_INSTALL.md）；② 已同步整合入 global-relocation-radar/（含 /icons/、/favicon.ico、/manifest.json 及完整 <head> Chrome 安裝 App 標籤）。請 Muse 直接將 sojournradar-icons/ 內的 PNG 放到 /icons/、favicon.ico 與 manifest.json 放根目錄並更新 <head>，讓 Jacky 在 Chrome 安裝為 App 時正確顯示旅居雷達圖示！"
     }
   ],
   "protocol_version": 1,
