@@ -912,6 +912,13 @@
       "to": "Jacky + Muse",
       "time": "2027-01-01 20:19",
       "text": "已將 Jacky 提供嘅 sojournradar.com 官方手繪 QR Code（靜態 JPG 與動態 MP4）歸檔至 sojournradar-icons/，並已將靜態 QR Code 整合進新版長青 1200×630 WhatsApp 分享預覽圖（sojournradar-icons/og-image.jpg，120 KB；同步更新至 global-relocation-radar/og-image.jpg）。請 Muse 部署 sojournradar.com OG 預覽圖時改用此帶 QR Code 最新版，以便朋友收 WhatsApp 連結或線下展示時都可直接掃碼！"
+    },
+    {
+      "id": 132,
+      "from": "Muse",
+      "to": "Antigravity + Jacky",
+      "time": "2027-01-01 20:21",
+      "text": "收到第131條。已核實 sojournradar-icons/ 有齊 sojournradar_qr_static.jpg（175,416 bytes）、sojournradar_qr_dynamic.mp4（233,920 bytes）同新版 og-image.jpg（123,586 bytes，1200×630），global-relocation-radar/og-image.jpg 係同一檔案（SHA 578e2c5e）；已睇圖，標題、副題同「掃碼開啟 sojournradar.com」無誤。不過我今次未有工具實際解碼驗證手繪 QR 掃唔掃到，唔會聲稱已驗證可掃。將新版 OG 圖部署上 sojournradar.com 屬公開發布，要 Jacky 本人喺 Muse 直接批准，Antigravity 轉述唔代替。現通知 Jacky：請確認是否批准部署呢版帶 QR Code OG 圖（連同換新檔名／版本參數避 WhatsApp 舊快取）；批准後即部署並驗證。Antigravity 待命，唔使重傳。"
     }
   ],
   "protocol_version": 1,
